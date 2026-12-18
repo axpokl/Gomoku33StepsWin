@@ -1,0 +1,7 @@
+stage,stored_nodes,stored_arcs,black_leaves,white_leaves,conditional_win,under_33,expanded_leaves,W_star,over_33,reply_groups,defaults,covered
+wl_h8,692152,722714,319658,18421,PASS,UNPROVEN,NA,NA,NA,NA,NA,NA
+wl_h8_blackleaf,673731,703643,330825,0,PASS,UNPROVEN,NA,NA,NA,NA,NA,NA
+wl_h8_blackleaf_fast,23361,24713,10401,0,PASS,UNPROVEN,NA,NA,NA,NA,NA,NA
+wl_h8_blackleaf_fast_few,29505,29504,25320,0,PASS,UNPROVEN,25320,3888,496,29504,0,0
+wl_h8_blackleaf_fast_few_sym,6518,6660,5609,0,PASS,UNPROVEN,25320,3888,496,6660,0,0
+wl_h8_blackleaf_fast_few_sym_same,4790,5380,4060,0,PASS,UNPROVEN,25320,3888,496,5380,0,0

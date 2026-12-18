@@ -1,0 +1,152 @@
+ax_pokl：背景：五子棋游戏，在无禁手无交换等限制的情况下，是先手必胜；最近研究证明五子棋先手执黑33步内必胜（花月33、浦月35）；最终目标是写一个能严格执黑33步内战胜人类玩家的程序，同时尽量压缩棋谱、降低人类记忆量；分步目标包括导出 Yixin 数据库、实现 VCF/VCT 验证、优化棋谱规模、设计默认走法、写对弈程序、转换为 renlib/lib 等格式。
+ChatGPT：总体路线与设计原则。
+
+ax_pokl：现在第一步需要解析 Yixin 数据库，要求看是否有导出命令。
+ChatGPT：确认 `dbtotxt [filename]` 是最明确的导出命令。
+
+ax_pokl：说明已从 Yixin 数据库导出数据，涉及 Yixin Board 2.1、KERNAL 0.7.13、RAPFI 0.41.01、MIX9NNUE、多线程运行和数据库导出字段。
+ChatGPT：解释导出字段与后续解析方向。
+
+ax_pokl：给出 `rapfi_with_depth.txt/csv` 的大文件背景，说明数据库约 329 万条，要求解析 key、label、value、depth、bound、text。
+ChatGPT：设计 CSV 解析和 key 拆分方案。
+
+ax_pokl：要求程序围绕黑棋 33 步内必胜构建证明树，并优先考虑棋谱更容易记忆，而不是单纯追求最短杀。
+ChatGPT：提出“严格证明 + 后续压缩/记忆优化”两阶段思路。
+
+ax_pokl：要求先做 task1，生成程序，读取导出的 rapfi 数据并初步构建可验证结构。
+ChatGPT：生成 Gomoku33StepsWin task1 初版。
+
+ax_pokl：多轮上传 `make.bat`、`verify_carpet.c`、`errors.csv`、`sample_out.csv`、`sample_err.csv` 等，反馈编译、运行、CSV 解析、校验错误。
+ChatGPT：多轮修复编译、CSV 读取、字段解析、错误输出和 Windows 批处理。
+
+ax_pokl：强调 `make.bat` 编码和换行要注意，Windows 批处理必须稳定，改动前最好备份。
+ChatGPT：换行要注意，Windows 批处理必须稳定，改动修正批处理和构建脚本规范。
+
+ax_pokl：要求不要让程序输出过多无用文件，代码结构尽量集中，避免生成太多 C 文件。
+ChatGPT：收敛文件结构，保留核心源码和脚本。
+
+ax_pokl：要求根据 `value` 判断 W/L 步数，不要用 `depth` 当步数。
+ChatGPT：确立 `mate_steps = 30001 - abs(value)` 的步数换算规则。
+
+ax_pokl：确认 `value=-29970` 表示 W31，`value=29981` 表示 L20/21 这一类有限杀信息，要求统一口径。
+ChatGPT：统一有限 W/L、W*/L* 和总步数计算口径。
+
+ax_pokl：要求总步数从当前局面 ply 叠加计算，不能只看数据库深度。
+ChatGPT：确定 `total_ply_before = (ply - 1) + (30001 - abs(value))`。
+
+ax_pokl：要求构建 H8 开始的树，先处理所有 H8 相关局面，再筛 W/L、wl33 等。
+ChatGPT：设计 H8 tree → wl tree → wl33 tree 的早期流程。
+
+ax_pokl：发现某些局面实际存在对称/旋转等价节点，但 H8 树里搜不到，怀疑构建逻辑漏节点。
+ChatGPT：初步解释精确 key 查找会漏掉对称方向。
+
+ax_pokl：围绕 `H8 G7` 搜索最优解，指出旧树只看到 `G8/H7 = W43`，但实际软件显示 `I7/G9 = W31` 更优。
+ChatGPT：分析 `H8 G7` 的对称方向和最优有限杀。
+
+ax_pokl：在 `rapfi_with_depth.csv` 中搜索 `-i7-w,w,-299`、`-i9-w,w,-299`、`-g9-w,w,-299`、`-g7-w,w,-299` 等结果，要求判断。
+ChatGPT：确认 `f-15-15-g7h8-g9-w,w,-29970` 对应 W31，总步数正好 33。
+
+ax_pokl：指出 `depth` 不能作为 W 步数，必须从 `value` 计算。
+ChatGPT：再次确认 `depth_not_used`，只用 `value`。
+
+ax_pokl：要求构建 H8 树时保留所有 H8 开始节点，顺序不同但局面相同算重复，对称/旋转也要考虑。
+ChatGPT：提出加入 8 种对称/旋转 canonical 检查。
+
+ax_pokl：要求筛选出所有 W 和 L，包括 W*、L*，再进一步删除 W*/L* 和总步数大于 33 的节点。
+ChatGPT：设计 wl、wl33、wl33p、wl33w 多阶段过滤。
+
+ax_pokl：要求 `wl33` 严格不允许出现 total > 33 的节点，即使为了连接也不允许保留 ancestor。
+ChatGPT：承认旧版保留 ancestor 是错误，改为严格删除超 33 节点及对应边。
+
+ax_pokl：多轮上传 v1-v28 的错误文件、树文件、proof 文件和 summary，反馈 proof 失败、节点数量异常、路径不一致等问题。
+ChatGPT：多轮生成 v1-v28 修复包，逐步修正 tree 格式、节点映射、边生成、proof 和输出。
+
+ax_pokl：指出 `.tree` 不应直接 fwrite 内存结构，因为 Node 字段变更会导致不同版本不兼容。
+ChatGPT：改为稳定磁盘结构 `NodeDisk/EdgeDisk` 和固定 header。
+
+ax_pokl：要求 filtered tree 必须重新映射 node_id，不能沿用旧 ID 导致加载错乱。
+ChatGPT：修正 filtered tree 的 old_to_new 重映射。
+
+ax_pokl：要求证明黑必胜时，`side=w` 应保留 W，`side=b` 应保留 L，反向节点要删除。
+ChatGPT：加入 `wl33p` 阶段，删除 `side=w` 的 L 和 `side=b` 的 W。
+
+ax_pokl：要求去掉 L 叶子，生成 `wl33w`，但 L 叶子的判断必须看是否有有效 W child。
+ChatGPT：实现 L leaf prune，并记录 `wl33w_l_leaf_removed`。
+
+ax_pokl：要求生成 `wl33ws`，考虑完全相同和对称/旋转重复，优先保留总步数更小的代表。
+ChatGPT：生成对称压缩代表集，并说明 ws 是代表集。
+
+ax_pokl：上传 v30/v31/v32/v33/v34 summary，指出 proof root 仍失败，要求分析。
+ChatGPT：分析 proof 失败原因，从 2 个节点扩展到 W/L 规则问题。
+
+ax_pokl：指出 `h8 e5 i9` 实际存在，但旧树没有，因为对应源 key 是 `f-15-15-g7h8-k11-w`。
+ChatGPT：解释它是实际 `h8 e5 i9` 的 180° 对称来源。
+
+ax_pokl：确认 `f-15-15-g7h8-k11-w,w,-29982` 对应 `h8 e5 i9`，W19，总步数 21。
+ChatGPT：确认该节点应能证明 `h8 e5` 这个 L21。
+
+ax_pokl：认为 H8 树构建有问题，不能因为父节点精确不存在就不加子节点，父节点检查也必须考虑对称/旋转；所有节点事实上都应该有父节点。
+ChatGPT：生成 v35，改为 symmetry-backed H8 构建，并严格 `wl33 <= 33`。
+
+ax_pokl：反馈构建 H8 树太慢，建议先根据 CSV 筛选生成新 CSV，到 `wl33` 再构建树。
+ChatGPT：生成 v36，改为 CSV 预筛后构建 `wl33` 树。
+
+ax_pokl：反馈还是太慢，要求把 `wl33`、`wl33p`、`wl33w` 的 CSV 都筛出来，最后只对 `wl33w` 重建树。
+ChatGPT：生成 v37，先筛 CSV，最后只构建 `wl33w.tree`。
+
+ax_pokl：粘贴 v37 运行日志，显示目前只生成了 `wl33` 和 `wl33p`，说明本意是从 H8 开始各阶段都生成 CSV，只是最后 `wl33w` 才建树，并要求补上 `wl33ws`。
+ChatGPT：生成 v38，补齐 `h8.csv`、`wl.csv`、`wl33.csv`、`wl33p.csv`、`wl33w_filter.csv`、`wl33ws.csv`，最后建 `wl33w.tree`。
+
+ax_pokl：上传 v38 运行状态截图，询问为什么后面的 CSV 有些反而变大。
+ChatGPT：解释 `wl33.csv/wl33p.csv` 因 8 向对称展开和字段增多而变大，不是筛选逻辑反向。
+
+ax_pokl：粘贴 v38 完整运行日志，显示 `wl33w tree reachable=192535`、`proof_root_ok=0`，觉得还是不行。
+ChatGPT：分析 v38 失败，指出对称候选已参与 proof，但 W 节点规则 `child_L_total < parent_W_total` 太严格。
+
+ax_pokl：同意修改 proof，并要求这次只重新 proof，不要重新生成树。
+ChatGPT：生成 v39，proof-only，并把 W 规则改为 `child_L_total <= parent_W_total`。
+
+ax_pokl：询问刚才的树为什么 `ws` 先于 `w` 生成，而且 `ws` 比 `w` 小。
+ChatGPT：解释当前 `wl33ws.csv` 是从 `wl33w_filter.csv` 候选池生成的对称代表集，不是最终 `wl33w.csv` 的压缩版。
+
+ax_pokl：上传 v39 proof 输出，询问这次结果如何、基于哪个树 proof、为什么没有成功。
+ChatGPT：说明 proof 基于 `wl33w.tree`，失败原因变为某个 L 节点下最小 W 仍超过 L 预算。
+
+ax_pokl：询问能否找到具体卡在哪个点。
+ChatGPT：定位到失败链大致断在 `h8 l8 i9 h10 g9 j10` 这个 L21/L16 类节点。
+
+ax_pokl：指出 `h8 d8 i9 h10 → h8 l8 i9 h10 g9` 是两个局面，不应联系在一起；质疑对称旋转是否有误。
+ChatGPT：承认路径输出混用了 actual path 和 representative path，不能直接当父子链。
+
+ax_pokl：指出 `h8 l8 i9` 是 W23，不是最优；`h8 l8 g9` 是 W19，才是最优，质疑选择最优是否有误或漏看。
+ChatGPT：说明若两个节点都在候选里，proof 应优先选 total 更小的 `h8 l8 g9`。
+
+ax_pokl：指出 `h8 l8 i9 h10 g9 j10` 确实是 L16，`... i7` 是 W23，但实际上 `f10` 是 W15，说明软件部分 W 节点没算到；要求修改证明，如果最后叶子 W 不满足条件，就将其和上层 L 去除，忽略这个白防。
+ChatGPT：生成 v40，加入 ignore bad leaf / slow W 的软证明逻辑。
+
+ax_pokl：再次指出 `h8 d8 i9 h10` 与 `h8 l8 i9 h10` 不是对称/旋转同一个局面，说明之前解释明显不对。
+ChatGPT：承认该判断不严谨，认为 v40 的 proof 输出和候选选择口径更乱。
+
+ax_pokl：贴出 `wl33w.csv` 中 `h8 l8 g9` 和 `h8 l8 i9` 两行，确认两个节点都在树里，要求判断是树生成错还是 proof 错。
+ChatGPT：判断树至少没有漏这两个节点，更可能是 proof 的 actual/representative 混用或选优错误。
+
+ax_pokl：上传 v40 最新 proof 文件，询问为什么感觉比原来更差。
+ChatGPT：分析 v40 仍失败，且因 ignore 逻辑导致调试口径更乱，不适合继续严谨证明。
+
+ax_pokl：进一步指出如果 `d8/l8` 是镜像，则 `i9` 也要镜像，之前的路径显然不对；追问错误是在 CSV 筛选、生成 tree 还是 proof。
+ChatGPT：判断 CSV 不一定错，主要错误更可能在 proof 阶段混用了 actual path 和 symmetry representative。
+
+ax_pokl：强调应始终优先选择更优进攻，即步数更少的进攻；即使后续验证失败，也直接抛弃步数更多的进攻。
+ChatGPT：确认 L 节点选 W 应固定选最小 total，不允许回退到慢招。
+
+ax_pokl：要求再看当前证明失败的第一个典型链在哪里。
+ChatGPT：指出当时典型链只能确认到 `h8 → h8 d8 → h8 d8 i9 → h8 d8 i9 h10`，后续因代表路径混用无法信任。
+
+ax_pokl：要求继续修复：如果 `wl33w` 树有问题就重新生成，只重做 `wl33w` 系列；进攻优先选择最快；最低层 W 叶子不对就删除叶子并保留上一版逻辑。
+ChatGPT：生成 v41，重建 `wl33w`，proof 改为 actual edges only，不再混用 symmetry class，并保留 ignore bad leaf 逻辑。
+
+ax_pokl：运行 v41 后说还是不行，上传 `proof_edges.csv`、`proof_failures.csv`、`proof.csv`、`summary_proof.txt`，要求看错在哪里和路径。
+ChatGPT：分析 v41，确认 proof 基于 `rebuilt_from_wl33w_filter.csv`，actual_edges_only 已生效，当前硬失败链为 `h8 → h8 e5 → h8 e5 i9 → h8 e5 i9 f3 → h8 e5 i9 f3 i8 → h8 e5 i9 f3 i8 c5`。
+
+ax_pokl：要求将本对话主线整理出来，准备新起对话；要求写出自己说的内容，大批数据除外用一句话概括；每个 ChatGPT 回答只写最精简标题；所有对话都要，不要遗漏，每条一行。
+ChatGPT：整理对话主线供新对话续接。

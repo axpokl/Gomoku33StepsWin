@@ -1,0 +1,58 @@
+﻿五子棋历史文件目录
+
+本目录只整理既有数据，未将历史结果认定为完整必胜证明。所有 CSV 和 TREE 均保留原内容。
+00_file_index.csv 的 Original 为旧相对路径，Retained 为保留位置，SHA256 可核对内容。
+MOVE 表示保留并改名或移动，DUP 表示内容完全相同、由 Retained 指向的文件代替，EXE 表示已按要求移除编译程序。
+history\unpack 表示原 pre61.zip 中的条目。原有的 01_prune、02_pack、v61 和 v61_backup 也可以用此表反查。
+00_version_names.csv 记录更早的源码目录名变更。
+
+一、原始数据与 v47 分支
+下列名称省略 .csv 或 .tree。CSV 的节点表、边表和 TREE 是同一阶段的不同表示。
+
+00_rapfi_raw
+  原 rapfi_with_depth.csv。原始导出库，保留 value、depth、bound 和 text。
+v47_h8
+  从原库提取黑子包含 H8 的记录。
+v47_h8_wl
+  原 wl.csv。H8 范围内的 W/L 记录，包括无确定步数的星号标记。是历史 W/L 系列最早的一份。
+v47_h8_wl_33
+  原 wl33.csv。基于原库中的 H8 胜负记录，按估计总手数筛选并展开八个方向。
+v47_h8_wl_33_black
+  原 wl33p.csv。去掉黑胜证明方向相反的记录。
+v47_h8_wl_33_black_noL
+  原 wl33w。由上一阶段剔除无后续黑招的白叶，再建立从 H8 可达的节点和边。
+  同前缀 _symref 原为 wl33ws.csv，是建树前筛选结果的对称代表清单，不是完整树的后续剪枝。
+v47_h8_wl_33_black_noL_fast
+  原 wl33w_bw。对每个白棋局面选一个估计总手数较小的黑招。旧版同分用规范坐标和编号裁决。
+v47_h8_wl_33_black_noL_fast_budget
+  原 wl33w_bw_wl。从 fast 删除超过父节点步数预算的边、局部失效的组合及不可达节点。
+  旧 round_000 与 fast 相同，round_001 与 budget 相同，各只保留一份。
+v47_proof
+  由 budget 再执行旧版证明遍历得到。其结论依赖保留下来的分支和叶节点标签。
+
+二、v60 压缩分支
+v60_proof_sym
+  从 v47_proof 合并相同局面及旋转、镜像等价局面。_map 为原节点到代表节点的对应。
+v60_proof_default
+  直接从 v47_proof 提取默认应手，把例外分开保留。_lines 为可读谱。
+v60_proof_default_sym
+  从 v60_proof_default 再合并等价局面。旧 proof_def_pu 与 proof_pu_def 的 TREE、节点、边和可读谱逐件相同，按一套保存。
+  _alias_summary 保留另一旧文件名下的统计。v60_proof_sym_rules 是从 proof_pu 另算的规则表，与上述两套文件不混用。
+
+三、v61、v62 两次独立重建
+v61_h8_33_fast 和 v62_h8_33_fast
+  两版各自从 00_rapfi_raw 取 H8 及总手数估计不超过 33 的黑胜方向候选，选择黑招。两版以白黑连续两手为一条边。
+  v62 对白叶和筛选范围外的白点另有分类标记。v61 和 v62 的二进制树格式不同，均已保留。
+v61_h8_33_fast_sym_default 和 v62_h8_33_fast_sym_default
+  各自从对应的 fast 树合并对称等价策略并按默认应手分组。两种操作在旧程序中同阶段输出。
+v61_v62_ 开头
+  两版字节完全相同的共有表。用同后缀的共用表对应各自版本的树。v61_backup 内的同内容文件不再重复保存。
+
+四、附表和说明
+_edges 为边，_paths 为实际走法，_map 为编号与方向映射，_rules 为默认分组，_rules_edges 为规则与分支的联系。
+_defenses 为防守和黑招候选，_frontier 为待算点，_leaves 为叶节点，_gaps 为断点，_bridges 为反向查出的可能接续。
+_search 为批量算杀结果，_search_moves 为逐点应手，_gaps_search 为断点子集，_gaps_deep 为提高预算后另算的结果。
+_summary 与 _audit 是当时的运行统计。旧文件中出现的历史文件名可通过 00_file_index.csv 还原。
+历史源码保留在同级 oldversion 中。原 verify_carpet.c 与 v47 一致，proof_unique.c 与 v60 一致。
+v61、v62 各自的 make.bat 和 run.bat 放在其源码目录内，历史脚本仍使用当时的文件名与工作路径。
+v63 是暂停前的试验源码，未生成正式棋谱。

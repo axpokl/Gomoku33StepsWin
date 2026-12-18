@@ -1,0 +1,1278 @@
+# 五子棋 33 步必胜证明项目完整交接总结
+
+## 一、项目背景
+
+本项目围绕五子棋无禁手、无交换规则下的先手必胜问题展开。用户的长期目标是利用已有五子棋数据库和程序输出，构建一个可以严格证明“黑棋从 H8 开局，33 步内必胜”的程序体系，并最终形成一个可实际对弈的人类可记忆棋谱/策略程序。
+
+背景判断是：五子棋在标准无限制条件下先手必胜，近年研究给出“黑棋 33 步内必胜”的结果，其中花月 33、浦月 31 是重要参考。当前项目重点放在 H8 开局及其后续树结构、W/L 数据解析、33 步以内证明树构建、剪枝、对称旋转处理、proof 验证和输出调试。
+
+---
+
+## 二、最终目标
+
+最终目标不是单纯生成最大数据库，也不是单纯找任意一条最短杀，而是：
+
+1. 写一个程序，执黑能够严格在 33 步内战胜人类玩家。
+2. 对所有白棋防守都能给出可证明的黑棋应对。
+3. 使用的棋谱尽可能小，便于人类记忆。
+4. 如果多个策略都能 33 步内必胜，优先选择更容易记忆的策略。
+5. 后续希望加入“默认走法”概念：多数局面黑棋可以固定走某个默认点，只有白棋直接堵住该点或特殊局面才使用其它变化。
+6. 最终希望支持：
+
+   * 导出/解析 Yixin 数据库。
+   * 证明树验证。
+   * VCF/VCT 验证。
+   * 棋谱压缩。
+   * 与人类对弈时显示剩余步数和是否有 VCT。
+   * 转换为 renlib/lib 等格式，供其它五子棋程序导入。
+
+---
+
+## 三、当前阶段目标
+
+当前阶段不是完整人机对弈，也不是 VCT/VCF 引擎，而是先把 Yixin/Rapfi 数据库里的 W/L 信息解析出来，构建从 H8 开始、限定 33 步内的黑必胜 proof 树。
+
+当前阶段目标可以概括为：
+
+1. 读取 `rapfi_with_depth.csv`。
+2. 解析其中的 key、label、value、depth、bound、text。
+3. 根据 `value` 判断有限 W/L 和剩余杀步。
+4. 通过 8 种对称/旋转展开，把数据库中不同方向记录映射回实际 H8 局面。
+5. 直接筛选出 H8 相关节点、W/L 节点、33 步以内节点。
+6. 生成若干 CSV 中间文件，最后只对 `wl33w` 级别构建树。
+7. 对 `wl33w.tree` 做 proof，验证根节点 H8 是否能被证明为 33 步内必胜。
+8. 找出 proof 失败点，判断是数据缺失、树构建错误、对称旋转错误，还是 proof 逻辑错误。
+
+---
+
+## 四、原始数据说明
+
+主要原始数据文件是：
+
+```txt
+rapfi_with_depth.csv
+```
+
+来源是 Yixin/Rapfi 数据库导出，原始数据库约 329 万条记录原始数据文件是：
+
+````txt
+rapfi_with_depth.csv
+。曾经出现过这些统计：
+
+```txt
+input_rows / source rows ≈ 3265798
+duplicate_source_rows = 0
+bad_csv_rows = 0
+bad_key_rows = 0
+````
+
+字段格式大致为：
+
+```csv
+index,key,label,value,depth,bound,text
+```
+
+示例 key：
+
+```txt
+f-15-15-g7h8-k11-w
+```
+
+含义：
+
+```txt
+棋盘大小：15x15
+黑棋集合：g7 h8
+白棋集合：k11
+side=w：轮到白棋走
+```
+
+注意 key 中黑白棋集合一般按坐标排序，不一定等同于实际行棋顺序。程序内部必须能从集合和 side 推出 ply、当前轮到谁走、父子关系等。
+
+---
+
+## 五、W/L 和步数规则
+
+这是项目中最重要的基础规则。
+
+### 1. label/value 含义
+
+数据库中：
+
+```txt
+label=w, value < -10000  表示有限 W
+label=l, value > 10000   表示有限 L
+value = -10000           表示 W*，没有明确步数
+value = 10000            表示 L*，没有明确步数
+```
+
+### 2. 步数只能从 value 计算
+
+严格要求：
+
+```txt
+depth 不能当作 W/L 步数
+depth 不能用于 mate_steps
+```
+
+有限 W/L 的步数换算：
+
+```txt
+mate_steps = 30001 - abs(value)
+```
+
+例如：
+
+```txt
+value = -29970 => W31
+value = -29982 => W19
+value = 29985  => L16
+```
+
+### 3. 总步数计算
+
+当前统一使用：
+
+```txt
+total_ply_before = (ply - 1) + mate_steps
+```
+
+其中：
+
+```txt
+ply = 当前局面已经落下的棋子数
+mate_steps = 30001 - abs(value)
+```
+
+示例：
+
+```txt
+h8 e5 i9
+ply = 3
+value = -29982
+mate_steps = 19
+total_ply_before = 3 - 1 + 19 = 21
+```
+
+### 4. 33 步过滤规则
+
+`wl33` 及后续所有 33 步树必须满足：
+
+```txt
+finite W/L
+abs(value) > 10000
+value != ±10000
+total_ply_before <= 33
+```
+
+绝对不允许为了连接关系保留：
+
+```txt
+total_ply_before > 33 的 ancestor
+W*
+L*
+```
+
+如果连接需要经过超 33 节点，则该节点和对应边都必须删除。
+
+---
+
+## 六、黑必胜 proof 方向规则
+
+当前证明目标是“黑棋必胜”。根据 side 和 label 方向：
+
+```txt
+side=w：上一手是黑棋刚走完，当前应保留 W
+side=b：上一手是白棋刚走完，当前应保留 L
+```
+
+所以在 `wl33p` 阶段需要删除反向节点：
+
+```txt
+side=w 且 label=l 的节点删除
+side=b 且 label=w 的节点删除
+```
+
+保留方向：
+
+```txt
+side=w 且 label=w
+side=b 且 label=l
+```
+
+---
+
+## 七、对称/旋转处理要求
+
+### 1. H8 是中心点
+
+H8 是 15x15 棋盘中心，8 种旋转/镜像后仍是 H8。因此从 H8 开始的局面必须考虑 8 种对称/旋转。
+
+### 2. 不能只查实际 key
+
+数据库中某个实际局面可能只以其对称方向存在。例如：
+
+实际局面：
+
+```txt
+h8 e5 i9
+```
+
+实际 key 可能查不到：
+
+```txt
+f-15-15-h8i9-e5-w
+```
+
+但数据库中存在其 180° 等价方向：
+
+```txt
+f-15-15-g7h8-k11-w,w,-29982
+```
+
+该源 key 应映射回实际路径：
+
+```txt
+h8 e5 i9
+```
+
+并且：
+
+```txt
+value=-29982 => W19
+ply=3
+total=21
+```
+
+这个节点用于证明 `h8 e5` 这个 L21 分支。
+
+### 3. 对称只能用于查值和展开，不能混用路径
+
+后续发现一个严重问题：proof 阶段曾经把 representative path 和 actual path 混用，导致出现不合法链：
+
+```txt
+h8 d8 i9 h10
+→ h8 l8 i9 h10 g9
+```
+
+用户指出这是错误的：如果 d8/l8 是镜像，那么 i9 也要镜像，不能只变一部分。
+
+因此现在的原则是：
+
+```txt
+对称/旋转可以用于 CSV 展开、source_key 查找、canonical 去重。
+proof 递归必须只沿 actual parent → actual child 的真实一手边走。
+proof 不允许从 symmetry class 里直接拿另一个 representative 当 child。
+```
+
+---
+
+## 八、关键例子和已确认事实
+
+### 1. H8 G7 的最优问题
+
+早期旧树只看到：
+
+```txt
+H8 G7 后 G8/H7 = W43
+```
+
+但搜索 raw CSV 和软件输出后确认：
+
+```txt
+H8 G7 后 I7/G9 = W31
+```
+
+关键源记录：
+
+```txt
+f-15-15-g7h8-g9-w,w,-29970
+```
+
+换算：
+
+```txt
+W31
+ply=3
+total=3-1+31=33
+```
+
+说明旧的精确 H8 树漏了对称方向，不能只看精确 key。
+
+### 2. H8 E5 I9 的对称来源
+
+源 key：
+
+```txt
+f-15-15-g7h8-k11-w,w,-29982
+```
+
+不是实际路径 `h8 k11 g7` 的普通节点，而是实际局面：
+
+```txt
+h8 e5 i9
+```
+
+的 180° 对称来源。
+
+### 3. H8 L8 G9 与 H8 L8 I9
+
+用户在 `wl33w.csv` 中确认两个节点都存在：
+
+```txt
+h8 l8 g9  value=-29982  W19  total=21
+h8 l8 i9  value=-29978  W23  total=25
+```
+
+结论：
+
+```txt
+树没有漏掉 h8 l8 g9。
+如果同一 L 父节点下同时有 h8 l8 g9 和 h8 l8 i9，proof 必须优先选 total 更小的 h8 l8 g9。
+如果最快 W 后续证明失败，不能回退到更慢的 h8 l8 i9。
+```
+
+### 4. 叶子 W 不满足时的软处理
+
+用户指出：
+
+```txt
+h8 l8 i9 h10 g9 j10 是 L16
+h8 l8 i9 h10 g9 j10 i7 是 W23
+但实际还有 f10 是 W15
+```
+
+这说明数据库/树可能漏了更优 W 节点。
+
+用户要求：
+
+```txt
+如果最低层的 W 叶子不满足条件，则将该 W 叶子和上层 L 去除，也就是忽略这个白棋防。
+```
+
+这已经在 v40/v41 中做成 soft proof 逻辑：
+
+```txt
+ignore_bad_leaf_w = 1
+若 L 节点下只有过慢 W 或无合格 W，则把该 L 防守标记 ignored。
+```
+
+但必须注意：这是软处理，不是严格证明。严格证明仍需把真实更优 W，例如 `f10=W15`，补进树或数据库。
+
+---
+
+## 九、总体架构演变
+
+项目从 v1 到 v41 经历多次重构。当前最重要的是 v38-v41 阶段。
+
+### 早期架构
+
+早期架构是：
+
+```txt
+rapfi_with_depth.csv
+→ 构建完整 h8.tree
+→ 从 h8.tree 筛 wl.tree
+→ 从 wl.tree 筛 wl33.tree
+→ 从 wl33.tree 筛 wl33p.tree
+→ 从 wl33p.tree 筛 wl33w.tree
+→ proof
+```
+
+问题：
+
+```txt
+完整 H8 树太慢。
+精确 H8 key 会漏掉对称/旋转来源。
+为了连接曾错误保留 total > 33 的 ancestor。
+proof 曾经混用 symmetry representative。
+```
+
+### 当前主架构
+
+当前架构改成 CSV 优先过滤，最后只构建 `wl33w` 树：
+
+```txt
+rapfi_with_depth.csv
+  ↓
+h8.csv              CSV-only，筛 H8 相关
+  ↓
+wl.csv              CSV-only，筛 W/L
+  ↓
+wl33.csv            CSV-only，有限 W/L + total<=33 + 8向对称展开
+  ↓
+wl33p.csv           CSV-only，删除反向 proof-direction 节点
+  ↓
+wl33w_filter.csv    CSV-only，删除无有效 W 子节点的 L 叶子
+  ↓
+wl33ws.csv          CSV-only，对 wl33w_filter 做对称/旋转代表集压缩
+  ↓
+wl33w.tree          最后才真正建树
+wl33w.csv
+wl33w_edges.csv
+  ↓
+proof.tree
+proof.csv
+proof_edges.csv
+proof_failures.csv
+summary_proof.txt
+summary_h8_pipeline.txt
+```
+
+注意：
+
+```txt
+wl33ws.csv 目前是候选池 wl33w_filter.csv 的对称代表集，不是最终 wl33w.csv 的压缩版。
+```
+
+这曾导致命名误解。更准确的命名应是：
+
+```txt
+wl33w_candidates.csv
+wl33w_candidates_sym.csv
+wl33w.csv
+```
+
+---
+
+## 十、当前主要文件
+
+### 1. 原始输入
+
+```txt
+rapfi_with_depth.csv
+```
+
+通常由：
+
+```txt
+rapfi_with_depth.zip
+```
+
+解压获得。
+
+### 2. 中间 CSV
+
+```txt
+h8.csv
+wl.csv
+wl33.csv
+wl33p.csv
+wl33w_filter.csv
+wl33ws.csv
+```
+
+### 3. 最终树和边
+
+```txt
+wl33w.tree
+wl33w.csv
+wl33w_edges.csv
+```
+
+### 4. proof 输出
+
+```txt
+proof.tree
+proof.csv
+proof_edges.csv
+proof_failures.csv
+summary_proof.txt
+summary_h8_pipeline.txt
+```
+
+### 5. 源码和脚本
+
+当前主要源码：
+
+```txt
+verify_carpet.c
+build_wproof.c
+```
+
+其中用户要求尽量不要生成太多 C 文件，所以主要功能集中在 `verify_carpet.c`。`build_wproof.c` 多数版本只是兼容/辅助。
+
+脚本：
+
+```txt
+make.bat
+run.bat
+run_proof_only.bat
+```
+
+---
+
+## 十一、Windows / 编译 / 脚本要求
+
+用户对代码和文件格式有明确要求：
+
+1. 面向 Windows 环境。
+2. `make.bat` 和 `run.bat` 必须是 Windows CRLF 格式。
+3. `run.bat` 末尾必须保留 `pause`。
+4. `make.bat` 编译无 warning/error 时，不要保留无用 `build.log`。
+5. 编译使用 gcc，要求类似：
+
+```bat
+gcc -std=c11 -O2 -Wall -Wextra -pedantic
+```
+
+6. 编译必须无 warning/error。
+7. 文件不要过多，源码尽量集中。
+8. 如果修改不确定，应备份原文件。
+9. 不要随意生成一堆临时输出，除非用于 debug。
+10. 输出文件名要清晰、稳定。
+
+---
+
+## 十二、数据结构设计要求
+
+### 1. `.tree` 格式不能直接 fwrite 内存结构
+
+早期直接 `fwrite(&nodes[i], sizeof(Node), ...)` 导致问题：
+
+```txt
+Node 结构一变，旧 tree 文件就不兼容。
+不同版本 tree 二进制不稳定。
+```
+
+后来改为固定磁盘结构：
+
+```txt
+NodeDisk
+EdgeDisk
+TreeHeader
+```
+
+header 中应包含：
+
+```txt
+magic
+version
+node_count
+edge_count
+node_record_size
+edge_record_size
+```
+
+### 2. 过滤 tree 必须重映射 node_id
+
+不能保留旧 node_id，否则加载后边会错乱。任何 filtered tree 都必须：
+
+```txt
+old_id → new_id
+edges 重新映射
+CSV 中输出新旧 ID 或至少确保 node_id 与当前 tree 对应
+```
+
+### 3. key / path / bitboard
+
+程序中需要同时维护：
+
+```txt
+key：标准数据库 key，如 f-15-15-h8i9-e5-w
+path：人类可读实际落子路径，如 h8 e5 i9
+black mask / white mask：用于局面比较、父子生成、对称变换
+side：b/w
+label/value/depth/bound
+ply
+mate_steps
+total_ply_before
+source_key
+actual_key
+transform_id
+```
+
+### 4. 对称 canonical
+
+8 种变换必须用于：
+
+```txt
+source key 查找
+实际局面展开
+canonical 去重
+wl33ws 代表集
+```
+
+但 proof 递归不应混用 representative 作为 actual child。
+
+---
+
+## 十三、CSV 筛选阶段设计
+
+### 1. h8.csv
+
+从 raw source 中筛 H8 相关局面。
+
+早期统计曾出现：
+
+```txt
+h8 csv rows ≈ 1290720
+```
+
+### 2. wl.csv
+
+从 H8 相关中筛 W/L 节点，包括 W* / L*。
+
+早期统计曾出现：
+
+```txt
+wl csv rows ≈ 1219272
+```
+
+### 3. wl33.csv
+
+当前设计：
+
+```txt
+从 raw source 中找 finite W/L 且 total<=33 的 source rows
+对每条 source row 做 8 种对称/旋转展开
+保留实际 H8 方向 variants
+```
+
+曾出现统计：
+
+```txt
+csv_wl33_source_rows = 139044
+csv_wl33_variant_nodes = 1111527
+csv_wl33_variant_duplicates = 826
+```
+
+`wl33.csv` 文件可能比 `wl.csv` 大，因为：
+
+```txt
+虽然 source hits 少，但 8向展开后 variants 多。
+每行还有 source_key、actual_key、transform 等字段。
+```
+
+### 4. wl33p.csv
+
+删除 proof 方向相反的节点：
+
+```txt
+side=w but L 删除
+side=b but W 删除
+```
+
+曾出现：
+
+```txt
+wl33p csv nodes ≈ 1037487
+reverse_removed ≈ 74040
+```
+
+### 5. wl33w_filter.csv
+
+删除无有效 W 子节点的 L 叶子。
+
+优化方式：
+
+```txt
+不是每个 L 枚举 225 个空点；
+而是从 W 节点反推 parent L：
+W 节点 side=w，说明上一手是黑棋，去掉一个黑子即可找到父 L。
+```
+
+曾出现：
+
+```txt
+wl33w filter csv nodes ≈ 852911
+removed_l_leaves ≈ 184576
+rounds=1
+```
+
+### 6. wl33ws.csv
+
+从 `wl33w_filter.csv` 做 exact/symmetry canonical representative。
+
+曾出现：
+
+```txt
+wl33ws representatives ≈ 106697
+sym_duplicates_removed ≈ 746214
+```
+
+注意：
+
+```txt
+wl33ws.csv 目前不是最终 wl33w.csv 的压缩版。
+它是 wl33w_filter.csv 的候选池代表集。
+```
+
+---
+
+## 十四、树构建阶段设计
+
+当前只需从 `wl33w_filter.csv` 构建：
+
+```txt
+wl33w.tree
+wl33w.csv
+wl33w_edges.csv
+```
+
+### 1. 边生成方式
+
+为了提速，边生成不应从 parent 枚举所有空点，而应从 child 反推 parent：
+
+```txt
+child side=w：上一手是黑棋，去掉一个黑子找 parent
+child side=b：上一手是白棋，去掉一个白子找 parent
+```
+
+### 2. actual-edge 原则
+
+v41 后要求：
+
+```txt
+wl33w_edges.csv 中 parent 和 child 必须是实际一手关系。
+proof 只允许沿 wl33w_edges.csv 的 actual edge 走。
+```
+
+### 3. 不再在 proof 阶段使用 symmetry candidate edge
+
+v41 后 summary 应显示：
+
+```txt
+proof_candidate_mode=actual_edges_only_no_symmetry_class_mixing
+proof_sym_candidate_edges=0
+```
+
+---
+
+## 十五、proof 规则
+
+### 1. W 节点规则
+
+W 节点表示黑方已有必胜预算。对于所有存在的 L 子防守：
+
+```txt
+child_L_total <= parent_W_total
+```
+
+早期使用 `<`，后来发现同一个总步数预算应允许相等，因此改成 `<=`。
+
+summary 中需要拆分：
+
+```txt
+proof_child_l_total_eq_parent_w_total
+proof_child_l_total_gt_parent_w_total
+```
+
+### 2. L 节点规则
+
+L 节点表示白方刚走完，轮到黑方选进攻。
+
+规则：
+
+```txt
+只选择 total 最小的 W 子节点。
+如果最快 W 后续证明失败，L 节点失败。
+不允许回退到更慢 W。
+```
+
+tie-break：
+
+```txt
+total 更小优先
+total 相同，proof_size 更小优先
+必要时再用其它稳定规则
+```
+
+但核心是：
+
+```txt
+不能为了证明成功而放弃最快 W 改选慢招。
+```
+
+### 3. L 节点预算
+
+要求：
+
+```txt
+chosen_W_total <= L_total
+```
+
+若：
+
+```txt
+chosen_W_total > L_total
+```
+
+则该 L 节点在严格 proof 中失败。
+
+### 4. ignore bad leaf 软逻辑
+
+用户要求保留：
+
+```txt
+如果最低层 W 叶子不满足条件，则将该 W 叶子和上层 L 去除，忽略这个白防。
+```
+
+程序中对应：
+
+```txt
+proof_ignore_bad_leaf_w=1
+proof_ignored_l_defenses
+proof_ignored_l_due_slow_w
+proof_ignored_l_no_w
+```
+
+注意：这是软证明，用于继续推进；不是严格数学证明。
+
+---
+
+## 十六、proof 输出要求
+
+为了排查必须输出：
+
+```txt
+proof.csv
+proof_edges.csv
+proof_failures.csv
+summary_proof.txt
+```
+
+后续需要重点修正输出字段，让它能清楚表达：
+
+```txt
+parent_actual_path
+child_actual_path
+move
+parent_key
+child_key
+parent_total
+child_total
+label/value
+fail_code
+selected_child_path
+selected_child_total
+best_candidate_path
+best_candidate_total
+```
+
+尤其必须避免只输出 representative path，造成局面看起来“跳变”。
+
+---
+
+## 十七、当前最新版本状态
+
+最新版本是：
+
+```txt
+v41_actual_edge_proof_rebuild_wl33w
+```
+
+其目标：
+
+1. 只重建 `wl33w` 系列，不重新筛 `h8/wl/wl33/wl33p`。
+2. 从 `wl33w_filter.csv` 重建：
+
+   * `wl33w.tree`
+   * `wl33w.csv`
+   * `wl33w_edges.csv`
+3. proof 阶段只走 actual edge。
+4. 不再混用 symmetry representative。
+5. L 节点始终选最快 W，不回退慢 W。
+6. 保留 ignore bad leaf 软处理。
+
+v41 运行后 summary 中曾出现：
+
+```txt
+proof_only_input_tree=rebuilt_from_wl33w_filter.csv
+graph_nodes_total=852911
+graph_edges_total=579740
+graph_transpose_edges=20070
+graph_max_ply=29
+max_total_ply=33
+proof_symmetry_classes=0
+proof_root_ok=0
+proof_nodes=2253
+proof_edges=2072
+proof_failures=5
+proof_w_nodes_visited=1177
+proof_l_nodes_visited=1076
+proof_w_leaf_ok=1044
+proof_direct_candidate_edges=4361
+proof_sym_candidate_edges=0
+proof_candidate_mode=actual_edges_only_no_symmetry_class_mixing
+proof_child_l_total_eq_parent_w_total=583
+proof_child_l_total_gt_parent_w_total=1
+proof_l_min_w_total_gt_l_total=44
+proof_ignore_bad_leaf_w=1
+proof_ignored_l_defenses=44
+proof_ignored_l_due_slow_w=44
+proof_ignored_l_no_w=0
+```
+
+---
+
+## 十八、当前最新失败点
+
+v41 后，proof 已经不是之前的对称 representative 混用问题，至少 summary 显示它不再走 symmetry candidate edge：
+
+```txt
+proof_sym_candidate_edges=0
+proof_candidate_mode=actual_edges_only_no_symmetry_class_mixing
+```
+
+当前第一条硬失败链被定位为：
+
+```txt
+h8
+→ h8 e5
+→ h8 e5 i9
+→ h8 e5 i9 f3
+→ h8 e5 i9 f3 i8
+→ h8 e5 i9 f3 i8 c5
+```
+
+关键断点：
+
+```txt
+parent W:
+h8 e5 i9 f3 i8
+value = -29988
+mate_steps = 13
+total = 17
+
+child L:
+h8 e5 i9 f3 i8 c5
+value = 29987
+mate_steps = 14
+total = 19
+```
+
+问题：
+
+```txt
+child_L_total = 19
+parent_W_total = 17
+19 > 17
+```
+
+这违反 W 节点规则：
+
+```txt
+child_L_total <= parent_W_total
+```
+
+因此：
+
+```txt
+h8 e5 i9 f3 i8 这个 W17 被 c5 白防打破。
+```
+
+这一路导致上层：
+
+```txt
+h8 e5 i9 f3
+h8 e5 i9
+h8 e5
+h8
+```
+
+最终 proof root 失败。
+
+---
+
+## 十九、目前主要问题判断
+
+### 1. CSV 筛选目前不一定错
+
+已经确认一些关键节点如：
+
+```txt
+h8 l8 g9
+h8 l8 i9
+```
+
+都在 `wl33w.csv` 中，因此至少对应候选没有完全漏掉。
+
+但仍不能排除其它局面，例如：
+
+```txt
+h8 e5 i9 f3 i8
+h8 e5 i9 f3 i8 c5
+```
+
+附近存在更优 W，却未进入 CSV/树。
+
+### 2. v41 后 tree/proof 不再明显混用对称路径
+
+summary 已显示：
+
+```txt
+actual_edges_only_no_symmetry_class_mixing
+proof_sym_candidate_edges=0
+```
+
+所以最新失败更像是：
+
+```txt
+数据库中某个 W 节点值与其实际 L 子节点矛盾；
+或最快 W 被选中但数据库没有提供足够好的后续；
+或 wl33w_filter/tree 仍漏了某些实际 W child。
+```
+
+### 3. 当前最需要查的点
+
+围绕：
+
+```txt
+h8 e5 i9 f3 i8
+h8 e5 i9 f3 i8 c5
+```
+
+查：
+
+1. 这两个节点在 `wl33w.csv` 中的 value、total 是否如 summary 所示。
+2. `h8 e5 i9 f3 i8 c5` 这个 L 节点下是否存在 total <= 19 的 W child。
+3. 如果有，是否在 `wl33w_filter.csv`。
+4. 如果在 `wl33w_filter.csv`，是否在 `wl33w_edges.csv` 接上。
+5. 如果在边里，proof 是否正确选择。
+6. 如果不在 CSV，去 `rapfi_with_depth.csv` 里搜索实际或对称来源。
+
+---
+
+## 二十、如何手工搜索节点
+
+### 1. 在 CSV 中搜实际 path
+
+在：
+
+```txt
+wl33.csv
+wl33p.csv
+wl33w_filter.csv
+wl33w.csv
+wl33w_edges.csv
+proof.csv
+proof_edges.csv
+proof_failures.csv
+```
+
+搜索：
+
+```txt
+h8 e5 i9 f3 i8
+h8 e5 i9 f3 i8 c5
+```
+
+如果是下一手候选，则搜索更长路径：
+
+```txt
+h8 e5 i9 f3 i8 c5 <candidate>
+```
+
+### 2. 根据 actual key 搜 raw CSV
+
+例如局面：
+
+```txt
+h8 e5 i9 f3 i8 c5
+```
+
+要找黑下一手 W，需要知道黑白集合：
+
+按路径推断：
+
+```txt
+黑棋：h8 i9 i8
+白棋：e5 f3 c5
+side=b，轮到黑
+```
+
+黑下一手若是 X，则 child key 形如：
+
+```txt
+f-15-15-<black plus X sorted>-<white sorted>-w
+```
+
+然后在 `rapfi_with_depth.csv` 搜：
+
+```txt
+<white_sorted>-w,w,-299
+```
+
+或更宽地搜部分坐标组合，再人工确认黑棋集合。
+
+### 3. 注意对称搜索
+
+若 actual key 搜不到，应生成 8 种对称/旋转 key 搜 raw source。
+
+---
+
+## 二十一、版本演进简表
+
+### v30 左右
+
+完整 H8 树架构，能生成 h8/wl/wl33 等，但速度慢，树格式和 proof 都有问题。
+
+### v33
+
+修 `.tree` 稳定格式，避免直接 fwrite Node；做 ID remap；但 proof 仍失败。
+
+### v34
+
+去掉 `wl33ws.tree`，补审计和 `<=` 倾向分析；仍只部分解决。
+
+### v35
+
+改为 symmetry-backed H8 构建，修复父节点对称查找，严格删除 total>33。
+
+### v36
+
+改为 CSV 预筛，到 `wl33` 才构建树。
+
+### v37
+
+先筛出 `wl33/wl33p/wl33w` CSV，最后只建 `wl33w.tree`。
+
+### v38
+
+补齐从 H8 开始所有 CSV 输出：
+
+```txt
+h8.csv
+wl.csv
+wl33.csv
+wl33p.csv
+wl33w_filter.csv
+wl33ws.csv
+```
+
+最后建 `wl33w.tree`。proof 仍失败。
+
+### v39
+
+proof-only，W 节点规则从 `<` 改为 `<=`。proof 仍失败，但更清楚地暴露 L 节点问题。
+
+### v40
+
+加入 ignore bad leaf / slow W 的软 proof，但产生更乱的调试结果，不适合严格分析。
+
+### v41
+
+回到 actual edge proof，不再混用 symmetry representative；重建 `wl33w`；保留 ignore bad leaf；最新失败点是 `h8 e5 i9 f3 i8 → c5`。
+
+---
+
+## 二十二、当前代码需求
+
+下一轮继续开发时，最优先做这些事情：
+
+### 1. 验证 v41 的 wl33w_edges 是否真实合法
+
+检查 `wl33w_edges.csv` 中每条边：
+
+```txt
+parent 与 child 是否只差一枚棋子
+side 是否正确翻转
+child 是否继承 parent 的所有棋子
+```
+
+输出 audit：
+
+```txt
+edge_invalid_count
+edge_invalid_first_parent
+edge_invalid_first_child
+edge_invalid_reason
+```
+
+### 2. 增强 proof failure 输出
+
+`proof_failures.csv` 必须清楚写出：
+
+```txt
+fail_path
+fail_node_id
+fail_label
+fail_value
+fail_total
+parent_path
+parent_total
+child_path
+child_total
+selected_child_path
+selected_child_total
+best_child_path
+best_child_total
+fail_code
+fail_reason
+```
+
+### 3. 对 L 节点选优做审计
+
+对每个 L 节点输出：
+
+```txt
+all_W_child_count
+min_total_W_path
+min_total_W_value
+min_total_W_total
+chosen_W_path
+chosen_W_total
+chosen_is_min_total
+```
+
+如果：
+
+```txt
+chosen_W_total != min_total_W_total
+```
+
+则一定是 proof bug。
+
+### 4. 对当前失败链做局部 dump
+
+专门 dump：
+
+```txt
+h8 e5
+h8 e5 i9
+h8 e5 i9 f3
+h8 e5 i9 f3 i8
+h8 e5 i9 f3 i8 c5
+```
+
+每个节点下所有 child：
+
+```txt
+child_path
+label
+value
+mate_steps
+total
+edge_type
+is_in_wl33w
+```
+
+### 5. 判断是否需要从 raw CSV 补节点
+
+如果 `h8 e5 i9 f3 i8 c5` 下软件确认有更优 W，但 `wl33w_filter.csv` 没有，就说明当前 CSV 展开/过滤仍漏节点。
+
+---
+
+## 二十三、注意事项和禁忌
+
+1. 不要再说 proof 成功，除非 `summary_proof.txt` 明确 `proof_root_ok=1`。
+2. 不要把 `depth` 当步数。
+3. 不要把 source 对称路径当 actual path。
+4. 不要在 proof 阶段混用 actual path 和 representative path。
+5. 不要为了连接保留 total>33 节点。
+6. 不要在 L 节点最快 W 失败后回退到慢 W。
+7. 不要把 `wl33ws.csv` 误认为最终 `wl33w.csv` 的压缩版。
+8. 不要继续用 v40 的结果做严格证明判断。
+9. 当前 v41 是较合理的继续基础，但仍未证明成功。
+10. 下一步应围绕 v41 的失败链做局部审计。
+
+---
+
+## 二十四、下一轮新对话最短启动说明
+
+可以在新对话开头直接说：
+
+```txt
+我们正在做 Gomoku33StepsWin 项目，目标是证明 H8 开局黑棋 33 步内必胜。原始数据是 rapfi_with_depth.csv，value 用 30001-abs(value) 算 W/L 步数，total=(ply-1)+mate_steps，depth 不用于步数。当前架构是 CSV 过滤到 wl33w_filter.csv，再重建 wl33w.tree，最后 proof。最新 v41 已改为 actual_edges_only_no_symmetry_class_mixing，proof 不再混用对称代表，L 节点只选最快 W，不回退慢招，保留 ignore bad leaf 软逻辑。当前 proof 仍失败，硬失败链是 h8 → h8 e5 → h8 e5 i9 → h8 e5 i9 f3 → h8 e5 i9 f3 i8 → h8 e5 i9 f3 i8 c5，其中 parent W total=17，child L total=19，违反 child_L_total<=parent_W_total。下一步要审计 wl33w_edges 是否实际一手合法，并检查该 L 节点下是否存在 total<=19 的 W child，若存在但没进树则修 CSV/边生成，若不存在则看 raw CSV 对称来源是否漏。
+```
