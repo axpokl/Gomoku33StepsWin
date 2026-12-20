@@ -153,6 +153,14 @@ static int choose(int k){
  return a.move;
 }
 static int stage,budget,order[MAXE],cnt;
+static U previous_ok[MAXP];
+static void reference(void){
+ FILE *f=openfile(BOOK "_checks.csv","r");char line[1024];CHECK(fgets(line,sizeof line,f));
+ for(int i=base;i<nodes;i++){
+  CHECK(fgets(line,sizeof line,f)&&atoi(line)==i);char *q=strrchr(line,',');CHECK(q);previous_ok[i]=atoi(q+1);
+ }
+ CHECK(fgetc(f)==EOF);done(f);
+}
 static CRITICAL_SECTION lock;
 static FILE *logfile;
 static HANDLE group;
@@ -266,19 +274,32 @@ static unsigned __stdcall worker(void *arg){
  }
  return 0;
 }
-static void engine_batch(int nt,int mode,int nodes){
- stage=mode;budget=nodes;cnt=0;
+static U follow[MAXE];static int onlygaps;
+static void find_gaps(void){
+ onlygaps=1;
+ char line[2048];FILE *f=openfile(PLUS "_vct71_pending.csv","r");CHECK(fgets(line,sizeof line,f));
+ while(fgets(line,sizeof line,f)){
+  int k=atoi(line)-nodes;
+  if(k>=0){CHECK(k<nj);follow[k]=1;}
+ }
+ done(f);
+}
+static void engine_batch(int nt,int mode,int limit){
+ stage=mode;budget=limit;cnt=0;
  for(int k=0;k<(mode==2?nodes:nj);k++){
   if(mode==2){if(!start[k])continue;}
   else{
-   if(fastok(k))continue;
-   if(mode==0){
-    if(reuse[k])continue;
-    int idx=k-start[J[k].id]+1;
-    if(nodes==12000&&need[J[k].id]>=50&&idx%70!=0)continue;
+   if(onlygaps&&(!(fastok(k)||reuse[k])||!follow[k]))continue;
+   if(fastok(k)||reuse[k]){
+    if(mode!=1||!follow[k])continue;
    }
-   if(mode==1&&(choose(k)==NONE||in33(E[k].a[0])))continue;
+   if(mode==0){
+    int idx=k-start[J[k].id]+1;
+    if(limit==12000&&need[J[k].id]>=50&&idx%70!=0)continue;
+   }
+   if(mode==1&&(choose(k)==NONE||(in33(E[k].a[0])&&choose(k)==E[k].a[0].move)))continue;
   }
+  if(limit>300000&&target(k)->mate&&!(mode==2&&previous_ok[k]))continue;
   if(tried[mode][k]>=budget||in33(*target(k)))continue;
   order[cnt++]=k;
  }
@@ -305,7 +326,7 @@ static void engine_batch(int nt,int mode,int nodes){
  printf("Not within 33: %d, of which over: %d\n",left,over);
 }
 static void engine_run(int argc,char **argv){
- int nt=atoi(argv[2]);CHECK(nt>0&&nt<=18&&argc>=5&&argc%2==1);
+ reference();int nt=atoi(argv[2]);CHECK(nt>0&&nt<=18&&argc>=5&&argc%2==1);
  InitializeCriticalSection(&lock);
  group=CreateJobObjectA(NULL,NULL);CHECK(group);
  JOBOBJECT_EXTENDED_LIMIT_INFORMATION lim={0};lim.BasicLimitInformation.LimitFlags=JOB_OBJECT_LIMIT_KILL_ON_JOB_CLOSE;
@@ -319,10 +340,23 @@ static void engine_run(int argc,char **argv){
  for(int i=0;i<nt;i++){WaitForSingleObject(engines[i].process,3000);CloseHandle(engines[i].process);fclose(engines[i].out);}
  CloseHandle(group);
 }
+#include "local.h"
+#include "audit.h"
 int main(int argc,char **argv){
- setbuf(stdout,NULL);load_inputs();
- CHECK(argc>=2);double t=seconds();
- if(!strcmp(argv[1],"fast"))fast_phase(0);
- else {read_fast();count_needs();resume();if(!strcmp(argv[1],"engine")&&argc>=5)engine_run(argc,argv);else CHECK(0);}
+ setbuf(stdout,NULL);double t=seconds();load_inputs();
+ const char *action=argc==1?"verify":argv[1];
+ if(!strcmp(action,"fast"))fast_phase(0);
+ else if(!strcmp(action,"verify"))verify(t);
+ else{
+  read_fast();count_needs();
+  if(strcmp(action,"local"))load_local();
+  resume();
+  if(!strcmp(action,"local"))alternatives();
+  else if(!strcmp(action,"gaps")){char *params[]={"expand71","engine","4","1","300000"};find_gaps();engine_run(5,params);readmoves(1);binary(0);rapfi_reports();}
+  else if(!strcmp(action,"engine")&&argc>=5)engine_run(argc,argv);
+  else if(!strcmp(action,"book")){
+   makebook();readmoves(1);binary(1);binary(0);rapfi_reports();save_local();
+  }else CHECK(0);
+ }
  printf("Elapsed %.3fs\n",seconds()-t);return 0;
 }
