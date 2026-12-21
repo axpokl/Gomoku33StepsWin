@@ -1,0 +1,14 @@
+metric,representative_moves,path_occurrences
+NO_TOTAL,72,296
+WRONG_SIGN_OR_LABEL,0,0
+WHITE_OVER_33,2,16
+WHITE_INCREASE,22,128
+NO_NUMERIC_BLACK,343,1932
+BLACK_TOO_LATE,283,1792
+INVALID_BOUND,0,0
+retained_white_equal,625,
+retained_white_less,2591,
+retained_white_greater,0,
+retained_black_greater,0,
+raw_increase_le33,66,
+raw_increase_over33,14,
