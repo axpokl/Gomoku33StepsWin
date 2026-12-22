@@ -1,0 +1,10 @@
+POSITION ply=1 turn=white target=33 remaining=32
+ROUND 1 max_moves=33 max_node=20000000
+  FINAL depth=27 ev=-571 move=g7 black_total=0 ms=58875
+ROUND 2 max_moves=33 max_node=80000000
+  FINAL depth=30 ev=-515 move=g7 black_total=0 ms=120047
+ROUND 3 max_moves=33 max_node=320000000
+  FINAL depth=29 ev=-536 move=g7 black_total=0 ms=108625
+ROUND 4 max_moves=33 max_node=1280000000
+  FINAL depth=29 ev=-505 move=g7 black_total=0 ms=120031
+UNKNOWN target=33 best_total=0 (Rapfi only)

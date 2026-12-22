@@ -1,0 +1,8 @@
+POSITION ply=5 turn=white target=21 remaining=16
+ROUND 1 max_moves=21 max_node=15000000
+  FINAL depth=47 ev=0 move=i9 black_total=0 ms=109875
+ROUND 2 max_moves=21 max_node=60000000
+  FINAL depth=52 ev=0 move=i9 black_total=0 ms=108141
+ROUND 3 max_moves=21 max_node=240000000
+  FINAL depth=53 ev=0 move=i9 black_total=0 ms=120047
+UNKNOWN target=21 best_total=0 (Rapfi only)
