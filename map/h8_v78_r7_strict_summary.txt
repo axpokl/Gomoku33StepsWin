@@ -1,4 +1,0 @@
-additional_check=discarded_white_totals
-closed_groups=86656
-blocked_edges=27
-proof_root_ok=0

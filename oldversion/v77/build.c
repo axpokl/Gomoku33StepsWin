@@ -172,10 +172,18 @@ static void build77(void){
  }
 }
 #ifndef REFINE77
+/* v82: historical reference only. Do not export unverified candidate moves. */
+#ifndef FORENSIC82
 int main(void){
+ fputs("Retired by v82: unchecked candidates are unsafe. Use the v74 baseline.\n",stderr);
+ return 2;
+}
+#endif
+#if 0
+int historical77(int argc,char **argv){
  setbuf(stdout,NULL);init();init_lines();read75();
  DWORD begin=GetTickCount();build77();save77(V77 ".proof");
  printf("seconds=%.2f\n",(GetTickCount()-begin)/1000.);return 0;
 }
-
+#endif
 #endif

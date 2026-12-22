@@ -393,10 +393,19 @@ static unsigned __stdcall extra_search(void *arg){
  }
  release(q);return 0;
 }
-int main(int argc,char **argv){
+/* v82: historical reference only. Do not export unverified candidate moves. */
+#ifndef FORENSIC82
+int main(void){
+ fputs("Retired by v82: unchecked candidates are unsafe. Use the v74 baseline.\n",stderr);
+ return 2;
+}
+#endif
+#if 0
+int historical75(int argc,char **argv){
  setbuf(stdout,NULL);int cached=argc==1;
  if(argc>2||(argc==2&&strcmp(argv[1],"engine"))){puts("expand75.exe [engine]");return 2;}
  fill75();runAi(cached);pool(14,retry75);profile();
  for(int k=0;k<len;k++)pass1[k]=a1[k].d;
  add75();expand75();extra_engine(cached);pool(14,extra_search);output75();return 0;
 }
+#endif
