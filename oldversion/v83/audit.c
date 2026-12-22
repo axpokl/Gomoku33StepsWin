@@ -2,6 +2,7 @@
 #define main old76
 #include "../v73/layers.c"
 #undef main
+#include "../v84/cores.h"
 static int number76(const char *s,int high){
  char *e;long v=strtol(s,&e,10);CHECK(*s&&!*e&&v>=0&&v<=high);return (int)v;
 }
@@ -138,7 +139,7 @@ int main(int argc,char **argv){
   JOBOBJECT_EXTENDED_LIMIT_INFORMATION lim={0};lim.BasicLimitInformation.LimitFlags=JOB_OBJECT_LIMIT_KILL_ON_JOB_CLOSE;
   CHECK(SetInformationJobObject(group,JobObjectExtendedLimitInformation,&lim,sizeof lim));
   for(int j=0;j<nt;j++){
-   launch(engines+j);
+   launch(engines+j);prefer_rapfi84(engines[j].process,j,nt);
    if(long83&&budget>400000000){
     fputs("INFO max_memory 268435456\nINFO thread_num 4\nINFO timeout_turn 300000\n",engines[j].in);CHECK(!fflush(engines[j].in));
    }
