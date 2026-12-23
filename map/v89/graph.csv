@@ -1,0 +1,2 @@
+base_parents,expansion_parents,base_edges,expansion_edges,internal_edges,leaf_edges,tight_edges,unique_jobs,unique_tight,local_base_parents,local_expansion_parents,root,max_time_id,max_success_time_id,max_tree_id
+6554,17401,1402772,3729658,26659,5105759,12,4257669,12,4247,5946,0,1238165,2478877,1236383
