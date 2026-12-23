@@ -1,0 +1,3 @@
+task,black,ply,limit,budget,score,total,play,pv_first,ms,depth
+1252446,255,6,19,660000,+M13,19,50,50,2250,25
+1252446,50,7,19,660000,-M12,19,82,82,328,26

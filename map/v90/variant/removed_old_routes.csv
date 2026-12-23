@@ -1,0 +1,5 @@
+v87_id,white,black,to_leaf,leaf,extension,path,via_default,admitted,reason
+353,b8,g9,2,71018,932,H8 E5 I9 F4 I7 b8 g9,0,1,reselected
+878,f6,i7,7,175527,3545,H8 G6 G9 F7 I9 F11 G7 f6 i7,0,1,unreachable
+1601,c10,g6,4,316200,5534,H8 G7 I7 G9 I6 G11 H6 c10 g6,0,1,reselected
+1601,d14,g6,4,316226,5560,H8 G7 I7 G9 I6 G11 H6 d14 g6,0,1,reselected
