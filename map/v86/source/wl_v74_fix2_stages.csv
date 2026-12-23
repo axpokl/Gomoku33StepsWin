@@ -1,0 +1,5 @@
+stage,stored_nodes,stored_arcs,black_leaves,white_leaves,conditional_on_retained_only,under_33,expanded_leaves,W_star,over_33,reply_groups,defaults,covered
+v86/source/wl_v74_fix2_h8_33_mono_fast,14066,14824,6296,0,PASS,PASS,NA,NA,NA,NA,NA,NA
+v86/source/wl_v74_fix2_h8_33_mono_fast_few,35525,35524,31312,0,PASS,PASS,31312,0,0,35524,0,0
+v86/source/wl_v74_fix2_h8_33_mono_fast_few_sym,8197,8332,7234,0,PASS,PASS,31312,0,0,8332,0,0
+v86/source/wl_v74_fix2_h8_33_mono_fast_few_sym_same,6554,7173,5788,0,PASS,PASS,31312,0,0,7173,0,0

@@ -1,0 +1,7 @@
+POSITION ply=5 turn=white target=21 remaining=16
+CPU: performance mask 0xffff (16/20 logical CPUs), workers on performance cores 1/1
+ROUND 1 max_moves=21 max_node=150000
+  CANDIDATE depth=12 ev=-M16 total=21 move=j6 pv=J6 H9 D4 H10 H11 F8 F6 C3 E7 F10 E11
+  FINAL depth=22 ev=-M16 move=j6 black_total=21 ms=313
+BEST total=21 white_move=j6 pv=J6 H9 D4 H10 H11 F8 F6 C3 E7 F10 E11
+HIT target=21 best_total=21 (Rapfi only)

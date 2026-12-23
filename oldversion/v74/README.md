@@ -1,6 +1,6 @@
 # v74 从原始数据库重建原始优化剪枝谱
 
-本版独立于 v73 及扩展棋谱。原始优化剪枝谱是 map/wl_v74_h8_33_mono_fast_few_sym_same.csv 和同名 .tree。只检查原库已收录的着点。本次不运行 VCT 或 Rapfi。v73 的叶子 ID 和验证统计不能直接沿用。
+本版独立于 v73 及扩展棋谱。原始优化剪枝谱是 map/v74/wl_v74_h8_33_mono_fast_few_sym_same.csv 和同名 .tree。只检查原库已收录的着点。本次不运行 VCT 或 Rapfi。v73 的叶子 ID 和验证统计不能直接沿用。
 
 ## 重建与复查
 

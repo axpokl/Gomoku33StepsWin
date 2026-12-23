@@ -1,0 +1,1436 @@
+﻿编号,原库编号,路径,v85编号,原限,原单点,同局面最短实测,已有子节点最大总手数,新总手数,实测来源,现有防点数,处理
+6,31016,H8 H4 G9 G1 G7,6,19,17,17,,17,map/v74/check/rapfi.csv#2751,0,缩短
+8,30888,H8 H4 G9 E1 G7,8,21,19,19,,19,map/v74/check/rapfi.csv#2758,0,缩短
+9,30737,H8 H4 G9 A1 G7,9,21,17,17,,17,map/v74/check/rapfi.csv#2749,0,缩短
+13,29727,H8 H4 G9 H2 F8,13,21,19,19,,19,map/v74/check/rapfi.csv#2763,0,缩短
+14,31018,H8 H4 G9 G2 G7,14,19,17,17,,17,map/v74/check/rapfi.csv#2765,0,缩短
+15,30890,H8 H4 G9 E2 G7,15,19,17,17,,17,map/v74/check/rapfi.csv#2764,0,缩短
+16,29740,H8 H4 G9 K3 F8,16,19,17,17,,17,map/v74/check/rapfi.csv#2762,0,缩短
+19,29974,H8 H4 G9 H3 H6,19,21,19,19,,19,map/v74/check/rapfi.csv#2770,0,缩短
+33,30334,H8 H4 G9 F5 G8,33,21,17,17,,17,map/v74/check/rapfi.csv#2782,0,缩短
+34,30901,H8 H4 G9 E5 G7,34,19,17,17,,17,map/v74/check/rapfi.csv#3724,0,缩短
+37,30684,H8 H4 G9 I6 H9,37,21,19,19,,19,map/v74/check/rapfi.csv#2786,0,缩短
+39,30668,H8 H4 G9 G6 H9,39,21,19,19,19,19,map/v74/check/rapfi.csv#2788,1,缩短
+40,178527,H8 H4 G9 G6 H9 F7 F9,40,21,19,19,,19,map/v74/check/rapfi.csv#46,0,缩短
+43,30209,H8 H4 G9 E6 G8,43,19,17,17,,17,map/v74/check/rapfi.csv#2789,0,缩短
+45,30540,H8 H4 G9 K7 G8,45,21,19,19,,19,map/v74/check/rapfi.csv#2791,0,缩短
+53,30288,H8 H4 G9 F7 G8,53,21,19,19,17,19,map/v74/check/rapfi.csv#2796,1,缩短
+54,178678,H8 H4 G9 F7 G8 G6 G10,54,19,17,17,,17,map/v74/check/rapfi.csv#58,0,缩短
+57,30539,H8 H4 G9 K8 G8,57,21,19,19,,19,map/v74/check/rapfi.csv#2800,0,缩短
+58,30506,H8 H4 G9 J8 H9,58,21,19,19,,19,map/v74/check/rapfi.csv#2799,0,缩短
+59,28869,H8 H4 G9 I8 G10,59,21,19,19,,19,map/v74/check/rapfi.csv#2801,0,缩短
+60,30486,H8 H4 G9 G8 H9,60,21,19,19,,19,map/v74/check/rapfi.csv#2802,0,缩短
+62,30439,H8 H4 G9 E8 H9,62,21,19,19,,19,map/v74/check/rapfi.csv#2806,0,缩短
+65,30531,H8 H4 G9 J9 G8,65,21,19,19,,19,map/v74/check/rapfi.csv#2807,0,缩短
+68,183243,H8 H4 G9 H9 G8 H7 G7,68,19,17,17,,17,map/v74/check/rapfi.csv#71,0,缩短
+70,30935,H8 H4 G9 E9 G7,70,19,17,17,,17,map/v74/check/rapfi.csv#2809,0,缩短
+71,30094,H8 H4 G9 D9 G8,71,19,17,17,,17,map/v74/check/rapfi.csv#2811,0,缩短
+72,30537,H8 H4 G9 K10 G8,72,21,17,17,,17,map/v74/check/rapfi.csv#2810,0,缩短
+73,30530,H8 H4 G9 J10 G8,73,21,19,19,15,19,map/v74/check/rapfi.csv#2814,1,缩短
+75,30442,H8 H4 G9 H10 G8,75,21,19,19,,19,map/v74/check/rapfi.csv#2815,0,缩短
+78,183122,H8 H4 G9 F10 G8 H7 G7,78,19,17,17,,17,map/v74/check/rapfi.csv#81,0,缩短
+79,30167,H8 H4 G9 E10 G8,79,21,19,19,,19,map/v74/check/rapfi.csv#2816,0,缩短
+80,30842,H8 H4 G9 D10 G7,80,21,19,19,,19,map/v74/check/rapfi.csv#2819,0,缩短
+81,31078,H8 H4 G9 K11 G7,81,19,17,17,,17,map/v74/check/rapfi.csv#2820,0,缩短
+82,31072,H8 H4 G9 J11 G7,82,19,17,17,,17,map/v74/check/rapfi.csv#2821,0,缩短
+84,31056,H8 H4 G9 H11 G7,84,21,19,19,,19,map/v74/check/rapfi.csv#2824,0,缩短
+85,30950,H8 H4 G9 G11 I9,85,19,17,17,,17,map/v74/check/rapfi.csv#2822,0,缩短
+86,30972,H8 H4 G9 F11 G7,86,19,19,17,,17,v85/edge_audit.csv#133,0,缩短
+87,30903,H8 H4 G9 E11 G7,87,19,17,17,,17,map/v74/check/rapfi.csv#2823,0,缩短
+89,30529,H8 H4 G9 J12 G8,89,19,17,17,,17,map/v74/check/rapfi.csv#2828,0,缩短
+90,31066,H8 H4 G9 I12 G7,90,21,19,19,,19,map/v74/check/rapfi.csv#2830,0,缩短
+91,31057,H8 H4 G9 H12 G7,91,19,17,17,,17,map/v74/check/rapfi.csv#2829,0,缩短
+92,31027,H8 H4 G9 G12 G7,92,19,17,17,,17,map/v74/check/rapfi.csv#2831,0,缩短
+97,29369,H8 H4 G9 A15 F8,97,19,17,17,,17,map/v74/check/rapfi.csv#2834,0,缩短
+99,31180,H8 E5 I9 A1 G9,99,21,19,19,,19,map/v74/check/rapfi.csv#2838,0,缩短
+100,31179,H8 E5 I9 B1 I7,100,21,17,17,,17,map/v74/check/rapfi.csv#2837,0,缩短
+101,31175,H8 E5 I9 C1 I7,101,21,17,17,,17,map/v74/check/rapfi.csv#2841,0,缩短
+102,31172,H8 E5 I9 D1 I7,102,21,17,17,,17,map/v74/check/rapfi.csv#2840,0,缩短
+104,31151,H8 E5 I9 F1 I7,104,21,17,17,,17,map/v74/check/rapfi.csv#2843,0,缩短
+105,31107,H8 E5 I9 G1 I7,105,21,19,19,,19,map/v74/check/rapfi.csv#2845,0,缩短
+106,31049,H8 E5 I9 H1 I7,106,21,17,17,,17,map/v74/check/rapfi.csv#2844,0,缩短
+108,30958,H8 E5 I9 J1 I7,108,21,17,17,,17,map/v74/check/rapfi.csv#2846,0,缩短
+109,30889,H8 E5 I9 K1 I7,109,21,17,17,,17,map/v74/check/rapfi.csv#2847,0,缩短
+110,30792,H8 E5 I9 M1 I7,110,21,17,17,,17,map/v74/check/rapfi.csv#2848,0,缩短
+111,30765,H8 E5 I9 N1 I7,111,21,17,17,,17,map/v74/check/rapfi.csv#2850,0,缩短
+112,31181,H8 E5 I9 O1 G9,112,21,17,17,,17,map/v74/check/rapfi.csv#2851,0,缩短
+113,31176,H8 E5 I9 C2 I7,113,21,17,17,,17,map/v74/check/rapfi.csv#2852,0,缩短
+114,31173,H8 E5 I9 D2 I7,114,21,17,17,,17,map/v74/check/rapfi.csv#2853,0,缩短
+117,31152,H8 E5 I9 F2 I7,117,21,17,17,,17,map/v74/check/rapfi.csv#2854,0,缩短
+118,31108,H8 E5 I9 G2 I7,118,21,17,17,,17,map/v74/check/rapfi.csv#2856,0,缩短
+120,182780,H8 E5 I9 H2 H9 E3 H6,120,19,17,17,,17,map/v74/check/rapfi.csv#124,0,缩短
+121,31019,H8 E5 I9 I2 I7,121,21,17,17,,17,map/v74/check/rapfi.csv#2859,0,缩短
+122,30960,H8 E5 I9 J2 I7,122,21,17,17,,17,map/v74/check/rapfi.csv#2860,0,缩短
+123,30891,H8 E5 I9 K2 I7,123,21,17,17,,17,map/v74/check/rapfi.csv#2858,0,缩短
+124,30713,H8 E5 I9 L2 H9,124,21,17,17,17,17,map/v74/check/rapfi.csv#2862,1,缩短
+126,30793,H8 E5 I9 M2 I7,126,21,17,17,,17,map/v74/check/rapfi.csv#2857,0,缩短
+127,30712,H8 E5 I9 N2 H9,127,21,17,17,17,17,map/v74/check/rapfi.csv#2863,1,缩短
+133,183363,H8 E5 I9 E3 H9 C1 G9,133,19,17,17,,17,map/v74/check/rapfi.csv#136,0,缩短
+136,184175,H8 E5 I9 E3 H9 F1 H7,136,19,17,17,,17,map/v74/check/rapfi.csv#137,0,缩短
+138,183368,H8 E5 I9 E3 H9 H1 G9,138,19,17,17,,17,map/v74/check/rapfi.csv#140,0,缩短
+139,184172,H8 E5 I9 E3 H9 I1 H7,139,19,17,17,,17,map/v74/check/rapfi.csv#141,0,缩短
+141,182771,H8 E5 I9 E3 H9 K1 H6,141,19,17,17,,17,map/v74/check/rapfi.csv#143,0,缩短
+145,182767,H8 E5 I9 E3 H9 O1 H6,145,19,17,17,,17,map/v74/check/rapfi.csv#148,0,缩短
+148,182784,H8 E5 I9 E3 H9 C2 H6,148,19,17,17,,17,map/v74/check/rapfi.csv#150,0,缩短
+149,182783,H8 E5 I9 E3 H9 D2 H6,149,19,17,17,,17,map/v74/check/rapfi.csv#151,0,缩短
+150,182782,H8 E5 I9 E3 H9 F2 H6,150,19,17,17,,17,map/v74/check/rapfi.csv#152,0,缩短
+151,182781,H8 E5 I9 E3 H9 G2 H6,151,19,17,17,,17,map/v74/check/rapfi.csv#153,0,缩短
+153,182778,H8 E5 I9 E3 H9 J2 H6,153,19,17,17,,17,map/v74/check/rapfi.csv#154,0,缩短
+154,183360,H8 E5 I9 E3 H9 K2 G9,154,19,17,17,,17,map/v74/check/rapfi.csv#156,0,缩短
+158,182794,H8 E5 I9 E3 H9 B3 H6,158,19,17,17,,17,map/v74/check/rapfi.csv#161,0,缩短
+159,183352,H8 E5 I9 E3 H9 C3 G9,159,19,17,17,,17,map/v74/check/rapfi.csv#163,0,缩短
+161,183353,H8 E5 I9 E3 H9 G3 G9,161,19,17,17,,17,map/v74/check/rapfi.csv#162,0,缩短
+164,183355,H8 E5 I9 E3 H9 J3 G9,164,19,17,17,,17,map/v74/check/rapfi.csv#166,0,缩短
+165,182789,H8 E5 I9 E3 H9 K3 H6,165,19,17,17,,17,map/v74/check/rapfi.csv#167,0,缩短
+166,183356,H8 E5 I9 E3 H9 L3 G9,166,19,17,17,,17,map/v74/check/rapfi.csv#168,0,缩短
+167,182788,H8 E5 I9 E3 H9 M3 H6,167,19,17,17,,17,map/v74/check/rapfi.csv#169,0,缩短
+168,183357,H8 E5 I9 E3 H9 N3 G9,168,21,17,17,,17,map/v74/check/rapfi.csv#170,0,缩短
+169,182787,H8 E5 I9 E3 H9 O3 H6,169,19,17,17,,17,map/v74/check/rapfi.csv#171,0,缩短
+170,182803,H8 E5 I9 E3 H9 A4 H6,170,19,17,17,,17,map/v74/check/rapfi.csv#172,0,缩短
+171,182802,H8 E5 I9 E3 H9 B4 H6,171,19,17,17,,17,map/v74/check/rapfi.csv#176,0,缩短
+172,184156,H8 E5 I9 E3 H9 C4 H7,172,21,17,17,,17,map/v74/check/rapfi.csv#174,0,缩短
+173,184155,H8 E5 I9 E3 H9 D4 H7,173,19,17,17,,17,map/v74/check/rapfi.csv#175,0,缩短
+175,182801,H8 E5 I9 E3 H9 F4 H6,175,19,17,17,,17,map/v74/check/rapfi.csv#177,0,缩短
+177,184154,H8 E5 I9 E3 H9 I4 H7,177,19,17,17,,17,map/v74/check/rapfi.csv#178,0,缩短
+178,184153,H8 E5 I9 E3 H9 J4 H7,178,19,17,17,,17,map/v74/check/rapfi.csv#180,0,缩短
+179,184152,H8 E5 I9 E3 H9 K4 H7,179,19,17,17,,17,map/v74/check/rapfi.csv#181,0,缩短
+181,182797,H8 E5 I9 E3 H9 M4 H6,181,19,17,17,,17,map/v74/check/rapfi.csv#182,0,缩短
+182,183350,H8 E5 I9 E3 H9 N4 G9,182,21,17,17,,17,map/v74/check/rapfi.csv#186,0,缩短
+183,184150,H8 E5 I9 E3 H9 O4 H7,183,19,17,17,,17,map/v74/check/rapfi.csv#185,0,缩短
+185,182809,H8 E5 I9 E3 H9 B5 H6,185,21,17,17,,17,map/v74/check/rapfi.csv#188,0,缩短
+186,183343,H8 E5 I9 E3 H9 C5 G9,186,19,17,17,,17,map/v74/check/rapfi.csv#187,0,缩短
+188,184148,H8 E5 I9 E3 H9 F5 H7,188,19,17,17,,17,map/v74/check/rapfi.csv#191,0,缩短
+189,183345,H8 E5 I9 E3 H9 G5 G9,189,19,17,17,,17,map/v74/check/rapfi.csv#190,0,缩短
+191,184147,H8 E5 I9 E3 H9 I5 H7,191,19,17,17,,17,map/v74/check/rapfi.csv#193,0,缩短
+192,184146,H8 E5 I9 E3 H9 J5 H7,192,19,17,17,,17,map/v74/check/rapfi.csv#195,0,缩短
+193,184145,H8 E5 I9 E3 H9 K5 H7,193,19,17,17,,17,map/v74/check/rapfi.csv#194,0,缩短
+194,182806,H8 E5 I9 E3 H9 L5 H6,194,19,17,17,,17,map/v74/check/rapfi.csv#196,0,缩短
+197,183341,H8 E5 I9 E3 H9 O5 G9,197,21,17,17,,17,map/v74/check/rapfi.csv#199,0,缩短
+199,182817,H8 E5 I9 E3 H9 B6 H6,199,19,17,17,,17,map/v74/check/rapfi.csv#202,0,缩短
+200,182816,H8 E5 I9 E3 H9 C6 H6,200,19,17,17,,17,map/v74/check/rapfi.csv#201,0,缩短
+201,183337,H8 E5 I9 E3 H9 D6 G9,201,19,17,17,,17,map/v74/check/rapfi.csv#203,0,缩短
+203,184141,H8 E5 I9 E3 H9 F6 H7,203,19,17,17,,17,map/v74/check/rapfi.csv#205,0,缩短
+204,183338,H8 E5 I9 E3 H9 G6 G9,204,19,17,17,,17,map/v74/check/rapfi.csv#208,0,缩短
+207,182815,H8 E5 I9 E3 H9 J6 H6,207,21,19,19,,19,map/v74/check/rapfi.csv#209,0,缩短
+208,184140,H8 E5 I9 E3 H9 K6 H7,208,19,17,17,,17,map/v74/check/rapfi.csv#210,0,缩短
+209,182814,H8 E5 I9 E3 H9 L6 H6,209,19,17,17,,17,map/v74/check/rapfi.csv#211,0,缩短
+213,184136,H8 E5 I9 E3 H9 A7 H7,213,19,17,17,,17,map/v74/check/rapfi.csv#214,0,缩短
+215,184532,H8 E5 I9 E3 H9 C7 G7,215,19,17,17,,17,map/v74/check/rapfi.csv#217,0,缩短
+218,183300,H8 E5 I9 E3 H9 F7 G9,218,19,17,17,,17,map/v74/check/rapfi.csv#218,0,缩短
+222,182824,H8 E5 I9 E3 H9 J7 H6,222,19,17,17,,17,map/v74/check/rapfi.csv#224,0,缩短
+223,182823,H8 E5 I9 E3 H9 K7 H6,223,19,17,17,,17,map/v74/check/rapfi.csv#226,0,缩短
+224,182822,H8 E5 I9 E3 H9 L7 H6,224,19,17,17,,17,map/v74/check/rapfi.csv#225,0,缩短
+225,183289,H8 E5 I9 E3 H9 M7 G9,225,19,17,17,,17,map/v74/check/rapfi.csv#227,0,缩短
+228,184103,H8 E5 I9 E3 H9 A8 H7,228,19,17,17,,17,map/v74/check/rapfi.csv#230,0,缩短
+230,183241,H8 E5 I9 E3 H9 C8 G9,230,19,17,17,,17,map/v74/check/rapfi.csv#233,0,缩短
+236,183961,H8 E5 I9 E3 H9 J8 H7,236,19,17,17,,17,map/v74/check/rapfi.csv#238,0,缩短
+237,182832,H8 E5 I9 E3 H9 K8 H6,237,19,17,17,,17,map/v74/check/rapfi.csv#239,0,缩短
+239,182830,H8 E5 I9 E3 H9 M8 H6,239,19,17,17,,17,map/v74/check/rapfi.csv#241,0,缩短
+240,182829,H8 E5 I9 E3 H9 N8 H6,240,19,17,17,,17,map/v74/check/rapfi.csv#242,0,缩短
+241,183940,H8 E5 I9 E3 H9 O8 H7,241,19,17,17,,17,map/v74/check/rapfi.csv#243,0,缩短
+243,183938,H8 E5 I9 E3 H9 B9 H7,243,19,17,17,,17,map/v74/check/rapfi.csv#244,0,缩短
+244,183209,H8 E5 I9 E3 H9 C9 G9,244,19,17,17,,17,map/v74/check/rapfi.csv#245,0,缩短
+245,180670,H8 E5 I9 E3 H9 D9 H10,245,19,17,17,,17,map/v74/check/rapfi.csv#248,0,缩短
+246,183238,H8 E5 I9 E3 H9 E9 G9,246,19,17,17,,17,map/v74/check/rapfi.csv#249,0,缩短
+247,183930,H8 E5 I9 E3 H9 F9 H7,247,19,17,17,,17,map/v74/check/rapfi.csv#247,0,缩短
+250,183239,H8 E5 I9 E3 H9 K9 G9,250,19,17,17,,17,map/v74/check/rapfi.csv#252,0,缩短
+251,176214,H8 E5 I9 E3 H9 L9 J10,251,19,17,17,,17,map/v74/check/rapfi.csv#253,0,缩短
+257,183059,H8 E5 I9 E3 H9 C10 G9,257,19,17,17,,17,map/v74/check/rapfi.csv#260,0,缩短
+259,183070,H8 E5 I9 E3 H9 E10 G9,259,19,17,17,,17,map/v74/check/rapfi.csv#261,0,缩短
+262,183172,H8 E5 I9 E3 H9 I10 G9,262,19,17,17,,17,map/v74/check/rapfi.csv#263,0,缩短
+263,180533,H8 E5 I9 E3 H9 J10 H10,263,19,17,17,,17,map/v74/check/rapfi.csv#265,0,缩短
+267,183817,H8 E5 I9 E3 H9 N10 H7,267,19,17,17,,17,map/v74/check/rapfi.csv#268,0,缩短
+269,182996,H8 E5 I9 E3 H9 A11 G9,269,19,17,17,,17,map/v74/check/rapfi.csv#269,0,缩短
+270,182998,H8 E5 I9 E3 H9 B11 G9,270,19,17,17,,17,map/v74/check/rapfi.csv#273,0,缩短
+273,180481,H8 E5 I9 E3 H9 E11 H10,273,19,17,17,,17,map/v74/check/rapfi.csv#274,0,缩短
+274,183036,H8 E5 I9 E3 H9 F11 G9,274,19,17,17,,17,map/v74/check/rapfi.csv#276,0,缩短
+276,183056,H8 E5 I9 E3 H9 H11 G9,276,19,17,17,,17,map/v74/check/rapfi.csv#278,0,缩短
+277,180452,H8 E5 I9 E3 H9 I11 H10,277,19,17,17,,17,map/v74/check/rapfi.csv#279,0,缩短
+279,180434,H8 E5 I9 E3 H9 K11 H10,279,19,17,17,,17,map/v74/check/rapfi.csv#281,0,缩短
+280,183012,H8 E5 I9 E3 H9 L11 G9,280,19,17,17,,17,map/v74/check/rapfi.csv#283,0,缩短
+282,182846,H8 E5 I9 E3 H9 N11 H6,282,19,17,17,,17,map/v74/check/rapfi.csv#284,0,缩短
+283,183767,H8 E5 I9 E3 H9 O11 H7,283,19,17,17,,17,map/v74/check/rapfi.csv#282,0,缩短
+284,182938,H8 E5 I9 E3 H9 A12 G9,284,21,17,17,,17,map/v74/check/rapfi.csv#287,0,缩短
+286,182853,H8 E5 I9 E3 H9 C12 H6,286,19,17,17,,17,map/v74/check/rapfi.csv#288,0,缩短
+289,182974,H8 E5 I9 E3 H9 F12 G9,289,19,17,17,,17,map/v74/check/rapfi.csv#291,0,缩短
+291,182995,H8 E5 I9 E3 H9 H12 G9,291,19,17,17,,17,map/v74/check/rapfi.csv#294,0,缩短
+298,182863,H8 E5 I9 E3 H9 A13 H6,298,19,17,17,,17,map/v74/check/rapfi.csv#300,0,缩短
+300,182862,H8 E5 I9 E3 H9 D13 H6,300,19,17,17,,17,map/v74/check/rapfi.csv#302,0,缩短
+301,182861,H8 E5 I9 E3 H9 E13 H6,301,19,17,17,,17,map/v74/check/rapfi.csv#304,0,缩短
+316,183721,H8 E5 I9 E3 H9 E14 H7,316,19,17,17,,17,map/v74/check/rapfi.csv#320,0,缩短
+331,183714,H8 E5 I9 E3 H9 E15 H7,331,19,17,17,,17,map/v74/check/rapfi.csv#333,0,缩短
+333,182880,H8 E5 I9 E3 H9 H15 H6,333,19,17,17,,17,map/v74/check/rapfi.csv#335,0,缩短
+335,182902,H8 E5 I9 E3 H9 J15 G9,335,19,17,17,,17,map/v74/check/rapfi.csv#337,0,缩短
+336,182900,H8 E5 I9 E3 H9 K15 G9,336,21,17,17,,17,map/v74/check/rapfi.csv#338,0,缩短
+337,182898,H8 E5 I9 E3 H9 L15 G9,337,19,17,17,,17,map/v74/check/rapfi.csv#339,0,缩短
+339,183710,H8 E5 I9 E3 H9 N15 H7,339,19,17,17,,17,map/v74/check/rapfi.csv#346,0,缩短
+343,31052,H8 E5 I9 H3 I7,343,21,17,17,,17,map/v74/check/rapfi.csv#2874,0,缩短
+344,31022,H8 E5 I9 I3 I7,344,21,17,17,,17,map/v74/check/rapfi.csv#2869,0,缩短
+345,30963,H8 E5 I9 J3 I7,345,21,17,17,,17,map/v74/check/rapfi.csv#2871,0,缩短
+346,30892,H8 E5 I9 K3 I7,346,21,17,17,,17,map/v74/check/rapfi.csv#2873,0,缩短
+347,30819,H8 E5 I9 L3 I7,347,21,19,19,,19,map/v74/check/rapfi.csv#2876,0,缩短
+348,30794,H8 E5 I9 M3 I7,348,21,17,17,,17,map/v74/check/rapfi.csv#2875,0,缩短
+349,30769,H8 E5 I9 N3 I7,349,21,17,17,,17,map/v74/check/rapfi.csv#2877,0,缩短
+350,30752,H8 E5 I9 O3 I7,350,21,17,17,,17,map/v74/check/rapfi.csv#2878,0,缩短
+354,31031,H8 E5 I9 I4 I7,354,21,17,17,,17,map/v74/check/rapfi.csv#2883,0,缩短
+355,30706,H8 E5 I9 J4 H9,355,21,17,17,17,17,map/v74/check/rapfi.csv#2886,1,缩短
+356,30897,H8 E5 I9 K4 I7,356,21,17,17,,17,map/v74/check/rapfi.csv#2882,0,缩短
+357,30705,H8 E5 I9 L4 H9,357,21,17,17,17,17,map/v74/check/rapfi.csv#2887,1,缩短
+358,30796,H8 E5 I9 M4 I7,358,21,17,17,,17,map/v74/check/rapfi.csv#2885,0,缩短
+359,30773,H8 E5 I9 N4 I7,359,21,17,17,,17,map/v74/check/rapfi.csv#2884,0,缩短
+360,30754,H8 E5 I9 O4 I7,360,21,17,17,,17,map/v74/check/rapfi.csv#2888,0,缩短
+364,30696,H8 E5 I9 I5 H9,364,21,21,19,17,19,v85/edge_audit.csv#216,1,缩短
+365,30975,H8 E5 I9 J5 I7,365,21,17,17,,17,map/v74/check/rapfi.csv#2892,0,缩短
+366,29451,H8 E5 I9 L5 J8,366,21,17,17,,17,map/v74/check/rapfi.csv#2896,0,缩短
+367,30802,H8 E5 I9 M5 I7,367,21,17,17,,17,map/v74/check/rapfi.csv#2894,0,缩短
+368,30777,H8 E5 I9 N5 I7,368,21,17,17,,17,map/v74/check/rapfi.csv#2898,0,缩短
+369,30756,H8 E5 I9 O5 I7,369,21,17,17,,17,map/v74/check/rapfi.csv#2893,0,缩短
+370,29808,H8 E5 I9 F6 H10,370,21,19,19,,19,map/v74/check/rapfi.csv#3885,0,缩短
+371,29791,H8 E5 I9 G6 J8,371,21,19,19,,19,map/v74/check/rapfi.csv#2899,0,缩短
+373,30365,H8 E5 I9 I6 I8,373,21,19,19,17,19,map/v74/check/rapfi.csv#2901,1,缩短
+375,30645,H8 E5 I9 K6 H9,375,21,17,17,17,17,map/v74/check/rapfi.csv#2903,1,缩短
+376,30806,H8 E5 I9 M6 I7,376,21,19,19,,19,map/v74/check/rapfi.csv#2906,0,缩短
+377,30782,H8 E5 I9 N6 I7,377,21,17,17,,17,map/v74/check/rapfi.csv#2904,0,缩短
+378,30760,H8 E5 I9 O6 I7,378,21,17,17,,17,map/v74/check/rapfi.csv#2905,0,缩短
+389,30856,H8 E5 I9 L7 I7,389,21,19,19,,19,map/v74/check/rapfi.csv#2910,0,缩短
+390,30811,H8 E5 I9 M7 I7,390,21,17,17,,17,map/v74/check/rapfi.csv#2911,0,缩短
+391,30788,H8 E5 I9 N7 I7,391,21,17,17,,17,map/v74/check/rapfi.csv#2913,0,缩短
+395,30438,H8 E5 I9 K8 H9,395,21,19,19,17,19,map/v74/check/rapfi.csv#2917,1,缩短
+396,30816,H8 E5 I9 M8 I7,396,21,17,17,,17,map/v74/check/rapfi.csv#2915,0,缩短
+397,30791,H8 E5 I9 N8 I7,397,21,17,17,,17,map/v74/check/rapfi.csv#2918,0,缩短
+398,30764,H8 E5 I9 O8 I7,398,21,17,17,,17,map/v74/check/rapfi.csv#2919,0,缩短
+399,30949,H8 E5 I9 K9 I7,399,19,17,17,,17,map/v74/check/rapfi.csv#2921,0,缩短
+400,29428,H8 E5 I9 L9 J8,400,21,19,19,,19,map/v74/check/rapfi.csv#2924,0,缩短
+401,30812,H8 E5 I9 M9 I7,401,21,17,17,,17,map/v74/check/rapfi.csv#2922,0,缩短
+402,30789,H8 E5 I9 N9 I7,402,21,17,17,,17,map/v74/check/rapfi.csv#2923,0,缩短
+403,30763,H8 E5 I9 O9 I7,403,21,17,17,,17,map/v74/check/rapfi.csv#2920,0,缩短
+406,30845,H8 E5 I9 L10 I7,406,21,17,17,,17,map/v74/check/rapfi.csv#2926,0,缩短
+407,30807,H8 E5 I9 M10 I7,407,21,17,17,,17,map/v74/check/rapfi.csv#2928,0,缩短
+408,30783,H8 E5 I9 N10 I7,408,21,17,17,,17,map/v74/check/rapfi.csv#2927,0,缩短
+409,30761,H8 E5 I9 O10 I7,409,21,17,17,,17,map/v74/check/rapfi.csv#2929,0,缩短
+411,30835,H8 E5 I9 L11 I7,411,21,17,17,,17,map/v74/check/rapfi.csv#2930,0,缩短
+412,30803,H8 E5 I9 M11 I7,412,21,17,17,,17,map/v74/check/rapfi.csv#2931,0,缩短
+413,30778,H8 E5 I9 N11 I7,413,21,17,17,,17,map/v74/check/rapfi.csv#2932,0,缩短
+414,30757,H8 E5 I9 O11 I7,414,21,17,17,,17,map/v74/check/rapfi.csv#2933,0,缩短
+415,30065,H8 E5 I9 L12 H9,415,21,17,17,17,17,map/v74/check/rapfi.csv#2936,1,缩短
+416,30797,H8 E5 I9 M12 I7,416,21,17,17,,17,map/v74/check/rapfi.csv#2935,0,缩短
+417,30774,H8 E5 I9 N12 I7,417,21,17,17,,17,map/v74/check/rapfi.csv#2937,0,缩短
+418,30755,H8 E5 I9 O12 I7,418,21,17,17,,17,map/v74/check/rapfi.csv#2938,0,缩短
+419,30048,H8 E5 I9 M13 H9,419,21,17,17,17,17,map/v74/check/rapfi.csv#2940,1,缩短
+420,30770,H8 E5 I9 N13 I7,420,21,17,17,,17,map/v74/check/rapfi.csv#2939,0,缩短
+421,30753,H8 E5 I9 O13 I7,421,21,17,17,,17,map/v74/check/rapfi.csv#2941,0,缩短
+422,30767,H8 E5 I9 N14 G9,422,21,17,17,,17,map/v74/check/rapfi.csv#2942,0,缩短
+423,30749,H8 E5 I9 O15 I7,423,19,17,17,,17,map/v74/check/rapfi.csv#2943,0,缩短
+425,30748,H8 F5 I9 A15 G9,425,21,19,19,,19,map/v74/check/rapfi.csv#2945,0,缩短
+428,30648,H8 F5 I9 F10 I8,428,23,17,17,15,17,map/v74/check/rapfi.csv#2949,1,缩短
+430,31123,H8 F5 I9 G6 I7,430,25,23,23,21,23,map/v74/check/rapfi.csv#2947,2,缩短
+431,184969,H8 F5 I9 G6 I7 F7 G9,431,23,21,21,,21,map/v74/check/rapfi.csv#433,0,缩短
+432,184959,H8 F5 I9 G6 I7 G8 G9,432,19,17,17,,17,map/v74/check/rapfi.csv#434,0,缩短
+433,30621,H8 F5 I9 G7 I8,,,,21,15,21,i8parent.log,2,替换
+437,183163,H8 F5 I9 G10 H9 H7 G9,436,25,19,19,,19,map/v74/check/rapfi.csv#440,0,缩短
+440,29712,H8 F5 I9 H6 J8,439,19,17,17,17,17,map/v74/check/rapfi.csv#2955,1,缩短
+442,30478,H8 F5 I9 H9 I8,441,25,21,21,17,21,map/v74/check/rapfi.csv#2957,1,缩短
+443,180697,H8 F5 I9 H9 I8 H7 J8,442,19,17,17,,17,map/v74/check/rapfi.csv#444,0,缩短
+445,30429,H8 F5 I9 H11 I8,444,23,19,17,,17,v85/edge_audit.csv#614,0,缩短
+448,406810,H8 F5 I9 I7 G7 F6 H10 I6 H9,447,19,17,17,,17,map/v74/check/rapfi.csv#449,0,缩短
+450,184294,H8 F5 I9 I7 G7 J10 G8,449,25,21,21,,21,map/v74/check/rapfi.csv#2961,0,缩短
+454,379962,H8 F5 I9 I8 J10 G7 J9 G6 J11,453,23,21,21,,21,map/v74/check/rapfi.csv#456,0,缩短
+457,30299,H8 F5 I9 J7 I8,456,25,19,19,19,19,map/v74/check/rapfi.csv#3606,1,缩短
+459,31096,H8 F5 I9 J8 G9,458,23,21,21,,21,map/v74/check/rapfi.csv#3890,0,缩短
+461,30942,H8 F5 I9 K9 I7,460,19,17,17,,17,map/v74/check/rapfi.csv#2970,0,缩短
+462,30877,H8 F5 I9 L8 I7,461,21,17,17,,17,map/v74/check/rapfi.csv#2968,0,缩短
+463,29378,H8 F5 I9 O1 J8,462,19,17,17,,17,map/v74/check/rapfi.csv#2969,0,缩短
+464,30747,H8 F5 I9 O15 I7,463,19,17,17,,17,map/v74/check/rapfi.csv#2971,0,缩短
+466,31445,H8 G5 I8 O1 H9,465,23,17,17,,17,map/v74/check/rapfi.csv#2973,0,缩短
+467,30029,H8 G5 I8 O15 I9,466,21,19,19,,19,map/v74/check/rapfi.csv#2974,0,缩短
+469,30071,H8 G5 I8 L5 I7,468,19,17,17,,17,map/v74/check/rapfi.csv#2975,0,缩短
+470,30134,H8 G5 I8 L6 I9,469,23,21,21,,21,map/v74/check/rapfi.csv#2978,0,缩短
+471,30095,H8 G5 I8 L7 I7,470,19,17,17,,17,map/v74/check/rapfi.csv#2976,0,缩短
+472,30107,H8 G5 I8 L8 I7,471,23,19,19,,19,map/v74/check/rapfi.csv#2979,0,缩短
+474,30132,H8 G5 I8 L10 I7,473,21,19,19,,19,map/v74/check/rapfi.csv#2980,0,缩短
+477,30212,H8 G5 I8 K6 I9,476,21,19,19,,19,map/v74/check/rapfi.csv#2984,0,缩短
+478,30177,H8 G5 I8 K7 I7,477,21,19,19,,19,map/v74/check/rapfi.csv#2985,0,缩短
+479,31624,H8 G5 I8 K8 G8,478,23,19,19,,19,map/v74/check/rapfi.csv#2986,0,缩短
+481,30210,H8 G5 I8 K10 I7,480,21,19,19,,19,map/v74/check/rapfi.csv#2988,0,缩短
+482,30219,H8 G5 I8 K11 I7,481,19,19,17,,17,v85/edge_audit.csv#657,0,缩短
+483,30234,H8 G5 I8 J2 I7,482,25,23,23,,23,map/v74/check/rapfi.csv#2989,0,缩短
+484,30238,H8 G5 I8 J3 I7,483,19,19,17,,17,v85/edge_audit.csv#659,0,缩短
+485,30241,H8 G5 I8 J4 I7,484,21,19,19,,19,map/v74/check/rapfi.csv#2996,0,缩短
+486,30336,H8 G5 I8 J5 I9,485,25,23,23,,23,map/v74/check/rapfi.csv#2995,0,缩短
+487,30320,H8 G5 I8 J6 I9,486,27,19,19,19,19,map/v74/check/rapfi.csv#3605,1,缩短
+489,30296,H8 G5 I8 J7 I9,488,25,21,21,19,21,map/v74/check/rapfi.csv#3607,2,缩短
+490,173086,H8 G5 I8 J7 I9 I6 K8,489,23,19,19,,19,map/v74/check/rapfi.csv#491,0,缩短
+491,183156,H8 G5 I8 J7 I9 G8 I7,490,25,19,19,,19,map/v74/check/rapfi.csv#492,0,缩短
+496,30290,H8 G5 I8 J9 I7,495,27,25,25,,25,map/v74/check/rapfi.csv#2999,0,缩短
+497,30315,H8 G5 I8 J10 I7,496,25,19,19,17,19,map/v74/check/rapfi.csv#3893,1,缩短
+499,31630,H8 G5 I8 J11 G8,498,27,21,21,,21,map/v74/check/rapfi.csv#3002,0,缩短
+500,30344,H8 G5 I8 I2 I7,499,19,17,17,,17,map/v74/check/rapfi.csv#3001,0,缩短
+504,28981,H8 G5 I8 I6 J7,503,27,25,25,17,25,map/v74/check/rapfi.csv#3005,1,缩短
+505,177526,H8 G5 I8 I6 J7 I9 J8,504,23,17,17,,17,map/v74/check/rapfi.csv#506,0,缩短
+506,29885,H8 G5 I8 I7 J8,505,27,23,23,,23,map/v74/check/rapfi.csv#3008,0,缩短
+507,31524,H8 G5 I8 I9 H9,506,27,21,21,,21,map/v74/check/rapfi.csv#3009,0,缩短
+508,31490,H8 G5 I8 I10 H7,507,25,21,21,21,21,map/v74/check/rapfi.csv#3894,1,缩短
+509,185159,H8 G5 I8 I10 H7 G8 H9,508,25,25,21,,21,rapfi.csv#64,0,缩短
+510,31648,H8 G5 I8 I11 G8,509,25,19,19,,19,map/v74/check/rapfi.csv#510,0,缩短
+511,31645,H8 G5 I8 H2 G8,510,19,17,17,,17,map/v74/check/rapfi.csv#3007,0,缩短
+512,30387,H8 G5 I8 H3 I7,511,19,17,17,,17,map/v74/check/rapfi.csv#3012,0,缩短
+516,178454,H8 G5 I8 H6 I7 G6 I6,515,21,19,19,,19,map/v74/check/rapfi.csv#517,0,缩短
+520,30497,H8 G5 I8 H10 I7,519,25,21,21,,21,map/v74/check/rapfi.csv#3015,0,缩短
+521,30509,H8 G5 I8 H11 I7,520,23,19,19,,19,map/v74/check/rapfi.csv#3018,0,缩短
+522,30546,H8 G5 I8 G2 I7,521,25,23,23,,23,map/v74/check/rapfi.csv#3020,0,缩短
+523,30547,H8 G5 I8 G3 I7,522,25,19,19,,19,map/v74/check/rapfi.csv#3601,0,缩短
+524,30550,H8 G5 I8 G4 I7,523,25,21,21,,21,map/v74/check/rapfi.csv#3019,0,缩短
+525,30553,H8 G5 I8 G6 I7,524,27,23,23,21,23,map/v74/check/rapfi.csv#3021,2,缩短
+526,184466,H8 G5 I8 G6 I7 F7 G9,525,23,21,21,,21,map/v74/check/rapfi.csv#527,0,缩短
+527,30555,H8 G5 I8 G8 I7,526,27,25,25,17,25,map/v74/check/rapfi.csv#3610,1,缩短
+530,31491,H8 G5 I8 G10 H7,529,21,19,19,,19,map/v74/check/rapfi.csv#3603,0,缩短
+531,30557,H8 G5 I8 G11 I7,530,21,19,19,,19,map/v74/check/rapfi.csv#3025,0,缩短
+537,31576,H8 G5 I8 F7 H9,536,23,19,19,,19,map/v74/check/rapfi.csv#3029,0,缩短
+538,30564,H8 G5 I8 F8 I7,537,21,19,19,,19,map/v74/check/rapfi.csv#3033,0,缩短
+539,31489,H8 G5 I8 F9 H7,538,25,25,21,,21,v85/edge_audit.csv#701,0,缩短
+541,30633,H8 G5 I8 F11 I9,540,25,19,19,,19,map/v74/check/rapfi.csv#3035,0,缩短
+542,30567,H8 G5 I8 E2 I7,541,21,19,19,,19,map/v74/check/rapfi.csv#3036,0,缩短
+543,30568,H8 G5 I8 E3 I7,542,25,23,19,,19,v85/edge_audit.csv#705,0,缩短
+544,30569,H8 G5 I8 E4 I7,543,21,17,17,,17,map/v74/check/rapfi.csv#3038,0,缩短
+546,30571,H8 G5 I8 E6 I7,545,21,19,19,,19,map/v74/check/rapfi.csv#3041,0,缩短
+549,30574,H8 G5 I8 E9 I7,548,21,19,19,,19,map/v74/check/rapfi.csv#3044,0,缩短
+550,30636,H8 G5 I8 E11 I9,549,21,19,19,,19,map/v74/check/rapfi.csv#3045,0,缩短
+551,30576,H8 G5 I8 D2 I7,550,23,23,19,,19,v85/edge_audit.csv#714,0,缩短
+554,30579,H8 G5 I8 D5 I7,553,25,21,21,,21,map/v74/check/rapfi.csv#3048,0,缩短
+555,30580,H8 G5 I8 D6 I7,554,19,17,17,,17,map/v74/check/rapfi.csv#3050,0,缩短
+558,30740,H8 H5 G9 A15 G7,557,21,19,19,,19,map/v74/check/rapfi.csv#3052,0,缩短
+559,30738,H8 H5 G9 A1 G7,558,21,19,19,,19,map/v74/check/rapfi.csv#3054,0,缩短
+560,30060,H8 H5 G9 D12 G8,559,19,17,17,,17,map/v74/check/rapfi.csv#3053,0,缩短
+561,30832,H8 H5 G9 D11 G7,560,21,19,19,,19,map/v74/check/rapfi.csv#3056,0,缩短
+563,31316,H8 H5 G9 D9 I7,562,23,21,21,,21,map/v74/check/rapfi.csv#3057,0,缩短
+566,30130,H8 H5 G9 D6 G8,565,21,17,17,,17,map/v74/check/rapfi.csv#3059,0,缩短
+567,31170,H8 H5 G9 D5 I9,566,21,19,19,,19,map/v74/check/rapfi.csv#3062,0,缩短
+571,30976,H8 H5 G9 E10 I9,570,21,19,19,,19,map/v74/check/rapfi.csv#3065,0,缩短
+574,31089,H8 H5 G9 E8 I9,573,21,19,19,,19,map/v74/check/rapfi.csv#3069,0,缩短
+578,30225,H8 H5 G9 E4 G8,577,19,17,17,,17,map/v74/check/rapfi.csv#3072,0,缩短
+580,31191,H8 H5 G9 E2 I9,579,23,21,21,,21,map/v74/check/rapfi.csv#3073,0,缩短
+582,29468,H8 H5 G9 F11 H10,581,23,19,19,,19,map/v74/check/rapfi.csv#3075,0,缩短
+586,29596,H8 H5 G9 F9 H10,585,25,21,21,21,21,map/v74/check/rapfi.csv#3078,1,缩短
+587,181420,H8 H5 G9 F9 H10 I7 F8,586,25,21,21,,21,map/v74/check/rapfi.csv#589,0,缩短
+589,29751,H8 H5 G9 F7 H10,588,27,25,23,21,23,rapfi.csv#61,1,缩短
+590,173130,H8 H5 G9 F7 H10 G6 E8,589,23,21,21,,21,map/v74/check/rapfi.csv#3758,0,缩短
+594,30341,H8 H5 G9 F3 G8,593,21,19,19,,19,map/v74/check/rapfi.csv#3082,0,缩短
+596,30857,H8 H5 G9 G12 I9,595,21,19,19,,19,map/v74/check/rapfi.csv#3083,0,缩短
+598,28280,H8 H5 G9 G10 F10,597,23,21,21,,21,map/v74/check/rapfi.csv#3086,0,缩短
+602,30664,H8 H5 G9 G6 H9,601,21,19,19,,19,map/v74/check/rapfi.csv#3612,0,缩短
+604,30376,H8 H5 G9 G4 G8,603,21,21,19,,19,v85/edge_audit.csv#779,0,缩短
+606,30381,H8 H5 G9 G2 G8,605,19,17,17,,17,map/v74/check/rapfi.csv#3092,0,缩短
+608,31083,H8 H5 G9 H11 G7,607,21,19,19,,19,map/v74/check/rapfi.csv#3095,0,缩短
+612,31148,H8 H5 G9 H7 I9,611,23,21,21,19,21,map/v74/check/rapfi.csv#3100,6,缩短
+613,184938,H8 H5 G9 H7 I9 F7 I7,612,23,19,19,,19,map/v74/check/rapfi.csv#616,0,缩短
+616,30674,H8 H5 G9 H6 H9,615,21,19,19,,19,map/v74/check/rapfi.csv#3895,0,缩短
+617,30701,H8 H5 G9 H3 H9,616,23,21,21,,21,map/v74/check/rapfi.csv#3898,0,缩短
+618,29720,H8 H5 G9 H2 F8,617,23,21,21,,21,map/v74/check/rapfi.csv#3101,0,缩短
+619,30510,H8 H5 G9 I10 G8,618,23,21,21,19,21,map/v74/check/rapfi.csv#3102,2,缩短
+620,178509,H8 H5 G9 I10 G8 H10 G10,619,21,19,19,,19,map/v74/check/rapfi.csv#621,0,缩短
+621,178536,H8 H5 G9 I10 G8 J9 G10,620,21,17,17,,17,map/v74/check/rapfi.csv#622,0,缩短
+626,175050,H8 H5 G9 I9 H10 H7 F10,625,21,19,19,,19,map/v74/check/rapfi.csv#628,0,缩短
+627,181414,H8 H5 G9 I9 H10 G10 F8,626,21,19,19,,19,map/v74/check/rapfi.csv#629,0,缩短
+636,29723,H8 H5 G9 I4 F8,635,23,21,21,,21,map/v74/check/rapfi.csv#3619,0,缩短
+638,31193,H8 H5 G9 I2 I9,637,19,17,17,,17,map/v74/check/rapfi.csv#3110,0,缩短
+639,30513,H8 H5 G9 J12 G8,638,21,17,17,,17,map/v74/check/rapfi.csv#3112,0,缩短
+641,30515,H8 H5 G9 J10 G8,640,19,17,17,15,17,map/v74/check/rapfi.csv#3114,1,缩短
+643,30516,H8 H5 G9 J9 G8,642,23,17,17,17,17,map/v74/check/rapfi.csv#3116,1,缩短
+644,29716,H8 H5 G9 J8 H10,643,19,17,17,,17,map/v74/check/rapfi.csv#3117,0,缩短
+647,29725,H8 H5 G9 J6 F8,646,19,17,17,,17,map/v74/check/rapfi.csv#3120,0,缩短
+649,30519,H8 H5 G9 K10 G8,648,19,17,17,,17,map/v74/check/rapfi.csv#3121,0,缩短
+651,30521,H8 H5 G9 O15 G8,650,21,17,17,,17,map/v74/check/rapfi.csv#3124,0,缩短
+653,30035,H8 F6 G9 A1 G8,652,19,19,17,,17,v85/edge_audit.csv#855,0,缩短
+658,30304,H8 F6 G9 F3 G8,657,23,21,21,17,21,map/v74/check/rapfi.csv#3128,1,缩短
+660,30228,H8 F6 G9 E3 G8,659,19,17,17,17,17,map/v74/check/rapfi.csv#3130,1,缩短
+667,31162,H8 F6 G9 G4 I9,666,23,21,21,,21,map/v74/check/rapfi.csv#3133,0,缩短
+668,30656,H8 F6 G9 F4 H9,667,23,23,21,17,21,v85/edge_audit.csv#865,1,缩短
+672,30655,H8 F6 G9 D4 H9,671,23,21,21,17,21,map/v74/check/rapfi.csv#3135,1,缩短
+675,30654,H8 F6 G9 I5 H9,674,23,19,19,19,19,map/v74/check/rapfi.csv#3140,1,缩短
+680,30651,H8 F6 G9 E5 H9,679,23,21,21,17,21,map/v74/check/rapfi.csv#3767,1,缩短
+682,30140,H8 F6 G9 D5 G8,681,19,17,17,15,17,map/v74/check/rapfi.csv#3142,1,缩短
+686,30325,H8 F6 G9 J6 G8,685,23,21,21,17,21,map/v74/check/rapfi.csv#3144,1,缩短
+694,178514,H8 F6 G9 G6 H9 F7 F9,693,23,19,19,,19,map/v74/check/rapfi.csv#697,0,缩短
+695,30643,H8 F6 G9 E6 H9,694,23,21,21,17,21,map/v74/check/rapfi.csv#3904,1,缩短
+697,30641,H8 F6 G9 D6 H9,696,23,19,19,19,19,map/v74/check/rapfi.csv#3620,1,缩短
+699,30640,H8 F6 G9 C6 H9,698,23,19,19,17,19,map/v74/check/rapfi.csv#3623,1,缩短
+701,30634,H8 F6 G9 K7 H9,700,23,19,19,19,19,map/v74/check/rapfi.csv#3625,1,缩短
+703,29552,H8 F6 G9 J7 F8,702,21,19,19,17,19,map/v74/check/rapfi.csv#3153,1,缩短
+736,180646,H8 F6 G9 I7 H9 I9 H10,735,21,19,19,,19,map/v74/check/rapfi.csv#737,0,缩短
+771,403740,H8 F6 G9 G7 I7 J6 H9 I8 F9,771,19,17,17,,17,map/v74/check/rapfi.csv#771,0,缩短
+773,30116,H8 F6 G9 D7 G8,773,21,19,19,15,19,map/v74/check/rapfi.csv#3159,1,缩短
+774,30549,H8 F6 G9 C7 H9,774,19,17,17,15,17,map/v74/check/rapfi.csv#3160,1,缩短
+775,29710,H8 F6 G9 J8 H10,775,23,19,19,17,19,map/v74/check/rapfi.csv#3161,1,缩短
+780,28307,H8 F6 G9 G8 F10,780,23,21,21,21,21,map/v74/check/rapfi.csv#3778,1,缩短
+781,164259,H8 F6 G9 G8 F10 I7 E9,781,23,21,21,,21,map/v74/check/rapfi.csv#3781,0,缩短
+782,28283,H8 F6 G9 F8 F10,782,25,23,23,,23,map/v74/check/rapfi.csv#3163,0,缩短
+783,30426,H8 F6 G9 E8 H9,783,23,19,19,15,19,map/v74/check/rapfi.csv#3166,1,缩短
+785,30388,H8 F6 G9 C8 H9,785,21,17,17,15,17,map/v74/check/rapfi.csv#3622,1,缩短
+786,30327,H8 F6 G9 K9 G8,786,19,19,17,17,17,v85/edge_audit.csv#904,1,缩短
+794,30358,H8 F6 G9 E9 H9,794,23,21,21,17,21,map/v74/check/rapfi.csv#3172,1,缩短
+797,30337,H8 F6 G9 K10 H9,797,23,19,19,15,19,map/v74/check/rapfi.csv#3177,1,缩短
+798,30322,H8 F6 G9 J10 H9,798,23,19,19,15,19,map/v74/check/rapfi.csv#3176,1,缩短
+799,29546,H8 F6 G9 I10 F8,799,23,21,21,21,21,map/v74/check/rapfi.csv#3178,1,缩短
+804,183128,H8 F6 G9 F10 H9 I8 I9,804,23,21,21,,21,map/v74/check/rapfi.csv#813,0,缩短
+805,30249,H8 F6 G9 E10 H9,805,23,21,21,17,21,map/v74/check/rapfi.csv#3629,1,缩短
+806,30242,H8 F6 G9 D10 H9,806,21,19,19,17,19,map/v74/check/rapfi.csv#3782,1,缩短
+808,30321,H8 F6 G9 J11 G8,808,23,19,19,15,19,map/v74/check/rapfi.csv#3185,1,缩短
+809,30199,H8 F6 G9 I11 H9,809,23,19,19,17,19,map/v74/check/rapfi.csv#3630,1,缩短
+811,30180,H8 F6 G9 G11 H9,811,23,21,21,17,21,map/v74/check/rapfi.csv#3188,1,缩短
+813,30159,H8 F6 G9 E11 H9,813,23,19,19,15,19,map/v74/check/rapfi.csv#3916,1,缩短
+816,30135,H8 F6 G9 J12 H9,816,21,19,19,15,19,map/v74/check/rapfi.csv#3192,1,缩短
+817,30124,H8 F6 G9 I12 H9,817,23,19,19,15,19,map/v74/check/rapfi.csv#3193,1,缩短
+818,30306,H8 F6 G9 H12 G8,818,23,19,19,15,19,map/v74/check/rapfi.csv#3194,1,缩短
+819,28205,H8 F6 G9 G12 F10,819,23,19,19,,19,map/v74/check/rapfi.csv#3195,0,缩短
+820,30239,H8 F6 G9 F12 G8,820,21,19,19,17,19,map/v74/check/rapfi.csv#3196,1,缩短
+822,30075,H8 F6 G9 E12 H9,822,21,19,19,15,19,map/v74/check/rapfi.csv#3198,1,缩短
+823,30827,H8 F6 G9 D12 I9,823,23,21,21,,21,map/v74/check/rapfi.csv#3199,0,缩短
+824,29555,H8 F6 G9 O15 F8,824,21,17,17,,17,map/v74/check/rapfi.csv#3197,0,缩短
+825,30024,H8 F6 G9 A15 G8,825,21,19,19,,19,map/v74/check/rapfi.csv#3200,0,缩短
+827,30030,H8 G6 G9 A15 H9,827,21,19,19,,19,map/v74/check/rapfi.csv#3202,0,缩短
+828,29376,H8 G6 G9 A1 F8,828,21,19,19,,19,map/v74/check/rapfi.csv#3203,0,缩短
+829,29405,H8 G6 G9 D11 F8,829,27,25,25,,25,map/v74/check/rapfi.csv#3204,0,缩短
+830,29410,H8 G6 G9 D10 F8,830,27,19,19,19,19,map/v74/check/rapfi.csv#3205,1,缩短
+831,174579,H8 G6 G9 D10 F8 H7 F10,831,21,21,19,,19,rapfi.csv#8,0,缩短
+832,30355,H8 G6 G9 D9 H9,832,27,21,21,21,21,map/v74/check/rapfi.csv#3206,1,缩短
+836,31110,H8 G6 G9 D7 I9,836,27,21,21,,21,map/v74/check/rapfi.csv#3209,0,缩短
+837,31337,H8 G6 G9 D6 I7,837,25,23,23,,23,map/v74/check/rapfi.csv#3213,0,缩短
+838,28749,H8 G6 G9 D5 F9,838,27,19,19,17,19,map/v74/check/rapfi.csv#3210,1,缩短
+839,178437,H8 G6 G9 D5 F9 F7 H9,839,25,17,17,,17,map/v74/check/rapfi.csv#844,0,缩短
+840,30667,H8 G6 G9 D4 H9,840,27,17,17,,17,map/v74/check/rapfi.csv#3212,0,缩短
+841,31211,H8 G6 G9 D3 H7,841,27,23,23,,23,map/v74/check/rapfi.csv#3789,0,缩短
+842,29462,H8 G6 G9 E10 F8,842,27,23,23,19,23,map/v74/check/rapfi.csv#3628,2,缩短
+844,181892,H8 G6 G9 E10 F8 H7 I8,844,21,19,19,,19,map/v74/check/rapfi.csv#850,0,缩短
+845,31036,H8 G6 G9 E9 I9,845,27,21,21,19,21,map/v74/check/rapfi.csv#3214,2,缩短
+846,184930,H8 G6 G9 E9 I9 G8 I7,846,19,17,17,,17,map/v74/check/rapfi.csv#849,0,缩短
+847,183236,H8 G6 G9 E9 I9 F7 H9,847,23,19,19,,19,map/v74/check/rapfi.csv#851,0,缩短
+848,31113,H8 G6 G9 E7 I9,848,25,19,19,,19,map/v74/check/rapfi.csv#3215,0,缩短
+849,31384,H8 G6 G9 E6 I7,849,27,25,25,,25,map/v74/check/rapfi.csv#3216,0,缩短
+853,174865,H8 G6 G9 E4 F8 H9 F10,853,23,19,19,,19,map/v74/check/rapfi.csv#861,0,缩短
+854,29500,H8 G6 G9 E3 F8,854,27,19,19,,19,map/v74/check/rapfi.csv#3220,0,缩短
+855,29505,H8 G6 G9 F12 F8,855,25,19,19,,19,map/v74/check/rapfi.csv#3626,0,缩短
+857,180523,H8 G6 G9 F10 H9 F7 H10,857,21,19,19,,19,map/v74/check/rapfi.csv#858,0,缩短
+860,29593,H8 G6 G9 F9 H10,860,27,23,23,17,23,map/v74/check/rapfi.csv#3224,1,缩短
+861,172842,H8 G6 G9 F9 H10 I7 H11,861,25,17,17,,17,map/v74/check/rapfi.csv#863,0,缩短
+862,30452,H8 G6 G9 F8 H9,862,27,21,21,,21,map/v74/check/rapfi.csv#3222,0,缩短
+864,184578,H8 G6 G9 F7 I9 L12 I7,864,23,19,19,,19,map/v74/check/rapfi.csv#866,0,缩短
+865,184676,H8 G6 G9 F7 I9 K10 I7,865,23,19,19,,19,map/v74/check/rapfi.csv#867,0,缩短
+866,184693,H8 G6 G9 F7 I9 K9 I7,866,23,19,19,,19,map/v74/check/rapfi.csv#868,0,缩短
+867,184703,H8 G6 G9 F7 I9 K8 I7,867,23,19,19,,19,map/v74/check/rapfi.csv#870,0,缩短
+869,184846,H8 G6 G9 F7 I9 J8 I7,869,23,21,21,,21,map/v74/check/rapfi.csv#872,0,缩短
+870,184921,H8 G6 G9 F7 I9 I8 I7,870,27,25,25,,25,map/v74/check/rapfi.csv#873,0,缩短
+872,183299,H8 G6 G9 F7 I9 I6 H9,872,23,17,17,,17,map/v74/check/rapfi.csv#869,0,缩短
+873,184853,H8 G6 G9 F7 I9 I5 G7,873,25,23,23,,23,map/v74/check/rapfi.csv#875,0,缩短
+874,184954,H8 G6 G9 F7 I9 H7 I7,874,25,21,21,,21,map/v74/check/rapfi.csv#876,0,缩短
+875,183298,H8 G6 G9 F7 I9 H6 H9,875,23,17,17,,17,map/v74/check/rapfi.csv#877,0,缩短
+876,184967,H8 G6 G9 F7 I9 G7 I7,876,21,19,19,,19,map/v74/check/rapfi.csv#879,0,缩短
+881,184968,H8 G6 G9 F7 I9 F6 I7,881,25,23,23,,23,map/v74/check/rapfi.csv#884,0,缩短
+882,184575,H8 G6 G9 F7 I9 D12 G7,882,27,23,23,,23,map/v74/check/rapfi.csv#886,0,缩短
+884,184970,H8 G6 G9 F7 I9 D6 I7,884,23,19,19,,19,map/v74/check/rapfi.csv#887,0,缩短
+885,184639,H8 G6 G9 F7 I9 D5 G7,885,27,23,23,,23,map/v74/check/rapfi.csv#885,0,缩短
+886,184972,H8 G6 G9 F7 I9 D3 I7,886,25,19,19,,19,map/v74/check/rapfi.csv#888,0,缩短
+887,184564,H8 G6 G9 F7 I9 C7 G7,887,25,23,23,,23,map/v74/check/rapfi.csv#894,0,缩短
+888,31244,H8 G6 G9 F5 H7,888,27,23,23,,23,map/v74/check/rapfi.csv#3225,0,缩短
+889,29567,H8 G6 G9 F4 F8,889,27,19,19,17,19,map/v74/check/rapfi.csv#3227,1,缩短
+891,31167,H8 G6 G9 F3 I9,891,27,19,19,,19,map/v74/check/rapfi.csv#3228,0,缩短
+892,30098,H8 G6 G9 G12 H9,892,23,19,19,,19,map/v74/check/rapfi.csv#3229,0,缩短
+893,30941,H8 G6 G9 G11 I9,893,25,21,21,,21,map/v74/check/rapfi.csv#3231,0,缩短
+894,28279,H8 G6 G9 G10 F10,894,27,25,25,,25,map/v74/check/rapfi.csv#3234,0,缩短
+895,30476,H8 G6 G9 G8 H9,895,25,23,23,19,23,map/v74/check/rapfi.csv#3233,2,缩短
+899,184470,H8 G6 G9 G7 I7 F10 I8,899,23,21,21,21,21,map/v74/check/rapfi.csv#3235,1,缩短
+900,409073,H8 G6 G9 G7 I7 F10 I8 G8 I9,900,23,21,21,,21,map/v74/check/rapfi.csv#907,0,缩短
+902,29640,H8 G6 G9 G5 F8,902,23,19,19,,19,map/v74/check/rapfi.csv#3632,0,缩短
+903,31024,H8 G6 G9 G4 G7,903,27,23,23,23,23,map/v74/check/rapfi.csv#3237,1,缩短
+906,30111,H8 G6 G9 H12 H9,906,23,19,19,19,19,map/v74/check/rapfi.csv#3239,1,缩短
+907,184207,H8 G6 G9 H12 H9 F7 I7,907,23,19,19,,19,map/v74/check/rapfi.csv#908,0,缩短
+909,28297,H8 G6 G9 H10 F10,909,25,23,23,,23,map/v74/check/rapfi.csv#3636,0,缩短
+910,29643,H8 G6 G9 H9 F8,910,27,25,25,25,25,map/v74/check/rapfi.csv#3243,38,缩短
+911,181565,H8 G6 G9 H9 F8 J3 H10,911,19,17,17,,17,map/v74/check/rapfi.csv#913,0,缩短
+913,180666,H8 G6 G9 H9 F8 K5 G8,913,19,17,17,,17,map/v74/check/rapfi.csv#918,0,缩短
+914,175080,H8 G6 G9 H9 F8 H5 F10,914,23,19,19,,19,map/v74/check/rapfi.csv#917,0,缩短
+915,174922,H8 G6 G9 H9 F8 F5 F10,915,23,19,19,,19,map/v74/check/rapfi.csv#919,0,缩短
+917,175085,H8 G6 G9 H9 F8 K6 F10,917,21,19,19,,19,map/v74/check/rapfi.csv#916,0,缩短
+921,175079,H8 G6 G9 H9 F8 H7 F10,921,23,21,21,,21,map/v74/check/rapfi.csv#923,0,缩短
+922,175001,H8 G6 G9 H9 F8 G7 F10,922,27,21,21,,21,map/v74/check/rapfi.csv#924,0,缩短
+923,180463,H8 G6 G9 H9 F8 E7 G8,923,23,19,19,,19,map/v74/check/rapfi.csv#926,0,缩短
+926,177641,H8 G6 G9 H9 F8 G8 F7,926,27,25,25,25,25,map/v74/check/rapfi.csv#3247,2,缩短
+928,385635,H8 G6 G9 H9 F8 G8 F7 F9 E7,928,27,25,25,,25,map/v74/check/rapfi.csv#931,0,缩短
+929,174786,H8 G6 G9 H9 F8 E8 F10,929,27,25,25,,25,map/v74/check/rapfi.csv#930,0,缩短
+931,175083,H8 G6 G9 H9 F8 J9 F10,931,21,19,19,,19,map/v74/check/rapfi.csv#933,0,缩短
+932,180656,H8 G6 G9 H9 F8 I9 G8,932,19,17,17,,17,map/v74/check/rapfi.csv#932,0,缩短
+937,180655,H8 G6 G9 H9 F8 I10 G8,937,19,17,17,,17,map/v74/check/rapfi.csv#939,0,缩短
+938,180651,H8 G6 G9 H9 F8 H10 G8,938,25,19,19,,19,map/v74/check/rapfi.csv#940,0,缩短
+939,174946,H8 G6 G9 H9 F8 G10 F10,939,27,23,23,21,23,map/v74/check/rapfi.csv#942,2,缩短
+940,387680,H8 G6 G9 H9 F8 G10 F10 E11 E7,940,27,21,21,,21,map/v74/check/rapfi.csv#941,0,缩短
+941,380200,H8 G6 G9 H9 F8 G10 F10 I7 F11,941,23,21,21,,21,map/v74/check/rapfi.csv#946,0,缩短
+942,180659,H8 G6 G9 H9 F8 J11 G8,942,19,17,17,,17,map/v74/check/rapfi.csv#943,0,缩短
+943,180654,H8 G6 G9 H9 F8 I11 G8,943,23,21,21,,21,map/v74/check/rapfi.csv#945,0,缩短
+944,180428,H8 G6 G9 H9 F8 E11 G8,944,25,19,19,,19,map/v74/check/rapfi.csv#944,0,缩短
+945,180662,H8 G6 G9 H9 F8 K12 G8,945,19,17,17,,17,map/v74/check/rapfi.csv#947,0,缩短
+948,180630,H8 G6 G9 H9 F8 G12 G8,948,21,19,19,,19,map/v74/check/rapfi.csv#951,0,缩短
+952,184417,H8 G6 G9 H7 I8 F7 I7,952,25,21,21,,21,map/v74/check/rapfi.csv#954,0,缩短
+956,178526,H8 G6 G9 H6 H9 F7 F9,956,21,19,19,,19,map/v74/check/rapfi.csv#957,0,缩短
+957,30669,H8 G6 G9 H3 H9,957,27,19,19,,19,map/v74/check/rapfi.csv#3248,0,缩短
+958,30200,H8 G6 G9 I11 H9,958,25,21,21,19,21,map/v74/check/rapfi.csv#3249,1,缩短
+960,28837,H8 G6 G9 I9 G10,960,25,23,23,23,23,map/v74/check/rapfi.csv#3250,2,缩短
+961,165430,H8 G6 G9 I9 G10 H10 G11,961,25,23,23,,23,map/v74/check/rapfi.csv#964,0,缩短
+963,387527,H8 G6 G9 I9 G10 I7 H10 G8 I11,963,21,19,19,,19,map/v74/check/rapfi.csv#966,0,缩短
+965,29645,H8 G6 G9 I8 F8,965,29,29,27,27,27,rapfi.csv#104,5,缩短
+966,182080,H8 G6 G9 I8 F8 F7 I7,966,29,29,27,,27,rapfi.csv#66,0,缩短
+969,182142,H8 G6 G9 I8 F8 I9 I7,969,27,23,23,,23,map/v74/check/rapfi.csv#3254,0,缩短
+970,31140,H8 G6 G9 I7 I9,970,29,29,27,25,27,rapfi.csv#60,3,缩短
+975,29647,H8 G6 G9 I5 F8,975,25,21,21,19,21,map/v74/check/rapfi.csv#3256,1,缩短
+976,181926,H8 G6 G9 I5 F8 H7 I8,976,21,19,19,,19,map/v74/check/rapfi.csv#978,0,缩短
+977,29648,H8 G6 G9 I4 F8,977,27,25,25,21,25,map/v74/check/rapfi.csv#3255,1,缩短
+979,30136,H8 G6 G9 J12 H9,979,27,19,19,17,19,map/v74/check/rapfi.csv#3257,1,缩短
+980,178533,H8 G6 G9 J12 H9 F7 F9,980,23,17,17,,17,map/v74/check/rapfi.csv#983,0,缩短
+981,29649,H8 G6 G9 J9 F8,981,25,21,19,21,21,v85/edge_audit.csv#1141,4,缩短
+982,181929,H8 G6 G9 J9 F8 H7 I8,982,21,19,19,,19,map/v74/check/rapfi.csv#984,0,缩短
+983,181451,H8 G6 G9 J9 F8 F7 H10,983,25,21,21,,21,map/v74/check/rapfi.csv#986,0,缩短
+985,29788,H8 G6 G9 J7 H10,985,23,21,21,,21,map/v74/check/rapfi.csv#3261,0,缩短
+986,29651,H8 G6 G9 J6 F8,986,23,21,21,,21,map/v74/check/rapfi.csv#3259,0,缩短
+987,28844,H8 G6 G9 J4 F9,987,27,19,19,,19,map/v74/check/rapfi.csv#3263,0,缩短
+988,30671,H8 G6 G9 J3 H9,988,27,25,25,21,25,map/v74/check/rapfi.csv#3262,1,缩短
+989,184489,H8 G6 G9 J3 H9 F7 I7,989,27,21,21,,21,map/v74/check/rapfi.csv#3264,0,缩短
+990,28845,H8 G6 G9 K11 F9,990,27,19,19,,19,map/v74/check/rapfi.csv#3265,0,缩短
+993,29657,H8 G6 G9 K9 H10,993,27,19,19,,19,map/v74/check/rapfi.csv#3267,0,缩短
+994,29653,H8 G6 G9 K7 F8,994,27,19,19,19,19,map/v74/check/rapfi.csv#3268,1,缩短
+996,30366,H8 G6 G9 O15 G8,996,21,19,19,,19,map/v74/check/rapfi.csv#3269,0,缩短
+998,30507,H8 H6 G9 O15 G8,998,21,19,19,,19,map/v74/check/rapfi.csv#3271,0,缩短
+1000,30504,H8 H6 G9 K9 G8,1000,25,21,21,,21,map/v74/check/rapfi.csv#3274,0,缩短
+1001,30635,H8 H6 G9 K7 H9,1001,23,21,21,,21,map/v74/check/rapfi.csv#3273,0,缩短
+1002,29718,H8 H6 G9 K4 F8,1002,19,17,17,,17,map/v74/check/rapfi.csv#3275,0,缩短
+1003,29719,H8 H6 G9 K3 F8,1003,21,19,19,,19,map/v74/check/rapfi.csv#3276,0,缩短
+1004,29709,H8 H6 G9 J12 F8,1004,19,17,17,,17,map/v74/check/rapfi.csv#3277,0,缩短
+1005,29711,H8 H6 G9 J8 H10,1005,29,27,27,17,27,map/v74/check/rapfi.csv#3643,1,缩短
+1007,29789,H8 H6 G9 J7 H10,1007,25,21,21,,21,map/v74/check/rapfi.csv#3280,0,缩短
+1009,29713,H8 H6 G9 J4 F8,1009,23,19,19,,19,map/v74/check/rapfi.csv#3283,0,缩短
+1012,31091,H8 H6 G9 I10 G7,1012,25,23,23,21,23,map/v74/check/rapfi.csv#3920,2,缩短
+1014,29634,H8 H6 G9 I9 H10,1014,27,25,25,23,25,map/v74/check/rapfi.csv#3286,3,缩短
+1015,181383,H8 H6 G9 I9 H10 F10 F8,1015,25,25,23,,23,v85/edge_audit.csv#1367,0,缩短
+1016,181410,H8 H6 G9 I9 H10 G10 F8,1016,27,27,23,,23,rapfi.csv#69,0,缩短
+1017,166086,H8 H6 G9 I9 H10 I7 I11,1017,23,21,21,,21,map/v74/check/rapfi.csv#1020,0,缩短
+1021,166076,H8 H6 G9 I7 F8 G7 E7,1021,25,25,23,,23,rapfi.csv#137,0,缩短
+1022,181529,H8 H6 G9 I7 F8 G8 H10,1022,29,25,25,,25,map/v74/check/rapfi.csv#3798,0,缩短
+1023,181428,H8 H6 G9 I7 F8 G10 H10,1023,25,23,23,,23,map/v74/check/rapfi.csv#1025,0,缩短
+1024,181276,H8 H6 G9 I7 F8 E8 H10,1024,27,23,23,,23,map/v74/check/rapfi.csv#1026,0,缩短
+1029,29662,H8 H6 G9 H12 F8,1029,23,19,19,,19,map/v74/check/rapfi.csv#3291,0,缩短
+1030,29664,H8 H6 G9 H11 F8,1030,23,21,21,21,21,map/v74/check/rapfi.csv#3292,1,缩短
+1031,181274,H8 H6 G9 H11 F8 G8 H10,1031,23,23,21,,21,rapfi.csv#20,0,缩短
+1033,178506,H8 H6 G9 H10 G8 I10 G10,1033,21,19,19,,19,map/v74/check/rapfi.csv#1035,0,缩短
+1035,180682,H8 H6 G9 H9 G8 H7 F8,1035,19,17,17,,17,map/v74/check/rapfi.csv#1038,0,缩短
+1036,29685,H8 H6 G9 H7 F8,1036,27,25,25,23,25,map/v74/check/rapfi.csv#3296,4,缩短
+1037,175086,H8 H6 G9 H7 F8 G6 F10,1037,23,21,21,,21,map/v74/check/rapfi.csv#1040,0,缩短
+1038,181525,H8 H6 G9 H7 F8 G8 H10,1038,27,23,23,,23,map/v74/check/rapfi.csv#1039,0,缩短
+1039,29806,H8 H6 G9 H3 H10,1039,21,19,19,,19,map/v74/check/rapfi.csv#3917,0,缩短
+1040,30099,H8 H6 G9 G12 H9,1040,21,19,19,,19,map/v74/check/rapfi.csv#3295,0,缩短
+1041,29577,H8 H6 G9 G11 F8,1041,27,23,23,,23,map/v74/check/rapfi.csv#3298,0,缩短
+1044,29625,H8 H6 G9 G7 F8,1044,25,25,23,23,23,v85/edge_audit.csv#1330,2,缩短
+1045,175015,H8 H6 G9 G7 F8 H9 F10,1045,25,19,19,,19,map/v74/check/rapfi.csv#1049,0,缩短
+1046,30673,H8 H6 G9 G5 H9,1046,25,21,21,,21,map/v74/check/rapfi.csv#3302,0,缩短
+1047,29658,H8 H6 G9 G4 F8,1047,19,17,17,,17,map/v74/check/rapfi.csv#3304,0,缩短
+1053,29594,H8 H6 G9 F9 H10,1053,27,21,21,21,21,map/v74/check/rapfi.csv#3310,1,缩短
+1054,181419,H8 H6 G9 F9 H10 I7 F8,1054,25,21,21,,21,map/v74/check/rapfi.csv#1059,0,缩短
+1055,30453,H8 H6 G9 F8 H9,1055,25,23,23,,23,map/v74/check/rapfi.csv#3647,0,缩短
+1058,30966,H8 H6 G9 F4 G7,1058,27,25,25,,25,map/v74/check/rapfi.csv#3921,0,缩短
+1059,29571,H8 H6 G9 F3 F8,1059,19,17,17,,17,map/v74/check/rapfi.csv#3312,0,缩短
+1060,29457,H8 H6 G9 E12 F8,1060,21,19,19,,19,map/v74/check/rapfi.csv#3313,0,缩短
+1061,30161,H8 H6 G9 E11 H9,1061,21,19,19,,19,map/v74/check/rapfi.csv#3646,0,缩短
+1062,29464,H8 H6 G9 E10 F8,1062,23,21,21,,21,map/v74/check/rapfi.csv#3649,0,缩短
+1064,30428,H8 H6 G9 E8 H9,1064,23,19,19,,19,map/v74/check/rapfi.csv#3648,0,缩短
+1065,30644,H8 H6 G9 E6 H9,1065,25,21,21,,21,map/v74/check/rapfi.csv#3318,0,缩短
+1067,29498,H8 H6 G9 E4 F8,1067,21,19,19,,19,map/v74/check/rapfi.csv#3320,0,缩短
+1068,29501,H8 H6 G9 E3 F8,1068,23,21,21,17,21,map/v74/check/rapfi.csv#3323,1,缩短
+1071,29406,H8 H6 G9 D11 F8,1071,19,17,17,,17,map/v74/check/rapfi.csv#3321,0,缩短
+1073,29421,H8 H6 G9 D9 F8,1073,21,19,19,,19,map/v74/check/rapfi.csv#3325,0,缩短
+1075,29442,H8 H6 G9 D7 F8,1075,25,19,19,,19,map/v74/check/rapfi.csv#3327,0,缩短
+1076,31156,H8 H6 G9 D6 I9,1076,27,23,23,,23,map/v74/check/rapfi.csv#3328,0,缩短
+1077,29452,H8 H6 G9 D4 F8,1077,19,17,17,,17,map/v74/check/rapfi.csv#3330,0,缩短
+1078,29368,H8 H6 G9 A15 F8,1078,21,17,17,,17,map/v74/check/rapfi.csv#3329,0,缩短
+1079,29377,H8 H6 G9 A1 F8,1079,19,17,17,,17,map/v74/check/rapfi.csv#3331,0,缩短
+1082,29636,H8 G7 I7 D10 H6,1082,23,19,19,21,21,map/v74/check/rapfi.csv#3923,5,缩短
+1083,181413,H8 G7 I7 D10 H6 I6 J8,1083,23,21,21,,21,map/v74/check/rapfi.csv#1086,0,缩短
+1084,181907,H8 G7 I7 D10 H6 J6 H9,1084,23,21,21,,21,map/v74/check/rapfi.csv#1085,0,缩短
+1085,177449,H8 G7 I7 D10 H6 H7 I6,1085,19,17,17,,17,map/v74/check/rapfi.csv#1087,0,缩短
+1086,175026,H8 G7 I7 D10 H6 I8 J6,1086,23,19,19,,19,map/v74/check/rapfi.csv#1090,0,缩短
+1088,392541,H8 G7 I7 D10 H6 G9 G6 I8 H5,1088,21,19,19,,19,map/v74/check/rapfi.csv#1093,0,缩短
+1096,31332,H8 G7 I7 D7 G9,1096,23,23,21,21,21,v85/edge_audit.csv#1396,2,缩短
+1097,184465,H8 G7 I7 D7 G9 J6 H9,1097,23,21,21,19,21,map/v74/check/rapfi.csv#3337,2,缩短
+1098,403702,H8 G7 I7 D7 G9 J6 H9 I8 F9,1098,21,19,19,,19,map/v74/check/rapfi.csv#1100,0,缩短
+1099,403701,H8 G7 I7 D7 G9 J6 H9 H7 F9,1099,23,19,19,,19,map/v74/check/rapfi.csv#1105,0,缩短
+1100,182114,H8 G7 I7 D7 G9 F10 H6,1100,23,21,21,17,21,map/v74/check/rapfi.csv#3338,1,缩短
+1101,407768,H8 G7 I7 D7 G9 F10 H6 F8 J8,1101,21,17,17,,17,map/v74/check/rapfi.csv#1103,0,缩短
+1112,31360,H8 G7 I7 E9 G9,1112,27,25,25,25,25,map/v74/check/rapfi.csv#3650,2,缩短
+1113,182235,H8 G7 I7 E9 G9 F10 J8,1113,27,25,25,21,25,map/v74/check/rapfi.csv#3651,2,缩短
+1116,407757,H8 G7 I7 E9 G9 F10 J8 F7 H6,1116,21,17,17,,17,map/v74/check/rapfi.csv#1117,0,缩短
+1117,184323,H8 G7 I7 E9 G9 J6 I8,1117,27,23,23,23,23,map/v74/check/rapfi.csv#3346,1,缩短
+1118,406754,H8 G7 I7 E9 G9 J6 I8 H10 J8,1118,27,23,23,,23,map/v74/check/rapfi.csv#1122,0,缩短
+1119,31376,H8 G7 I7 E7 G9,1119,25,25,21,21,21,v85/edge_audit.csv#1404,2,缩短
+1120,184467,H8 G7 I7 E7 G9 J6 H9,1120,23,21,21,21,21,map/v74/check/rapfi.csv#3348,2,缩短
+1121,409074,H8 G7 I7 E7 G9 J6 H9 H7 I9,1121,23,19,19,,19,map/v74/check/rapfi.csv#1123,0,缩短
+1123,182113,H8 G7 I7 E7 G9 F10 H6,1123,25,21,21,21,21,map/v74/check/rapfi.csv#3350,2,缩短
+1124,398416,H8 G7 I7 E7 G9 F10 H6 I6 J6,1124,23,21,21,,21,map/v74/check/rapfi.csv#1126,0,缩短
+1132,31391,H8 G7 I7 E5 G9,,,,21,21,21,g9base.log,2,替换
+1134,403718,H8 G7 I7 E5 G9 J6 H9 I8 F9,1825,19,17,17,,17,map/v74/check/rapfi.csv#1828,0,缩短
+1141,166077,H8 G7 I7 F9 H6 I8 G5,1139,27,23,23,,23,map/v74/check/rapfi.csv#1142,0,缩短
+1149,31403,H8 G7 I7 G10 G9,1147,29,29,27,27,27,v85/edge_audit.csv#1417,1,缩短
+1150,182127,H8 G7 I7 G10 G9 F10 H6,1148,29,27,27,23,27,map/v74/check/rapfi.csv#3361,1,缩短
+1151,398515,H8 G7 I7 G10 G9 F10 H6 I8 J6,1149,29,23,23,,23,map/v74/check/rapfi.csv#1154,0,缩短
+1153,177401,H8 G7 I7 G9 I6 K3 H6,1151,23,19,19,17,19,map/v74/check/rapfi.csv#1153,2,缩短
+1156,177403,H8 G7 I7 G9 I6 J3 H6,1154,23,21,21,,21,map/v74/check/rapfi.csv#1156,0,缩短
+1157,178402,H8 G7 I7 G9 I6 I3 I8,1155,25,23,23,,23,map/v74/check/rapfi.csv#1157,0,缩短
+1158,177404,H8 G7 I7 G9 I6 H3 H6,1156,23,21,21,17,21,map/v74/check/rapfi.csv#1160,2,缩短
+1163,178411,H8 G7 I7 G9 I6 E3 I8,1161,25,23,23,,23,map/v74/check/rapfi.csv#1163,0,缩短
+1164,178415,H8 G7 I7 G9 I6 L4 I8,1162,25,23,23,,23,map/v74/check/rapfi.csv#1164,0,缩短
+1169,178435,H8 G7 I7 G9 I6 F4 I8,1167,25,23,23,,23,map/v74/check/rapfi.csv#1169,0,缩短
+1170,178439,H8 G7 I7 G9 I6 E4 I8,1168,25,23,23,,23,map/v74/check/rapfi.csv#1170,0,缩短
+1171,178440,H8 G7 I7 G9 I6 D4 I8,1169,25,23,23,,23,map/v74/check/rapfi.csv#1172,0,缩短
+1172,178443,H8 G7 I7 G9 I6 L5 I8,1170,27,25,25,,25,map/v74/check/rapfi.csv#1171,0,缩短
+1173,178447,H8 G7 I7 G9 I6 K5 I8,1171,27,25,25,,25,map/v74/check/rapfi.csv#1175,0,缩短
+1174,178449,H8 G7 I7 G9 I6 J5 I8,1172,29,23,23,,23,map/v74/check/rapfi.csv#3810,0,缩短
+1175,177418,H8 G7 I7 G9 I6 I5 H6,1173,31,27,27,21,27,map/v74/check/rapfi.csv#3363,1,缩短
+1176,400570,H8 G7 I7 G9 I6 I5 H6 J8 G6,1174,23,21,21,,21,map/v74/check/rapfi.csv#1180,0,缩短
+1178,379931,H8 G7 I7 G9 I6 H5 J6 I9 K6,1176,19,17,17,,17,map/v74/check/rapfi.csv#1177,0,缩短
+1182,178467,H8 G7 I7 G9 I6 E5 I8,1180,29,29,23,,23,v85/edge_audit.csv#1536,0,缩短
+1183,178470,H8 G7 I7 G9 I6 D5 I8,1181,25,23,23,,23,map/v74/check/rapfi.csv#1184,0,缩短
+1184,178487,H8 G7 I7 G9 I6 J6 I8,1182,29,27,27,,27,map/v74/check/rapfi.csv#1183,0,缩短
+1185,165426,H8 G7 I7 G9 I6 H6 I5,1183,31,31,29,,29,v85/edge_audit.csv#1539,0,缩短
+1365,382642,H8 G7 I7 G9 I6 G6 G5 H6 I5,1363,27,23,23,,23,map/v74/check/rapfi.csv#1365,0,缩短
+1383,649913,H8 G7 I7 G9 I6 G6 G5 G8 G10 H7 I8,1381,27,21,21,,21,map/v74/check/rapfi.csv#1384,0,缩短
+1397,649899,H8 G7 I7 G9 I6 G6 G5 H9 G8 F9 I9,1395,33,31,31,,31,map/v74/check/rapfi.csv#1400,0,缩短
+1417,2419432,H8 G7 I7 G9 I6 G6 G5 H9 G8 J9 F9 H7 I8 I9 K9 J8 I5 I4 H5 J5 J7 G4 H4 M7 F5,1415,33,31,31,,31,map/v74/check/rapfi.csv#1422,0,缩短
+1418,2419428,H8 G7 I7 G9 I6 G6 G5 H9 G8 J9 F9 H7 I8 I9 K9 J8 I5 I4 H5 J5 J7 G4 H4 M6 F5,1416,33,31,31,,31,map/v74/check/rapfi.csv#1418,0,缩短
+1424,2419435,H8 G7 I7 G9 I6 G6 G5 H9 G8 J9 F9 H7 I8 I9 K9 J8 I5 I4 H5 J5 J7 G4 H4 L8 F5,1422,33,31,31,,31,map/v74/check/rapfi.csv#1426,0,缩短
+1438,2419423,H8 G7 I7 G9 I6 G6 G5 H9 G8 J9 F9 H7 I8 I9 K9 J8 I5 I4 H5 J5 J7 G4 H4 J4 F5,1436,33,31,31,,31,map/v74/check/rapfi.csv#1436,0,缩短
+1439,2419420,H8 G7 I7 G9 I6 G6 G5 H9 G8 J9 F9 H7 I8 I9 K9 J8 I5 I4 H5 J5 J7 G4 H4 J3 F5,1437,33,31,31,,31,map/v74/check/rapfi.csv#1437,0,缩短
+1440,2419416,H8 G7 I7 G9 I6 G6 G5 H9 G8 J9 F9 H7 I8 I9 K9 J8 I5 I4 H5 J5 J7 G4 H4 J2 F5,1438,33,31,31,,31,map/v74/check/rapfi.csv#1446,0,缩短
+1442,2419442,H8 G7 I7 G9 I6 G6 G5 H9 G8 J9 F9 H7 I8 I9 K9 J8 I5 I4 H5 J5 J7 G4 H4 I11 F5,1440,33,31,31,,31,map/v74/check/rapfi.csv#1444,0,缩短
+1446,2419441,H8 G7 I7 G9 I6 G6 G5 H9 G8 J9 F9 H7 I8 I9 K9 J8 I5 I4 H5 J5 J7 G4 H4 H11 F5,1444,33,31,31,,31,map/v74/check/rapfi.csv#1449,0,缩短
+1456,2419422,H8 G7 I7 G9 I6 G6 G5 H9 G8 J9 F9 H7 I8 I9 K9 J8 I5 I4 H5 J5 J7 G4 H4 F4 F5,1454,33,31,31,,31,map/v74/check/rapfi.csv#1457,0,缩短
+1457,2419418,H8 G7 I7 G9 I6 G6 G5 H9 G8 J9 F9 H7 I8 I9 K9 J8 I5 I4 H5 J5 J7 G4 H4 F3 F5,1455,33,31,31,,31,map/v74/check/rapfi.csv#1456,0,缩短
+1458,2419415,H8 G7 I7 G9 I6 G6 G5 H9 G8 J9 F9 H7 I8 I9 K9 J8 I5 I4 H5 J5 J7 G4 H4 F2 F5,1456,33,31,31,,31,map/v74/check/rapfi.csv#1460,0,缩短
+1459,2419438,H8 G7 I7 G9 I6 G6 G5 H9 G8 J9 F9 H7 I8 I9 K9 J8 I5 I4 H5 J5 J7 G4 H4 E9 F5,1457,33,31,31,,31,map/v74/check/rapfi.csv#1461,0,缩短
+1464,2419421,H8 G7 I7 G9 I6 G6 G5 H9 G8 J9 F9 H7 I8 I9 K9 J8 I5 I4 H5 J5 J7 G4 H4 E4 F5,1462,33,31,31,,31,map/v74/check/rapfi.csv#1467,0,缩短
+1469,2419437,H8 G7 I7 G9 I6 G6 G5 H9 G8 J9 F9 H7 I8 I9 K9 J8 I5 I4 H5 J5 J7 G4 H4 D9 F5,1467,33,31,31,,31,map/v74/check/rapfi.csv#1470,0,缩短
+1472,2419426,H8 G7 I7 G9 I6 G6 G5 H9 G8 J9 F9 H7 I8 I9 K9 J8 I5 I4 H5 J5 J7 G4 H4 D6 F5,1470,33,31,31,,31,map/v74/check/rapfi.csv#1472,0,缩短
+1474,2419417,H8 G7 I7 G9 I6 G6 G5 H9 G8 J9 F9 H7 I8 I9 K9 J8 I5 I4 H5 J5 J7 G4 H4 D3 F5,1472,33,31,31,,31,map/v74/check/rapfi.csv#1474,0,缩短
+1522,177434,H8 G7 I7 G9 I6 E6 H6,1520,21,19,19,17,19,map/v74/check/rapfi.csv#1523,2,缩短
+1526,400605,H8 G7 I7 G9 I6 D6 H6 J8 G6,1524,19,17,17,,17,map/v74/check/rapfi.csv#1525,0,缩短
+1528,178551,H8 G7 I7 G9 I6 L7 I8,1526,29,23,23,,23,map/v74/check/rapfi.csv#1531,0,缩短
+1529,178554,H8 G7 I7 G9 I6 K7 I8,1527,31,27,27,,27,map/v74/check/rapfi.csv#3385,0,缩短
+1530,165458,H8 G7 I7 G9 I6 H7 I5,1528,29,27,27,,27,map/v74/check/rapfi.csv#3388,0,缩短
+1531,177456,H8 G7 I7 G9 I6 E7 H6,1529,29,25,25,23,25,map/v74/check/rapfi.csv#3386,3,缩短
+1532,400618,H8 G7 I7 G9 I6 E7 H6 J8 G6,1530,21,17,17,,17,map/v74/check/rapfi.csv#1532,0,缩短
+1533,387482,H8 G7 I7 G9 I6 E7 H6 I8 G5,1531,25,23,23,,23,map/v74/check/rapfi.csv#1533,0,缩短
+1534,401089,H8 G7 I7 G9 I6 E7 H6 G5 I8,1532,29,23,23,,23,map/v74/check/rapfi.csv#1535,0,缩短
+1535,178623,H8 G7 I7 G9 I6 D7 I8,1533,27,23,23,,23,map/v74/check/rapfi.csv#1536,0,缩短
+1536,174114,H8 G7 I7 G9 I6 L8 J6,1534,27,25,25,23,25,map/v74/check/rapfi.csv#3389,1,缩短
+1539,383148,H8 G7 I7 G9 I6 J8 J6 I9 I5,1537,23,19,19,,19,map/v74/check/rapfi.csv#1538,0,缩短
+1541,387480,H8 G7 I7 G9 I6 I8 H6 D7 G5,1539,27,23,23,,23,map/v74/check/rapfi.csv#1541,0,缩短
+1542,387523,H8 G7 I7 G9 I6 I8 H6 D10 G5,1540,25,19,19,,19,map/v74/check/rapfi.csv#1543,0,缩短
+1544,387515,H8 G7 I7 G9 I6 I8 H6 E8 G5,1542,21,19,19,,19,map/v74/check/rapfi.csv#1544,0,缩短
+1545,387524,H8 G7 I7 G9 I6 I8 H6 E10 G5,1543,23,19,19,,19,map/v74/check/rapfi.csv#1546,0,缩短
+1546,387401,H8 G7 I7 G9 I6 I8 H6 F6 G5,1544,29,21,21,,21,map/v74/check/rapfi.csv#1545,0,缩短
+1551,387353,H8 G7 I7 G9 I6 I8 H6 H4 G5,1549,27,25,25,,25,map/v74/check/rapfi.csv#3393,0,缩短
+1553,645481,H8 G7 I7 G9 I6 I8 H6 H7 G5 J8 G6,1551,27,25,25,,25,map/v74/check/rapfi.csv#1554,0,缩短
+1555,387526,H8 G7 I7 G9 I6 I8 H6 H10 G5,1553,25,19,19,,19,map/v74/check/rapfi.csv#1555,0,缩短
+1556,387532,H8 G7 I7 G9 I6 I8 H6 H11 G5,1554,21,19,19,,19,map/v74/check/rapfi.csv#1557,0,缩短
+1559,392433,H8 G7 I7 G9 I6 I8 H6 J6 H5,1557,25,23,23,,23,map/v74/check/rapfi.csv#1562,0,缩短
+1562,387520,H8 G7 I7 G9 I6 I8 H6 J9 G5,1560,31,29,29,,29,map/v74/check/rapfi.csv#1561,0,缩短
+1564,387365,H8 G7 I7 G9 I6 I8 H6 K4 G5,1562,21,19,19,,19,map/v74/check/rapfi.csv#1563,0,缩短
+1568,387522,H8 G7 I7 G9 I6 I8 H6 L9 G5,1566,23,19,19,,19,map/v74/check/rapfi.csv#1566,0,缩短
+1569,177985,H8 G7 I7 G9 I6 G8 G6,1567,31,31,29,23,29,v85/edge_audit.csv#1552,1,缩短
+1571,177460,H8 G7 I7 G9 I6 F8 H6,1569,29,27,25,17,25,v85/edge_audit.csv#1553,1,缩短
+1572,400628,H8 G7 I7 G9 I6 F8 H6 J8 G6,1570,19,17,17,,17,map/v74/check/rapfi.csv#1572,0,缩短
+1573,178626,H8 G7 I7 G9 I6 E8 I8,1571,25,23,23,,23,map/v74/check/rapfi.csv#3398,0,缩短
+1574,177461,H8 G7 I7 G9 I6 D8 H6,1572,27,21,21,17,21,map/v74/check/rapfi.csv#1575,1,缩短
+1576,178628,H8 G7 I7 G9 I6 L9 I8,1574,25,23,23,,23,map/v74/check/rapfi.csv#1576,0,缩短
+1578,177462,H8 G7 I7 G9 I6 J9 H6,1576,31,29,29,29,29,map/v74/check/rapfi.csv#3397,3,缩短
+1580,400630,H8 G7 I7 G9 I6 J9 H6 J8 G6,1578,29,27,27,,27,map/v74/check/rapfi.csv#1584,0,缩短
+1583,177464,H8 G7 I7 G9 I6 H9 H6,1581,33,31,31,29,31,map/v74/check/rapfi.csv#3662,3,缩短
+1584,400586,H8 G7 I7 G9 I6 H9 H6 G5 G6,1582,29,21,21,,21,map/v74/check/rapfi.csv#1583,0,缩短
+1586,178635,H8 G7 I7 G9 I6 D9 I8,1584,29,27,27,,27,map/v74/check/rapfi.csv#1586,0,缩短
+1587,178636,H8 G7 I7 G9 I6 L10 I8,1585,25,23,23,,23,map/v74/check/rapfi.csv#1587,0,缩短
+1588,178637,H8 G7 I7 G9 I6 K10 I8,1586,25,23,23,,23,map/v74/check/rapfi.csv#1589,0,缩短
+1592,178640,H8 G7 I7 G9 I6 F10 I8,1590,25,23,23,,23,map/v74/check/rapfi.csv#1593,0,缩短
+1593,178641,H8 G7 I7 G9 I6 E10 I8,1591,25,23,23,,23,map/v74/check/rapfi.csv#1592,0,缩短
+1596,178644,H8 G7 I7 G9 I6 J11 I8,1594,27,23,23,,23,map/v74/check/rapfi.csv#1599,0,缩短
+1597,177469,H8 G7 I7 G9 I6 I11 H6,1595,25,23,23,21,23,map/v74/check/rapfi.csv#3400,3,缩短
+1601,177470,H8 G7 I7 G9 I6 G11 H6,1599,29,25,25,25,25,map/v74/check/rapfi.csv#3399,2,缩短
+1603,178648,H8 G7 I7 G9 I6 F11 I8,1601,29,23,23,,23,map/v74/check/rapfi.csv#1606,0,缩短
+1604,178649,H8 G7 I7 G9 I6 E11 I8,1602,29,23,23,,23,map/v74/check/rapfi.csv#1607,0,缩短
+1605,178650,H8 G7 I7 G9 I6 D11 I8,1603,25,23,23,,23,map/v74/check/rapfi.csv#1609,0,缩短
+1606,178651,H8 G7 I7 G9 I6 L12 I8,1604,25,23,23,,23,map/v74/check/rapfi.csv#1610,0,缩短
+1607,177471,H8 G7 I7 G9 I6 J12 H6,1605,25,23,23,17,23,map/v74/check/rapfi.csv#3401,2,缩短
+1610,177472,H8 G7 I7 G9 I6 I12 H6,1608,27,21,21,,21,map/v74/check/rapfi.csv#1608,0,缩短
+1611,178653,H8 G7 I7 G9 I6 H12 I8,1609,29,23,23,,23,map/v74/check/rapfi.csv#1611,0,缩短
+1612,178654,H8 G7 I7 G9 I6 G12 I8,1610,25,23,23,,23,map/v74/check/rapfi.csv#1613,0,缩短
+1613,177473,H8 G7 I7 G9 I6 F12 H6,1611,27,21,21,,21,map/v74/check/rapfi.csv#1612,0,缩短
+1615,178656,H8 G7 I7 G9 I6 D12 I8,1613,25,23,23,,23,map/v74/check/rapfi.csv#1621,0,缩短
+1616,31429,H8 G7 I7 G8 G9,1614,29,29,27,27,27,v85/edge_audit.csv#1419,2,缩短
+1617,184419,H8 G7 I7 G8 G9 J6 H9,1615,29,25,25,21,25,map/v74/check/rapfi.csv#3405,2,缩短
+1619,403753,H8 G7 I7 G8 G9 J6 H9 H7 F9,1617,25,21,21,,21,map/v74/check/rapfi.csv#1617,0,缩短
+1620,184498,H8 G7 I7 G8 G9 F10 I8,1618,29,29,27,27,27,deep.csv#12,39,缩短
+1622,408759,H8 G7 I7 G8 G9 F10 I8 L8 I9,1620,21,19,19,,19,map/v74/check/rapfi.csv#1620,0,缩短
+1625,408814,H8 G7 I7 G8 G9 F10 I8 K6 I9,1623,23,19,19,,19,map/v74/check/rapfi.csv#1625,0,缩短
+1627,403785,H8 G7 I7 G8 G9 F10 I8 J9 I6,1625,25,23,23,,23,map/v74/check/rapfi.csv#1627,0,缩短
+1628,408948,H8 G7 I7 G8 G9 F10 I8 J8 I9,1626,23,19,19,,19,map/v74/check/rapfi.csv#1629,0,缩短
+1629,409014,H8 G7 I7 G8 G9 F10 I8 J6 I9,1627,25,21,21,,21,map/v74/check/rapfi.csv#1630,0,缩短
+1633,403789,H8 G7 I7 G8 G9 F10 I8 H10 I6,1631,25,23,23,,23,map/v74/check/rapfi.csv#1634,0,缩短
+1634,403786,H8 G7 I7 G8 G9 F10 I8 H9 I6,1632,29,27,27,,27,map/v74/check/rapfi.csv#3824,0,缩短
+1635,409070,H8 G7 I7 G8 G9 F10 I8 H6 I9,1633,25,21,21,,21,map/v74/check/rapfi.csv#1635,0,缩短
+1636,409071,H8 G7 I7 G8 G9 F10 I8 H5 I9,1634,21,19,19,,19,map/v74/check/rapfi.csv#1636,0,缩短
+1638,403793,H8 G7 I7 G8 G9 F10 I8 G11 I6,1636,27,19,19,,19,map/v74/check/rapfi.csv#1638,0,缩短
+1639,403790,H8 G7 I7 G8 G9 F10 I8 G10 I6,1637,27,23,23,,23,map/v74/check/rapfi.csv#1639,0,缩短
+1641,403787,H8 G7 I7 G8 G9 F10 I8 F9 I6,1639,27,21,21,,21,map/v74/check/rapfi.csv#1643,0,缩短
+1643,409079,H8 G7 I7 G8 G9 F10 I8 E11 I9,1641,21,19,19,,19,map/v74/check/rapfi.csv#1641,0,缩短
+1644,403791,H8 G7 I7 G8 G9 F10 I8 E10 I6,1642,23,21,21,,21,map/v74/check/rapfi.csv#1647,0,缩短
+1651,409087,H8 G7 I7 G8 G9 F10 I8 D7 I9,1649,21,19,19,,19,map/v74/check/rapfi.csv#1653,0,缩短
+1652,403792,H8 G7 I7 G8 G9 F10 I8 C10 I6,1650,25,19,19,,19,map/v74/check/rapfi.csv#1655,0,缩短
+1654,182110,H8 G7 I7 H9 G9 J6 H10,1652,31,29,29,29,29,map/v74/check/rapfi.csv#3665,97,缩短
+1655,398359,H8 G7 I7 H9 G9 J6 H10 D13 F10,1653,21,19,19,,19,map/v74/check/rapfi.csv#1669,0,缩短
+1668,408005,H8 G7 I7 H9 G9 J6 H10 E12 I8,1666,19,17,17,,17,map/v74/check/rapfi.csv#1678,0,缩短
+1669,401744,H8 G7 I7 H9 G9 J6 H10 E11 I10,1667,29,25,25,,25,map/v74/check/rapfi.csv#3418,0,缩短
+1670,401749,H8 G7 I7 H9 G9 J6 H10 E10 I10,1668,25,23,23,,23,map/v74/check/rapfi.csv#1683,0,缩短
+1671,398431,H8 G7 I7 H9 G9 J6 H10 E9 F10,1669,29,25,25,25,25,map/v74/check/rapfi.csv#1684,1,缩短
+1672,657519,H8 G7 I7 H9 G9 J6 H10 E9 F10 E11 F8,1670,29,25,25,,25,map/v74/check/rapfi.csv#1685,0,缩短
+1675,398451,H8 G7 I7 H9 G9 J6 H10 E7 F10,1673,29,25,25,27,27,map/v74/check/rapfi.csv#3417,1,缩短
+1676,657653,H8 G7 I7 H9 G9 J6 H10 E7 F10 E11 J8,1674,29,29,27,,27,deep.csv#32,0,缩短
+1683,408030,H8 G7 I7 H9 G9 J6 H10 F11 I8,1681,21,17,17,,17,map/v74/check/rapfi.csv#1696,0,缩短
+1684,408058,H8 G7 I7 H9 G9 J6 H10 F10 I8,1682,31,29,29,,29,map/v74/check/rapfi.csv#3420,0,缩短
+1686,401763,H8 G7 I7 H9 G9 J6 H10 F8 I10,1684,31,29,29,,29,map/v74/check/rapfi.csv#3825,0,缩短
+1694,401743,H8 G7 I7 H9 G9 J6 H10 G11 I10,1692,25,23,23,,23,map/v74/check/rapfi.csv#3827,0,缩短
+1705,398488,H8 G7 I7 H9 G9 J6 H10 G3 F10,1703,23,21,21,21,21,map/v74/check/rapfi.csv#1720,1,缩短
+1706,657554,H8 G7 I7 H9 G9 J6 H10 G3 F10 E11 F8,1704,23,21,21,,21,map/v74/check/rapfi.csv#1721,0,缩短
+1718,398405,H8 G7 I7 H9 G9 J6 H10 I11 F10,1716,31,29,29,29,29,map/v74/check/rapfi.csv#3828,1,缩短
+1719,643322,H8 G7 I7 H9 G9 J6 H10 I11 F10 E11 G11,1717,31,29,29,29,29,map/v74/check/rapfi.csv#3425,6,缩短
+1720,917377,H8 G7 I7 H9 G9 J6 H10 I11 F10 E11 G11 I10 I9,1718,31,29,29,29,29,map/v74/check/rapfi.csv#3829,2,缩短
+1721,1180917,H8 G7 I7 H9 G9 J6 H10 I11 F10 E11 G11 I10 I9 F12 D8,1719,31,29,29,29,29,map/v74/check/rapfi.csv#1733,3,缩短
+1724,1459702,H8 G7 I7 H9 G9 J6 H10 I11 F10 E11 G11 I10 I9 F12 D8 H12 F8,1722,31,29,29,,29,map/v74/check/rapfi.csv#1737,0,缩短
+1731,407745,H8 G7 I7 H9 G9 J6 H10 I10 F8,1729,29,27,27,,27,map/v74/check/rapfi.csv#1741,0,缩短
+1732,398436,H8 G7 I7 H9 G9 J6 H10 I9 F10,1730,29,27,27,27,27,map/v74/check/rapfi.csv#1745,1,缩短
+1733,657531,H8 G7 I7 H9 G9 J6 H10 I9 F10 E11 F8,1731,29,27,27,,27,map/v74/check/rapfi.csv#1746,0,缩短
+1734,398445,H8 G7 I7 H9 G9 J6 H10 I8 F10,1732,29,27,27,27,27,map/v74/check/rapfi.csv#3427,1,缩短
+1735,654803,H8 G7 I7 H9 G9 J6 H10 I8 F10 E11 G10,1733,29,29,27,,27,rapfi.csv#80,0,缩短
+1745,398437,H8 G7 I7 H9 G9 J6 H10 J9 F10,1743,23,21,21,21,21,map/v74/check/rapfi.csv#1757,1,缩短
+1746,657532,H8 G7 I7 H9 G9 J6 H10 J9 F10 E11 F8,1744,23,21,21,,21,map/v74/check/rapfi.csv#1758,0,缩短
+1747,407754,H8 G7 I7 H9 G9 J6 H10 J8 F8,1745,29,21,21,,21,map/v74/check/rapfi.csv#1759,0,缩短
+1748,398454,H8 G7 I7 H9 G9 J6 H10 J7 F10,1746,25,23,23,23,23,map/v74/check/rapfi.csv#1762,1,缩短
+1749,654805,H8 G7 I7 H9 G9 J6 H10 J7 F10 E11 G10,1747,25,23,23,,23,map/v74/check/rapfi.csv#1763,0,缩短
+1755,398390,H8 G7 I7 H9 G9 J6 H10 K12 F10,1753,23,21,21,21,21,map/v74/check/rapfi.csv#1770,1,缩短
+1756,657515,H8 G7 I7 H9 G9 J6 H10 K12 F10 E11 F8,1754,23,21,21,,21,map/v74/check/rapfi.csv#1769,0,缩短
+1762,398455,H8 G7 I7 H9 G9 J6 H10 K7 F10,1760,23,21,21,21,21,map/v74/check/rapfi.csv#1772,1,缩短
+1763,657538,H8 G7 I7 H9 G9 J6 H10 K7 F10 E11 F8,1761,23,21,21,,21,map/v74/check/rapfi.csv#1773,0,缩短
+1772,398439,H8 G7 I7 H9 G9 J6 H10 L9 F10,1770,21,19,19,,19,map/v74/check/rapfi.csv#1783,0,缩短
+1779,398485,H8 G7 I7 H9 G9 J6 H10 L4 F10,1777,21,19,19,,19,map/v74/check/rapfi.csv#1791,0,缩短
+1789,398494,H8 G7 I7 H9 G9 J6 H10 M3 F10,1787,21,19,19,,19,map/v74/check/rapfi.csv#1799,0,缩短
+1790,182169,H8 G7 I7 H9 G9 F10 J8,1788,29,27,27,27,27,map/v74/check/rapfi.csv#3428,1,缩短
+1791,28285,H8 G7 I7 H6 J6,1789,27,25,25,25,25,map/v74/check/rapfi.csv#3663,1,缩短
+1792,164204,H8 G7 I7 H6 J6 G9 I5,1790,27,25,25,,25,map/v74/check/rapfi.csv#3823,0,缩短
+1793,31368,H8 G7 I7 H5 G9,1791,23,19,19,19,19,map/v74/check/rapfi.csv#3409,2,缩短
+1794,182234,H8 G7 I7 H5 G9 J6 H10,1792,21,19,19,17,19,map/v74/check/rapfi.csv#3408,1,缩短
+1795,184401,H8 G7 I7 H5 G9 F10 I8,1793,23,19,19,19,19,map/v74/check/rapfi.csv#3410,1,缩短
+1796,30396,H8 G7 I7 H4 I8,1794,21,19,19,19,19,map/v74/check/rapfi.csv#3411,1,缩短
+1798,31380,H8 G7 I7 I11 G9,1796,23,23,21,21,21,v85/edge_audit.csv#1431,2,缩短
+1800,184279,H8 G7 I7 I11 G9 J6 H9,1798,23,21,21,,21,map/v74/check/rapfi.csv#3414,0,缩短
+1801,31400,H8 G7 I7 I6 G9,1799,29,25,25,25,25,map/v74/check/rapfi.csv#3666,2,缩短
+1802,182124,H8 G7 I7 I6 G9 J6 F8,1800,29,25,25,25,25,map/v74/check/rapfi.csv#3670,3,缩短
+1804,406760,H8 G7 I7 I6 G9 J6 F8 F9 G8,1802,23,21,21,,21,map/v74/check/rapfi.csv#1807,0,缩短
+1805,405297,H8 G7 I7 I6 G9 J6 F8 H6 G6,1803,29,27,25,,25,rapfi.csv#83,0,缩短
+1806,182105,H8 G7 I7 I6 G9 F10 J8,1804,29,25,25,17,25,map/v74/check/rapfi.csv#3432,1,缩短
+1811,176773,H8 G7 I7 J9 G9 J6 F10,1809,29,27,27,,27,map/v74/check/rapfi.csv#3437,0,缩短
+1812,184363,H8 G7 I7 J9 G9 F10 I8,1810,27,21,21,23,23,map/v74/check/rapfi.csv#3671,1,缩短
+1816,183457,H8 G7 I7 J6 H9 M3 I8,1814,29,17,17,,17,map/v74/check/rapfi.csv#1816,0,缩短
+1818,181884,H8 G7 I7 J6 H9 G3 H6,1816,27,25,25,,25,map/v74/check/rapfi.csv#3441,0,缩短
+1820,403826,H8 G7 I7 J6 H9 L4 G9 I8 F9,1818,19,17,17,,17,map/v74/check/rapfi.csv#1821,0,缩短
+1825,182761,H8 G7 I7 J6 H9 I5 F8,1823,31,25,25,,25,map/v74/check/rapfi.csv#3672,0,缩短
+1826,183486,H8 G7 I7 J6 H9 K6 I8,1826,31,27,27,,27,map/v74/check/rapfi.csv#3446,0,缩短
+1829,408442,H8 G7 I7 J6 H9 H6 F8 M3 H10,1829,25,19,19,,19,map/v74/check/rapfi.csv#1832,0,缩短
+1830,408614,H8 G7 I7 J6 H9 H6 F8 K3 G8,1830,23,21,21,,21,map/v74/check/rapfi.csv#1833,0,缩短
+1831,408441,H8 G7 I7 J6 H9 H6 F8 J3 H10,1831,25,19,19,,19,map/v74/check/rapfi.csv#1834,0,缩短
+1832,408598,H8 G7 I7 J6 H9 H6 F8 H3 G8,1832,23,19,19,,19,map/v74/check/rapfi.csv#1835,0,缩短
+1833,408440,H8 G7 I7 J6 H9 H6 F8 G3 H10,1833,25,19,19,,19,map/v74/check/rapfi.csv#1836,0,缩短
+1834,408613,H8 G7 I7 J6 H9 H6 F8 K4 G8,1834,21,19,19,,19,map/v74/check/rapfi.csv#1837,0,缩短
+1835,408607,H8 G7 I7 J6 H9 H6 F8 J4 G8,1835,25,21,21,,21,map/v74/check/rapfi.csv#1838,0,缩短
+1836,408436,H8 G7 I7 J6 H9 H6 F8 D4 H10,1836,25,19,19,,19,map/v74/check/rapfi.csv#1839,0,缩短
+1837,408435,H8 G7 I7 J6 H9 H6 F8 L5 H10,1837,25,19,19,,19,map/v74/check/rapfi.csv#1840,0,缩短
+1840,405339,H8 G7 I7 J6 H9 H6 F8 I6 G6,1840,31,27,27,,27,map/v74/check/rapfi.csv#3447,0,缩短
+1842,662322,H8 G7 I7 J6 H9 H6 F8 G6 I6 I9 G8,1842,25,23,23,,23,map/v74/check/rapfi.csv#1851,0,缩短
+1843,662323,H8 G7 I7 J6 H9 H6 F8 G6 I6 G9 G8,1843,31,29,29,,29,map/v74/check/rapfi.csv#1850,0,缩短
+1850,662321,H8 G7 I7 J6 H9 H6 F8 G6 I6 G5 G8,1850,27,25,25,,25,map/v74/check/rapfi.csv#1856,0,缩短
+1851,662320,H8 G7 I7 J6 H9 H6 F8 G6 I6 G4 G8,1851,27,25,25,,25,map/v74/check/rapfi.csv#1855,0,缩短
+1855,408427,H8 G7 I7 J6 H9 H6 F8 L7 H10,1855,23,19,19,,19,map/v74/check/rapfi.csv#1858,0,缩短
+1856,408595,H8 G7 I7 J6 H9 H6 F8 H7 G8,1856,23,21,21,,21,map/v74/check/rapfi.csv#1859,0,缩短
+1857,408664,H8 G7 I7 J6 H9 H6 F8 F7 I8,1857,25,21,21,,21,map/v74/check/rapfi.csv#1860,0,缩短
+1859,408425,H8 G7 I7 J6 H9 H6 F8 L8 H10,1859,25,19,19,,19,map/v74/check/rapfi.csv#1863,0,缩短
+1860,408424,H8 G7 I7 J6 H9 H6 F8 J8 H10,1860,21,19,19,,19,map/v74/check/rapfi.csv#1862,0,缩短
+1863,408421,H8 G7 I7 J6 H9 H6 F8 E8 H10,1863,23,21,21,,21,map/v74/check/rapfi.csv#1866,0,缩短
+1864,408420,H8 G7 I7 J6 H9 H6 F8 D8 H10,1864,23,19,19,,19,map/v74/check/rapfi.csv#1867,0,缩短
+1865,408418,H8 G7 I7 J6 H9 H6 F8 M9 H10,1865,23,19,19,,19,map/v74/check/rapfi.csv#1868,0,缩短
+1866,408588,H8 G7 I7 J6 H9 H6 F8 G9 G8,1866,21,19,19,,19,map/v74/check/rapfi.csv#1869,0,缩短
+1867,408415,H8 G7 I7 J6 H9 H6 F8 F9 H10,1867,25,21,21,,21,map/v74/check/rapfi.csv#1871,0,缩短
+1869,408594,H8 G7 I7 J6 H9 H6 F8 H10 G8,1869,25,23,23,,23,map/v74/check/rapfi.csv#1876,0,缩短
+1870,408587,H8 G7 I7 J6 H9 H6 F8 G10 G8,1870,21,19,19,,19,map/v74/check/rapfi.csv#1875,0,缩短
+1871,408411,H8 G7 I7 J6 H9 H6 F8 F10 H10,1871,21,19,19,,19,map/v74/check/rapfi.csv#1872,0,缩短
+1872,408581,H8 G7 I7 J6 H9 H6 F8 E10 G8,1872,21,19,19,,19,map/v74/check/rapfi.csv#1873,0,缩短
+1873,408410,H8 G7 I7 J6 H9 H6 F8 D10 H10,1873,21,19,19,,19,map/v74/check/rapfi.csv#1874,0,缩短
+1875,408593,H8 G7 I7 J6 H9 H6 F8 H11 G8,1875,23,21,21,,21,map/v74/check/rapfi.csv#1878,0,缩短
+1876,183514,H8 G7 I7 J6 H9 G6 I8,1876,31,25,25,25,25,map/v74/check/rapfi.csv#3449,1,缩短
+1877,409227,H8 G7 I7 J6 H9 G6 I8 G8 G9,1877,27,25,25,,25,map/v74/check/rapfi.csv#1880,0,缩短
+1878,181738,H8 G7 I7 J6 H9 E6 J8,1878,19,17,17,,17,map/v74/check/rapfi.csv#1883,0,缩短
+1880,403823,H8 G7 I7 J6 H9 L7 G9 I8 F9,1880,19,17,17,,17,map/v74/check/rapfi.csv#1882,0,缩短
+1881,181729,H8 G7 I7 J6 H9 J7 J8,1881,23,17,17,,17,map/v74/check/rapfi.csv#1887,0,缩短
+1882,184462,H8 G7 I7 J6 H9 K8 G9,1882,25,19,19,,19,map/v74/check/rapfi.csv#3448,0,缩短
+1883,184461,H8 G7 I7 J6 H9 J8 G9,1883,27,25,25,23,25,map/v74/check/rapfi.csv#3452,2,缩短
+1884,403809,H8 G7 I7 J6 H9 J8 G9 I8 F9,1884,19,17,17,,17,map/v74/check/rapfi.csv#1884,0,缩短
+1885,182537,H8 G7 I7 J6 H9 I8 H10,1885,31,25,25,25,25,map/v74/check/rapfi.csv#3453,2,缩短
+1886,405261,H8 G7 I7 J6 H9 I8 H10 H7 J9,1886,27,25,25,25,25,map/v74/check/rapfi.csv#1891,45,缩短
+1887,663011,H8 G7 I7 J6 H9 I8 H10 H7 J9 E13 G9,1887,23,19,19,,19,map/v74/check/rapfi.csv#1889,0,缩短
+1888,663004,H8 G7 I7 J6 H9 I8 H10 H7 J9 H13 G9,1888,23,19,19,,19,map/v74/check/rapfi.csv#1890,0,缩短
+1889,662996,H8 G7 I7 J6 H9 I8 H10 H7 J9 K13 G9,1889,23,19,19,,19,map/v74/check/rapfi.csv#1892,0,缩短
+1890,653974,H8 G7 I7 J6 H9 I8 H10 H7 J9 E12 H11,1890,23,19,19,,19,map/v74/check/rapfi.csv#1893,0,缩短
+1891,653973,H8 G7 I7 J6 H9 I8 H10 H7 J9 F12 H11,1891,21,19,19,,19,map/v74/check/rapfi.csv#1895,0,缩短
+1892,663002,H8 G7 I7 J6 H9 I8 H10 H7 J9 I12 G9,1892,21,19,19,,19,map/v74/check/rapfi.csv#1894,0,缩短
+1893,662987,H8 G7 I7 J6 H9 I8 H10 H7 J9 M12 G9,1893,23,19,19,,19,map/v74/check/rapfi.csv#1896,0,缩短
+1894,653976,H8 G7 I7 J6 H9 I8 H10 H7 J9 E11 H11,1894,25,21,21,,21,map/v74/check/rapfi.csv#1899,0,缩短
+1895,663008,H8 G7 I7 J6 H9 I8 H10 H7 J9 F11 G9,1895,21,19,19,,19,map/v74/check/rapfi.csv#1897,0,缩短
+1897,662999,H8 G7 I7 J6 H9 I8 H10 H7 J9 J11 G9,1897,21,19,19,,19,map/v74/check/rapfi.csv#1900,0,缩短
+1899,662991,H8 G7 I7 J6 H9 I8 H10 H7 J9 L11 G9,1899,23,19,19,,19,map/v74/check/rapfi.csv#1901,0,缩短
+1900,663015,H8 G7 I7 J6 H9 I8 H10 H7 J9 D10 G9,1900,21,19,19,,19,map/v74/check/rapfi.csv#1902,0,缩短
+1903,661346,H8 G7 I7 J6 H9 I8 H10 H7 J9 J10 I9,1903,23,21,21,,21,map/v74/check/rapfi.csv#1905,0,缩短
+1906,662992,H8 G7 I7 J6 H9 I8 H10 H7 J9 L9 G9,1906,21,19,19,,19,map/v74/check/rapfi.csv#1906,0,缩短
+1907,662988,H8 G7 I7 J6 H9 I8 H10 H7 J9 M9 G9,1907,21,19,19,,19,map/v74/check/rapfi.csv#1910,0,缩短
+1908,663012,H8 G7 I7 J6 H9 I8 H10 H7 J9 E8 G9,1908,21,19,19,,19,map/v74/check/rapfi.csv#1911,0,缩短
+1910,663016,H8 G7 I7 J6 H9 I8 H10 H7 J9 D7 G9,1910,25,21,21,,21,map/v74/check/rapfi.csv#1912,0,缩短
+1911,653989,H8 G7 I7 J6 H9 I8 H10 H7 J9 K7 H11,1911,23,19,19,,19,map/v74/check/rapfi.csv#1914,0,缩短
+1912,662993,H8 G7 I7 J6 H9 I8 H10 H7 J9 L7 G9,1912,21,19,19,,19,map/v74/check/rapfi.csv#1915,0,缩短
+1913,663009,H8 G7 I7 J6 H9 I8 H10 H7 J9 F6 G9,1913,21,19,19,,19,map/v74/check/rapfi.csv#1916,0,缩短
+1916,662989,H8 G7 I7 J6 H9 I8 H10 H7 J9 M6 G9,1916,21,19,19,,19,map/v74/check/rapfi.csv#1917,0,缩短
+1917,663013,H8 G7 I7 J6 H9 I8 H10 H7 J9 E5 G9,1917,23,19,19,,19,map/v74/check/rapfi.csv#1919,0,缩短
+1918,663005,H8 G7 I7 J6 H9 I8 H10 H7 J9 H5 G9,1918,23,19,19,,19,map/v74/check/rapfi.csv#1918,0,缩短
+1919,654000,H8 G7 I7 J6 H9 I8 H10 H7 J9 I5 H11,1919,23,19,19,,19,map/v74/check/rapfi.csv#1922,0,缩短
+1920,662998,H8 G7 I7 J6 H9 I8 H10 H7 J9 K5 G9,1920,23,19,19,,19,map/v74/check/rapfi.csv#1923,0,缩短
+1922,663017,H8 G7 I7 J6 H9 I8 H10 H7 J9 D4 G9,1922,23,19,19,,19,map/v74/check/rapfi.csv#1924,0,缩短
+1923,663014,H8 G7 I7 J6 H9 I8 H10 H7 J9 E4 G9,1923,25,21,21,,21,map/v74/check/rapfi.csv#1927,0,缩短
+1924,663010,H8 G7 I7 J6 H9 I8 H10 H7 J9 F4 G9,1924,23,19,19,,19,map/v74/check/rapfi.csv#1926,0,缩短
+1925,663006,H8 G7 I7 J6 H9 I8 H10 H7 J9 G4 G9,1925,21,19,19,,19,map/v74/check/rapfi.csv#1928,0,缩短
+1926,654005,H8 G7 I7 J6 H9 I8 H10 H7 J9 H4 H11,1926,21,19,19,,19,map/v74/check/rapfi.csv#1930,0,缩短
+1927,663003,H8 G7 I7 J6 H9 I8 H10 H7 J9 I4 G9,1927,23,19,19,,19,map/v74/check/rapfi.csv#1929,0,缩短
+1928,662995,H8 G7 I7 J6 H9 I8 H10 H7 J9 L4 G9,1928,23,19,19,,19,map/v74/check/rapfi.csv#1931,0,缩短
+1929,663007,H8 G7 I7 J6 H9 I8 H10 H7 J9 G3 G9,1929,21,19,19,,19,map/v74/check/rapfi.csv#1932,0,缩短
+1930,663001,H8 G7 I7 J6 H9 I8 H10 H7 J9 J3 G9,1930,21,19,19,,19,map/v74/check/rapfi.csv#1934,0,缩短
+1931,662990,H8 G7 I7 J6 H9 I8 H10 H7 J9 M3 G9,1931,23,19,19,,19,map/v74/check/rapfi.csv#1933,0,缩短
+1932,406696,H8 G7 I7 J6 H9 I8 H10 H11 G9,1932,31,21,21,,21,map/v74/check/rapfi.csv#1936,0,缩短
+1933,182540,H8 G7 I7 J6 H9 F8 H10,1933,31,27,27,,27,map/v74/check/rapfi.csv#1937,0,缩短
+1934,184996,H8 G7 I7 J6 H9 E8 G8,1934,23,19,19,,19,map/v74/check/rapfi.csv#1935,0,缩短
+1936,182516,H8 G7 I7 J6 H9 I9 H10,1936,27,23,23,,23,map/v74/check/rapfi.csv#3454,0,缩短
+1939,181906,H8 G7 I7 J6 H9 E9 H6,1939,25,21,21,,21,map/v74/check/rapfi.csv#1946,0,缩短
+1940,182481,H8 G7 I7 J6 H9 L10 H10,1940,25,21,21,,21,map/v74/check/rapfi.csv#1944,0,缩短
+1941,183700,H8 G7 I7 J6 H9 F10 I9,1941,19,17,17,,17,map/v74/check/rapfi.csv#1941,0,缩短
+1943,183516,H8 G7 I7 J6 H9 G11 I8,1943,25,19,19,,19,map/v74/check/rapfi.csv#1945,0,缩短
+1945,184221,H8 G7 I7 J6 H9 E11 G9,1945,25,23,23,21,23,map/v74/check/rapfi.csv#3458,2,缩短
+1948,29409,H8 G7 I7 J4 H6,1948,23,21,21,21,21,map/v74/check/rapfi.csv#3674,3,缩短
+1949,177585,H8 G7 I7 J4 H6 G9 G6,1949,23,19,19,,19,map/v74/check/rapfi.csv#1952,0,缩短
+1952,28245,H8 G7 I7 K8 J6,1952,31,27,27,27,27,map/v74/check/rapfi.csv#3676,2,缩短
+1953,176148,H8 G7 I7 K8 J6 K5 I8,1953,31,31,27,,27,rapfi.csv#82,0,缩短
+1954,160358,H8 G7 I7 K8 J6 G9 K5,1954,27,25,25,,25,map/v74/check/rapfi.csv#3462,0,缩短
+1955,30178,H8 G7 I7 K7 I8,1955,27,23,21,21,21,v85/edge_audit.csv#1449,1,缩短
+1961,407734,H8 G7 I7 K6 G9 J6 F8 F9 H10,1961,23,21,21,,21,map/v74/check/rapfi.csv#1964,0,缩短
+1963,404118,H8 G7 I7 K6 G9 J6 F8 H6 I6,1963,21,19,19,,19,map/v74/check/rapfi.csv#1966,0,缩短
+1968,31333,H8 G7 I7 L9 G9,1968,21,19,19,,19,map/v74/check/rapfi.csv#3472,0,缩短
+1976,31285,H8 G7 I7 O1 G9,1976,21,19,19,,19,map/v74/check/rapfi.csv#3477,0,缩短
+1978,30487,H8 H7 G7 O1 G8,1978,21,19,19,,19,map/v85/rapfi.csv#4233,0,缩短
+1979,30484,H8 H7 G7 K9 G8,1979,25,23,23,17,23,map/v85/rapfi.csv#4232,1,缩短
+1981,30482,H8 H7 G7 K7 G8,1981,25,21,21,17,21,map/v85/rapfi.csv#4234,1,缩短
+1982,30481,H8 H7 G7 K6 G8,1982,21,19,19,,19,map/v85/rapfi.csv#4237,0,缩短
+1983,30480,H8 H7 G7 K5 G8,1983,21,19,19,17,19,map/v85/rapfi.csv#4236,1,缩短
+1985,180698,H8 H7 G7 K4 G8 H9 F8,1985,19,17,17,,17,map/v85/rapfi.csv#12,0,缩短
+1986,28334,H8 H7 G7 J10 F6,1986,27,25,25,25,25,map/v85/rapfi.csv#4239,2,缩短
+1988,174695,H8 H7 G7 J10 F6 E5 F8,1988,27,25,25,17,25,map/v85/rapfi.csv#4242,1,缩短
+1992,379762,H8 H7 G7 J9 F6 I9 G6 C9 E6,1992,19,17,17,,17,map/v85/rapfi.csv#17,0,缩短
+1993,379753,H8 H7 G7 J9 F6 I9 G6 C3 E6,1993,19,17,17,,17,map/v85/rapfi.csv#18,0,缩短
+1994,379780,H8 H7 G7 J9 F6 I9 G6 D9 E6,1994,19,17,17,,17,map/v85/rapfi.csv#19,0,缩短
+1997,379773,H8 H7 G7 J9 F6 I9 G6 D5 E6,1997,19,17,17,,17,map/v85/rapfi.csv#22,0,缩短
+1998,395135,H8 H7 G7 J9 F6 I9 G6 D4 H6,1998,23,21,21,,21,map/v85/rapfi.csv#24,0,缩短
+1999,379769,H8 H7 G7 J9 F6 I9 G6 D3 E6,1999,19,17,17,,17,map/v85/rapfi.csv#23,0,缩短
+2000,379819,H8 H7 G7 J9 F6 I9 G6 E11 E6,2000,19,17,17,,17,map/v85/rapfi.csv#25,0,缩短
+2003,379809,H8 H7 G7 J9 F6 I9 G6 E8 E6,2003,25,19,19,,19,map/v85/rapfi.csv#27,0,缩短
+2004,383090,H8 H7 G7 J9 F6 I9 G6 E6 G5,2004,27,21,21,,21,map/v85/rapfi.csv#29,0,缩短
+2005,395192,H8 H7 G7 J9 F6 I9 G6 E5 H6,2005,23,21,21,,21,map/v85/rapfi.csv#30,0,缩短
+2007,379823,H8 H7 G7 J9 F6 I9 G6 F3 E6,2007,19,17,17,,17,map/v85/rapfi.csv#31,0,缩短
+2011,377822,H8 H7 G7 J9 F6 I9 G6 G8 E5,2011,25,23,23,,23,map/v85/rapfi.csv#36,0,缩短
+2012,395214,H8 H7 G7 J9 F6 I9 G6 G5 H6,2012,23,19,19,,19,map/v85/rapfi.csv#37,0,缩短
+2014,383096,H8 H7 G7 J9 F6 I9 G6 H6 G5,2014,25,19,19,,19,map/v85/rapfi.csv#40,0,缩短
+2015,379957,H8 H7 G7 J9 F6 I9 G6 I6 E6,2015,19,17,17,,17,map/v85/rapfi.csv#38,0,缩短
+2016,379960,H8 H7 G7 J9 F6 I9 G6 J12 E6,2016,19,17,17,,17,map/v85/rapfi.csv#41,0,缩短
+2018,379959,H8 H7 G7 J9 F6 I9 G6 J6 E6,2018,19,17,17,,17,map/v85/rapfi.csv#42,0,缩短
+2019,379958,H8 H7 G7 J9 F6 I9 G6 J4 E6,2019,19,17,17,,17,map/v85/rapfi.csv#44,0,缩短
+2024,383080,H8 H7 G7 J9 F6 I9 G6 K5 G5,2024,23,19,19,,19,map/v85/rapfi.csv#49,0,缩短
+2025,379968,H8 H7 G7 J9 F6 I9 G6 L12 E6,2025,19,17,17,,17,map/v85/rapfi.csv#50,0,缩短
+2026,379967,H8 H7 G7 J9 F6 I9 G6 L11 E6,2026,23,21,21,,21,map/v85/rapfi.csv#52,0,缩短
+2027,379966,H8 H7 G7 J9 F6 I9 G6 L10 E6,2027,19,17,17,,17,map/v85/rapfi.csv#51,0,缩短
+2029,379965,H8 H7 G7 J9 F6 I9 G6 L8 E6,2029,19,17,17,,17,map/v85/rapfi.csv#54,0,缩短
+2030,379964,H8 H7 G7 J9 F6 I9 G6 L6 E6,2030,19,17,17,,17,map/v85/rapfi.csv#55,0,缩短
+2031,379971,H8 H7 G7 J9 F6 I9 G6 M12 E6,2031,19,17,17,,17,map/v85/rapfi.csv#56,0,缩短
+2032,379970,H8 H7 G7 J9 F6 I9 G6 M9 E6,2032,27,21,21,,21,map/v85/rapfi.csv#57,0,缩短
+2033,379969,H8 H7 G7 J9 F6 I9 G6 M6 E6,2033,19,17,17,,17,map/v85/rapfi.csv#58,0,缩短
+2036,30474,H8 H7 G7 J5 G8,2036,21,19,19,17,19,map/v85/rapfi.csv#4247,1,缩短
+2038,30473,H8 H7 G7 J4 G8,2038,21,19,19,17,19,map/v85/rapfi.csv#4249,1,缩短
+2041,182101,H8 H7 G7 I11 I9 F6 J8,2041,25,23,23,,23,map/v74/check/rapfi.csv#3495,0,缩短
+2044,178386,H8 H7 G7 I10 F8 I8 G6,2044,25,21,21,,21,map/v74/check/rapfi.csv#3562,0,缩短
+2045,180555,H8 H7 G7 I10 F8 F7 G8,2045,19,17,17,,17,map/v85/rapfi.csv#67,0,缩短
+2049,175128,H8 H7 G7 I9 F6 L6 F8,2049,27,25,25,25,25,map/v85/rapfi.csv#4252,1,缩短
+2072,176236,H8 H7 G7 I9 F6 J5 G8,2072,27,25,25,,25,map/v85/rapfi.csv#4263,0,缩短
+2075,175126,H8 H7 G7 I9 F6 J8 F8,2075,29,25,25,21,25,map/v85/rapfi.csv#4839,2,缩短
+2077,387804,H8 H7 G7 I9 F6 J8 F8 G6 E9,2077,23,21,21,,21,map/v85/rapfi.csv#98,0,缩短
+2084,173986,H8 H7 G7 I9 F6 I5 G6,2084,25,23,23,23,23,map/v85/rapfi.csv#4267,1,缩短
+2119,380208,H8 H7 G7 I9 F6 I6 F8 H6 F5,2119,29,29,27,,27,v85/edge_audit.csv#2635,0,缩短
+2122,387652,H8 H7 G7 I9 F6 I6 F8 D6 E9,2122,23,21,21,,21,map/v85/rapfi.csv#142,0,缩短
+2135,397524,H8 H7 G7 I9 F6 I6 F8 G8 F9,2135,29,27,27,,27,map/v85/rapfi.csv#4273,0,缩短
+2136,397444,H8 H7 G7 I9 F6 I6 F8 E8 F9,2136,27,25,25,,25,map/v85/rapfi.csv#157,0,缩短
+2143,397563,H8 H7 G7 I9 F6 I6 F8 G9 F9,2143,25,23,23,,23,map/v85/rapfi.csv#164,0,缩短
+2145,397865,H8 H7 G7 I9 F6 I6 F8 E9 G8,2145,29,29,27,,27,v85/edge_audit.csv#2662,0,缩短
+2146,387643,H8 H7 G7 I9 F6 I6 F8 D9 E9,2146,25,23,23,,23,map/v85/rapfi.csv#167,0,缩短
+2147,377845,H8 H7 G7 I9 F6 I6 F8 C9 E5,2147,25,23,23,,23,map/v85/rapfi.csv#168,0,缩短
+2165,377884,H8 H7 G7 I9 F6 I6 F8 E11 E5,2165,25,23,23,,23,map/v85/rapfi.csv#187,0,缩短
+2174,387711,H8 H7 G7 I9 F6 I6 F8 F12 E9,2174,25,21,21,,21,map/v85/rapfi.csv#195,0,缩短
+2175,387638,H8 H7 G7 I9 F6 I6 F8 D12 E9,2175,25,21,21,,21,map/v85/rapfi.csv#196,0,缩短
+2179,379807,H8 H7 G7 I9 F6 I8 G6 E5 E6,2179,27,23,23,,23,map/v74/check/rapfi.csv#2467,0,缩短
+2181,164548,H8 H7 G7 I9 F6 I11 G5,2181,31,27,27,,27,map/v85/rapfi.csv#4274,0,缩短
+2186,164694,H8 H7 G7 I9 F6 H6 E7,2186,29,23,23,,23,map/v85/rapfi.csv#4841,0,缩短
+2189,380201,H8 H7 G7 I9 F6 H10 F8 G6 F5,2189,27,21,21,,21,map/v85/rapfi.csv#208,0,缩短
+2193,163677,H8 H7 G7 I9 F6 G3 G5,2193,25,23,23,,23,map/v85/rapfi.csv#4281,0,缩短
+2194,173936,H8 H7 G7 I9 F6 G4 G6,2194,29,25,25,23,25,map/v85/rapfi.csv#4283,1,缩短
+2196,174942,H8 H7 G7 I9 F6 G5 F8,2196,31,27,27,27,27,map/v85/rapfi.csv#4282,3,缩短
+2197,398027,H8 H7 G7 I9 F6 G5 F8 I7 H6,2197,31,29,25,,25,rapfi.csv#81,0,缩短
+2242,377246,H8 H7 G7 I9 F6 G6 F5 F8 E5,2242,27,23,23,,23,map/v85/rapfi.csv#260,0,缩短
+2244,377244,H8 H7 G7 I9 F6 G6 F5 D8 E5,2244,23,21,21,,21,map/v85/rapfi.csv#4296,0,缩短
+2260,377228,H8 H7 G7 I9 F6 G6 F5 D6 E5,2260,27,21,21,,21,map/v85/rapfi.csv#279,0,缩短
+2268,638271,H8 H7 G7 I9 F6 G6 F5 E5 F8 F7 E7,2268,29,27,27,,27,map/v85/rapfi.csv#4300,0,缩短
+2276,377218,H8 H7 G7 I9 F6 G6 F5 H4 E5,2276,27,25,25,,25,map/v85/rapfi.csv#294,0,缩短
+2280,375283,H8 H7 G7 I9 F6 G6 F5 D4 F4,2280,29,27,27,,27,map/v85/rapfi.csv#4307,0,缩短
+2302,397351,H8 H7 G7 I9 F6 G8 I6 C3 H6,2302,25,23,23,,23,map/v85/rapfi.csv#320,0,缩短
+2304,397355,H8 H7 G7 I9 F6 G8 I6 E3 H6,2304,25,23,23,,23,map/v85/rapfi.csv#322,0,缩短
+2305,397358,H8 H7 G7 I9 F6 G8 I6 F3 H6,2305,25,23,23,,23,map/v85/rapfi.csv#323,0,缩短
+2310,397368,H8 H7 G7 I9 F6 G8 I6 J3 H6,2310,29,29,27,,27,v85/edge_audit.csv#2814,0,缩短
+2311,379692,H8 H7 G7 I9 F6 G8 I6 K3 F5,2311,25,23,23,17,23,map/v85/rapfi.csv#4309,1,缩短
+2319,379694,H8 H7 G7 I9 F6 G8 I6 I4 F5,2319,29,25,25,17,25,map/v85/rapfi.csv#4310,1,缩短
+2321,395634,H8 H7 G7 I9 F6 G8 I6 J4 G6,2321,25,23,23,,23,map/v85/rapfi.csv#4312,0,缩短
+2323,379695,H8 H7 G7 I9 F6 G8 I6 L4 F5,2323,25,23,23,17,23,map/v85/rapfi.csv#4313,1,缩短
+2328,641442,H8 H7 G7 I9 F6 G8 I6 E5 I5 J6 G5,2328,23,21,21,,21,map/v85/rapfi.csv#346,0,缩短
+2381,904164,H8 H7 G7 I9 F6 G8 I6 F5 G6 H6 E7 G4 E5,2381,31,29,29,,29,map/v85/rapfi.csv#399,0,缩短
+2389,918496,H8 H7 G7 I9 F6 G8 I6 F5 G6 H6 E7 H4 H5,2389,31,27,27,,27,map/v85/rapfi.csv#4319,0,缩短
+2445,376361,H8 H7 G7 I9 F6 G8 I6 I5 G4,2445,29,25,25,,25,map/v85/rapfi.csv#4322,0,缩短
+2451,397458,H8 H7 G7 I9 F6 G8 I6 D6 H6,2451,25,23,23,,23,map/v85/rapfi.csv#470,0,缩短
+2452,386555,H8 H7 G7 I9 F6 G8 I6 E6 I5,2452,31,29,29,,29,map/v85/rapfi.csv#4849,0,缩短
+2585,910682,H8 H7 G7 I9 F6 G8 I6 G6 F5 F4 E7 G5 F8,2585,31,29,29,23,29,map/v85/rapfi.csv#4333,1,缩短
+2753,633003,H8 H7 G7 I9 F6 G8 I6 G6 F5 E2 E5,2753,23,21,21,,21,map/v85/rapfi.csv#4337,0,缩短
+2776,376963,H8 H7 G7 I9 F6 G8 I6 H6 H4,2776,31,29,29,29,29,map/v85/rapfi.csv#4852,105,缩短
+2786,631468,H8 H7 G7 I9 F6 G8 I6 H6 H4 F2 G5,2786,25,23,23,,23,map/v85/rapfi.csv#803,0,缩短
+2803,631494,H8 H7 G7 I9 F6 G8 I6 H6 H4 C4 G5,2803,25,23,23,,23,map/v85/rapfi.csv#821,0,缩短
+2806,631496,H8 H7 G7 I9 F6 G8 I6 H6 H4 F4 G5,2806,29,27,27,,27,map/v85/rapfi.csv#824,0,缩短
+2813,631508,H8 H7 G7 I9 F6 G8 I6 H6 H4 D5 G5,2813,31,23,23,,23,map/v85/rapfi.csv#831,0,缩短
+2834,627604,H8 H7 G7 I9 F6 G8 I6 H6 H4 H5 F4,2834,29,23,23,,23,map/v85/rapfi.csv#852,0,缩短
+2841,631526,H8 H7 G7 I9 F6 G8 I6 H6 H4 E6 G5,2841,27,23,23,,23,map/v85/rapfi.csv#859,0,缩短
+2849,631535,H8 H7 G7 I9 F6 G8 I6 H6 H4 F7 G5,2849,29,27,25,,25,v85/edge_audit.csv#3397,0,缩短
+2850,631536,H8 H7 G7 I9 F6 G8 I6 H6 H4 I7 G5,2850,25,23,23,,23,map/v85/rapfi.csv#867,0,缩短
+2865,631549,H8 H7 G7 I9 F6 G8 I6 H6 H4 F9 G5,2865,27,25,25,,25,map/v85/rapfi.csv#884,0,缩短
+2866,631550,H8 H7 G7 I9 F6 G8 I6 H6 H4 G9 G5,2866,25,23,23,,23,map/v85/rapfi.csv#883,0,缩短
+2867,631551,H8 H7 G7 I9 F6 G8 I6 H6 H4 H9 G5,2867,25,23,23,,23,map/v85/rapfi.csv#885,0,缩短
+2872,631556,H8 H7 G7 I9 F6 G8 I6 H6 H4 E10 G5,2872,27,25,25,,25,map/v85/rapfi.csv#890,0,缩短
+2899,384076,H8 H7 G7 I9 F6 G8 I6 J6 G5,2899,25,23,23,,23,map/v85/rapfi.csv#4344,0,缩短
+2901,397471,H8 H7 G7 I9 F6 G8 I6 C7 H6,2901,25,23,23,,23,map/v85/rapfi.csv#919,0,缩短
+2903,397480,H8 H7 G7 I9 F6 G8 I6 E7 H6,2903,31,27,27,,27,map/v85/rapfi.csv#921,0,缩短
+2905,397498,H8 H7 G7 I9 F6 G8 I6 I7 H6,2905,29,25,25,,25,map/v85/rapfi.csv#4346,0,缩短
+2909,377996,H8 H7 G7 I9 F6 G8 I6 C8 E5,2909,31,29,29,,29,map/v85/rapfi.csv#927,0,缩短
+2914,397519,H8 H7 G7 I9 F6 G8 I6 J8 H6,2914,27,25,25,,25,map/v85/rapfi.csv#932,0,缩短
+2921,397526,H8 H7 G7 I9 F6 G8 I6 H9 H6,2921,29,27,27,,27,map/v85/rapfi.csv#4352,0,缩短
+2948,638173,H8 H7 G7 I9 F6 G8 I6 J9 F7 H5 F5,2948,27,25,25,,25,map/v85/rapfi.csv#966,0,缩短
+2950,655200,H8 H7 G7 I9 F6 G8 I6 J9 F7 F5 G6,2950,25,23,23,,23,map/v85/rapfi.csv#968,0,缩短
+2981,652462,H8 H7 G7 I9 F6 G8 I6 J9 F7 L9 K9,2981,29,27,27,,27,map/v85/rapfi.csv#4354,0,缩短
+3015,927381,H8 H7 G7 I9 F6 G8 I6 J9 F7 K9 H9 F5 G6,3015,29,27,27,,27,map/v85/rapfi.csv#1032,0,缩短
+3111,1206143,H8 H7 G7 I9 F6 G8 I6 J9 F7 K9 H9 H6 H5 F5 G6,3111,29,27,27,,27,map/v85/rapfi.csv#1129,0,缩短
+3212,1177552,H8 H7 G7 I9 F6 G8 I6 J9 F7 K9 H9 M9 L9 F5 G6,3212,29,27,27,,27,map/v85/rapfi.csv#1230,0,缩短
+3226,1177604,H8 H7 G7 I9 F6 G8 I6 J9 F7 K9 H9 M9 L9 J6 F5,3226,29,27,27,,27,map/v85/rapfi.csv#1243,0,缩短
+3351,397530,H8 H7 G7 I9 F6 G8 I6 E10 H6,3351,29,29,27,,27,v85/edge_audit.csv#2869,0,缩短
+3353,379707,H8 H7 G7 I9 F6 G8 I6 G10 F5,3353,27,23,23,17,23,map/v85/rapfi.csv#4365,1,缩短
+3354,397532,H8 H7 G7 I9 F6 G8 I6 H10 H6,3354,25,23,23,,23,map/v85/rapfi.csv#1373,0,缩短
+3355,397533,H8 H7 G7 I9 F6 G8 I6 I10 H6,3355,31,29,29,,29,map/v85/rapfi.csv#4366,0,缩短
+3359,397538,H8 H7 G7 I9 F6 G8 I6 D11 H6,3359,31,31,27,,27,v85/edge_audit.csv#2877,0,缩短
+3363,397542,H8 H7 G7 I9 F6 G8 I6 I11 H6,3363,31,29,29,,29,map/v85/rapfi.csv#4367,0,缩短
+3377,164546,H8 H7 G7 I9 F6 G11 G5,3377,27,23,23,,23,map/v85/rapfi.csv#4370,0,缩短
+3381,173934,H8 H7 G7 I9 F6 F4 G6,3381,27,23,23,23,23,map/v85/rapfi.csv#4372,1,缩短
+3382,379826,H8 H7 G7 I9 F6 F4 G6 G8 E6,3382,27,23,23,,23,map/v85/rapfi.csv#1400,0,缩短
+3383,173972,H8 H7 G7 I9 F6 F5 G6,3383,25,23,23,,23,map/v85/rapfi.csv#1401,0,缩短
+3387,383109,H8 H7 G7 I9 F6 F8 G5 E7 G6,3387,23,19,19,,19,map/v85/rapfi.csv#1405,0,缩短
+3388,158635,H8 H7 G7 I9 F6 F9 F4,3388,31,29,29,,29,map/v85/rapfi.csv#4858,0,缩短
+3390,164551,H8 H7 G7 I9 F6 F12 G5,3390,29,23,23,,23,map/v85/rapfi.csv#4376,0,缩短
+3392,163787,H8 H7 G7 I9 F6 E4 G5,3392,29,25,25,,25,map/v85/rapfi.csv#4378,0,缩短
+3393,174688,H8 H7 G7 I9 F6 E5 F8,3393,31,25,25,25,25,map/v85/rapfi.csv#4379,3,缩短
+3395,387692,H8 H7 G7 I9 F6 E5 F8 G6 E9,3395,29,25,25,,25,map/v85/rapfi.csv#1413,0,缩短
+3397,174028,H8 H7 G7 I9 F6 E7 G6,3397,29,27,27,,27,map/v85/rapfi.csv#4381,0,缩短
+3398,164412,H8 H7 G7 I9 F6 E8 G5,3398,31,23,23,,23,map/v85/rapfi.csv#4382,0,缩短
+3399,164500,H8 H7 G7 I9 F6 E9 G5,3399,27,23,23,,23,map/v85/rapfi.csv#4383,0,缩短
+3400,174856,H8 H7 G7 I9 F6 E10 F8,3400,29,25,25,25,25,map/v85/rapfi.csv#4384,2,缩短
+3403,173907,H8 H7 G7 I9 F6 D3 G6,3403,25,23,23,23,23,map/v85/rapfi.csv#4386,2,缩短
+3404,375487,H8 H7 G7 I9 F6 D3 G6 G8 D6,3404,25,23,23,,23,map/v85/rapfi.csv#1422,0,缩短
+3405,174562,H8 H7 G7 I9 F6 D4 F8,3405,27,23,23,19,23,map/v85/rapfi.csv#4388,1,缩短
+3406,174568,H8 H7 G7 I9 F6 D5 F8,3406,27,23,23,21,23,map/v85/rapfi.csv#4387,2,缩短
+3407,387654,H8 H7 G7 I9 F6 D5 F8 G6 E9,3407,27,21,21,,21,map/v85/rapfi.csv#1425,0,缩短
+3408,164124,H8 H7 G7 I9 F6 D6 G5,3408,29,23,23,,23,map/v85/rapfi.csv#4389,0,缩短
+3409,164287,H8 H7 G7 I9 F6 D7 G5,3409,25,23,23,,23,map/v85/rapfi.csv#4390,0,缩短
+3412,164541,H8 H7 G7 I9 F6 D10 G5,3412,23,21,21,,21,map/v85/rapfi.csv#4391,0,缩短
+3413,174097,H8 H7 G7 I9 F6 D11 G6,3413,27,23,23,,23,map/v85/rapfi.csv#4392,0,缩短
+3416,174501,H8 H7 G7 I9 F6 C4 F8,3416,29,23,23,19,23,map/v85/rapfi.csv#4394,1,缩短
+3424,28323,H8 H7 G7 I8 F6,3424,31,31,29,29,29,v85/edge_audit.csv#2387,2,缩短
+3425,173963,H8 H7 G7 I8 F6 E5 G6,3425,31,31,29,29,29,deep.csv#18,99,缩短
+3432,396433,H8 H7 G7 I8 F6 E5 G6 H11 F9,3432,23,19,19,,19,map/v74/check/rapfi.csv#2431,0,缩短
+3433,395190,H8 H7 G7 I8 F6 E5 G6 I11 H6,3433,23,21,21,,21,map/v74/check/rapfi.csv#2437,0,缩短
+3444,396382,H8 H7 G7 I8 F6 E5 G6 E10 G8,3444,23,21,21,,21,map/v74/check/rapfi.csv#2445,0,缩短
+3445,383058,H8 H7 G7 I8 F6 E5 G6 F10 G5,3445,23,19,19,19,19,map/v74/check/rapfi.csv#2447,1,缩短
+3451,395185,H8 H7 G7 I8 F6 E5 G6 I10 H6,3451,25,23,23,,23,map/v74/check/rapfi.csv#2454,0,缩短
+3452,396347,H8 H7 G7 I8 F6 E5 G6 J10 F8,3452,19,17,17,,17,map/v74/check/rapfi.csv#2451,0,缩短
+3453,396348,H8 H7 G7 I8 F6 E5 G6 K10 F8,3453,29,19,19,,19,map/v74/check/rapfi.csv#2452,0,缩短
+3458,395181,H8 H7 G7 I8 F6 E5 G6 E9 H6,3458,29,25,25,,25,map/v74/check/rapfi.csv#2461,0,缩短
+3459,396381,H8 H7 G7 I8 F6 E5 G6 F9 G8,3459,25,21,21,,21,map/v74/check/rapfi.csv#2459,0,缩短
+3460,383051,H8 H7 G7 I8 F6 E5 G6 G9 G5,3460,27,21,21,19,21,map/v74/check/rapfi.csv#2458,1,缩短
+3464,383053,H8 H7 G7 I8 F6 E5 G6 J9 G5,3464,25,23,23,21,23,map/v74/check/rapfi.csv#2464,1,缩短
+3475,396380,H8 H7 G7 I8 F6 E5 G6 E8 G8,3475,23,21,21,,21,map/v74/check/rapfi.csv#2481,0,缩短
+3478,383050,H8 H7 G7 I8 F6 E5 G6 G8 G5,3478,31,29,29,29,29,map/v74/check/rapfi.csv#3695,98,缩短
+3480,642866,H8 H7 G7 I8 F6 E5 G6 G8 G5 D11 F9,3480,25,23,23,,23,map/v74/check/rapfi.csv#3545,0,缩短
+3485,642287,H8 H7 G7 I8 F6 E5 G6 G8 G5 L11 I6,3485,25,23,23,,23,map/v74/check/rapfi.csv#2491,0,缩短
+3490,631360,H8 H7 G7 I8 F6 E5 G6 G8 G5 K10 H4,3490,23,21,21,,21,map/v74/check/rapfi.csv#2495,0,缩短
+3504,642609,H8 H7 G7 I8 F6 E5 G6 G8 G5 E7 F7,3504,31,29,29,,29,map/v74/check/rapfi.csv#3544,0,缩短
+3513,642608,H8 H7 G7 I8 F6 E5 G6 G8 G5 E6 F7,3513,31,27,27,,27,map/v74/check/rapfi.csv#3546,0,缩短
+3515,642865,H8 H7 G7 I8 F6 E5 G6 G8 G5 I6 F9,3515,29,27,27,,27,map/v74/check/rapfi.csv#3937,0,缩短
+3525,642265,H8 H7 G7 I8 F6 E5 G6 G8 G5 J5 I6,3525,23,21,21,,21,map/v74/check/rapfi.csv#2529,0,缩短
+3533,642859,H8 H7 G7 I8 F6 E5 G6 G8 G5 G4 F9,3533,27,25,25,,25,map/v74/check/rapfi.csv#3548,0,缩短
+3566,395168,H8 H7 G7 I8 F6 E5 G6 E7 H6,3566,27,23,23,,23,map/v74/check/rapfi.csv#2567,0,缩短
+3567,395169,H8 H7 G7 I8 F6 E5 G6 F7 H6,3567,23,21,21,,21,map/v74/check/rapfi.csv#2569,0,缩短
+3569,396379,H8 H7 G7 I8 F6 E5 G6 J7 G8,3569,21,19,19,,19,map/v74/check/rapfi.csv#2570,0,缩短
+3574,395163,H8 H7 G7 I8 F6 E5 G6 D6 H6,3574,25,23,23,,23,map/v74/check/rapfi.csv#2574,0,缩短
+3575,396427,H8 H7 G7 I8 F6 E5 G6 E6 F9,3575,29,27,27,,27,map/v74/check/rapfi.csv#3552,0,缩短
+3577,396374,H8 H7 G7 I8 F6 E5 G6 I6 G8,3577,21,19,19,,19,map/v74/check/rapfi.csv#2576,0,缩短
+3578,396551,H8 H7 G7 I8 F6 E5 G6 J6 G9,3578,25,21,21,,21,map/v74/check/rapfi.csv#2578,0,缩短
+3579,396377,H8 H7 G7 I8 F6 E5 G6 K6 G8,3579,25,19,19,,19,map/v74/check/rapfi.csv#2579,0,缩短
+3582,395152,H8 H7 G7 I8 F6 E5 G6 C5 H6,3582,29,25,25,,25,map/v74/check/rapfi.csv#2586,0,缩短
+3587,396370,H8 H7 G7 I8 F6 E5 G6 I5 G8,3587,27,25,25,,25,map/v74/check/rapfi.csv#2590,0,缩短
+3588,395159,H8 H7 G7 I8 F6 E5 G6 J5 H6,3588,25,23,23,,23,map/v74/check/rapfi.csv#2587,0,缩短
+3595,395137,H8 H7 G7 I8 F6 E5 G6 F4 H6,3595,27,21,21,,21,map/v74/check/rapfi.csv#2598,0,缩短
+3597,395143,H8 H7 G7 I8 F6 E5 G6 H4 H6,3597,27,21,21,,21,map/v74/check/rapfi.csv#2597,0,缩短
+3598,396538,H8 H7 G7 I8 F6 E5 G6 I4 G9,3598,25,21,21,,21,map/v74/check/rapfi.csv#2599,0,缩短
+3599,396366,H8 H7 G7 I8 F6 E5 G6 J4 G8,3599,25,19,19,,19,map/v74/check/rapfi.csv#2600,0,缩短
+3600,396367,H8 H7 G7 I8 F6 E5 G6 K4 G8,3600,23,19,19,,19,map/v74/check/rapfi.csv#2601,0,缩短
+3608,396511,H8 H7 G7 I8 F6 E5 G6 H3 G9,3608,23,21,21,,21,map/v74/check/rapfi.csv#2612,0,缩短
+3615,395109,H8 H7 G7 I8 F6 E5 G6 D2 H6,3615,23,21,21,,21,map/v74/check/rapfi.csv#2616,0,缩短
+3622,30469,H8 H7 G7 I6 G8,3622,27,25,25,19,25,map/v85/rapfi.csv#4863,3,缩短
+3623,178497,H8 H7 G7 I6 G8 H6 G6,3623,27,19,19,,19,map/v85/rapfi.csv#1443,0,缩短
+3624,180686,H8 H7 G7 I6 G8 H9 F8,3624,19,17,17,,17,map/v74/check/rapfi.csv#2030,0,缩短
+3630,28284,H8 H7 G7 H6 F6,3630,29,29,27,27,27,v85/edge_audit.csv#2396,2,缩短
+3631,176304,H8 H7 G7 H6 F6 E5 G9,3631,29,27,27,27,27,map/v85/rapfi.csv#4400,1,缩短
+3634,31367,H8 H7 G7 H5 I9,3634,29,25,25,21,25,map/v85/rapfi.csv#4402,1,缩短
+3635,182162,H8 H7 G7 H5 I9 F6 J8,3635,27,21,21,,21,map/v85/rapfi.csv#4403,0,缩短
+3636,30390,H8 H7 G7 H4 G8,3636,23,21,21,17,21,map/v85/rapfi.csv#4404,1,缩短
+3683,174251,H8 H7 G7 G8 I6 K10 J6,3683,25,23,23,23,23,map/v85/rapfi.csv#4422,2,缩短
+3701,165640,H8 H7 G7 G8 I6 I9 I5,3701,27,25,25,23,25,map/v85/rapfi.csv#4867,2,缩短
+3703,385693,H8 H7 G7 G8 I6 I9 I5 I8 H6,3703,23,21,21,21,21,map/v85/rapfi.csv#1516,1,缩短
+3704,645434,H8 H7 G7 G8 I6 I9 I5 I8 H6 J4 G6,3704,23,21,21,,21,map/v85/rapfi.csv#1517,0,缩短
+3706,401620,H8 H7 G7 G8 I6 J9 H6 G6 I8,3706,27,25,25,,25,map/v85/rapfi.csv#4431,0,缩短
+3717,174240,H8 H7 G7 G8 I6 F8 J6,3717,27,25,25,19,25,map/v85/rapfi.csv#4436,2,缩短
+3720,165637,H8 H7 G7 G8 I6 I8 I5,3720,29,27,27,27,27,map/v85/rapfi.csv#4868,81,缩短
+3757,376928,H8 H7 G7 G8 I6 I8 I5 H6 H4,3757,29,27,27,27,27,map/v85/rapfi.csv#4439,88,缩短
+3809,631888,H8 H7 G7 G8 I6 I8 I5 H6 H4 I7 F6,3809,29,29,27,,27,rapfi.csv#85,0,缩短
+3821,631822,H8 H7 G7 G8 I6 I8 I5 H6 H4 J9 G6,3821,27,27,25,,25,v85/edge_audit.csv#4433,0,缩短
+3846,379447,H8 H7 G7 G8 I6 I8 I5 G6 F5,3846,29,29,27,,27,rapfi.csv#88,0,缩短
+3847,375988,H8 H7 G7 G8 I6 I8 I5 F6 I4,3847,25,23,23,,23,map/v85/rapfi.csv#1660,0,缩短
+3892,174236,H8 H7 G7 G8 I6 F7 J6,3892,31,25,25,19,25,map/v85/rapfi.csv#4450,2,缩短
+3895,178104,H8 H7 G7 G8 I6 I7 J7,3895,31,29,29,29,29,map/v85/deep.csv#7,83,缩短
+3897,398989,H8 H7 G7 G8 I6 I7 J7 L3 F6,3897,25,23,23,,23,map/v85/rapfi.csv#4453,0,缩短
+3900,398986,H8 H7 G7 G8 I6 I7 J7 I3 F6,3900,25,23,23,,23,map/v85/rapfi.csv#1713,0,缩短
+3904,398983,H8 H7 G7 G8 I6 I7 J7 E3 F6,3904,31,29,29,,29,map/v85/rapfi.csv#1718,0,缩短
+3905,398982,H8 H7 G7 G8 I6 I7 J7 D3 F6,3905,31,31,23,,23,rapfi.csv#37,0,缩短
+3909,393882,H8 H7 G7 G8 I6 I7 J7 J4 K8,3909,25,23,23,,23,map/v85/rapfi.csv#1721,0,缩短
+3910,393648,H8 H7 G7 G8 I6 I7 J7 I4 H5,3910,31,29,29,,29,map/v85/rapfi.csv#1723,0,缩短
+3914,398991,H8 H7 G7 G8 I6 I7 J7 E4 F6,3914,31,23,23,,23,map/v85/rapfi.csv#1727,0,缩短
+3917,399001,H8 H7 G7 G8 I6 I7 J7 L5 F6,3917,31,23,23,,23,map/v85/rapfi.csv#4455,0,缩短
+3919,398999,H8 H7 G7 G8 I6 I7 J7 J5 F6,3919,29,27,27,,27,map/v85/rapfi.csv#4457,0,缩短
+3922,402463,H8 H7 G7 G8 I6 I7 J7 G5 I9,3922,29,25,25,,25,map/v85/rapfi.csv#1734,0,缩短
+3925,398995,H8 H7 G7 G8 I6 I7 J7 D5 F6,3925,31,27,27,,27,map/v85/rapfi.csv#1738,0,缩短
+3926,393671,H8 H7 G7 G8 I6 I7 J7 M6 H5,3926,31,27,27,,27,map/v85/rapfi.csv#1739,0,缩短
+3927,399007,H8 H7 G7 G8 I6 I7 J7 L6 F6,3927,31,31,27,,27,rapfi.csv#39,0,缩短
+3929,402533,H8 H7 G7 G8 I6 I7 J7 J6 F9,3929,31,31,29,29,29,deep.csv#22,98,缩短
+3931,661032,H8 H7 G7 G8 I6 I7 J7 J6 F9 M10 I9,3931,27,25,25,,25,map/v85/rapfi.csv#4464,0,缩短
+3932,658222,H8 H7 G7 G8 I6 I7 J7 J6 F9 M9 F6,3932,27,25,25,,25,map/v85/rapfi.csv#1747,0,缩短
+3935,661013,H8 H7 G7 G8 I6 I7 J7 J6 F9 M6 I9,3935,27,23,23,,23,map/v85/rapfi.csv#4466,0,缩短
+3936,658207,H8 H7 G7 G8 I6 I7 J7 J6 F9 M5 F6,3936,27,25,25,,25,map/v85/rapfi.csv#4467,0,缩短
+3938,660986,H8 H7 G7 G8 I6 I7 J7 J6 F9 M3 I9,3938,29,27,27,,27,map/v85/rapfi.csv#4469,0,缩短
+3939,661040,H8 H7 G7 G8 I6 I7 J7 J6 F9 L12 I9,3939,25,23,23,,23,map/v85/rapfi.csv#4470,0,缩短
+3940,658236,H8 H7 G7 G8 I6 I7 J7 J6 F9 L11 F6,3940,27,25,25,,25,map/v85/rapfi.csv#4471,0,缩短
+3941,658228,H8 H7 G7 G8 I6 I7 J7 J6 F9 L10 F6,3941,27,25,25,,25,map/v85/rapfi.csv#4472,0,缩短
+3942,661029,H8 H7 G7 G8 I6 I7 J7 J6 F9 L9 I9,3942,25,23,23,,23,map/v85/rapfi.csv#4474,0,缩短
+3944,658210,H8 H7 G7 G8 I6 I7 J7 J6 F9 L7 F6,3944,27,25,25,,25,map/v85/rapfi.csv#4473,0,缩短
+3947,660997,H8 H7 G7 G8 I6 I7 J7 J6 F9 L4 I9,3947,29,25,25,,25,map/v85/rapfi.csv#4475,0,缩短
+3948,660987,H8 H7 G7 G8 I6 I7 J7 J6 F9 L3 I9,3948,25,23,23,,23,map/v85/rapfi.csv#4476,0,缩短
+3951,658227,H8 H7 G7 G8 I6 I7 J7 J6 F9 K10 F6,3951,27,25,25,,25,map/v85/rapfi.csv#1764,0,缩短
+3956,661006,H8 H7 G7 G8 I6 I7 J7 J6 F9 K5 I9,3956,29,25,25,,25,map/v85/rapfi.csv#4482,0,缩短
+3957,658205,H8 H7 G7 G8 I6 I7 J7 J6 F9 K4 F6,3957,27,25,25,,25,map/v85/rapfi.csv#1771,0,缩短
+3958,660988,H8 H7 G7 G8 I6 I7 J7 J6 F9 K3 I9,3958,25,23,23,,23,map/v85/rapfi.csv#4483,0,缩短
+3959,658234,H8 H7 G7 G8 I6 I7 J7 J6 F9 J11 F6,3959,27,25,25,,25,map/v85/rapfi.csv#1772,0,缩短
+3960,658226,H8 H7 G7 G8 I6 I7 J7 J6 F9 J10 F6,3960,29,25,25,,25,map/v85/rapfi.csv#1773,0,缩短
+3961,658220,H8 H7 G7 G8 I6 I7 J7 J6 F9 J9 F6,3961,29,27,27,,27,map/v85/rapfi.csv#1774,0,缩短
+3962,658213,H8 H7 G7 G8 I6 I7 J7 J6 F9 J8 F6,3962,27,25,25,,25,map/v85/rapfi.csv#1775,0,缩短
+3963,661007,H8 H7 G7 G8 I6 I7 J7 J6 F9 J5 I9,3963,25,23,23,,23,map/v85/rapfi.csv#4484,0,缩短
+3964,660998,H8 H7 G7 G8 I6 I7 J7 J6 F9 J4 I9,3964,25,23,23,,23,map/v85/rapfi.csv#4486,0,缩短
+3965,660989,H8 H7 G7 G8 I6 I7 J7 J6 F9 J3 I9,3965,25,23,23,,23,map/v85/rapfi.csv#4485,0,缩短
+3974,653852,H8 H7 G7 G8 I6 I7 J7 J6 F9 H12 K8,3974,29,27,27,,27,map/v85/rapfi.csv#4492,0,缩短
+3980,661000,H8 H7 G7 G8 I6 I7 J7 J6 F9 H4 I9,3980,29,25,25,,25,map/v85/rapfi.csv#1793,0,缩短
+3981,660991,H8 H7 G7 G8 I6 I7 J7 J6 F9 H3 I9,3981,27,25,25,,25,map/v85/rapfi.csv#4496,0,缩短
+3982,658237,H8 H7 G7 G8 I6 I7 J7 J6 F9 G12 F6,3982,29,25,25,,25,map/v85/rapfi.csv#1795,0,缩短
+3984,658224,H8 H7 G7 G8 I6 I7 J7 J6 F9 G10 F6,3984,31,29,29,,29,map/v85/rapfi.csv#1797,0,缩短
+3987,661010,H8 H7 G7 G8 I6 I7 J7 J6 F9 G5 I9,3987,27,25,25,,25,map/v85/rapfi.csv#1800,0,缩短
+3988,661001,H8 H7 G7 G8 I6 I7 J7 J6 F9 G4 I9,3988,27,25,25,,25,map/v85/rapfi.csv#4498,0,缩短
+3994,661051,H8 H7 G7 G8 I6 I7 J7 J6 F9 F7 H9,3994,27,25,25,,25,map/v85/rapfi.csv#4504,0,缩短
+3995,647439,H8 H7 G7 G8 I6 I7 J7 J6 F9 F6 E9,3995,31,29,29,,29,map/v85/rapfi.csv#4878,0,缩短
+3999,661044,H8 H7 G7 G8 I6 I7 J7 J6 F9 E12 I9,3999,27,25,25,,25,map/v85/rapfi.csv#1812,0,缩短
+4002,658217,H8 H7 G7 G8 I6 I7 J7 J6 F9 E9 F6,4002,29,29,27,,27,v85/edge_audit.csv#4624,0,缩短
+4006,661048,H8 H7 G7 G8 I6 I7 J7 J6 F9 E5 H9,4006,27,25,25,,25,map/v85/rapfi.csv#4510,0,缩短
+4011,661035,H8 H7 G7 G8 I6 I7 J7 J6 F9 D10 I9,4011,25,23,23,,23,map/v85/rapfi.csv#4512,0,缩短
+4014,661053,H8 H7 G7 G8 I6 I7 J7 J6 F9 D7 H9,4014,27,25,25,,25,map/v85/rapfi.csv#4513,0,缩短
+4015,661018,H8 H7 G7 G8 I6 I7 J7 J6 F9 D6 I9,4015,27,25,25,,25,map/v85/rapfi.csv#1828,0,缩短
+4019,661046,H8 H7 G7 G8 I6 I7 J7 J6 F9 C12 I9,4019,27,25,25,,25,map/v85/rapfi.csv#1832,0,缩短
+4021,661036,H8 H7 G7 G8 I6 I7 J7 J6 F9 C10 I9,4021,27,25,25,,25,map/v85/rapfi.csv#1833,0,缩短
+4025,661049,H8 H7 G7 G8 I6 I7 J7 J6 F9 C6 H9,4025,27,27,25,,25,v85/edge_audit.csv#4647,0,缩短
+4026,661005,H8 H7 G7 G8 I6 I7 J7 J6 F9 C4 I9,4026,25,23,23,,23,map/v85/rapfi.csv#4517,0,缩短
+4028,393886,H8 H7 G7 G8 I6 I7 J7 H6 K8,4028,27,25,25,,25,map/v85/rapfi.csv#4518,0,缩短
+4097,638915,H8 H7 G7 G8 I6 I7 J7 G6 I8 L8 K6,4097,25,23,23,,23,map/v85/rapfi.csv#1912,0,缩短
+4113,402504,H8 H7 G7 G8 I6 I7 J7 E6 I9,4113,29,25,25,,25,map/v85/rapfi.csv#4523,0,缩短
+4115,399012,H8 H7 G7 G8 I6 I7 J7 M7 F6,4115,31,29,29,,29,map/v85/rapfi.csv#1928,0,缩短
+4117,399010,H8 H7 G7 G8 I6 I7 J7 K7 F6,4117,31,29,29,,29,map/v85/rapfi.csv#1930,0,缩短
+4122,393728,H8 H7 G7 G8 I6 I7 J7 L8 H5,4122,31,25,25,,25,map/v85/rapfi.csv#4527,0,缩短
+4124,400867,H8 H7 G7 G8 I6 I7 J7 J8 H6,4124,29,27,27,,27,map/v85/rapfi.csv#4529,0,缩短
+4126,393730,H8 H7 G7 G8 I6 I7 J7 F8 H5,4126,31,29,29,,29,map/v85/rapfi.csv#1939,0,缩短
+4129,399021,H8 H7 G7 G8 I6 I7 J7 M9 F6,4129,29,27,25,,25,v85/edge_audit.csv#4522,0,缩短
+4130,399020,H8 H7 G7 G8 I6 I7 J7 L9 F6,4130,27,25,25,,25,map/v85/rapfi.csv#4531,0,缩短
+4136,393734,H8 H7 G7 G8 I6 I7 J7 F9 H5,4136,27,25,25,,25,map/v85/rapfi.csv#4536,0,缩短
+4137,396099,H8 H7 G7 G8 I6 I7 J7 E9 J6,4137,25,23,23,,23,map/v85/rapfi.csv#1950,0,缩短
+4138,393736,H8 H7 G7 G8 I6 I7 J7 D9 H5,4138,29,25,25,,25,map/v85/rapfi.csv#1951,0,缩短
+4139,393737,H8 H7 G7 G8 I6 I7 J7 M10 H5,4139,31,25,25,,25,map/v85/rapfi.csv#1952,0,缩短
+4141,399025,H8 H7 G7 G8 I6 I7 J7 K10 F6,4141,25,23,23,,23,map/v85/rapfi.csv#4884,0,缩短
+4143,393739,H8 H7 G7 G8 I6 I7 J7 I10 H5,4143,29,27,27,,27,map/v85/rapfi.csv#1956,0,缩短
+4146,400944,H8 H7 G7 G8 I6 I7 J7 F10 J8,4146,23,21,21,,21,map/v85/rapfi.csv#1959,0,缩短
+4147,399022,H8 H7 G7 G8 I6 I7 J7 E10 F6,4147,29,27,27,,27,map/v85/rapfi.csv#4539,0,缩短
+4148,400872,H8 H7 G7 G8 I6 I7 J7 D10 H6,4148,27,23,23,17,23,map/v85/rapfi.csv#4540,1,缩短
+4151,399034,H8 H7 G7 G8 I6 I7 J7 L11 F6,4151,25,23,23,,23,map/v85/rapfi.csv#4541,0,缩短
+4153,399032,H8 H7 G7 G8 I6 I7 J7 J11 F6,4153,31,27,27,,27,map/v85/rapfi.csv#1966,0,缩短
+4154,399031,H8 H7 G7 G8 I6 I7 J7 I11 F6,4154,29,27,27,,27,map/v85/rapfi.csv#1967,0,缩短
+4155,399030,H8 H7 G7 G8 I6 I7 J7 H11 F6,4155,29,27,27,,27,map/v85/rapfi.csv#1968,0,缩短
+4156,399029,H8 H7 G7 G8 I6 I7 J7 G11 F6,4156,31,27,27,,27,map/v85/rapfi.csv#1970,0,缩短
+4172,174227,H8 H7 G7 G8 I6 F6 J6,4172,27,25,25,25,25,map/v85/rapfi.csv#4886,3,缩短
+4177,396242,H8 H7 G7 G8 I6 F6 J6 G6 I7,4177,23,21,21,21,21,map/v85/rapfi.csv#1990,1,缩短
+4178,656148,H8 H7 G7 G8 I6 F6 J6 G6 I7 K5 I8,4178,23,21,21,,21,map/v85/rapfi.csv#1991,0,缩短
+4180,179255,H8 H7 G7 G8 I6 G6 I8,4180,29,27,27,,27,map/v85/rapfi.csv#4953,0,缩短
+4190,393695,H8 H7 G7 G8 I6 H6 J7 I11 H5,4190,25,23,23,,23,map/v85/rapfi.csv#2003,0,缩短
+4200,396087,H8 H7 G7 G8 I6 H6 J7 G10 J6,4200,25,25,23,17,23,v85/edge_audit.csv#4762,1,缩短
+4202,400951,H8 H7 G7 G8 I6 H6 J7 H10 J8,4202,25,23,23,,23,map/v85/rapfi.csv#2015,0,缩短
+4204,653627,H8 H7 G7 G8 I6 H6 J7 I10 I9 J10 H5,4204,27,25,25,,25,map/v85/rapfi.csv#2018,0,缩短
+4205,393693,H8 H7 G7 G8 I6 H6 J7 J10 H5,4205,27,25,25,,25,map/v85/rapfi.csv#4556,0,缩短
+4206,402401,H8 H7 G7 G8 I6 H6 J7 K10 I8,4206,27,25,25,,25,map/v85/rapfi.csv#2020,0,缩短
+4215,402486,H8 H7 G7 G8 I6 H6 J7 G9 I9,4215,27,25,25,25,25,map/v85/rapfi.csv#2027,1,缩短
+4216,660853,H8 H7 G7 G8 I6 H6 J7 G9 I9 J10 I8,4216,27,25,25,,25,map/v85/rapfi.csv#2029,0,缩短
+4217,402485,H8 H7 G7 G8 I6 H6 J7 H9 I9,4217,27,25,25,25,25,map/v85/rapfi.csv#4557,1,缩短
+4218,653626,H8 H7 G7 G8 I6 H6 J7 H9 I9 J10 H5,4218,27,25,25,,25,map/v85/rapfi.csv#2031,0,缩短
+4222,400922,H8 H7 G7 G8 I6 H6 J7 K9 J8,4222,25,23,23,,23,map/v85/rapfi.csv#4559,0,缩短
+4340,396081,H8 H7 G7 G8 I6 H6 J7 L8 J6,4340,27,23,23,17,23,map/v85/rapfi.csv#4572,1,缩短
+4346,400920,H8 H7 G7 G8 I6 H6 J7 K7 J8,4346,25,23,23,,23,map/v85/rapfi.csv#2159,0,缩短
+4348,393687,H8 H7 G7 G8 I6 H6 J7 M7 H5,4348,25,23,23,,23,map/v85/rapfi.csv#2161,0,缩短
+4349,402473,H8 H7 G7 G8 I6 H6 J7 D6 I9,4349,25,25,23,,23,v85/edge_audit.csv#4794,0,缩短
+4357,402441,H8 H7 G7 G8 I6 H6 J7 L6 I9,4357,27,25,25,,25,map/v85/rapfi.csv#4581,0,缩短
+4363,402301,H8 H7 G7 G8 I6 H6 J7 G5 I7,4363,25,23,23,,23,map/v85/rapfi.csv#4579,0,缩短
+4375,402449,H8 H7 G7 G8 I6 H6 J7 F4 I9,4375,27,25,25,25,25,map/v85/rapfi.csv#4585,1,缩短
+4376,653635,H8 H7 G7 G8 I6 H6 J7 F4 I9 J10 K8,4376,27,25,25,,25,map/v85/rapfi.csv#2189,0,缩短
+4382,660836,H8 H7 G7 G8 I6 H6 J7 J4 I9 J10 I8,4382,27,25,25,,25,map/v85/rapfi.csv#2196,0,缩短
+4387,402435,H8 H7 G7 G8 I6 H6 J7 E3 I9,4387,27,25,25,,25,map/v85/rapfi.csv#4589,0,缩短
+4388,402433,H8 H7 G7 G8 I6 H6 J7 F3 I9,4388,25,23,23,,23,map/v85/rapfi.csv#2201,0,缩短
+4390,393636,H8 H7 G7 G8 I6 H6 J7 H3 H5,4390,27,25,25,,25,map/v85/rapfi.csv#4591,0,缩短
+4394,402423,H8 H7 G7 G8 I6 H6 J7 K3 I9,4394,27,25,25,25,25,map/v85/rapfi.csv#2207,1,缩短
+4395,660833,H8 H7 G7 G8 I6 H6 J7 K3 I9 J10 I8,4395,27,25,25,,25,map/v85/rapfi.csv#2208,0,缩短
+4418,386468,H8 H7 G7 G8 I6 J6 I5 F4 F6,4418,23,21,21,,21,map/v85/rapfi.csv#4596,0,缩短
+4420,375981,H8 H7 G7 G8 I6 J6 I5 F6 I4,4420,29,27,27,,27,map/v85/rapfi.csv#4599,0,缩短
+4433,646939,H8 H7 G7 G8 I6 J6 I5 H3 F6 E5 I7,4433,21,19,19,,19,map/v85/rapfi.csv#2245,0,缩短
+4434,385551,H8 H7 G7 G8 I6 J6 I5 H4 H6,4434,23,21,21,,21,map/v85/rapfi.csv#2247,0,缩短
+4438,913528,H8 H7 G7 G8 I6 J6 I5 H6 I9 J10 G5 I7 H5,4438,25,23,23,,23,map/v85/rapfi.csv#2249,0,缩短
+4441,386453,H8 H7 G7 G8 I6 J6 I5 I3 F6,4441,25,23,23,23,23,map/v85/rapfi.csv#2253,1,缩短
+4442,645524,H8 H7 G7 G8 I6 J6 I5 I3 F6 E5 H6,4442,25,23,23,,23,map/v85/rapfi.csv#2255,0,缩短
+4443,386464,H8 H7 G7 G8 I6 J6 I5 I4 F6,4443,25,23,23,23,23,map/v85/rapfi.csv#2256,1,缩短
+4444,645531,H8 H7 G7 G8 I6 J6 I5 I4 F6 E5 H6,4444,25,23,23,,23,map/v85/rapfi.csv#2257,0,缩短
+4445,381729,H8 H7 G7 G8 I6 J6 I5 I7 H5,4445,29,27,27,,27,map/v85/rapfi.csv#4605,0,缩短
+4450,386460,H8 H7 G7 G8 I6 J6 I5 J4 F6,4450,29,27,27,,27,map/v85/rapfi.csv#4609,0,缩短
+4456,645559,H8 H7 G7 G8 I6 J6 I5 J11 F6 E5 H6,4456,23,21,21,,21,map/v85/rapfi.csv#2269,0,缩短
+4488,177612,H8 H7 G7 G8 I6 G5 H6,4488,27,25,25,25,25,map/v85/rapfi.csv#4619,1,缩短
+4489,385576,H8 H7 G7 G8 I6 G5 H6 G6 I5,4489,27,25,25,,25,map/v85/rapfi.csv#4620,0,缩短
+4508,397005,H8 H7 G7 G8 I6 I5 J6 K9 I9,4508,23,21,21,,21,map/v85/rapfi.csv#2321,0,缩短
+4511,380099,H8 H7 G7 G8 I6 I5 J6 I9 K6,4511,29,27,27,,27,map/v85/rapfi.csv#4901,0,缩短
+4531,396979,H8 H7 G7 G8 I6 I5 J6 L6 I9,4531,25,23,23,23,23,map/v85/rapfi.csv#2344,1,缩短
+4532,656188,H8 H7 G7 G8 I6 I5 J6 L6 I9 J10 I7,4532,25,23,23,,23,map/v85/rapfi.csv#2345,0,缩短
+4537,396060,H8 H7 G7 G8 I6 I5 J6 M5 J7,4537,23,21,21,,21,map/v85/rapfi.csv#4633,0,缩短
+4540,396969,H8 H7 G7 G8 I6 I5 J6 K5 I9,4540,29,27,27,27,27,map/v85/rapfi.csv#4635,1,缩短
+4541,655017,H8 H7 G7 G8 I6 I5 J6 K5 I9 J10 H6,4541,29,27,27,27,27,map/v85/rapfi.csv#2354,1,缩短
+4542,926902,H8 H7 G7 G8 I6 I5 J6 K5 I9 J10 H6 G6 J8,4542,29,27,27,27,27,map/v85/rapfi.csv#2355,3,缩短
+4545,1207690,H8 H7 G7 G8 I6 I5 J6 K5 I9 J10 H6 G6 J8 H10 I7,4545,29,27,27,,27,map/v85/rapfi.csv#2358,0,缩短
+4547,396974,H8 H7 G7 G8 I6 I5 J6 G5 I9,4547,27,27,23,,23,v85/edge_audit.csv#5143,0,缩短
+4585,175816,H8 H7 G7 G8 I6 K5 F6,4585,27,25,25,25,25,map/v85/rapfi.csv#4907,2,缩短
+4586,397416,H8 H7 G7 G8 I6 K5 F6 E5 H6,4586,27,25,25,,25,map/v85/rapfi.csv#4644,0,缩短
+4589,165580,H8 H7 G7 G8 I6 E4 I5,4589,25,23,23,23,23,map/v85/rapfi.csv#4647,2,缩短
+4599,177574,H8 H7 G7 G8 I6 K4 H6,4599,27,23,23,25,25,map/v85/rapfi.csv#4655,1,缩短
+4600,385546,H8 H7 G7 G8 I6 K4 H6 G6 I5,4600,27,27,25,,25,deep.csv#35,0,缩短
+4602,165563,H8 H7 G7 G8 I6 D3 I5,4602,23,21,21,19,21,map/v85/rapfi.csv#4658,2,缩短
+4615,406742,H8 H7 G7 G6 I9 F6 I8 J10 J8,4615,23,19,19,,19,map/v85/rapfi.csv#2428,0,缩短
+4616,403810,H8 H7 G7 G6 I9 F6 I8 G9 I10,4616,19,17,17,,17,map/v85/rapfi.csv#2429,0,缩短
+4617,184308,H8 H7 G7 G6 I9 J10 I8,4617,31,29,29,29,29,map/v85/rapfi.csv#4957,50,缩短
+4618,406670,H8 H7 G7 G6 I9 J10 I8 M10 J8,4618,21,19,19,,19,map/v85/rapfi.csv#2431,0,缩短
+4619,408732,H8 H7 G7 G6 I9 J10 I8 M13 I7,4619,23,21,21,,21,map/v85/rapfi.csv#2432,0,缩短
+4621,408747,H8 H7 G7 G6 I9 J10 I8 L6 I7,4621,29,21,21,,21,map/v85/rapfi.csv#2434,0,缩短
+4623,408774,H8 H7 G7 G6 I9 J10 I8 L12 I7,4623,23,21,21,,21,map/v85/rapfi.csv#2436,0,缩短
+4624,409437,H8 H7 G7 G6 I9 J10 I8 K4 G8,4624,21,19,19,,19,map/v85/rapfi.csv#2437,0,缩短
+4625,406699,H8 H7 G7 G6 I9 J10 I8 K5 J8,4625,23,21,21,,21,map/v85/rapfi.csv#2438,0,缩短
+4626,408796,H8 H7 G7 G6 I9 J10 I8 K7 I7,4626,25,21,21,,21,map/v85/rapfi.csv#2439,0,缩短
+4627,409431,H8 H7 G7 G6 I9 J10 I8 K8 G8,4627,21,19,19,,19,map/v85/rapfi.csv#2440,0,缩短
+4628,403727,H8 H7 G7 G6 I9 J10 I8 K10 I10,4628,25,21,21,,21,map/v85/rapfi.csv#2441,0,缩短
+4629,406717,H8 H7 G7 G6 I9 J10 I8 J3 J8,4629,25,19,19,,19,map/v85/rapfi.csv#2442,0,缩短
+4630,409449,H8 H7 G7 G6 I9 J10 I8 J4 G8,4630,21,19,19,,19,map/v85/rapfi.csv#2443,0,缩短
+4631,409448,H8 H7 G7 G6 I9 J10 I8 J5 G8,4631,21,19,19,,19,map/v85/rapfi.csv#2444,0,缩短
+4634,408309,H8 H7 G7 G6 I9 J10 I8 J8 F8,4634,31,27,27,,27,map/v85/rapfi.csv#4668,0,缩短
+4635,406707,H8 H7 G7 G6 I9 J10 I8 J9 J8,4635,21,19,19,,19,map/v85/rapfi.csv#2447,0,缩短
+4637,406701,H8 H7 G7 G6 I9 J10 I8 J13 J8,4637,25,19,19,,19,map/v85/rapfi.csv#2449,0,缩短
+4639,408956,H8 H7 G7 G6 I9 J10 I8 I10 I7,4639,31,27,27,,27,map/v85/rapfi.csv#4670,0,缩短
+4640,406719,H8 H7 G7 G6 I9 J10 I8 I11 J8,4640,23,21,21,,21,map/v85/rapfi.csv#2453,0,缩短
+4641,406718,H8 H7 G7 G6 I9 J10 I8 I12 J8,4641,21,19,19,,19,map/v85/rapfi.csv#2454,0,缩短
+4642,408964,H8 H7 G7 G6 I9 J10 I8 H4 I7,4642,25,21,21,,21,map/v85/rapfi.csv#2455,0,缩短
+4643,409455,H8 H7 G7 G6 I9 J10 I8 H5 G8,4643,21,19,19,,19,map/v85/rapfi.csv#2456,0,缩短
+4644,406729,H8 H7 G7 G6 I9 J10 I8 H6 J8,4644,21,19,19,,19,map/v85/rapfi.csv#2457,0,缩短
+4645,406727,H8 H7 G7 G6 I9 J10 I8 H9 J8,4645,25,19,19,,19,map/v85/rapfi.csv#2458,0,缩短
+4648,406726,H8 H7 G7 G6 I9 J10 I8 H12 J8,4648,23,21,21,,21,map/v85/rapfi.csv#2461,0,缩短
+4649,406736,H8 H7 G7 G6 I9 J10 I8 G4 J8,4649,21,19,19,,19,map/v85/rapfi.csv#2462,0,缩短
+4650,406734,H8 H7 G7 G6 I9 J10 I8 G8 J8,4650,31,29,29,,29,map/v85/rapfi.csv#4912,0,缩短
+4651,406733,H8 H7 G7 G6 I9 J10 I8 G9 J8,4651,25,21,21,,21,map/v85/rapfi.csv#2464,0,缩短
+4652,406731,H8 H7 G7 G6 I9 J10 I8 G11 J8,4652,21,19,19,,19,map/v85/rapfi.csv#2465,0,缩短
+4653,406730,H8 H7 G7 G6 I9 J10 I8 G13 J8,4653,21,19,19,,19,map/v85/rapfi.csv#2466,0,缩短
+4655,406743,H8 H7 G7 G6 I9 J10 I8 F5 J8,4655,27,21,21,,21,map/v85/rapfi.csv#2468,0,缩短
+4658,409456,H8 H7 G7 G6 I9 J10 I8 F10 G8,4658,27,21,21,,21,map/v85/rapfi.csv#2471,0,缩短
+4660,406738,H8 H7 G7 G6 I9 J10 I8 F12 J8,4660,23,19,19,,19,map/v85/rapfi.csv#2473,0,缩短
+4662,406745,H8 H7 G7 G6 I9 J10 I8 E8 J8,4662,21,19,19,,19,map/v85/rapfi.csv#4674,0,缩短
+4663,406744,H8 H7 G7 G6 I9 J10 I8 E9 J8,4663,23,19,19,,19,map/v85/rapfi.csv#2477,0,缩短
+4664,408993,H8 H7 G7 G6 I9 J10 I8 E10 I7,4664,25,21,21,,21,map/v85/rapfi.csv#2478,0,缩短
+4665,406751,H8 H7 G7 G6 I9 J10 I8 D3 J8,4665,25,21,21,,21,map/v85/rapfi.csv#2479,0,缩短
+4668,184905,H8 H7 G7 G5 I9 J10 G9,4668,27,25,25,21,25,map/v85/rapfi.csv#4677,1,缩短
+4672,403817,H8 H7 G7 G5 I9 F6 I8 G9 I10,4672,19,17,17,,17,map/v85/rapfi.csv#2484,0,缩短
+4675,31388,H8 H7 G7 F11 I9,4675,23,21,21,,21,map/v74/check/rapfi.csv#3489,0,缩短
+4711,396207,H8 H7 G7 F8 F6 E5 I7 D10 G6,4711,19,17,17,,17,map/v85/rapfi.csv#2522,0,缩短
+4731,400125,H8 H7 G7 F8 F6 E5 I7 F10 I9,4731,27,25,25,25,25,map/v85/rapfi.csv#4687,1,缩短
+4732,658729,H8 H7 G7 F8 F6 E5 I7 F10 I9 J10 J8,4732,27,25,25,,25,map/v85/rapfi.csv#2543,0,缩短
+4739,400088,H8 H7 G7 F8 F6 E5 I7 G6 I9,4739,31,29,27,27,27,v85/edge_audit.csv#5344,1,缩短
+4740,658765,H8 H7 G7 F8 F6 E5 I7 G6 I9 J10 G9,4740,31,27,27,,27,map/v85/rapfi.csv#4688,0,缩短
+4741,398972,H8 H7 G7 F8 F6 E5 I7 G9 I6,4741,31,29,29,,29,map/v85/rapfi.csv#4689,0,缩短
+4759,396195,H8 H7 G7 F8 F6 E5 I7 I8 G6,4759,29,25,25,17,25,map/v85/rapfi.csv#4691,1,缩短
+4761,396201,H8 H7 G7 F8 F6 E5 I7 I9 G6,4761,29,27,27,,27,map/v85/rapfi.csv#4918,0,缩短
+4762,398976,H8 H7 G7 F8 F6 E5 I7 I10 I6,4762,23,23,21,,21,v85/edge_audit.csv#5363,0,缩短
+4774,1208438,H8 H7 G7 F8 F6 E5 I7 J6 I9 J10 J8 I6 H6 G5 H10,4774,27,25,25,,25,map/v85/rapfi.csv#2586,0,缩短
+4919,921463,H8 H7 G7 F8 F6 E5 I7 J6 I9 J10 J8 G8 K9,4919,27,25,25,,25,map/v85/rapfi.csv#2731,0,缩短
+4965,184885,H8 H7 G7 F6 G9 I6 I9,4965,31,29,29,29,29,map/v85/rapfi.csv#4920,2,缩短
+4966,400463,H8 H7 G7 F6 G9 I6 I9 H6 J6,4966,31,29,29,,29,map/v85/rapfi.csv#2777,0,缩短
+4974,658608,H8 H7 G7 F6 G9 I8 F10 E11 J9 B11 I9,4974,23,21,21,,21,map/v74/check/rapfi.csv#2136,0,缩短
+4984,658624,H8 H7 G7 F6 G9 I8 F10 E11 J9 C9 I9,4984,23,21,21,,21,map/v74/check/rapfi.csv#2147,0,缩短
+5014,657462,H8 H7 G7 F6 G9 I8 F10 E11 J9 F14 H10,5014,23,21,21,,21,map/v74/check/rapfi.csv#2172,0,缩短
+5018,658816,H8 H7 G7 F6 G9 I8 F10 E11 J9 F9 J8,5018,27,27,25,,25,v85/edge_audit.csv#5687,0,缩短
+5019,656852,H8 H7 G7 F6 G9 I8 F10 E11 J9 F8 J10,5019,27,25,25,,25,map/v74/check/rapfi.csv#3851,0,缩短
+5023,658679,H8 H7 G7 F6 G9 I8 F10 E11 J9 F3 I9,5023,23,21,21,,21,map/v74/check/rapfi.csv#2186,0,缩短
+5034,658586,H8 H7 G7 F6 G9 I8 F10 E11 J9 H14 I9,5034,23,21,21,,21,map/v74/check/rapfi.csv#2198,0,缩短
+5038,644836,H8 H7 G7 F6 G9 I8 F10 E11 J9 H10 G11,5038,27,25,25,,25,map/v74/check/rapfi.csv#3519,0,缩短
+5039,657457,H8 H7 G7 F6 G9 I8 F10 E11 J9 H9 F8,5039,29,27,27,,27,map/v74/check/rapfi.csv#3521,0,缩短
+5044,658595,H8 H7 G7 F6 G9 I8 F10 E11 J9 I13 I9,5044,23,21,21,,21,map/v74/check/rapfi.csv#2209,0,缩短
+5049,658641,H8 H7 G7 F6 G9 I8 F10 E11 J9 I7 I9,5049,25,23,23,,23,map/v74/check/rapfi.csv#2212,0,缩短
+5064,656337,H8 H7 G7 F6 G9 I8 F10 E11 J9 K13 G10,5064,23,21,21,,21,map/v74/check/rapfi.csv#2225,0,缩短
+5065,657460,H8 H7 G7 F6 G9 I8 F10 E11 J9 K12 F8,5065,25,23,23,,23,map/v74/check/rapfi.csv#2227,0,缩短
+5066,657467,H8 H7 G7 F6 G9 I8 F10 E11 J9 K11 H10,5066,23,21,21,,21,map/v74/check/rapfi.csv#2228,0,缩短
+5075,658606,H8 H7 G7 F6 G9 I8 F10 E11 J9 L12 I9,5075,23,21,21,,21,map/v74/check/rapfi.csv#2237,0,缩短
+5081,658654,H8 H7 G7 F6 G9 I8 F10 E11 J9 L6 I9,5081,23,21,21,,21,map/v74/check/rapfi.csv#2243,0,缩短
+5082,656356,H8 H7 G7 F6 G9 I8 F10 E11 J9 L5 G10,5082,23,21,21,,21,map/v74/check/rapfi.csv#2245,0,缩短
+5126,405931,H8 H7 G7 F6 G9 H6 I6 J6 I9,5126,25,23,23,21,23,map/v85/rapfi.csv#4711,1,缩短
+5127,661793,H8 H7 G7 F6 G9 H6 I6 J6 I9 G6 J9,5127,23,21,21,,21,map/v85/rapfi.csv#2812,0,缩短
+5137,405343,H8 H7 G7 F6 G9 H6 I6 I7 J8,5137,31,29,29,,29,map/v85/rapfi.csv#4922,0,缩短
+5139,661516,H8 H7 G7 F6 G9 H6 I6 I8 J9 L3 I7,5139,29,27,27,27,27,map/v85/rapfi.csv#2823,1,缩短
+5140,931606,H8 H7 G7 F6 G9 H6 I6 I8 J9 L3 I7 F10 I9,5140,29,27,27,,27,map/v85/rapfi.csv#2824,0,缩短
+5142,661518,H8 H7 G7 F6 G9 H6 I6 I8 J9 J3 I7,5142,29,25,25,,25,map/v85/rapfi.csv#2826,0,缩短
+5143,661797,H8 H7 G7 F6 G9 H6 I6 I8 J9 I3 I9,5143,25,23,23,,23,map/v85/rapfi.csv#2827,0,缩短
+5144,661520,H8 H7 G7 F6 G9 H6 I6 I8 J9 H3 I7,5144,31,29,29,,29,map/v85/rapfi.csv#4715,0,缩短
+5145,661521,H8 H7 G7 F6 G9 H6 I6 I8 J9 G3 I7,5145,29,27,27,27,27,map/v85/rapfi.csv#2829,1,缩短
+5146,931878,H8 H7 G7 F6 G9 H6 I6 I8 J9 G3 I7 J6 G10,5146,29,27,27,,27,map/v85/rapfi.csv#2830,0,缩短
+5147,661522,H8 H7 G7 F6 G9 H6 I6 I8 J9 F3 I7,5147,29,25,25,25,25,map/v85/rapfi.csv#2831,1,缩短
+5148,930639,H8 H7 G7 F6 G9 H6 I6 I8 J9 F3 I7 F10 J7,5148,27,25,25,,25,map/v85/rapfi.csv#2832,0,缩短
+5151,661524,H8 H7 G7 F6 G9 H6 I6 I8 J9 D3 I7,5151,31,25,25,,25,map/v85/rapfi.csv#2835,0,缩短
+5153,930652,H8 H7 G7 F6 G9 H6 I6 I8 J9 C3 I7 F10 J7,5153,27,25,25,,25,map/v85/rapfi.csv#2837,0,缩短
+5154,927914,H8 H7 G7 F6 G9 H6 I6 I8 J9 C3 I7 J6 J10,5154,27,25,25,,25,map/v85/rapfi.csv#2838,0,缩短
+5155,661787,H8 H7 G7 F6 G9 H6 I6 I8 J9 M4 I9,5155,27,25,25,,25,map/v85/rapfi.csv#2840,0,缩短
+5156,661526,H8 H7 G7 F6 G9 H6 I6 I8 J9 L4 I7,5156,27,25,25,25,25,map/v85/rapfi.csv#4716,1,缩短
+5157,930625,H8 H7 G7 F6 G9 H6 I6 I8 J9 L4 I7 F10 J7,5157,27,25,25,,25,map/v85/rapfi.csv#2841,0,缩短
+5158,661527,H8 H7 G7 F6 G9 H6 I6 I8 J9 K4 I7,5158,31,29,29,27,29,map/v85/rapfi.csv#2842,1,缩短
+5159,930627,H8 H7 G7 F6 G9 H6 I6 I8 J9 K4 I7 F10 J7,5159,31,27,27,,27,map/v85/rapfi.csv#2843,0,缩短
+5160,656811,H8 H7 G7 F6 G9 H6 I6 I8 J9 J4 J10,5160,27,25,25,,25,map/v85/rapfi.csv#2844,0,缩短
+5162,931611,H8 H7 G7 F6 G9 H6 I6 I8 J9 I4 I7 J6 I9,5162,27,25,25,,25,map/v85/rapfi.csv#2846,0,缩短
+5164,661802,H8 H7 G7 F6 G9 H6 I6 I8 J9 H4 I9,5164,27,25,25,,25,map/v85/rapfi.csv#2848,0,缩短
+5166,931616,H8 H7 G7 F6 G9 H6 I6 I8 J9 G4 I7 J6 I9,5166,29,25,25,,25,map/v85/rapfi.csv#2850,0,缩短
+5167,661531,H8 H7 G7 F6 G9 H6 I6 I8 J9 F4 I7,5167,31,25,25,27,27,map/v85/rapfi.csv#2851,1,缩短
+5168,927922,H8 H7 G7 F6 G9 H6 I6 I8 J9 F4 I7 F10 J10,5168,31,27,27,,27,map/v85/rapfi.csv#2852,0,缩短
+5171,930856,H8 H7 G7 F6 G9 H6 I6 I8 J9 E4 I7 F10 G6,5171,31,29,29,,29,map/v85/rapfi.csv#2855,0,缩短
+5172,656827,H8 H7 G7 F6 G9 H6 I6 I8 J9 D4 J10,5172,27,25,25,,25,map/v85/rapfi.csv#2856,0,缩短
+5173,661534,H8 H7 G7 F6 G9 H6 I6 I8 J9 C4 I7,5173,27,25,25,,25,map/v85/rapfi.csv#2857,0,缩短
+5174,661535,H8 H7 G7 F6 G9 H6 I6 I8 J9 L5 I7,5174,31,29,29,29,29,map/v85/rapfi.csv#2858,1,缩短
+5175,927879,H8 H7 G7 F6 G9 H6 I6 I8 J9 L5 I7 F10 J10,5175,31,31,29,,29,rapfi.csv#51,0,缩短
+5178,661796,H8 H7 G7 F6 G9 H6 I6 I8 J9 I5 I9,5178,25,23,23,,23,map/v85/rapfi.csv#2862,0,缩短
+5185,661816,H8 H7 G7 F6 G9 H6 I6 I8 J9 E5 I9,5185,31,23,23,,23,map/v85/rapfi.csv#2869,0,缩短
+5186,661819,H8 H7 G7 F6 G9 H6 I6 I8 J9 D5 I9,5186,29,23,23,,23,map/v85/rapfi.csv#2870,0,缩短
+5187,661542,H8 H7 G7 F6 G9 H6 I6 I8 J9 C5 I7,5187,29,27,27,,27,map/v85/rapfi.csv#2871,0,缩短
+5188,661786,H8 H7 G7 F6 G9 H6 I6 I8 J9 M6 I9,5188,25,23,23,,23,map/v85/rapfi.csv#2872,0,缩短
+5190,661545,H8 H7 G7 F6 G9 H6 I6 I8 J9 K6 I7,5190,31,29,29,27,29,map/v85/rapfi.csv#4724,1,缩短
+5191,928939,H8 H7 G7 F6 G9 H6 I6 I8 J9 K6 I7 J6 F10,5191,31,27,27,,27,map/v85/rapfi.csv#2875,0,缩短
+5192,661792,H8 H7 G7 F6 G9 H6 I6 I8 J9 J6 I9,5192,25,23,23,,23,map/v85/rapfi.csv#2876,0,缩短
+5197,912769,H8 H7 G7 F6 G9 H6 I6 I8 J9 G6 J10 D6 E6,5197,31,29,29,,29,map/v85/rapfi.csv#4731,0,缩短
+5199,928034,H8 H7 G7 F6 G9 H6 I6 I8 J9 G6 J10 I9 F10,5199,31,29,29,29,29,map/v85/rapfi.csv#4730,6,缩短
+5467,1208048,H8 H7 G7 F6 G9 H6 I6 I8 J9 G6 J10 I9 F10 I7 I10,5467,31,29,29,29,29,map/v85/rapfi.csv#4732,106,缩短
+5538,1445347,H8 H7 G7 F6 G9 H6 I6 I8 J9 G6 J10 I9 F10 I7 I10 F5 E4,5538,31,29,29,29,29,map/v85/rapfi.csv#3222,131,缩短
+5609,1712756,H8 H7 G7 F6 G9 H6 I6 I8 J9 G6 J10 I9 F10 I7 I10 F5 E4 D6 E6,5609,31,29,29,,29,map/v85/rapfi.csv#3293,0,缩短
+5688,1473128,H8 H7 G7 F6 G9 H6 I6 I8 J9 G6 J10 I9 F10 I7 I10 D6 E6,5688,31,29,29,,29,map/v85/rapfi.csv#3374,0,缩短
+5704,1192086,H8 H7 G7 F6 G9 H6 I6 I8 J9 G6 J10 I9 F10 D6 E6,5704,31,29,29,,29,map/v85/rapfi.csv#4733,0,缩短
+5705,1169757,H8 H7 G7 F6 G9 H6 I6 I8 J9 G6 J10 I9 F10 F5 E4,5705,31,29,29,29,29,map/v85/rapfi.csv#4735,4,缩短
+5707,1444405,H8 H7 G7 F6 G9 H6 I6 I8 J9 G6 J10 I9 F10 F5 E4 D6 E6,5707,31,29,29,,29,map/v85/rapfi.csv#3391,0,缩短
+5720,656828,H8 H7 G7 F6 G9 H6 I6 I8 J9 C6 J10,5720,27,25,25,,25,map/v85/rapfi.csv#3404,0,缩短
+5721,661785,H8 H7 G7 F6 G9 H6 I6 I8 J9 M7 I9,5721,27,25,25,,25,map/v85/rapfi.csv#3406,0,缩短
+5723,926318,H8 H7 G7 F6 G9 H6 I6 I8 J9 L7 I7 F10 H5,5723,31,29,27,,27,v85/edge_audit.csv#6501,0,缩短
+5724,931605,H8 H7 G7 F6 G9 H6 I6 I8 J9 L7 I7 J6 I9,5724,27,25,25,,25,map/v85/rapfi.csv#3409,0,缩短
+5731,660356,H8 H7 G7 F6 G9 H6 I6 I8 J9 I7 J8,5731,31,29,29,,29,map/v85/rapfi.csv#4927,0,缩短
+5738,661556,H8 H7 G7 F6 G9 H6 I6 I8 J9 E7 I7,5738,31,29,29,29,29,map/v85/rapfi.csv#3422,2,缩短
+5739,928926,H8 H7 G7 F6 G9 H6 I6 I8 J9 E7 I7 J6 F10,5739,31,25,25,,25,map/v85/rapfi.csv#3423,0,缩短
+5740,931630,H8 H7 G7 F6 G9 H6 I6 I8 J9 E7 I7 F10 I9,5740,31,29,29,,29,map/v85/rapfi.csv#3424,0,缩短
+5743,927911,H8 H7 G7 F6 G9 H6 I6 I8 J9 D7 I7 J6 J10,5743,27,25,25,,25,map/v85/rapfi.csv#3427,0,缩短
+5744,661558,H8 H7 G7 F6 G9 H6 I6 I8 J9 C7 I7,5744,31,27,27,27,27,map/v85/rapfi.csv#3428,1,缩短
+5745,927924,H8 H7 G7 F6 G9 H6 I6 I8 J9 C7 I7 F10 J10,5745,31,27,27,,27,map/v85/rapfi.csv#3429,0,缩短
+5746,661559,H8 H7 G7 F6 G9 H6 I6 I8 J9 M8 I7,5746,29,27,27,,27,map/v85/rapfi.csv#4748,0,缩短
+5747,656804,H8 H7 G7 F6 G9 H6 I6 I8 J9 L8 J10,5747,27,25,25,,25,map/v85/rapfi.csv#3431,0,缩短
+5748,661791,H8 H7 G7 F6 G9 H6 I6 I8 J9 K8 I9,5748,29,27,27,,27,map/v85/rapfi.csv#4749,0,缩短
+5752,661804,H8 H7 G7 F6 G9 H6 I6 I8 J9 G8 I9,5752,31,29,29,,29,map/v85/rapfi.csv#4754,0,缩短
+5754,661564,H8 H7 G7 F6 G9 H6 I6 I8 J9 E8 I7,5754,31,25,25,27,27,map/v85/rapfi.csv#3438,1,缩短
+5755,931629,H8 H7 G7 F6 G9 H6 I6 I8 J9 E8 I7 F10 I9,5755,31,27,27,,27,map/v85/rapfi.csv#3439,0,缩短
+5756,661818,H8 H7 G7 F6 G9 H6 I6 I8 J9 D8 I9,5756,27,23,23,,23,map/v85/rapfi.csv#3440,0,缩短
+5757,661566,H8 H7 G7 F6 G9 H6 I6 I8 J9 C8 I7,5757,29,25,25,,25,map/v85/rapfi.csv#3441,0,缩短
+5759,927872,H8 H7 G7 F6 G9 H6 I6 I8 J9 M9 I7 J6 J10,5759,27,25,25,,25,map/v85/rapfi.csv#3443,0,缩短
+5762,931604,H8 H7 G7 F6 G9 H6 I6 I8 J9 L9 I7 J6 I9,5762,27,25,25,,25,map/v85/rapfi.csv#3446,0,缩短
+5765,930629,H8 H7 G7 F6 G9 H6 I6 I8 J9 K9 I7 F10 J7,5765,31,29,29,,29,map/v85/rapfi.csv#4756,0,缩短
+5766,661068,H8 H7 G7 F6 G9 H6 I6 I8 J9 I9 I10,5766,29,27,27,,27,map/v85/rapfi.csv#4758,0,缩短
+5767,661823,H8 H7 G7 F6 G9 H6 I6 I8 J9 H9 G10,5767,29,29,27,,27,v85/edge_audit.csv#5916,0,缩短
+5771,661573,H8 H7 G7 F6 G9 H6 I6 I8 J9 D9 I7,5771,29,27,27,27,27,map/v85/rapfi.csv#3455,1,缩短
+5772,931633,H8 H7 G7 F6 G9 H6 I6 I8 J9 D9 I7 F10 I9,5772,29,27,27,,27,map/v85/rapfi.csv#3456,0,缩短
+5773,661821,H8 H7 G7 F6 G9 H6 I6 I8 J9 C9 I9,5773,29,25,25,,25,map/v85/rapfi.csv#3457,0,缩短
+5774,661784,H8 H7 G7 F6 G9 H6 I6 I8 J9 M10 I9,5774,25,23,23,,23,map/v85/rapfi.csv#3458,0,缩短
+5776,661577,H8 H7 G7 F6 G9 H6 I6 I8 J9 K10 I7,5776,31,29,29,29,29,map/v85/rapfi.csv#3460,1,缩短
+5777,926321,H8 H7 G7 F6 G9 H6 I6 I8 J9 K10 I7 F10 H5,5777,31,29,29,,29,map/v85/rapfi.csv#3461,0,缩短
+5797,925685,H8 H7 G7 F6 G9 H6 I6 I8 J9 G10 J7 J6 K8,5797,27,25,25,,25,map/v85/rapfi.csv#3483,0,缩短
+5808,656817,H8 H7 G7 F6 G9 H6 I6 I8 J9 F10 J10,5808,29,27,27,,27,map/v85/rapfi.csv#4765,0,缩短
+5809,656822,H8 H7 G7 F6 G9 H6 I6 I8 J9 E10 J10,5809,27,25,25,,25,map/v85/rapfi.csv#3493,0,缩短
+5811,661783,H8 H7 G7 F6 G9 H6 I6 I8 J9 M11 I9,5811,29,25,25,,25,map/v85/rapfi.csv#3494,0,缩短
+5812,661586,H8 H7 G7 F6 G9 H6 I6 I8 J9 L11 I7,5812,29,27,27,27,27,map/v85/rapfi.csv#3496,1,缩短
+5816,656809,H8 H7 G7 F6 G9 H6 I6 I8 J9 J11 J10,5816,31,29,29,,29,map/v85/rapfi.csv#3500,0,缩短
+5817,661589,H8 H7 G7 F6 G9 H6 I6 I8 J9 I11 I7,5817,31,29,29,27,29,map/v85/rapfi.csv#4767,1,缩短
+5818,930632,H8 H7 G7 F6 G9 H6 I6 I8 J9 I11 I7 F10 J7,5818,31,27,27,,27,map/v85/rapfi.csv#3503,0,缩短
+5819,661799,H8 H7 G7 F6 G9 H6 I6 I8 J9 H11 I9,5819,27,25,25,,25,map/v85/rapfi.csv#3502,0,缩短
+5820,661591,H8 H7 G7 F6 G9 H6 I6 I8 J9 G11 I7,5820,31,29,29,29,29,map/v85/rapfi.csv#4768,1,缩短
+5821,927896,H8 H7 G7 F6 G9 H6 I6 I8 J9 G11 I7 J6 J10,5821,31,31,29,,29,rapfi.csv#53,0,缩短
+5822,661592,H8 H7 G7 F6 G9 H6 I6 I8 J9 F11 I7,5822,31,29,29,29,29,map/v85/rapfi.csv#3507,2,缩短
+5823,931889,H8 H7 G7 F6 G9 H6 I6 I8 J9 F11 I7 J6 G10,5823,29,27,27,,27,map/v85/rapfi.csv#3506,0,缩短
+5824,927707,H8 H7 G7 F6 G9 H6 I6 I8 J9 F11 I7 F10 J6,5824,31,29,29,,29,map/v85/rapfi.csv#4769,0,缩短
+5827,930650,H8 H7 G7 F6 G9 H6 I6 I8 J9 D11 I7 F10 J7,5827,29,25,25,,25,map/v85/rapfi.csv#3510,0,缩短
+5828,661594,H8 H7 G7 F6 G9 H6 I6 I8 J9 C11 I7,5828,29,27,27,,27,map/v85/rapfi.csv#3512,0,缩短
+5829,661782,H8 H7 G7 F6 G9 H6 I6 I8 J9 M12 I9,5829,31,25,25,,25,map/v85/rapfi.csv#3513,0,缩短
+5830,656802,H8 H7 G7 F6 G9 H6 I6 I8 J9 L12 J10,5830,27,25,25,,25,map/v85/rapfi.csv#3515,0,缩短
+5831,656805,H8 H7 G7 F6 G9 H6 I6 I8 J9 K12 J10,5831,27,25,25,,25,map/v85/rapfi.csv#3514,0,缩短
+5832,661598,H8 H7 G7 F6 G9 H6 I6 I8 J9 J12 I7,5832,31,29,29,29,29,map/v85/rapfi.csv#3516,2,缩短
+5834,927708,H8 H7 G7 F6 G9 H6 I6 I8 J9 J12 I7 F10 J6,5834,31,31,29,,29,rapfi.csv#56,0,缩短
+5835,661599,H8 H7 G7 F6 G9 H6 I6 I8 J9 I12 I7,5835,27,25,25,,25,map/v85/rapfi.csv#4771,0,缩短
+5837,661803,H8 H7 G7 F6 G9 H6 I6 I8 J9 G12 I9,5837,25,23,23,,23,map/v85/rapfi.csv#4770,0,缩短
+5839,930643,H8 H7 G7 F6 G9 H6 I6 I8 J9 F12 I7 F10 J7,5839,29,25,25,,25,map/v85/rapfi.csv#3523,0,缩短
+5841,661604,H8 H7 G7 F6 G9 H6 I6 I8 J9 D12 I7,5841,27,25,25,25,25,map/v85/rapfi.csv#4772,1,缩短
+5842,930651,H8 H7 G7 F6 G9 H6 I6 I8 J9 D12 I7 F10 J7,5842,27,27,25,,25,v85/edge_audit.csv#6568,0,缩短
+5859,403062,H8 H7 G7 F6 G9 H6 I6 G10 I7,5859,29,27,27,,27,map/v85/rapfi.csv#3543,0,缩短
+5866,403044,H8 H7 G7 F6 G9 H6 I6 F8 I7,5866,27,25,25,,25,map/v85/rapfi.csv#4775,0,缩短
+5884,403028,H8 H7 G7 F6 G9 H6 I6 D6 I7,5884,25,23,23,,23,map/v85/rapfi.csv#3570,0,缩短
+5908,661369,H8 H7 G7 F6 G9 G6 I7 F10 I8 C3 I6,5908,25,21,21,,21,map/v85/rapfi.csv#3592,0,缩短
+5909,664148,H8 H7 G7 F6 G9 G6 I7 F10 I8 C6 F8,5909,25,19,19,,19,map/v85/rapfi.csv#3593,0,缩短
+5910,661460,H8 H7 G7 F6 G9 G6 I7 F10 I8 C9 I6,5910,23,21,21,,21,map/v85/rapfi.csv#3594,0,缩短
+5911,661468,H8 H7 G7 F6 G9 G6 I7 F10 I8 C10 I6,5911,23,21,21,,21,map/v85/rapfi.csv#3595,0,缩短
+5912,661481,H8 H7 G7 F6 G9 G6 I7 F10 I8 C13 I6,5912,23,21,21,,21,map/v85/rapfi.csv#3596,0,缩短
+5913,661367,H8 H7 G7 F6 G9 G6 I7 F10 I8 D3 I6,5913,25,23,23,,23,map/v85/rapfi.csv#3597,0,缩短
+5916,661449,H8 H7 G7 F6 G9 G6 I7 F10 I8 D7 I6,5916,23,21,21,,21,map/v85/rapfi.csv#3600,0,缩短
+5917,661467,H8 H7 G7 F6 G9 G6 I7 F10 I8 D10 I6,5917,23,21,21,,21,map/v85/rapfi.csv#3601,0,缩短
+5918,661474,H8 H7 G7 F6 G9 G6 I7 F10 I8 D11 I6,5918,31,23,23,,23,map/v85/rapfi.csv#3602,0,缩短
+5919,661479,H8 H7 G7 F6 G9 G6 I7 F10 I8 D12 I6,5919,23,21,21,,21,map/v85/rapfi.csv#3603,0,缩短
+5920,661382,H8 H7 G7 F6 G9 G6 I7 F10 I8 E4 I6,5920,25,23,23,,23,map/v85/rapfi.csv#3604,0,缩短
+5961,661454,H8 H7 G7 F6 G9 G6 I7 F10 I8 E8 I6,5961,23,21,21,,21,map/v85/rapfi.csv#3646,0,缩短
+5963,661466,H8 H7 G7 F6 G9 G6 I7 F10 I8 E10 I6,5963,31,23,23,,23,map/v85/rapfi.csv#3647,0,缩短
+5964,661473,H8 H7 G7 F6 G9 G6 I7 F10 I8 E11 I6,5964,23,21,21,,21,map/v85/rapfi.csv#3648,0,缩短
+5965,661478,H8 H7 G7 F6 G9 G6 I7 F10 I8 E12 I6,5965,23,21,21,,21,map/v85/rapfi.csv#3650,0,缩短
+5966,661396,H8 H7 G7 F6 G9 G6 I7 F10 I8 F5 I6,5966,25,23,23,,23,map/v85/rapfi.csv#3649,0,缩短
+5967,661453,H8 H7 G7 F6 G9 G6 I7 F10 I8 F8 I6,5967,31,29,29,,29,map/v85/rapfi.csv#3651,0,缩短
+5968,661472,H8 H7 G7 F6 G9 G6 I7 F10 I8 F11 I6,5968,23,21,21,,21,map/v85/rapfi.csv#3652,0,缩短
+5969,661379,H8 H7 G7 F6 G9 G6 I7 F10 I8 G4 I6,5969,23,21,21,,21,map/v85/rapfi.csv#3653,0,缩短
+5970,661452,H8 H7 G7 F6 G9 G6 I7 F10 I8 G8 I6,5970,27,23,23,,23,map/v85/rapfi.csv#3654,0,缩短
+5971,661378,H8 H7 G7 F6 G9 G6 I7 F10 I8 H4 I6,5971,23,21,21,,21,map/v85/rapfi.csv#3655,0,缩短
+5972,661393,H8 H7 G7 F6 G9 G6 I7 F10 I8 H5 I6,5972,23,21,21,,21,map/v85/rapfi.csv#3656,0,缩短
+5974,661457,H8 H7 G7 F6 G9 G6 I7 F10 I8 H9 I6,5974,23,21,21,,21,map/v85/rapfi.csv#3658,0,缩短
+5975,661471,H8 H7 G7 F6 G9 G6 I7 F10 I8 H11 I6,5975,23,21,21,,21,map/v85/rapfi.csv#3659,0,缩短
+5976,661360,H8 H7 G7 F6 G9 G6 I7 F10 I8 I3 I6,5976,23,21,21,,21,map/v85/rapfi.csv#3660,0,缩短
+5977,664521,H8 H7 G7 F6 G9 G6 I7 F10 I8 I5 G8,5977,25,23,23,,23,map/v85/rapfi.csv#3661,0,缩短
+5979,661470,H8 H7 G7 F6 G9 G6 I7 F10 I8 I11 I6,5979,23,21,21,,21,map/v85/rapfi.csv#3663,0,缩短
+5980,661480,H8 H7 G7 F6 G9 G6 I7 F10 I8 I13 I6,5980,23,21,21,,21,map/v85/rapfi.csv#3664,0,缩短
+5981,661358,H8 H7 G7 F6 G9 G6 I7 F10 I8 J3 I6,5981,23,21,21,,21,map/v85/rapfi.csv#3665,0,缩短
+5984,661448,H8 H7 G7 F6 G9 G6 I7 F10 I8 J7 I6,5984,23,21,21,,21,map/v85/rapfi.csv#3668,0,缩短
+5985,661456,H8 H7 G7 F6 G9 G6 I7 F10 I8 J9 I6,5985,23,21,21,,21,map/v85/rapfi.csv#3669,0,缩短
+5986,661463,H8 H7 G7 F6 G9 G6 I7 F10 I8 J10 I6,5986,27,21,21,,21,map/v85/rapfi.csv#3670,0,缩短
+5987,661475,H8 H7 G7 F6 G9 G6 I7 F10 I8 J12 I6,5987,23,21,21,,21,map/v85/rapfi.csv#3671,0,缩短
+5988,661373,H8 H7 G7 F6 G9 G6 I7 F10 I8 K4 I6,5988,23,21,21,,21,map/v85/rapfi.csv#3672,0,缩短
+5991,661455,H8 H7 G7 F6 G9 G6 I7 F10 I8 K9 I6,5991,25,21,21,,21,map/v85/rapfi.csv#3675,0,缩短
+5992,661371,H8 H7 G7 F6 G9 G6 I7 F10 I8 L4 I6,5992,23,21,21,,21,map/v85/rapfi.csv#3676,0,缩短
+5993,661387,H8 H7 G7 F6 G9 G6 I7 F10 I8 L5 I6,5993,23,21,21,,21,map/v85/rapfi.csv#3677,0,缩短
+5994,661450,H8 H7 G7 F6 G9 G6 I7 F10 I8 L8 I6,5994,29,21,21,,21,map/v85/rapfi.csv#3678,0,缩短
+5995,661461,H8 H7 G7 F6 G9 G6 I7 F10 I8 L10 I6,5995,23,21,21,,21,map/v85/rapfi.csv#3679,0,缩短
+5996,661469,H8 H7 G7 F6 G9 G6 I7 F10 I8 L11 I6,5996,23,21,21,,21,map/v85/rapfi.csv#3680,0,缩短
+6030,661408,H8 H7 G7 F6 G9 G6 I7 J6 I8 J8 I6,6030,29,25,25,,25,map/v85/rapfi.csv#3714,0,缩短
+6037,664525,H8 H7 G7 F6 G9 G6 I7 J6 I8 I5 G8,6037,25,23,23,,23,map/v85/rapfi.csv#3721,0,缩短
+6304,929627,H8 H7 G7 F6 G9 G6 I7 J6 I8 G8 H6 F9 I6,6304,31,27,27,,27,map/v85/rapfi.csv#4789,0,缩短
+6352,176416,H8 H7 G7 F6 G9 G8 F10,6352,31,29,29,29,29,map/v85/rapfi.csv#4931,2,缩短
+6355,396187,H8 H7 G7 F6 G9 G8 F10 E11 F9,6355,31,31,29,29,29,rapfi.csv#135,105,缩短
+6392,656151,H8 H7 G7 F6 G9 G8 F10 E11 F9 H9 I10,6392,31,29,29,,29,map/v85/rapfi.csv#4932,0,缩短
+6424,927699,H8 H7 G7 F6 G9 G8 F10 E11 F9 E9 H10 F8 I9,6424,25,23,23,,23,map/v85/rapfi.csv#4108,0,缩短
+6428,920800,H8 H7 G7 F6 G9 G8 F10 E11 F9 E9 H10 F11 I11,6428,29,23,23,,23,map/v85/rapfi.csv#4113,0,缩短
+6442,656170,H8 H7 G7 F6 G9 G8 F10 E11 F9 D10 I9,6442,27,25,25,,25,map/v85/rapfi.csv#4129,0,缩短
+6471,180891,H8 H7 G7 F6 G9 G10 F8,6471,27,25,25,,25,map/v85/rapfi.csv#4796,0,缩短
+6476,180857,H8 H7 G7 F6 G9 F5 F8,6476,23,21,21,,21,map/v85/rapfi.csv#4798,0,缩短
+6488,183038,H8 H7 G7 F6 G9 E7 G8,6488,19,17,17,,17,map/v85/rapfi.csv#4172,0,缩短
+6489,183051,H8 H7 G7 F6 G9 E8 G8,6489,23,19,19,,19,map/v85/rapfi.csv#4173,0,缩短
+6523,183798,H8 H7 G7 E9 I8 K8 G8,6523,19,17,17,,17,map/v85/rapfi.csv#4205,0,缩短
+6524,30954,H8 H7 G7 E8 G9,6524,27,25,25,19,25,map/v85/rapfi.csv#4816,2,缩短
+6526,30176,H8 H7 G7 E7 G8,6526,27,23,23,,23,map/v85/rapfi.csv#4818,0,缩短
+6529,31351,H8 H7 G7 E5 I9,6529,27,25,25,25,25,map/v85/rapfi.csv#4820,2,缩短
+6530,184741,H8 H7 G7 E5 I9 J10 G9,6530,27,25,25,25,25,map/v85/rapfi.csv#4821,2,缩短
+6531,399915,H8 H7 G7 E5 I9 J10 G9 I8 F10,6531,27,27,25,,25,v85/edge_audit.csv#7158,0,缩短
+6532,408820,H8 H7 G7 E5 I9 J10 G9 H6 G8,6532,19,17,17,,17,map/v85/rapfi.csv#4213,0,缩短
+6535,184751,H8 H7 G7 E4 I9 J10 G9,6535,29,25,25,23,25,map/v74/check/rapfi.csv#3579,2,缩短
+6537,409366,H8 H7 G7 E4 I9 J10 G9 H6 I8,6537,21,17,17,,17,map/v74/check/rapfi.csv#2667,0,缩短
+6538,30141,H8 H7 G7 D11 G8,6538,21,19,19,17,19,map/v85/rapfi.csv#4822,1,缩短
+6539,182960,H8 H7 G7 D11 G8 H9 G9,6539,19,17,17,,17,map/v85/rapfi.csv#4218,0,缩短
+6540,30129,H8 H7 G7 D10 G8,6540,23,21,21,17,21,map/v85/rapfi.csv#4823,1,缩短
+6542,30120,H8 H7 G7 D9 G8,6542,23,21,21,,21,map/v85/rapfi.csv#4824,0,缩短
+6544,182994,H8 H7 G7 D8 G8 H9 G9,6544,19,17,17,,17,map/v85/rapfi.csv#4222,0,缩短
+6546,182982,H8 H7 G7 D7 G8 H9 G9,6546,21,17,17,,17,map/v85/rapfi.csv#4224,0,缩短
+6549,176297,H8 H7 G7 D5 F6 E5 I7,6549,29,27,27,19,27,map/v85/rapfi.csv#4937,1,缩短
+6550,30059,H8 H7 G7 D4 G8,6550,21,19,19,17,19,map/v85/rapfi.csv#4830,1,缩短
+6552,30038,H8 H7 G7 A15 G8,6552,21,19,19,,19,map/v85/rapfi.csv#4831,0,缩短
+6553,30026,H8 H7 G7 A1 G8,6553,21,19,19,,19,map/v85/rapfi.csv#4832,0,缩短

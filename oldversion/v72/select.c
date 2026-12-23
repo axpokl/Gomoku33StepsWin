@@ -3,7 +3,7 @@
 #include <process.h>
 #include "../v65/board.h"
 #include "../v68/threat.h"
-#define ROOT "map/wl_h8_blackleaf_fast_few_sym_same"
+#define ROOT "map/v65-v68/wl_h8_blackleaf_fast_few_sym_same"
 #define BOOK ROOT "_plus2"
 #define REPORT BOOK "_vct70"
 typedef struct {Board b; int raw,ply,view,first,n,in,parent,frame,w,m;Result fast,best;int retry;} Row;

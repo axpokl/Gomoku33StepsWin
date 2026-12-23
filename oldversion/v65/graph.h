@@ -1,5 +1,5 @@
 #include "board.h"
-#define ROOT "map/wl"
+#define ROOT "map/original/wl"
 #define INF 9999
 #define MAXDB 1350000
 #define HSIZE (1<<22)
@@ -84,7 +84,7 @@ static void expand(int id){
 static int total(int id){Node *s=db+id;return abs(s->v)==10000?INF:s->ply+30000-abs(s->v);}
 
 #define SRC ROOT "_h8"
-#define CLEAN SRC "_blackleaf"
+#define CLEAN "map/v65-v68/wl_h8_blackleaf"
 #define FAST CLEAN "_fast"
 #define BEST FAST "_few"
 #define SYM BEST "_sym"

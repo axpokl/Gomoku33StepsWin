@@ -2,7 +2,7 @@
 #define main layers73_unused
 #include "../v73/layers.c"
 #undef main
-#define MAP75 "map/wl_v74_h8_33_mono_fast_few_sym_same_v75"
+#define MAP75 "map/v74/wl_v74_h8_33_mono_fast_few_sym_same_v75"
 static Board pos76;
 static int ply76,limit76,history76[N],id76=-1;
 static int number76(const char *s,int high){

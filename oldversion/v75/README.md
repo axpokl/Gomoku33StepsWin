@@ -2,11 +2,11 @@
 
 # v75 全盘防点、默认应手和一次扩展
 
-基准为 map/wl_v74_h8_33_mono_fast_few_sym_same，保持 v74 原始 2747 个节点的 ID 和原始手数。下述输出后缀均附在这个基准名称后。没有修改旧谱。
+基准为 map/v74/wl_v74_h8_33_mono_fast_few_sym_same，保持 v74 原始 2747 个节点的 ID 和原始手数。下述输出后缀均附在这个基准名称后。没有修改旧谱。
 
 ## 复现
 
-在项目根目录使用 MinGW GCC。默认复用本次保存的两份 Rapfi 选点记录，重新做全部 VCT 搜索、扩展、回标和导出。最后一行使用 Node.js 检查 CSV 与 TREE 的编号、棋盘、手数、应手覆盖和回标，读取 map/wl_v74_excluded.csv 并输出 _v75_old_gaps_pending.csv，单列 v74 已知缺口中尚未解决的防点。
+在项目根目录使用 MinGW GCC。默认复用本次保存的两份 Rapfi 选点记录，重新做全部 VCT 搜索、扩展、回标和导出。最后一行使用 Node.js 检查 CSV 与 TREE 的编号、棋盘、手数、应手覆盖和回标，读取 map/v74/wl_v74_excluded.csv 并输出 _v75_old_gaps_pending.csv，单列 v74 已知缺口中尚未解决的防点。
 
 ```powershell
 gcc -O3 -std=gnu11 oldversion/v75/expand.c -o expand75.exe

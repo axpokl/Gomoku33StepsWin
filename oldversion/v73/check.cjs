@@ -1,4 +1,4 @@
-const fs=require('fs'),ok=require('assert'),base='map/wl_h8_blackleaf_fast_few_sym_same_v73';
+const fs=require('fs'),ok=require('assert'),base='map/v65-v68/wl_h8_blackleaf_fast_few_sym_same_v73';
 function rows(ext,cb){const s=fs.readFileSync(base+ext+'.csv','ascii').trimEnd();let p=s.indexOf('\n')+1;while(p<s.length){let e=s.indexOf('\n',p);if(e<0)e=s.length;cb(s.slice(p,e).trimEnd().split(','));p=e+1}}
 const orig=[],first=[],pending=new Set(),coords=new Set(Array.from({length:225},(_,i)=>String.fromCharCode(97+i%15)+(1+Math.floor(i/15))));
 let pass=[0,0,0],lf=[0,0,0],st1=0,st12=0,st2=0,total2=0,capfail=0,alone=0,aiPending=0;

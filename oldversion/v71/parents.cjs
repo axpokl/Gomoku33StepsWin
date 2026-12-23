@@ -1,4 +1,4 @@
-const fs=require('fs'),base="map/wl_h8_blackleaf_fast_few_sym_same_plus2_plus2",read=s=>fs.readFileSync(base+s+".csv","utf8").trim().split(/\r?\n/).slice(1).map(x=>x.split(","));
+const fs=require('fs'),base="map/v65-v68/wl_h8_blackleaf_fast_few_sym_same_plus2_plus2",read=s=>fs.readFileSync(base+s+".csv","utf8").trim().split(/\r?\n/).slice(1).map(x=>x.split(","));
 let r=read("_rapfi_added_pending"),a=new Set(read("_rapfi_added").map(x=>x[0])),v=read("_vct71_pending");
 let ids=read('_rapfi_parents'),baseRows=read(''),mis=new Set(r.map(x=>x[0]));
 let counts={};for(let x of v){if(!a.has(x[0]))throw Error("missing reference");let y=counts[x[1]]??=[0,0,0,0];y[0]++;y[1]+=+(x[5]=='LIMIT');y[2]+=+(x[6]>33);y[3]+=+mis.has(x[0]);}

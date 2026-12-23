@@ -12,7 +12,7 @@
 #include <io.h>
 #include <fcntl.h>
 #define CAP 3400000
-#define FILE_NAME "map/wl_rapfi.csv"
+#define FILE_NAME "map/v65-v68/wl_rapfi.csv"
 #define HEADER "source_index,ply,turn,board_tag,node_limit,depth,ev,move,winner,plies,total,within_33\n"
 #define CHECK(q) do { if(!(q)){printf("Failed at %d: %s (win32=%lu)\n",__LINE__,#q,GetLastError());exit(2);} } while(0)
 #define F "wl_h8_blackleaf_fast_few"
@@ -41,7 +41,7 @@ static void load(void){
  CHECK(db&&order&&jobs);
  char line[4096]; int raw,id,ply,pass,within,bound;char who,status[20];
  for(int i=0;i<7;i++){
-  char path[180];sprintf(path,"map/%s_vct.csv",books[i]);FILE *f=fopen(path,"r");CHECK(f&&fgets(line,sizeof line,f));
+  char path[180];sprintf(path,"map/%s/%s_vct.csv",i<5?"v65-v68":"original",books[i]);FILE *f=fopen(path,"r");CHECK(f&&fgets(line,sizeof line,f));
   while(fgets(line,sizeof line,f)){
    CHECK(sscanf(line,"%d,%d,%d,%c,%d,%19[^,],%*d,%d,%d",&id,&raw,&ply,&who,&pass,status,&bound,&within)==8);
    CHECK(raw>=0&&raw<CAP&&ply>0&&ply<225&&who==(ply%2?'B':'W')&&within==(pass&&bound<=33));
@@ -51,7 +51,7 @@ static void load(void){
   }
   CHECK(feof(f));fclose(f);ends[i]=n;
  }
- FILE *f=fopen("map/wl.csv","r");CHECK(f&&fgets(line,sizeof line,f));int found=0;
+ FILE *f=fopen("map/original/wl.csv","r");CHECK(f&&fgets(line,sizeof line,f));int found=0;
  while(fgets(line,sizeof line,f)){
   raw=atoi(line);CHECK(raw>=0&&raw<CAP);Pos *p=db+raw;if(!p->ply)continue;
   char *s=strstr(line,"f-15-15-");CHECK(s&&!p->moves);s+=8;
@@ -101,7 +101,7 @@ static void resume_from(const char *input){
  }
  CHECK(feof(f));fclose(f);
 }
-#define DETAIL "map/wl_rapfi_deep.tmp"
+#define DETAIL "map/v65-v68/wl_rapfi_deep.tmp"
 static void resume(void){resume_from(FILE_NAME);resume_from(DETAIL);}
 static void launch(Engine *e){
  SECURITY_ATTRIBUTES sa={sizeof sa,NULL,TRUE};HANDLE ri,wi,ro,wo;
@@ -224,7 +224,7 @@ static int focus_view(Pos *p,const char *b,const char *w){
 /* Output actual paths still lacking a 33-ply bound, with a legal white reply
    expressed in each path's own orientation (not the database orientation). */
 static void pending_paths(void){
- FILE *f=fopen("map/" F "_paths.csv","r"),*out=fopen("map/" F "_rapfi_pending.csv","w");
+ FILE *f=fopen("map/v65-v68/" F "_paths.csv","r"),*out=fopen("map/v65-v68/" F "_rapfi_pending.csv","w");
  CHECK(f&&out);
  char line[4096],path[1024];CHECK(fgets(line,sizeof line,f));
  fputs("id,same_id,source_index,ply,path,white_move,ev,best_total,result\n",out);
@@ -253,9 +253,9 @@ static void pending_paths(void){
  CHECK(feof(f)&&!fclose(f)&&!fclose(out));printf("Pending paths: %d\n",count);
 }
 static void report(void){
- FILE *sum=fopen("map/wl_rapfi_summary.csv","w");
- FILE *focus=fopen("map/" F "_sym_same_rapfi.csv","w");
- FILE *sm=fopen("map/" F "_sym_same.csv","r");
+ FILE *sum=fopen("map/v65-v68/wl_rapfi_summary.csv","w");
+ FILE *focus=fopen("map/v65-v68/" F "_sym_same_rapfi.csv","w");
+ FILE *sm=fopen("map/v65-v68/" F "_sym_same.csv","r");
  CHECK(sum&&focus&&sm);
  fputs("book,leaves,vct_passed,vct_33,rapfi_checked,new_black_wins,new_within_33,black_wins,win_pct,within_33,within_33_pct,white_wins,unresolved,black_over_33,not_checked,conflict,no_score\n",sum);
  fputs("id,source_index,ply,local_status,local_total,node_limit,ev,move,winner,rapfi_plies,rapfi_total,best_total,within_33,result\n",focus);
@@ -263,7 +263,7 @@ static void report(void){
  int ft=-1;
  for(int i=0;i<7;i++){
   int leaves=0,local=0,local33=0,tested=0,added=0,added33=0,black=0,black33=0,white=0,missing=0,unknown=0,conflict=0,na=0;
-  char path[150];sprintf(path,"map/%s_vct.csv",books[i]);
+  char path[150];sprintf(path,"map/%s/%s_vct.csv",i<5?"v65-v68":"original",books[i]);
   FILE *f=fopen(path,"r");CHECK(f&&fgets(line,sizeof line,f));
   while(fgets(line,sizeof line,f)){
    int id,raw,ply,pass,within,bound;char status[20],who;

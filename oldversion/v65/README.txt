@@ -2,7 +2,7 @@
 
 ## 查看结果
 
-map/wl_vct_summary.csv 汇总六份树谱与原始 wl.csv。每份同名前缀的 _vct.csv 只列叶节点，id 对应棋谱中的 id，source_index 对应原库行号。原始 wl.csv 用 source_index 关联。棋谱 CSV 未改列，便于继续用 verify.exe 核对原内容。
+map/original/wl_vct_summary.csv 汇总六份树谱与原始 wl.csv。每份同名前缀的 _vct.csv 只列叶节点，id 对应棋谱中的 id，source_index 对应原库行号。原始 wl.csv 用 source_index 关联。棋谱 CSV 未改列，便于继续用 verify.exe 核对原内容。
 
 passed 为 1 表示黑方有已找到的强制胜法或已经五连。proof_plies 为从该局面再走的手数上界，total_bound 包含已有手数。未证明时两个数字均为 0。within_33 为 1 表示本次找到了不超过总计 33 手的胜法。0 不能单凭这次搜索判为无法在 33 手内取胜。
 

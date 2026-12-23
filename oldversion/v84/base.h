@@ -15,8 +15,8 @@ static int fields76(char *s,char **r){
  return count;
 }
 #define COUNT83 2747
-#define INPUT83 "map/wl_v74_h8_33_mono_fast_few_sym_same.csv"
-#define OUT83 "map/v74_check/"
+#define INPUT83 "map/v74/wl_v74_h8_33_mono_fast_few_sym_same.csv"
+#define OUT83 "map/v74/check/"
 typedef struct { Board b;int ply,cap,best,spent; char stones[180]; } Row83;
 static Row83 rows83[COUNT83];
 static int ids[COUNT83],n83,mode83,long83,capmode,lo83,hi83;
@@ -38,7 +38,7 @@ static void load83(void){
  CHECK(!fgets(s,sizeof s,f));done(f);
 }
 
-#define DIR84 "map/v74_fill/"
+#define DIR84 "map/v74/fill/"
 #define MAX84 600000
 typedef struct {Board b;int next,id,w,cap,ply,t,book,def;} Slot84;
 static Slot84 slots84[MAX84];

@@ -1,7 +1,7 @@
 #define main previous73
 #include "../v73/layers.c"
 #undef main
-#define BOOK74 "map/wl_v74_h8_33_mono_fast_few_sym_same"
+#define BOOK74 "map/v74/wl_v74_h8_33_mono_fast_few_sym_same"
 #define DEST75 BOOK74 "_v75"
 typedef struct {U def,nullbound;int start,count,omit,missing,prior,late,worst,after,final;} Group75;
 static Group75 initial[MAXO];

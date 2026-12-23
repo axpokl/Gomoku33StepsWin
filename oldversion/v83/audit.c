@@ -16,8 +16,8 @@ static int fields76(char *s,char **r){
  return count;
 }
 #define COUNT83 2747
-#define INPUT83 "map/wl_v74_h8_33_mono_fast_few_sym_same.csv"
-#define OUT83 "map/v74_check/"
+#define INPUT83 "map/v74/wl_v74_h8_33_mono_fast_few_sym_same.csv"
+#define OUT83 "map/v74/check/"
 typedef struct { Board b;int ply,cap,best,spent; char stones[180]; } Row83;
 static Row83 rows83[COUNT83];
 static int ids[COUNT83],n83,mode83,long83,capmode,lo83,hi83;

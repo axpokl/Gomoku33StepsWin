@@ -4,7 +4,7 @@
 
 这个项目想用一份棋谱回答这个问题。人拿到棋谱，能看懂白棋走到哪里、黑棋该怎么应对。电脑拿到同一套策略，能逐步检查每一种防守，算出黑棋最迟多少手获胜。
 
-> **尚未证明 H8 开局 33 手必胜。** 发现旧扩展谱保留了能被白棋反杀的候选招，已回退到 v74 的 2,747 个剪枝局面。已从 v74 开始[逐局复算](map/v74_check/)，并[检查全部白棋防点](map/v74_fill/)。尚有未达到限额的分支。
+> **尚未证明 H8 开局 33 手必胜。** 当前为 [v86 修正剪枝谱](map/v86/README.md)。仍需全盘补白并独立回放所有必要的杀法。
 
 ## 一、最终想做成什么？
 
@@ -133,11 +133,11 @@ H8 也要像其他父节点一样寻找默认杀法，验证全盘每一个白�
 
 ## 五、目前做到哪一步，接下来要做什么？
 
-当前只以 v74 剪枝谱为起点。已核对原库来源、结构和标注手数，并逐局重算。可查阅[逐点结果](map/v74_check/results.csv)和[未满足原限的局面](map/v74_check/pending.csv)。独立算杀证明可用根目录的 check74.exe check 回放。旧扩展谱及其完成率已作废。
+当前使用 [v86 修正剪枝谱](map/v86/README.md)。本版共有 6,554 个局面，指定两处改招，并缩短了另外 1,433 个原局面的手数。已列的 7,173 条父子关系均未超过父限。两处替换黑招都确认到 21 手，仍未达到旧标注的 17、19 手。
 
-本轮已对 2,747 个原局面逐一列出合法白招，只补白黑各一手。[新谱](map/wl_v74_h8_33_mono_fast_few_sym_same_fill.csv)仅保留限手合格的应手，默认走法也只适用于明确列出的白点。查看[父节点覆盖](map/v74_fill/parents.csv)、[未算出](map/v74_fill/unresolved.csv)、[超父限](map/v74_fill/over_limit.csv)和[原有应手变动](map/v74_fill/original_changes.csv)。这些是引擎算杀结果，完整证明仍要检查后续所有白防并回放叶子杀法。
+下一步要在新版上逐点复核全盘白防。上一版的 [全盘补白](map/v85/README.md) 和 [手数检查](map/v85/rapfi_audit.md) 可以提供线索。旧版的覆盖率和证书不能直接移用到新版。
 
-根目录的 fill74.exe 负责补白和算杀，check74.exe 负责原谱复算。两个程序启动 Rapfi 时均会自动识别性能核。参见[补白格式与运行说明](oldversion/v84/README.md)。
+[各版棋谱与证据](map/README.md) · [v76 至 v86 进展与问题](说明/v76至v86项目进展与问题.md) · [v86 程序说明](oldversion/v86/README.md)
 
 接下来的工作按以下顺序推进。
 
@@ -151,6 +151,6 @@ H8 也要像其他父节点一样寻找默认杀法，验证全盘每一个白�
 
 ---
 
-[基础棋谱](map/wl_v74_h8_33_mono_fast_few_sym_same.csv) · [待复核白防](map/wl_v74_excluded.csv) · [复算说明](oldversion/v83/README.md) · [程序源码](oldversion/) · [项目资料](说明/) · [MIT 许可证](LICENSE)
+[基础棋谱](map/v74/wl_v74_h8_33_mono_fast_few_sym_same.csv) · [待复核白防](map/v74/wl_v74_excluded.csv) · [复算说明](oldversion/v83/README.md) · [程序源码](oldversion/) · [项目资料](说明/) · [MIT 许可证](LICENSE)
 
 [Rapfi](https://github.com/dotb1ue/rapfi) 等第三方内容遵循各自的许可条款。

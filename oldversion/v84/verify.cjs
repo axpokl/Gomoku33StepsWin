@@ -1,6 +1,6 @@
-const fs=require('fs'),ok=require('assert/strict'),dir='map/v74_fill/';
+const fs=require('fs'),ok=require('assert/strict'),dir='map/v74/fill/';
 const read=f=>fs.readFileSync(f,'utf8').trim().split(/\r?\n/).slice(1).map(x=>x.split(','));
-const raw=read('map/wl_v74_h8_33_mono_fast_few_sym_same.csv'),res=read('map/v74_check/results.csv');
+const raw=read('map/v74/wl_v74_h8_33_mono_fast_few_sym_same.csv'),res=read('map/v74/check/results.csv');
 const point=s=>s.charCodeAt(0)-97+15*(+s.slice(1)-1),coord=i=>String.fromCharCode(97+i%15)+(Math.floor(i/15)+1);
 const rot=Array.from({length:8},(_,t)=>Array.from({length:225},(_,p)=>{let x=p%15,y=Math.floor(p/15);if(t&1)[x,y]=[y,x];return (t&2?14-x:x)+15*(t&4?14-y:y)}));
 const inv=rot.map(m=>m.map((_,i)=>m.indexOf(i)));
@@ -18,7 +18,7 @@ function win(m,c){
  return false;
 }
 
-const size=544679,book='map/wl_v74_h8_33_mono_fast_few_sym_same_fill.csv';
+const size=544679,book='map/v74/wl_v74_h8_33_mono_fast_few_sym_same_fill.csv';
 const data=()=>new Uint32Array(size+1),tag=data(),source=data(),limit=data(),ply=data(),best=data(),pick=data(),at=data(),tries=data(),last=data(),spent=data(),counters=data(),finalMove=data(),lastScore=[],loss=new Set(),index=new Map(),hint=data();
 const uid=new Uint32Array(2747*225),view=new Uint8Array(uid.length),refs=[];
 let n=0,edges=0,white=0,all=0;
@@ -77,7 +77,7 @@ ok.equal(each(dir+'candidates.csv',(r,k)=>{
 }),n);
 console.log('index checked',all,n);
 let oldbest=new Uint8Array(2747);
-for(const f of ['rapfi','deep'])for(const r of read('map/v74_check/'+f+'.csv')){
+for(const f of ['rapfi','deep'])for(const r of read('map/v74/check/'+f+'.csv')){
  const i=+r[0],d=+r[7];if(!d)continue;
  ok.equal(raw[i][3]+'/'+raw[i][4],r[3]);ok.equal(+raw[i][2],+r[1]);
  ok.equal(r[6],'-M'+(d-r[1]));ok(d%2&&d>+r[1]&&d<=+r[4]&&d<=33);
@@ -308,10 +308,10 @@ const lines84=[
  '',
  '非终局要在实际落黑后由白行棋，Rapfi 最终负杀分、主变化首着、实际返回的白招和胜负奇偶必须匹配。若黑棋当手成五，则要求落黑前 Rapfi 最终报 +M1 且首着匹配，由程序另验成五。空着试算和本地算杀只作选招提示。最终总手数必须同时满足父限和 33 手。多个合格结果取已查到的较短者，未做全局最短性证明。',
  '',
- '累计读取 '+fmt(calls)+' 次本轮查询，逐局耗时相加 '+(sec/1000).toFixed(1)+' 秒。并行累计时间不等于实际经过时间。另复用了已按完整局面核对的 [v74 原局面引擎记录](../v74_check/results.csv)。',
+ '累计读取 '+fmt(calls)+' 次本轮查询，逐局耗时相加 '+(sec/1000).toFixed(1)+' 秒。并行累计时间不等于实际经过时间。另复用了已按完整局面核对的 [v74 原局面引擎记录](../check/results.csv)。',
  '',
  '本轮共排除 '+fmt(loss.size)+' 组报白杀的任务和黑招组合。筛选还检查了白方立即成五和三手强胜。Rapfi 报杀没有替代 VCT 全分支回放。要证明 H8 必胜，仍需消除必要缺口并递归核对全部后续。',
  '',
- '[补白棋谱](../wl_v74_h8_33_mono_fast_few_sym_same_fill.csv) · [证据索引](evidence.csv) · [格式与程序说明](../../oldversion/v84/README.md)'
+ '[补白棋谱](../wl_v74_h8_33_mono_fast_few_sym_same_fill.csv) · [证据索引](evidence.csv) · [格式与程序说明](../../../oldversion/v84/README.md)'
 ];
 fs.writeFileSync(dir+'README.md',lines84.join('\n')+'\n');

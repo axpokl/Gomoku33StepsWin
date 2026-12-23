@@ -1,5 +1,5 @@
 'use strict';
-const fs=require('fs'),ok=require('assert/strict'),dir='map/v74_check/',v='map/wl_v74_h8_33_mono_fast_few';
+const fs=require('fs'),ok=require('assert/strict'),dir='map/v74/check/',v='map/v74/wl_v74_h8_33_mono_fast_few';
 function read(f){return fs.readFileSync(f+'.csv','utf8').trim().split(/\r?\n/).slice(1).map(s=>s.split(','))}
 const base=read(v+'_sym_same'),paths=read(v+'_paths');
 ok.equal(base.length,2747);
@@ -87,7 +87,7 @@ const md=[
  '- [逐点结果](results.csv) 给出路径、成绩、限额和用时。[缺口清单](pending.csv) 仅列 Rapfi 未达到原限的项目。严格验证缺口请在逐点结果中筛选“严格满足原限”为 0 的行。',
  '- 叶子中，'+all.filter(u=>u.type==='叶子'&&u.v.some(x=>x.d&&x.ms<=1000)).length+' 个至少有一次在 1 秒内通过 33 手算杀，'+all.filter(u=>u.type==='叶子'&&u.v.some(x=>x.d&&x.d<=u.cap&&x.ms<=1000)).length+' 个在 1 秒内同时满足原限。计时取单次本地搜索及回放，受机器负载影响。',
  '- [Rapfi 日志](rapfi.csv) 与 [长时搜索](deep.csv) 共 '+all.flatMap(u=>u.a).length+' 次查询，逐局用时相加为 '+(all.reduce((t,u)=>t+sum(u.a),0)/1000).toFixed(1)+' 秒。各局并行，累计用时不同于实际经过时间。预算不是实际访问的节点数。两份单独试算日志未计入批量时间。',
- '- [本地算杀日志](vct.csv) 包括 VCF 和 VCT。用项目根目录的 `check74.exe check` 可以直接复核 [本地证明](vct.proof)，无需启动引擎。详见[程序说明](../../oldversion/v83/README.md)。',
+ '- [本地算杀日志](vct.csv) 包括 VCF 和 VCT。用项目根目录的 `check74.exe check` 可以直接复核 [本地证明](vct.proof)，无需启动引擎。详见[程序说明](../../../oldversion/v83/README.md)。',
  '',
  '当前结果不能证明 H8 全盘 33 手必胜。初始剪枝时排除的白防和原谱没有记录的白招仍待后续处理。'
 ];

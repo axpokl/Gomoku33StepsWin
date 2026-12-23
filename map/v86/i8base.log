@@ -1,0 +1,15 @@
+POSITION ply=5 turn=white target=19 remaining=14
+CPU: performance mask 0xffff (16/20 logical CPUs), workers on performance cores 1/1
+ROUND 1 max_moves=19 max_node=150000
+  FINAL depth=14 ev=-419 move=i7 black_total=0 ms=297
+ROUND 2 max_moves=19 max_node=600000
+  FINAL depth=20 ev=-786 move=g8 black_total=0 ms=781
+ROUND 3 max_moves=19 max_node=2400000
+  FINAL depth=34 ev=0 move=g8 black_total=0 ms=3610
+ROUND 4 max_moves=19 max_node=9600000
+  FINAL depth=47 ev=0 move=g8 black_total=0 ms=15812
+ROUND 5 max_moves=19 max_node=38400000
+  FINAL depth=57 ev=0 move=g8 black_total=0 ms=82766
+ROUND 6 max_moves=19 max_node=153600000
+  FINAL depth=67 ev=0 move=g8 black_total=0 ms=407125
+UNKNOWN target=19 best_total=0 (Rapfi only)

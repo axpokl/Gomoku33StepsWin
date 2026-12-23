@@ -1,6 +1,6 @@
 # v74 补白工具
 
-[结果汇总](../../map/v74_fill/README.md) · [正式补白谱](../../map/wl_v74_h8_33_mono_fast_few_sym_same_fill.csv)
+[结果汇总](../../map/v74/fill/README.md) · [正式补白谱](../../map/v74/wl_v74_h8_33_mono_fast_few_sym_same_fill.csv)
 
 ## 数据边界
 
@@ -16,7 +16,7 @@
 
 ## 复查证据
 
-目录 `map/v74_fill` 内除说明和清单外，还保留本轮重算需要的输入与日志。数字点位从 0 到 224，按 A1、B1 依次排列，255 表示暂无落子。
+目录 `map/v74/fill` 内除说明和清单外，还保留本轮重算需要的输入与日志。数字点位从 0 到 224，按 A1、B1 依次排列，255 表示暂无落子。
 
 1. candidates.csv 仅为任务索引和候选。parent 是代表父编号，white_point 是原坐标白点，orientation 是到标准盘面的变换号。black_hint 在标准坐标下。source 依次用 0 到 4 表示缺候选、原谱、默认、局部算杀、启发式候选。defaults.csv 是选点提示，不能当成棋谱。
 2. engine.csv 和 depth.csv 分别为初查和复查。black=255 表示黑棋行棋时选招，其余数值表示实际黑棋落点，轮白方。score 为引擎本轮最终评分，play 是落子，pv_first 是主变化第一手。budget 是搜索预算上限。仅有中间评分、选招成功或引擎推荐均不能证明落黑后获胜。
@@ -32,7 +32,7 @@ gcc -O3 -std=gnu11 -fno-strict-aliasing oldversion/v84/fill.c -o fill74.exe
 node oldversion/v84/verify.cjs
 ```
 
-- 全新运行先建立空的 map/v74_fill 目录，运行 `fill74.exe prepare`。同一轮运算不要更换输入或改动任务索引。
+- 全新运行先建立空的 map/v74/fill 目录，运行 `fill74.exe prepare`。同一轮运算不要更换输入或改动任务索引。
 - `fill74.exe 模式 预算 并行数` 支持 initial 初查、retry 加深、cap 按原限重新选招、33 以 33 手为限查找黑杀、post33 对上轮选定的实际落黑局面单独加深。initial 写 engine.csv，其余模式读取此前结果并追加 depth.csv。一次只运行一个写同一日志的进程。初查与加深会跳过同一目标下已达到预算的任务。
 - 日志中有未写完整的末行时不可当成完整结果。结束计算后运行核验程序，未覆盖全部任务时正式导出会失败。新的计算不得覆盖原始 v74 棋谱。
 

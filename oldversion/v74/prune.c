@@ -3,10 +3,10 @@
 #include <fcntl.h>
 #include "../v65/graph.h"
 #undef FAST
-#define FAST "map/wl_v74_h8_33_mono_fast"
+#define FAST "map/v74/wl_v74_h8_33_mono_fast"
 #include "../v65/plan.h"
 #include "../v65/check.h"
-#define AUD "map/wl_v74"
+#define AUD "map/v74/wl_v74"
 static U *exact,*eligible,*finiteWL;
 static int stats[6], count_raw;
 static void from_raw(void){

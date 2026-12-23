@@ -1,2 +1,2 @@
 history.zip filter=lfs diff=lfs merge=lfs -text
-map/wl.csv filter=lfs diff=lfs merge=lfs -text
+map/original/wl.csv filter=lfs diff=lfs merge=lfs -text

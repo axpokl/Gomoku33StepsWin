@@ -1,4 +1,4 @@
-const fs=require("fs"),ok=require("assert"),base="map/wl_v74_h8_33_mono_fast_few_sym_same",p=base+"_v75";
+const fs=require("fs"),ok=require("assert"),base="map/v74/wl_v74_h8_33_mono_fast_few_sym_same",p=base+"_v75";
 const read=(file)=>fs.readFileSync(file+".csv","ascii").trimEnd().split(/\r?\n/).slice(1).map(x=>x.split(","));
 const old=read(base),parents=read(p),first=read(p+"_fill"),second=read(p+"_fill_e1"),pending=new Set(read(p+"_pending").map(x=>+x[0])),tr=fs.readFileSync(p+"_fill_e1.tree");
 const pt=s=>s?s.charCodeAt(0)-97+15*(Number(s.slice(1))-1):255;
@@ -47,7 +47,7 @@ console.log({checked,omitted,closed,solved,pending:pending.size,explicit:first.l
 const exceptions=new Map(first.map(row=>[row[1]+"/"+row[2],row]));
 const missing=["parent_id,parent_path,white,black_candidate,cap,old_reason,old_white_source,old_white_total,old_best_black_total,fill_id,remaining_after_expansion"];
 const stats=[0,0,0,0];
-for(const [i,src,path,black,white,c,w,key,wt,bt,reason] of read("map/wl_v74_excluded")){
+for(const [i,src,path,black,white,c,w,key,wt,bt,reason] of read("map/v74/wl_v74_excluded")){
  const row=exceptions.get(i+"/"+w),o=parents[+i];ok(o[1]===src&&o[3]===black&&o[4]===white&&o[5]===c);
  ok(!row||row[7]!=="BOOK");
  const k=!row?0:row[9]==="0"?1:row[9]==="1"?2:3;stats[k]++;

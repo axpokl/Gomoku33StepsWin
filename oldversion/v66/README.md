@@ -4,10 +4,10 @@
 
 ## 输出
 
-- `map/wl_rapfi.csv` 按 `source_index` 去重保存实际调用 Rapfi 的局面。落点方向与 `map/wl.csv` 一致。`board_tag` 用于续算时检查棋子是否变化。
-- `map/wl_h8_blackleaf_fast_few_sym_same_rapfi.csv` 包含最小棋谱的全部叶子。按 `id` 与该谱关联，`move` 已转换为该谱的坐标。轮白时给出白方推荐应手。已由 v65 在 33 手内解决的叶子不重复调用引擎。
-- `map/wl_h8_blackleaf_fast_few_rapfi_pending.csv` 列出压缩前尚未确认 33 手达标的路径。`id` 对应 `_few`，`same_id` 对应 `_sym_same`。`white_move` 已转回 `path` 中的实际方向。
-- `map/wl_rapfi_summary.csv` 汇总七份棋谱。各谱可共享同一局面，行间不能累加。`new_black_wins` 只计新增黑胜，`new_within_33` 也包括原先超过 33 手而本次缩短到达标的局面。`black_over_33` 是已有黑胜结果中暂未达到总手数要求的数量。`not_checked` 记录尚未送入引擎的目标数。`unresolved` 包括没有明确胜负的局面。`conflict` 记录与本地明确结论相反的情况。
+- `map/v65-v68/wl_rapfi.csv` 按 `source_index` 去重保存实际调用 Rapfi 的局面。落点方向与 `map/original/wl.csv` 一致。`board_tag` 用于续算时检查棋子是否变化。
+- `map/v65-v68/wl_h8_blackleaf_fast_few_sym_same_rapfi.csv` 包含最小棋谱的全部叶子。按 `id` 与该谱关联，`move` 已转换为该谱的坐标。轮白时给出白方推荐应手。已由 v65 在 33 手内解决的叶子不重复调用引擎。
+- `map/v65-v68/wl_h8_blackleaf_fast_few_rapfi_pending.csv` 列出压缩前尚未确认 33 手达标的路径。`id` 对应 `_few`，`same_id` 对应 `_sym_same`。`white_move` 已转回 `path` 中的实际方向。
+- `map/v65-v68/wl_rapfi_summary.csv` 汇总七份棋谱。各谱可共享同一局面，行间不能累加。`new_black_wins` 只计新增黑胜，`new_within_33` 也包括原先超过 33 手而本次缩短到达标的局面。`black_over_33` 是已有黑胜结果中暂未达到总手数要求的数量。`not_checked` 记录尚未送入引擎的目标数。`unresolved` 包括没有明确胜负的局面。`conflict` 记录与本地明确结论相反的情况。
 
 ## 判定
 
@@ -42,5 +42,5 @@ gcc -std=gnu11 -O3 -Wall -Wextra oldversion/v66/supplement.c -o supplement.exe
 
 第一个参数是进程数（1–20）。数字模式后续参数每两项一组，依次为阶段和请求节点预算。阶段 0–6 按汇总表顺序从最小谱到原始 wl，覆盖该阶段及之前的待查局面。阶段 7 只重试无评分记录。首次试跑的部分最小谱叶子在 35,000 节点预算下已达标，后续沿用该结果。大谱使用较低预算广查，普通评估值仍需后续加深。
 
-`focus` 仅加深最小谱未达 33 手目标的叶子，`hard` 只重查最小谱未报杀的叶子，`fast` 只重查至 _fast 阶段仍未报杀的叶子。三种模式将结果暂存于 `map/wl_rapfi_deep.tmp`，下次使用数字阶段参数时自动合并。常规搜索每进程一个引擎线程，单局时间参数 120 秒。`hard` 每进程两个引擎线程，时间参数 600 秒。常驻进程发送 STOP 与 ABOUT，收到确认后再加载下一局。
+`focus` 仅加深最小谱未达 33 手目标的叶子，`hard` 只重查最小谱未报杀的叶子，`fast` 只重查至 _fast 阶段仍未报杀的叶子。三种模式将结果暂存于 `map/v65-v68/wl_rapfi_deep.tmp`，下次使用数字阶段参数时自动合并。常规搜索每进程一个引擎线程，单局时间参数 120 秒。`hard` 每进程两个引擎线程，时间参数 600 秒。常驻进程发送 STOP 与 ABOUT，收到确认后再加载下一局。
 

@@ -62,7 +62,7 @@ gcc -O3 -Wall -Wextra -Wno-unused-function -std=c11 -DBASELINE oldversion\v67\le
 
 ## 如何解读
 
-- `map/wl_vct67_summary.csv` 是七份谱的汇总。`*_vct67.csv` 是逐叶结果，`*_vct.csv` 保留 v65 原始数据。跨谱按 `source_index` 关联，不能将各谱数量直接相加。
+- `map/original/wl_vct67_summary.csv` 是七份谱的汇总。`*_vct67.csv` 是逐叶结果，`*_vct.csv` 保留 v65 原始数据。跨谱按 `source_index` 关联，不能将各谱数量直接相加。
 - `FIVE`、`VCF`、`VCT` 表示黑棋已经成五或找到强制杀法。`proof_plies` 是从当前局面起的手数上界，`total_bound` 加上已有手数。只在 `within_33=1` 时计入总计 33 手达标数。结果不保证杀法最短。
 - `REFUTED` 表示发现直接反例，见 `wl_vct67_refuted.csv`。`LIMIT` 表示至少一轮达到调用上限。`UNKNOWN` 表示本轮威胁搜索没有找到杀法。两者都不能断言不存在 VCT。
 - 棋谱内未收录的防守覆盖、黑方非连续威胁走法和叶子扩展均不属于本轮验证范围。已有叶子的验证通过率不能替代全局必胜证明。

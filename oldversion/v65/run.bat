@@ -7,5 +7,5 @@ prune.exe
 if errorlevel 1 exit /b 2
 verify.exe
 if errorlevel 1 exit /b 2
-fc.exe /b map\wl_build.csv map\wl_verify.csv
+fc.exe /b map\original\wl_build.csv map\original\wl_verify.csv
 exit /b %errorlevel%
