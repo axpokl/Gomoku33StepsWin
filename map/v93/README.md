@@ -1,6 +1,6 @@
 # v93 · 第四轮上游换招版
 
-> 这一版的 pending_unique.csv 已归档。如需查看或重算，请先按 [归档说明](../../archive/README.md) 恢复 comparison 分卷。
+> 这一版的 pending_unique.csv 已归档。如需查看或重算，请先按 [归档说明](../archive/README.md) 恢复 comparison 分卷。
 
 本版只修改第三轮选招和必要的上游手数，止于第四轮。原 v90、v91、v92 正式棋谱不变。使用本版时需要叠加以下文件，单独读取旧分片不会应用换招。
 
@@ -28,4 +28,4 @@
 
 最终换招 5,487 处，其中 4,551 处总手数比原黑招长。新证书含 7 个 VCF 和 5,480 个 VCT，最长 31 手，单次成功搜索最长 99.972 ms。合计移除旧第四轮 1,182,748 条叶子路径，其中 390,372 条只有 Rapfi 记录。路径可重合，实际去重收益见上表。trial 和 wide 的证书文件保留全部试算成功项，只有 replace.csv 指定的文件和编号生效。proof_file 内按 stop_v92、白棋坐标及对应 CSV 记录定位。
 
-[复算说明](../../oldversion/v93/README.md) · [历史数据恢复](../../archive/README.md)
+[复算说明](../../oldversion/v93/README.md) · [历史数据恢复](../archive/README.md)

@@ -2,9 +2,9 @@ param([switch]$Check)
 $ErrorActionPreference='Stop'
 $base=(Resolve-Path (Join-Path $PSScriptRoot '../..')).Path
 Add-Type -AssemblyName System.IO.Compression.FileSystem
-$z=[IO.Compression.ZipFile]::OpenRead((Join-Path $base 'history.zip'))
+$z=[IO.Compression.ZipFile]::OpenRead((Join-Path $base 'map/original/rapfi_raw.zip'))
 try {
-    $entry=$z.GetEntry('history/00_rapfi_raw.csv')
+    $entry=$z.GetEntry('map/history/00_rapfi_raw.csv')
     if (!$entry) { throw 'Missing original CSV' }
     $s=$entry.Open()
     $proc=[Diagnostics.Process]::new()

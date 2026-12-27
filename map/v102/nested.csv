@@ -1,0 +1,2 @@
+task,layer,parent,ply,black,white,defense,old_move,new_move,new_bound,kind,distinct_before,exclusive_before,subtree_rows
+98,0,1080,5,i7h8,g7,g11,j6,i8,27,6,628,628,3

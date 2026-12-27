@@ -1,0 +1,10 @@
+
+# Local exports recovered from map archives
+/map/history/00_rapfi_raw.csv
+/map/history/v47_h8.csv
+/map/history/v47_h8_wl_33.csv
+/map/history/v47_h8_wl_33_black.csv
+/map/original/wl.csv
+/map/**/*.unpacking
+/map/v*/scratch_*.bin
+/map/v*/piece_*.csv

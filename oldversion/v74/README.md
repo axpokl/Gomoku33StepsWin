@@ -13,7 +13,7 @@ gcc -std=gnu11 -O3 oldversion/v74/prune.c -o prune74.exe
 node oldversion/v74/check.cjs
 ```
 
-C 程序依赖 oldversion/v65 内的 board.h、graph.h、plan.h、check.h。run.ps1 把 history.zip 中 history/00_rapfi_raw.csv 的原始字节送到 prune74.exe 的标准输入，不写出解压副本。完整性检查固定了此版输入的 3,265,798 行和 H8 胜负值记录 1,219,272 行。
+C 程序依赖 oldversion/v65 内的 board.h、graph.h、plan.h、check.h。run.ps1 把 map/original/rapfi_raw.zip 中 history/00_rapfi_raw.csv 的原始字节送到 prune74.exe 的标准输入，不写出解压副本。完整性检查固定了此版输入的 3,265,798 行和 H8 胜负值记录 1,219,272 行。
 
 ## 判定方法
 

@@ -22,7 +22,7 @@ static int child(Board b,Hash h,int *t){
    which may contain NUL or newline bytes. Keys can have different ordering. */
 static int source_rows;
 static void audit_source(void){
- FILE *f=openfile("history/00_rapfi_raw.csv","rb");static char buf[1<<20];
+ FILE *f=openfile("map/history/00_rapfi_raw.csv","rb");static char buf[1<<20];
  int i=0;CHECK(fgets(buf,sizeof buf,f));
  while(fgets(buf,sizeof buf,f)){
   char *p;long id=strtol(buf,&p,10);

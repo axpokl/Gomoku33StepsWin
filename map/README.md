@@ -1,21 +1,30 @@
 # 棋谱目录
 
-当前使用 [v100 第四轮上游优化版](v100/README.md)。以 v90 换招版、v91、v92 为底谱，依次叠加 v95 至 v100。历史中间结果需要时可按 [归档说明](../archive/README.md) 恢复。
+当前使用 [v102 第四轮上游换招版](v102/README.md)，从 H8 开始还剩 99,726 个去重叶子需要独立证明。查看 [待证清单](v102/pending_unique.csv)、[上游优先级](v102/upstream.csv) 或 [归档与恢复](archive/README.md)。
 
-| 目录 | 内容 |
+## 当前棋谱怎么读
+
+棋谱按版本保存，后续版本只记录变化。v102 的文件需要和以下数据配套使用。
+
+|顺序|目录|作用|
+|---|---|---|
+|1|[v90 换招版](v90/variant/README.md)|底谱、第一轮、第二轮及父子引用|
+|2|[v91](v91/README.md)、[v92](v92/README.md)|第三轮和第四轮底谱|
+|3|[v95](v95/README.md)|累计换招、删改和待证索引，已包含 v93、v94 的有效变化|
+|4|[v96](v96/README.md)、[v97](v97/README.md)、[v98](v98/README.md)、[v99](v99/README.md)|按版本顺序应用替换、删除、新局面和链接|
+|5|[v100](v100/README.md)、[v101](v101/README.md)、[v102](v102/README.md)|联合换招与末手修正。v102 还复用了 v101 的部分证书|
+
+从当前数据读取棋谱无需把历史包全部解压。[读取和复核程序](../oldversion/v102/README.md) 以版本、层号和局面编号共同定位。单独的 pending_unique.csv 只列缺口，不能用作完整棋谱。
+
+## 原始资料与历史阶段
+
+|目录|内容|
 |---|---|
-| [original](original/) | 原始胜负库 wl.csv 和基础检查摘要。H8 投影与早期算杀表已归档。完整历史导出保存在项目根目录 history.zip |
-| [v65-v68](v65-v68/) | 4,790 个局面的早期压缩谱、选招记录、旧版搜索结果和回放证书，仅供比较 |
-| [v74](v74/) | 2,747 个局面的严格剪枝基线及各阶段，含 [v83 单点复算](v74/check/README.md) 与 [v84 补白](v74/fill/README.md) |
-| [v85](v85/README.md) | 首轮修正后的 6,554 个局面、全盘补白、直接搜索和 [手数审查](v85/rapfi_audit.md) |
-| [v86](v86/README.md) | 新一轮两处改招、原有黑招复算和从下向上的手数更新 |
-| [v87](v87/README.md) | v86 原谱复算、全盘补白、VCF/VCT 回放、Rapfi 补充及逐节点回推 |
-| [v88](v88/README.md) | 1 秒叶子验证、证书与白黑各一手扩展，只有全防通过的行才生效 |
-| [v89](v89/README.md) | v88 换招版全谱叶子限时验算与本地证明统计 |
-| [v90](v90/README.md) | 第二轮扩展、同步换招、100ms 叶子复算及整谱挂接校验 |
+|[original](original/)|[最初 Rapfi 导出](original/rapfi_raw.zip)、[筛选出的胜负库](original/wl.zip) 与原库检查摘要|
+|[archive](archive/README.md)|早期导出、旧对照谱、历次证明和日志归档。[逐文件查找](archive/entries.csv)|
+|[v65-v68](v65-v68/)、[v74](v74/)|4,790 个局面的早期方案、2,747 个局面的严格剪枝基线和补白试验|
+|[v85](v85/README.md)、[v86](v86/README.md)、[v87](v87/README.md)|修正黑招、递推手数和全盘补白|
+|[v88](v88/README.md)、[v89](v89/README.md)、[v90](v90/README.md)|第一轮、限时验证、第二轮及换招记录|
+|[v93](v93/README.md)、[v94](v94/README.md)|第四轮优化的历史对照和部分证明来源|
 
-[v91 第三轮](v91/README.md) · [v92 第四轮](v92/README.md) · [v95](v95/README.md) · [v96](v96/README.md) · [v97](v97/README.md) · [v98](v98/README.md) · [v99](v99/README.md) · [v100](v100/README.md)
-
-版本间编号可复用。核对时同时看版本、原库编号和棋子位置。旧扩展谱已回退，保留的历史结果不代表证明已完成。旧版早期剪枝的四组中间 CSV、TREE 已移除，若需要分析旧流程，可从原始库和 v65 源码重建或从 Git 历史恢复。
-
-
+上传前可在项目根目录用 PowerShell 运行 ./map/check.ps1 -CheckArchives 检查文件大小和归档摘要。

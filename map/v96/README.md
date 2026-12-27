@@ -1,6 +1,6 @@
 # v96 · 从上游减少第四轮待证叶子
 
-> 这一版的 pending_unique.csv 已归档。如需查看或重算，请先按 [归档说明](../../archive/README.md) 恢复 comparison 分卷。
+> 这一版的 pending_unique.csv 已归档。如需查看或重算，请先按 [归档说明](../archive/README.md) 恢复 comparison 分卷。
 
 从 H8 出发，第四轮仍有 **347,967** 个不同棋盘需要严格证明。本版没有启动第五轮，暂未完成独立证明。
 

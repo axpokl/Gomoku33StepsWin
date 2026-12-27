@@ -5,7 +5,8 @@ set "TMP=%CD%"
 set "TEMP=%CD%"
 if not exist map\original mkdir map\original
 if not exist map\v65-v68 mkdir map\v65-v68
-if not exist map\original\wl.csv copy /b "history\v47_h8_wl.csv" "map\original\wl.csv" >nul
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File "map\archive\records.ps1" -Restore original
+if errorlevel 1 exit /b 2
 if not exist map\original\wl.csv exit /b 2
 gcc -O3 -Wall -Wextra -std=c11 oldversion\v65\prune.c -o prune.exe
 if errorlevel 1 exit /b 2
