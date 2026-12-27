@@ -1,0 +1,41 @@
+fifth-round targets=99726
+root certificates independently replayed=0
+P=16 logical, E=4 logical mask=ffff
+initial gaps 189092
+AI tasks 356
+tested=10/356 solved=10 missing=0 queries=23
+tested=20/356 solved=19 missing=1 queries=55
+tested=30/356 solved=29 missing=1 queries=75
+tested=40/356 solved=38 missing=2 queries=103
+tested=50/356 solved=48 missing=2 queries=124
+tested=60/356 solved=58 missing=2 queries=151
+tested=70/356 solved=68 missing=2 queries=178
+tested=80/356 solved=78 missing=2 queries=207
+tested=90/356 solved=87 missing=3 queries=237
+tested=100/356 solved=95 missing=5 queries=263
+tested=110/356 solved=105 missing=5 queries=283
+tested=120/356 solved=115 missing=5 queries=312
+tested=130/356 solved=125 missing=5 queries=340
+tested=140/356 solved=135 missing=5 queries=365
+tested=150/356 solved=145 missing=5 queries=391
+tested=160/356 solved=155 missing=5 queries=423
+tested=170/356 solved=165 missing=5 queries=444
+tested=180/356 solved=175 missing=5 queries=470
+tested=190/356 solved=185 missing=5 queries=498
+tested=200/356 solved=194 missing=6 queries=526
+tested=210/356 solved=203 missing=7 queries=547
+tested=220/356 solved=213 missing=7 queries=566
+tested=230/356 solved=223 missing=7 queries=599
+tested=240/356 solved=232 missing=8 queries=629
+tested=250/356 solved=242 missing=8 queries=651
+tested=260/356 solved=251 missing=9 queries=681
+tested=270/356 solved=261 missing=9 queries=706
+tested=280/356 solved=271 missing=9 queries=728
+tested=290/356 solved=281 missing=9 queries=762
+tested=300/356 solved=291 missing=9 queries=781
+tested=310/356 solved=301 missing=9 queries=808
+tested=320/356 solved=311 missing=9 queries=831
+tested=330/356 solved=321 missing=9 queries=863
+tested=340/356 solved=330 missing=10 queries=893
+tested=350/356 solved=338 missing=12 queries=922
+finished=356 solved=343 missing=13 queries=936 seconds=24.167

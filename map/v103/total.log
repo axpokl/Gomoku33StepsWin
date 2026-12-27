@@ -1,0 +1,12 @@
+P=16 logical, E=4 logical mask=ffff
+snapshot=692670
+v92 VCT id=68365 reference=681194/e13 frame=0 us=34460
+v92 VCT id=300993 reference=682187/m8 frame=1 us=88168
+reuse=21 changed old replies=107 overlap conflicts after=0
+paths=21179726 references=103622 joins=103666 changed/reassigned=1 old loose AI=12
+reachable=692669 active fifth=99725 shorter=517 of which fifth=501 H8=33
+bucket rows=146859426
+total=110132397 pending=149522 fifth leaves=17046733 pending=149522 old only pending=0 AI edges pending=154686 shared strict=1 all AI=154687
+unreachable=17731
+all parents=692669 local=642514 fifth=99725 local=61447 paths=21179518 default=20743791 hard=229 pending_direct=154675
+win=715100 vcf=19963229 vct=346450 inherited=22 rapfi=154675 links=42

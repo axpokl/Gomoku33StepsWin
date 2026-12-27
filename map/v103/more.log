@@ -1,0 +1,42 @@
+fifth-round targets=99726
+root certificates independently replayed=0
+P=16 logical, E=4 logical mask=ffff
+initial gaps 189092
+tested=5000 solved=1182
+tested=10000 solved=1722
+tested=15000 solved=2424
+tested=20000 solved=3571
+tested=25000 solved=4671
+tested=30000 solved=5739
+tested=35000 solved=6826
+tested=40000 solved=7590
+tested=45000 solved=9251
+tested=50000 solved=10385
+tested=55000 solved=11856
+tested=60000 solved=13219
+tested=65000 solved=14079
+tested=70000 solved=14699
+tested=75000 solved=15566
+tested=80000 solved=16390
+tested=85000 solved=17647
+tested=90000 solved=18373
+tested=95000 solved=19345
+tested=100000 solved=20375
+tested=105000 solved=21007
+tested=110000 solved=21954
+tested=115000 solved=22602
+tested=120000 solved=23889
+tested=125000 solved=24991
+tested=130000 solved=25553
+tested=135000 solved=26328
+tested=140000 solved=27053
+tested=145000 solved=27850
+tested=150000 solved=28928
+tested=155000 solved=29698
+tested=160000 solved=30257
+tested=165000 solved=31347
+tested=170000 solved=32337
+tested=175000 solved=33003
+tested=180000 solved=34094
+tested=185000 solved=35201
+tested=189092 solved=35983 seconds=65.815

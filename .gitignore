@@ -8,3 +8,11 @@
 /map/**/*.unpacking
 /map/v*/scratch_*.bin
 /map/v*/piece_*.csv
+
+# Recovered v103 per-worker search files (archived under map/archive/v103)
+/map/v103/root_0_*.csv
+/map/v103/gap_??.csv
+/map/v103/ai??_??.csv
+/map/v103/*.proof
+/map/v103/*.dat
+/map/v103/*.miss
