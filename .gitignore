@@ -21,3 +21,5 @@
 /map/v104/*_[0-9][0-9].csv
 /map/v104/*.proof
 /map/v104/second_pass.csv
+/map/v105/cert*_??.proof
+/map/v105/plans*_??.csv

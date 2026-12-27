@@ -1,0 +1,5 @@
+wl 10 10
+rapfi_raw 10 10
+root classes 10
+v104 10767 Counter({(False,): 10670, (True,): 97}) Counter({('exit2',): 10670, ('missing4',): 64, ('exit4',): 27, ('leaf5',): 6}) Counter({(False, False): 10818})
+v105 9784 Counter({(False,): 9694, (True,): 90}) Counter({('exit2',): 9694, ('missing4',): 60, ('exit4',): 24, ('leaf5',): 6}) Counter({(False, False): 9815})
