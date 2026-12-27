@@ -1,0 +1,10 @@
+baseline parent=692669 pending=149522
+second pass=17085
+follow-up trials=37182
+second local=14 valid full plans=4
+special task=147 selected=i9 cost=6 upper=33
+tree pool=25899
+moves=5123851 responses=6694872 existing=976079
+policy changes=335409 old changes=46382 blocked early AI=18 root=33 weighted=154532
+reachable=636575 new=13915 strictParents=613335 increased=5697 reduced=33 white=135616884 leaves=134936832 ai=16049 conflicts=0
+edits=21960 direct=862 subtree=11775 highTasks=229 same_high=1

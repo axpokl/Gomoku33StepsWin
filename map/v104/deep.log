@@ -1,0 +1,10 @@
+P=16 logical, E=4 logical mask=ffff
+defense=51 best=0 tried=1
+defense=66 best=0 tried=1
+defense=36 best=0 tried=1
+defense=25 best=1 tried=1
+defense=109 best=2 tried=1
+defense=39 best=3 tried=5
+defense=95 best=2 tried=1
+defense=67 best=99 tried=10
+covered=7 of 8 queries=130

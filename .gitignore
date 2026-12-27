@@ -16,3 +16,8 @@
 /map/v103/*.proof
 /map/v103/*.dat
 /map/v103/*.miss
+
+# Recovered v104 search files (archived under map/archive/v104)
+/map/v104/*_[0-9][0-9].csv
+/map/v104/*.proof
+/map/v104/second_pass.csv
