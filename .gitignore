@@ -23,3 +23,9 @@
 /map/v104/second_pass.csv
 /map/v105/cert*_??.proof
 /map/v105/plans*_??.csv
+
+# Restored v106 worker logs and certificates
+/map/v106/*_[0-9][0-9].csv
+/map/v106/*.dat
+/map/v106/*.proof
+/map/v106/*.miss

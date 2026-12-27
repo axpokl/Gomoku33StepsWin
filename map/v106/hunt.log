@@ -1,0 +1,18 @@
+P=16 logical, E=4 logical mask=ffff
+tested=500 hits=15 candidates=9830
+tested=1000 hits=20 candidates=20119
+tested=1500 hits=22 candidates=30615
+tested=2000 hits=23 candidates=41100
+tested=2500 hits=25 candidates=51585
+tested=3000 hits=26 candidates=62107
+tested=3500 hits=29 candidates=72845
+tested=4000 hits=34 candidates=83262
+tested=4500 hits=44 candidates=93654
+tested=5000 hits=46 candidates=104106
+tested=5500 hits=49 candidates=114735
+tested=6000 hits=54 candidates=125368
+tested=6500 hits=57 candidates=135738
+tested=7000 hits=60 candidates=146243
+tested=7500 hits=61 candidates=156697
+tested=8000 hits=79 candidates=166964
+tested=8427 hits=208 candidates=173874 wall=23.683

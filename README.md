@@ -4,7 +4,7 @@
 
 这个项目想用一份棋谱回答这个问题。人拿到棋谱，能看懂白棋走到哪里、黑棋该怎么应对。电脑拿到同一套策略，能逐步检查每一种防守，算出黑棋最迟多少手获胜。
 
-> **尚未完成独立证明。** [v105 第五轮继续优化](map/v105/README.md) 从 H8 可达的 101,285,734 个不同叶子中，[14,178 个仍依赖 Rapfi](map/v105/pending_unique.csv)。计入 Rapfi 后，H8 回推上限为 33 手。[待证防点路径](map/v105/paths.csv) · [历史记录恢复说明](map/archive/README.md)
+> **尚未完成独立证明。** [v106 第六轮与第 13 手换招](map/v106/README.md) 中，104,120,592 个去重叶子里有 [40,038 个仍依赖 Rapfi](map/v106/optimized/pending_unique.csv)。计入 Rapfi 后 H8 回推上限为 33 手。[紧凑应手表](map/v106/optimized/play.csv) · [待证路径](map/v106/optimized/paths.csv) · [历史记录恢复说明](map/archive/README.md)
 
 ## 一、最终想做成什么？
 

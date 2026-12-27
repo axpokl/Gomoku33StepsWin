@@ -1,0 +1,16 @@
+base loaded
+read 3
+read 4
+nodes 767173 lost 0 linked 324243 pendingrefs 507832 other 4 root 4701740
+v96 nodes 646152
+v97 nodes 628654
+v98 nodes 612540
+v99 nodes 606707
+v100 nodes 605705
+v101 nodes 595999
+v102 nodes 592944
+v92 VCT id=68365 reference=681194/e13 frame=0 us=34460
+v92 VCT id=300993 reference=682187/m8 frame=1 us=88168
+read rows=99725 defenses=21179518
+AI references=154687
+reachable=692669 reduced edges=537 root=33 graph_ok=1

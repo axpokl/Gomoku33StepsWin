@@ -1,10 +1,10 @@
 # 棋谱目录
 
-当前使用 [v105 第五轮换招优化版](v105/README.md)，从 H8 开始还剩 14,178 个去重叶子需要独立证明。查看 [待证清单](v105/pending_unique.csv)、[父局面排序](v105/ranked.csv)、[H8 实际路径](v105/paths.csv) 或 [归档与恢复](archive/README.md)。
+最新棋谱为 [v106 第六轮换招版](v106/README.md)，还剩 40,038 个去重叶子需要独立证明。查看 [紧凑应手表](v106/optimized/play.csv)、[待证清单](v106/optimized/pending_unique.csv)、[父局面排序](v106/optimized/ranked.csv)、[H8 路径](v106/optimized/paths.csv) 或 [归档与恢复](archive/README.md)。
 
 ## 当前棋谱怎么读
 
-棋谱按版本保存，后续版本只记录变化。v105 的文件需要和以下数据配套使用。
+棋谱按版本保存，后续版本只记录变化。v106 的文件需要和以下数据配套使用。
 
 |顺序|目录|作用|
 |---|---|---|
@@ -15,8 +15,9 @@
 |5|[v100](v100/README.md)、[v101](v101/README.md)、[v102](v102/README.md)|联合换招与末手修正。v102 还复用了 v101 的部分证书|
 |6|[v103](v103/README.md)|第五轮全防扩展、同型应手修正、链接和回推手数|
 |7|[v105](v105/README.md) 或 [v104](v104/README.md)|两版分别基于 v103，选择一组修改表。v105 继续换招并追溯第 13 手来源。|
+|8|[v106](v106/README.md)|接在 v105 后使用。第六轮全防与默认应手，再应用 optimized 的换招表和手数修正。|
 
-从当前数据读取棋谱无需把历史包全部解压。[读取和复核程序](../oldversion/v105/README.md) 以版本、层号和局面编号共同定位。单独的 pending_unique.csv 只列缺口，不能用作完整棋谱。
+从当前数据读取棋谱无需把历史包全部解压。[读取和复核程序](../oldversion/v106/README.md) 以版本、层号和局面编号共同定位。单独的 pending_unique.csv 只列缺口，不能用作完整棋谱。
 
 ## 原始资料与历史阶段
 
