@@ -37,7 +37,7 @@ if($Restore){
   $z=[IO.Compression.ZipFile]::OpenRead($zip.FullName)
   try{foreach($entry in $z.Entries){
    $path=[IO.Path]::GetFullPath((Join-Path $PWD.Path $entry.FullName))
-   if(!$path.StartsWith($PWD.Path+'\') -or $entry.FullName -notmatch '^(map/v(74|85|87|88|89|90|91|92)/[a-zA-Z0-9_./]+|[a-zA-Z0-9_]+\.exe)$'){throw $path}
+   if(!$path.StartsWith($PWD.Path+'\') -or $entry.FullName -notmatch '^(map/(original|v65-v68|v74|v85|v87|v88|v89|v90|v91|v92|v93|v94|v96|v97)/[a-zA-Z0-9_./]+|[a-zA-Z0-9_]+\.exe)$'){throw $path}
    if(!(Test-Path -LiteralPath $path)){[IO.Compression.ZipFileExtensions]::ExtractToFile($entry,$path)}
    if((Get-FileHash -LiteralPath $path).Hash -ne (Get-EntryHash $entry)){throw $path}
   }}finally{$z.Dispose()}
@@ -51,5 +51,5 @@ if($Restore){
   Save-Group "v$ver" (Get-ChildItem "map/v$ver" -File|Where-Object {$_.Name -match '^(expand|rapfi)_\d+_\d+\.(csv|proof)$'}|Sort-Object Name)
  }
  Save-Group 'tools' (Get-ChildItem -File *.exe|Where-Object {$_.Name -match '^(audit87|check88|check90|extract91|focus91|history_counts91|leaf88|local87|local90|patch90|positions90|report88|report91|retry91|routes90|search91|variant88|variant_count90|variant_report90|verify89|ai90)\.exe$'})
-}else{'Use -Restore v74, v85, v87, v88, v89, v90, v91, v92, tools or all.'}
+}else{'Use -Restore v74, v85, v87, v88, v89, v90, v91, v92, comparison, tools or all.'}
 
