@@ -2,9 +2,11 @@
 
 最新棋谱为 [v108](v108/README.md)，已无仅靠 Rapfi 的叶子。查看 [整谱应手表](v108/play_00.csv)、[目标组逐项对照](v108/focus.csv)、[批次统计](v108/stages.csv)、[全谱检查](v108/audit.log) 或 [归档与恢复](archive/README.md)。
 
+[v109 复核结果](v109/README.md) · [超时明细](v109/slow108.csv) · [证明数据](archive/v109/proof108.zip)
+
 ## 当前棋谱怎么读
 
-棋谱按版本保存，后续版本只记录变化。v108 的文件需要和以下数据配套使用。
+历史大表已迁入 archive/legacy。要复算历史版本，先用 records.ps1 的 -Restore legacy 还原，并把 tools/legacy.zip 解压至项目根目录。棋谱按版本保存，后续版本只记录变化。v108 的文件需要和以下数据配套使用。
 
 |顺序|目录|作用|
 |---|---|---|
@@ -33,3 +35,5 @@
 |[v93](v93/README.md)、[v94](v94/README.md)|第四轮优化的历史对照和部分证明来源|
 
 上传前可在项目根目录用 PowerShell 运行 ./map/check.ps1 -CheckArchives 检查文件大小和归档摘要。
+
+旧程序补充说明。若项目根目录没有 tools/legacy.zip，可从完整项目分卷 release/full/project_29.zip 中提取。新版验证无需旧工具。

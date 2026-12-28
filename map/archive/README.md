@@ -1,6 +1,6 @@
 # 棋谱和历史记录
 
-所有路径都相对于项目根目录。保留的 112 个 ZIP 包共含 8,350 份文件。每个包可独立打开，无需拼接。当前计算直接使用 map 下的有效棋谱，通常无需解压。
+所有路径都相对于项目根目录。保留的 149 个 ZIP 包共含 10,608 份文件。每个包可独立打开，无需拼接。当前计算直接使用 map 下的有效棋谱，通常无需解压。
 
 |目录|用途|
 |---|---|
@@ -16,8 +16,10 @@
 |[v106](v106/)|第六轮全防、默认应手和第 13 手换招的 528 份记录。复算需要 v104、v105 和 v106。|
 |[v107](v107/)|第六轮优化的 333 份证据与中间表。复算需依次恢复 v104 至 v107。|
 |[v108](v108/)|721 份分片和新增父节点记录。详见 [复算说明](../../oldversion/v108/README.md)。|
+|[legacy](legacy/)|历史版本大表与分片，使用 -Restore legacy 还原。|
+|[v109](v109/)|全谱 VCT 证明及时间。单独复核选 -Restore proof108 或 -Restore proof107。|
 
-[压缩包清单](archives.csv) 和 [内部文件清单](entries.csv) 记录大小及 SHA-256。校验时读取了每一个成员。旧版程序的源码在 oldversion，历史二进制工具包已移除。
+[压缩包清单](archives.csv) 和 [内部文件清单](entries.csv) 记录大小及 SHA-256。校验时读取了每一个成员。旧版程序的源码在 oldversion，旧版工具单独保存在 tools/legacy.zip。
 
 ## 在项目根目录恢复
 
@@ -27,10 +29,12 @@
     ./map/archive/records.ps1 -Restore v92
     ./map/archive/records.ps1 -Restore comparison
 
-可选 original、wl、raw、history、comparison、表内版本号或 all。全部解压需另留约 9.4 GB。旧版本与 v108 的部分成员解压后超过 100 MB，已为解压路径添加 Git 忽略规则。上传时保留 ZIP 包。其余还原文件也仅供本地历史复算，提交前留意工作区变动。
+可选 proof108、proof107、legacy、original、wl、raw、history、comparison、表内版本号或 all。全部解压需另留约 13.3 GB。旧版本与 v108 的部分成员解压后超过 100 MB，已为解压路径添加 Git 忽略规则。上传时保留 ZIP 包。其余还原文件也仅供本地历史复算，提交前留意工作区变动。
 
 ## 上传前校验
 
     ./map/check.ps1 -CheckArchives
 
 这个命令检查工作目录内的单文件大小（排除 .git）并核对全部 ZIP 包摘要。若已解压超限原件，可先核对清单后移除本地解压副本。历史提交仍保留原来的 Git LFS 记录。
+
+旧程序补充说明。若项目根目录没有 tools/legacy.zip，可从完整项目分卷 release/full/project_29.zip 中提取。新版验证无需旧工具。

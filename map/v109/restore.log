@@ -1,0 +1,73 @@
+base104
+base loaded
+read 3
+read 4
+nodes 767173 lost 0 linked 324243 pendingrefs 507832 other 4 root 4701740
+v96 nodes 646152
+v97 nodes 628654
+v98 nodes 612540
+v99 nodes 606707
+v100 nodes 605705
+v101 nodes 595999
+v102 nodes 592944
+v92 VCT id=68365 reference=681194/e13 frame=0 us=34460
+v92 VCT id=300993 reference=682187/m8 frame=1 us=88168
+read rows=99725 defenses=21179518
+AI references=154687
+reachable=692669 reduced edges=537 root=33 graph_ok=1
+jobs104
+baseline parent=692669 pending=149522
+depth=0 all=153067 >=20=0 >=100=0
+depth=1 all=38862 >=20=576 >=100=229
+depth=2 all=8419 >=20=812 >=100=429
+depth=3 all=2325 >=20=310 >=100=146
+depth=4 all=919 >=20=308 >=100=153
+depth=5 all=370 >=20=138 >=100=58
+depth=6 all=180 >=20=85 >=100=32
+depth=7 all=49 >=20=31 >=100=17
+depth=8 all=20 >=20=15 >=100=11
+depth=9 all=6 >=20=6 >=100=6
+depth=10 all=3 >=20=3 >=100=3
+depth=11 all=1 >=20=1 >=100=1
+jobs=204221
+cert104
+follow-up trials=37182
+replayed direct=8414 auxiliary=20250/21580
+candidate boards=28552
+P=16 logical, E=4 logical mask=ffff
+ready=24007 strict=9257 mixed=13351 children=3289 high=218 verified=6069956 max_us=99889
+prepare106
+baseline parent=692669 pending=149522
+second pass=17085
+follow-up trials=37182
+second local=14 valid full plans=4
+special task=147 selected=i9 cost=6 upper=33
+unique plans=1025 replayed=220958 peak_us=99277 top=29582
+tree pool=26924
+new=13847 rows=2945274 edits=22360
+checked parents=635667 moves=135423148 raised=5513 H8=33 graph_ok=1
+white=2982116 unique=2857012 looser=15269
+previous replies=419 conflicts=0
+verify106
+sixth-round targets=14178
+P=16 logical, E=4 logical mask=ffff
+local five=55605 VCF=2713061 VCT=47057 Rapfi=41289 missing=0
+paths=2982116 unique=2857012 merged=125104 max_us=42904 us=56082836 work=5426615 tree=3636087 wall=2.367
+mode106
+sixth-round targets=14178
+P=16 logical, E=4 logical mask=ffff
+default_replacements=1143 formerly_AI=0 max_us=26725
+snapshot107
+baseline parent=692669 pending=149522
+second pass=17085
+follow-up trials=37182
+second local=14 valid full plans=4
+special task=147 selected=i9 cost=6 upper=33
+unique plans=1025 replayed=220958 peak_us=99277 top=29582
+tree pool=26924
+new=13847 rows=2945274 edits=22360
+checked parents=635667 moves=135423148 raised=5513 H8=33 graph_ok=1
+rows=2982116 default=2911097 exceptions=71019 at13=2074208 default13=2021142 overlap=435
+links=14902 tightened=404 H8=33 checked6=1
+trials=208 accepted=182 raised=166 defaults=36445 eliminated=790 dropped=0 remaining=40686 H8=33
+snapshot=649845

@@ -46,3 +46,11 @@
 /map/v108/result_??.csv
 /map/v108/deep*_??.csv
 !/map/v108/*.log
+
+# Verification streams are distributed as checked ZIP archives
+/release/
+/map/v109/*.bin
+/map/v109/proof*.dat
+/map/v109/probe??.csv
+/map/v109/negative/
+!/map/v109/*.log

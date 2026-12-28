@@ -1,0 +1,6 @@
+lower root limit 2 FAIL line 54 d>=p->ply+2&&d%2&&d<=p->limit
+wrong link direction 2 FAIL line 57 q->board[pos[z]]==p->board[pos[rotate9(z,j%8)]]
+omit legal defense 2 FAIL line 53 !!d==!p->board[pos[w]]
+illegal leaf status 2 FAIL line 138 d>=p->ply+2&&d<=p->deadline[w]&&d%2&&code<192
+invalid VCT attack 2 FAIL line 69 (w<225||(root&&w==255))&&!seen[w]++&&b<225
+truncated proof 2 FAIL line 131 data&&fread(data,1,len,f)==len

@@ -1,0 +1,29 @@
+parents=252520 links=266163 full_structure=1
+parents=10000/252520 missed=2049 wall=238.6
+parents=20000/252520 missed=2059 wall=251.9
+parents=30000/252520 missed=2071 wall=277.4
+parents=40000/252520 missed=2071 wall=279.5
+parents=50000/252520 missed=2071 wall=281.3
+parents=60000/252520 missed=2071 wall=282.8
+parents=70000/252520 missed=2071 wall=284.3
+parents=80000/252520 missed=2071 wall=286.2
+parents=90000/252520 missed=2071 wall=287.0
+parents=100000/252520 missed=2074 wall=290.3
+parents=110000/252520 missed=2075 wall=291.8
+parents=120000/252520 missed=2079 wall=293.2
+parents=130000/252520 missed=2080 wall=294.6
+parents=140000/252520 missed=2080 wall=295.9
+parents=150000/252520 missed=2082 wall=297.1
+parents=160000/252520 missed=2084 wall=298.3
+parents=170000/252520 missed=3079 wall=299.7
+parents=180000/252520 missed=18171 wall=301.2
+parents=190000/252520 missed=18409 wall=302.8
+parents=200000/252520 missed=18409 wall=304.3
+parents=210000/252520 missed=18409 wall=305.6
+parents=220000/252520 missed=18409 wall=307.0
+parents=230000/252520 missed=18689 wall=308.3
+parents=240000/252520 missed=18689 wall=309.7
+parents=250000/252520 missed=18834 wall=311.0
+bin0=35101285 bin1=13014251 bin2=160094 bin3=434544 bin4=196142 bin5=371936 bin6=53821 
+version=107 edges=53556880 five=3939699 vcf=47398363 vct=1933710 missing=18945 full_parents=228658 root_ok=0 H8=0
+peak_us=99993 retries=139247 overtime_attempts=8094 last_phase_work=5736491637 sum_us=6194759950 wall=311.772
