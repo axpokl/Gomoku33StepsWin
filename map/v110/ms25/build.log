@@ -1,0 +1,23 @@
+parents=333705 links=351734 full_structure=1
+ms=100 edges=1684 extra_parents=1652 extra_leaves=355498 growth=0.508%
+ms=50 edges=14414 extra_parents=13910 extra_leaves=2996060 growth=4.282%
+ms=25 edges=31286 extra_parents=29845 extra_leaves=6422690 growth=9.180%
+new terminal=18443 implicit=205110
+aliases=1 failed 1 link=12929448 row=146 w=159 cap=23 d=31
+aliases=1 failed 2 link=12831000 row=732 w=144 cap=23 d=25
+aliases=1 failed 3 link=12906280 row=21984 w=94 cap=27 d=33
+aliases=1 failed 4 link=13027528 row=22079 w=129 cap=27 d=29
+aliases=1 failed 5 link=12906664 row=22115 w=96 cap=27 d=29
+aliases=1 failed 6 link=12906680 row=22117 w=96 cap=27 d=29
+aliases=1 failed 7 link=12906808 row=22130 w=96 cap=27 d=29
+aliases=1 failed 8 link=13028032 row=22155 w=110 cap=23 d=29
+aliases=1 failed 9 link=13028040 row=22159 w=115 cap=27 d=29
+aliases=1 failed 10 link=12812896 row=24155 w=111 cap=27 d=33
+aliases=1 failed 11 link=12910768 row=75832 w=64 cap=23 d=31
+new terminal=18443 implicit=206596
+old bad=1781 links=5
+changed=154065 old=1776
+stage=0 parents=333705 leaves=69934800 distinct=59483955 terminal=6247247 links=383020
+stage=100 parents=335357 leaves=70291981 distinct=59770862 terminal=6247677 links=383021
+stage=50 parents=347615 leaves=72945269 distinct=61773226 terminal=6250224 links=383025
+stage=25 parents=363550 leaves=76388769 distinct=64151310 terminal=6265690 links=383027
