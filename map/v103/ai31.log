@@ -1,7 +1,0 @@
-fifth-round targets=99726
-root certificates independently replayed=0
-P=16 logical, E=4 logical mask=ffff
-initial gaps 189092
-AI tasks 11
-tested=10/11 solved=10 missing=0 queries=19
-finished=11 solved=11 missing=0 queries=28 seconds=16.645

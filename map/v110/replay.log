@@ -1,4 +1,0 @@
-parents=389499 edges=82346386 links=410342
-rows=369813
-replay_us <=1ms:81905242 <=10ms:30222 <=100ms:578 >100ms:2 peak_us:113483
-unproved=0 terminal=6325411 replayed=75610633 white_nodes=255940778 default_replays=25208951 checked_forks=27429109077 full=389499 root_ok=1 upper=33

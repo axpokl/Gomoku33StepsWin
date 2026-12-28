@@ -1,4 +1,0 @@
-sixth-round targets=14178
-P=16 logical, E=4 logical mask=ffff
-local five=55605 VCF=2713061 VCT=47057 Rapfi=41289 missing=0
-paths=2982116 unique=2857012 merged=125104 max_us=42904 us=56082836 work=5426615 tree=3636087 wall=3.792

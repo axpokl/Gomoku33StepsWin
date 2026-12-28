@@ -1,3 +1,0 @@
-previous swaps 128 scan time 4227 work 0 overlap old/work 0 union 4355
-Counter({'oldchecked': 534650, 'expanded': 4355})
-remaining [(0, 12375177), (2, 77912695), (4, 7582151), (6, 1598540), (8, 731174), (10, 6342191), (12, 7347675)] leaves 113889603

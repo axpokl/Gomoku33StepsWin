@@ -1,0 +1,14 @@
+rows=540539 leaves=114115627 exceptions=2956612 leaf_exceptions=2602226
+rule=0 hits=1489055 leaf_hits=1396000 selected_rows=314660
+rule=1 hits=1455995 leaf_hits=1284149 selected_rows=54622
+rule=2 hits=1451596 leaf_hits=1279741 selected_rows=1302
+rule=3 hits=1376348 leaf_hits=1264331 selected_rows=11982
+rule=4 hits=1475886 leaf_hits=1303288 selected_rows=4860
+grouped_leaves=1150552 explicit_leaves=390528
+verbatim_rows=153113 restored_by_rule=1194630 restored_leaves=1061146
+stage=1 payload=6994302 policy=14131908
+stage=2 payload=5764649 policy=12902255
+stage=3 payload=5049305 policy=12186911
+stage=1 restored_sha256=68631BDF5C95881ECEAC0DFE237F0256375C4385FAD8CB99ED5FF54EB94C423A
+stage=2 restored_sha256=68631BDF5C95881ECEAC0DFE237F0256375C4385FAD8CB99ED5FF54EB94C423A
+stage=3 restored_sha256=68631BDF5C95881ECEAC0DFE237F0256375C4385FAD8CB99ED5FF54EB94C423A

@@ -1,5 +1,0 @@
-follow-up trials=37182
-replayed direct=8414 auxiliary=20250/21580
-candidate boards=28552
-P=16 logical, E=4 logical mask=ffff
-ready=24007 strict=9257 mixed=13351 children=3289 high=218 verified=6069956 max_us=99889

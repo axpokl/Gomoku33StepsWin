@@ -1,3 +1,0 @@
-old time 7683 scan time 7407 work 74595 overlap old/work 834 union 87948
-Counter({'oldchecked': 451472, 'expanded': 87816, 'changed': 128, 'orphan': 3, 'terminal': 1})
-remaining [(0, 12083220), (2, 77371276), (4, 7549259), (6, 1547110), (8, 710571), (10, 6251250), (12, 7350793)] leaves 112863479

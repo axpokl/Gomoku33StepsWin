@@ -1,7 +1,0 @@
-verified plans=6729 pool=8354 local=1752187 max_us=44981 AI=9902
-new=3594 rows=757352 edits=6347
-checked parents=649783 moves=138392310 raised=3926 H8=33 graph_ok=1
-P=16 logical, E=0 logical mask=ffff
-bucket rows=137698372
-total=104097836 pending=20533 replacement leaves=739938 pending=4579 old only pending=15954 AI edges pending=20821 shared strict=0 all AI=20821
-total parents=649783 local=622323 high=8
