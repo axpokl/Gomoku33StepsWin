@@ -1,0 +1,21 @@
+parents=389499 links=410342 full_structure=1
+round=1 targets=5879 parents_added=5838
+new terminal=385831 implicit=797191
+done=1000000 missing=0 wall=1.7
+checked=1249657 changed=196 over10=852 peak_us=185446 missing=0 wall=2.06
+round=2 targets=852 parents_added=852
+new terminal=16574 implicit=162344
+checked=180800 changed=0 over10=222 peak_us=59191 missing=0 wall=0.48
+round=3 targets=222 parents_added=222
+new terminal=34282 implicit=11998
+checked=46592 changed=0 over10=111 peak_us=40071 missing=0 wall=0.13
+round=4 targets=111 parents_added=111
+new terminal=2273 implicit=20516
+checked=23094 changed=0 over10=3 peak_us=21547 missing=0 wall=0.04
+round=5 targets=3 parents_added=3
+new terminal=0 implicit=615
+checked=622 changed=0 over10=1 peak_us=11498 missing=0 wall=0.01
+round=6 targets=1 parents_added=1
+new terminal=0 implicit=203
+checked=206 changed=0 over10=0 peak_us=7298 missing=0 wall=0.01
+stage=0 parents=396526 leaves=83429751 distinct=69744732 terminal=6764371 links=417411

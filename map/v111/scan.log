@@ -1,0 +1,19 @@
+parents=389499 links=410342 full_structure=1
+recheck=81936044
+done=5000000 missing=0 wall=33.2
+done=10000000 missing=0 wall=39.3
+done=15000000 missing=0 wall=42.7
+done=20000000 missing=0 wall=45.9
+done=25000000 missing=0 wall=49.4
+done=30000000 missing=0 wall=52.5
+done=35000000 missing=0 wall=55.6
+done=40000000 missing=0 wall=58.9
+done=45000000 missing=0 wall=62.3
+done=50000000 missing=0 wall=66.1
+done=55000000 missing=0 wall=69.8
+done=60000000 missing=0 wall=72.7
+done=65000000 missing=0 wall=76.3
+done=70000000 missing=0 wall=81.9
+done=75000000 missing=0 wall=177.6
+done=80000000 missing=0 wall=216.4
+checked=81936044 <=1=81318721 <=10=613399 <=25=3125 <=100=797 >100=2 failed=0 peak=265426 wall=223.12
