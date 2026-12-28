@@ -1,0 +1,8 @@
+parents=539479 links=567125 full_structure=1
+read=map/v116/final/limits.csv count=247 overlap=0 time=247 work=0
+read=map/v116/before.csv count=816 overlap=0 time=781 work=36
+round=1 targets=1063 parents_added=1061
+new terminal=46403 implicit=169678
+leaves=114115627 conflicts=1
+unreachable_removed=1
+stage=0 parents=540539 leaves=114115627 distinct=95391876 terminal=12421580 links=568187

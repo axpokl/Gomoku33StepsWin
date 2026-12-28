@@ -59,3 +59,10 @@
 /map/v115/cap115.bin
 /map/v116/final/proof??.dat
 /map/v116/final/limit??.tmp
+
+# Raw copies available via records.ps1
+/map/v11[0-4]/play_00.csv
+/map/v115/proof115_??.dat
+/map/v117/cap117.bin
+/map/v117/final/proof??.dat
+/map/v117/final/limit??.tmp

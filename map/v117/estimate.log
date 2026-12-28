@@ -1,0 +1,5 @@
+white=114683814 first=111727202 second=1733249 third=643997 group_saved_bytes=1062720 predicted=1489055 fold=25047 vcf=3651 alternate=17498 links=568187
+model=0 parents=540539 leaves=114115627 cuts=0
+model=1 parents=515487 leaves=108796432 cuts=24665
+model=2 parents=523268 leaves=110464919 cuts=17293
+model=3 parents=509271 leaves=107479983 cuts=31032

@@ -1,10 +1,14 @@
 # 棋谱目录
 
-最新棋谱为 [v108](v108/README.md)，已无仅靠 Rapfi 的叶子。查看 [整谱应手表](v108/play_00.csv)、[目标组逐项对照](v108/focus.csv)、[批次统计](v108/stages.csv)、[全谱检查](v108/audit.log) 或 [归档与恢复](archive/README.md)。
+当前棋谱为 **[v117](v117/README.md)**。直接读取 [应手表](v117/play_00.csv)，配合 [限手和证明包](archive/v117/proof.zip) 即可验证。另见 [六种压缩办法](v117/compression.md) 和 [复算方法](../oldversion/v117/README.md)。
+
+## 历史版本
+
+早期完整棋谱 [v108](v108/README.md)，已无仅靠 Rapfi 的叶子。查看 [整谱应手表](v108/play_00.csv)、[目标组逐项对照](v108/focus.csv)、[批次统计](v108/stages.csv)、[全谱检查](v108/audit.log) 或 [归档与恢复](archive/README.md)。
 
 [v109 复核结果](v109/README.md) · [超时明细](v109/slow108.csv) · [证明数据](archive/v109/proof108.zip)
 
-## 当前棋谱怎么读
+## v108 历史棋谱怎么读
 
 历史大表已迁入 archive/legacy。要复算历史版本，先用 records.ps1 的 -Restore legacy 还原，并把 tools/legacy.zip 解压至项目根目录。棋谱按版本保存，后续版本只记录变化。v108 的文件需要和以下数据配套使用。
 

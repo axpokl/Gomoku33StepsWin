@@ -1,0 +1,23 @@
+rows=25000
+rows=50000
+rows=75000
+rows=100000
+rows=125000
+rows=150000
+rows=175000
+rows=200000
+rows=225000
+rows=250000
+rows=275000
+rows=300000
+rows=325000
+rows=350000
+rows=375000
+rows=400000
+rows=425000
+rows=450000
+rows=475000
+rows=500000
+rows=525000
+five=12421580 vcf=86086179 vct=15607868 unresolved=0 length=12 over10=417 peak_us=97336 over5000=0 maxwork=5000 work=6272465525 wall=72.913
+children=227300 over10=0 over5000=0 peak_us=2248 maxwork=3262
