@@ -2,7 +2,8 @@ param([switch]$Cross,[switch]$Search)
 $ErrorActionPreference='Stop'
 $root=(Resolve-Path -LiteralPath (Join-Path $PSScriptRoot '../..')).Path
 $bin=Get-Command g++.exe -ErrorAction SilentlyContinue
-if($bin){$compiler=$bin.Source}else{$compiler='G:\Program Files\mingw64\bin\g++.exe'}
+$compiler='G:\Program Files\mingw64\bin\g++.exe'
+if(!(Test-Path -LiteralPath $compiler) -and $bin){$compiler=$bin.Source}
 if(!(Test-Path -LiteralPath $compiler)){throw '64 bit MinGW g++ required'}
 $env:Path=(Split-Path -Parent $compiler)+';'+$env:Path
 $work=Join-Path $root ('map\verify_'+[guid]::NewGuid().ToString('N'))
@@ -30,10 +31,11 @@ try {
   [IO.Compression.ZipFile]::ExtractToDirectory($path,$work)
  }
  Build-LocalChecker 'oldversion/v118/codec.cpp' 'codec.exe'
- .\codec.exe decode map/v118/stage3.bin map/v117/play_00.csv
+ .\codec.exe decode map/v118/stage3.bin restored.csv
  if($LASTEXITCODE){throw 'decode'}
  $hash='68631bdf5c95881eceac0dfe237f0256375c4385fad8cb99ed5ff54eb94c423a'
- Test-ArchiveDigest 'map/v117/play_00.csv' $hash
+ Test-ArchiveDigest 'restored.csv' $hash
+ Move-Item -LiteralPath restored.csv -Destination 'map/v117/play_00.csv'
  $flat=Join-Path $root 'map/v117/play_00.csv'
  if(Test-Path -LiteralPath $flat){Test-ArchiveDigest $flat $hash}
  Write-Host 'Lossless decode OK'

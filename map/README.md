@@ -1,43 +1,14 @@
-# 棋谱目录
+# 当前棋谱和保留主线
 
-当前棋谱为 **[v117](v117/README.md)**。直接读取 [应手表](v117/play_00.csv)，配合 [限手和证明包](archive/v117/proof.zip) 即可验证。另见 [六种压缩办法](v117/compression.md) 和 [复算方法](../oldversion/v117/README.md)。
+**当前完整棋谱是 [v117/play_00.csv](v117/play_00.csv) 加上 [archive/v117/proof.zip](archive/v117/proof.zip)。** 应手表可直接查阅。证明包里有逐点限手和全部战术证明。原表 53.50 MB。也可以用下面的压缩表代替它。
 
-## 历史版本
-
-早期完整棋谱 [v108](v108/README.md)，已无仅靠 Rapfi 的叶子。查看 [整谱应手表](v108/play_00.csv)、[目标组逐项对照](v108/focus.csv)、[批次统计](v108/stages.csv)、[全谱检查](v108/audit.log) 或 [归档与恢复](archive/README.md)。
-
-[v109 复核结果](v109/README.md) · [超时明细](v109/slow108.csv) · [证明数据](archive/v109/proof108.zip)
-
-## v108 历史棋谱怎么读
-
-历史大表已迁入 archive/legacy。要复算历史版本，先用 records.ps1 的 -Restore legacy 还原，并把 tools/legacy.zip 解压至项目根目录。棋谱按版本保存，后续版本只记录变化。v108 的文件需要和以下数据配套使用。
-
-|顺序|目录|作用|
+|阶段|保留的资料|用途|
 |---|---|---|
-|1|[v90 换招版](v90/variant/README.md)|底谱、第一轮、第二轮及父子引用|
-|2|[v91](v91/README.md)、[v92](v92/README.md)|第三轮和第四轮底谱|
-|3|[v95](v95/README.md)|累计换招、删改和待证索引，已包含 v93、v94 的有效变化|
-|4|[v96](v96/README.md)、[v97](v97/README.md)、[v98](v98/README.md)、[v99](v99/README.md)|按版本顺序应用替换、删除、新局面和链接|
-|5|[v100](v100/README.md)、[v101](v101/README.md)、[v102](v102/README.md)|联合换招与末手修正。v102 还复用了 v101 的部分证书|
-|6|[v103](v103/README.md)|第五轮全防扩展、同型应手修正、链接和回推手数|
-|7|[v105](v105/README.md) 或 [v104](v104/README.md)|两版分别基于 v103，选择一组修改表。v105 继续换招并追溯第 13 手来源。|
-|8|[v106](v106/README.md)|接在 v105 后使用。第六轮全防与默认应手，再应用 optimized 的换招表和手数修正。|
-|9|[v107](v107/README.md)|接在 v106 换招后版本上，使用 extended 的修改表。走棋可直接读取完整应手表。|
-|10|[v108](v108/README.md)|接在 v107 的 extended 上。补齐待证防点，统一白后同型应手。|
+|原始库|[Rapfi 导出](original/rapfi_raw.zip) → [W/L](original/wl.zip)|最原始数据和胜负筛选|
+|v74|[初剪](v74/wl_v74_h8_33_mono_fast_few_sym_same.csv) · [分阶段规模](v74/wl_v74_stages.csv)|2,747 个压缩节点，未全盘补白|
+|v86|[修正并定限](v86/README.md)|6,554 个黑后局面，修正招法并核对上限|
+|补白与扩展|[历史复盘](../说明与进展/2.v76至v86项目进展与问题.md) · [v116 最后一批超限点](v116/final/limits.csv)|跳过中间的大型棋谱、历史证明和试验分支，仅保留末轮诊断记录|
+|v117|[正式主谱](v117/play_00.csv) · [证明和限手](archive/v117/proof.zip) · [报告](v117/README.md)|全白防，逐条证明|
+|v118|[压缩主谱](archive/v118/policy.zip) · [可选的去重索引](archive/v118/tasks.zip) · [报告](v118/README.md)|同一策略。压缩主谱配原证明包约 40.35 MB。去重索引只供独立任务调度使用|
 
-从当前数据读取棋谱无需把历史包全部解压。[读取和复核程序](../oldversion/v108/README.md) 以版本、层号和局面编号共同定位。单独的 pending_unique.csv 只列缺口，不能用作完整棋谱。
-
-## 原始资料与历史阶段
-
-|目录|内容|
-|---|---|
-|[original](original/)|[最初 Rapfi 导出](original/rapfi_raw.zip)、[筛选出的胜负库](original/wl.zip) 与原库检查摘要|
-|[archive](archive/README.md)|早期导出、旧对照谱、历次证明和日志归档。[逐文件查找](archive/entries.csv)|
-|[v65-v68](v65-v68/)、[v74](v74/)|4,790 个局面的早期方案、2,747 个局面的严格剪枝基线和补白试验|
-|[v85](v85/README.md)、[v86](v86/README.md)、[v87](v87/README.md)|修正黑招、递推手数和全盘补白|
-|[v88](v88/README.md)、[v89](v89/README.md)、[v90](v90/README.md)|第一轮、限时验证、第二轮及换招记录|
-|[v93](v93/README.md)、[v94](v94/README.md)|第四轮优化的历史对照和部分证明来源|
-
-上传前可在项目根目录用 PowerShell 运行 ./map/check.ps1 -CheckArchives 检查文件大小和归档摘要。
-
-旧程序补充说明。若项目根目录没有 tools/legacy.zip，可从完整项目分卷 release/full/project_29.zip 中提取。新版验证无需旧工具。
+从项目根目录运行 [verify117.bat](../verify117.bat) 即可解码并回放。脚本用到 [旧版源码](../oldversion/)，无需恢复历史棋谱。历史程序重建旧版本所需的中间数据已清理，若需复现可查 Git 中清理前的版本 5805677。

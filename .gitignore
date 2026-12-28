@@ -66,3 +66,10 @@
 /map/v117/cap117.bin
 /map/v117/final/proof??.dat
 /map/v117/final/limit??.tmp
+
+# Only keep the v118 reproducible archives and reports
+/map/verify_*/
+/map/v118/*.bin
+/map/v118/*.tmp
+/map/v118/*.bits
+/map/v118/*.exe

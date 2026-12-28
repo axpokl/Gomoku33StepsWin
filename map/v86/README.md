@@ -22,4 +22,6 @@
 
 [逐节点数据](node_status.csv) · [变更明细](changed.csv) · [受子节点限制的局面](limited_by_children.csv) · [新旧编号对应](id_map.csv) · [按类型统计](summary.csv)
 
-[原库重剪中间结果](source/)用于复算剪枝规则，保留原库取值。对弈、后续补白使用本页顶部的 CSV 和 TREE。[程序及复核方法](../../oldversion/v86/README.md) · [v76 以来的项目复盘](../../说明/v76至v86项目进展与问题.md)
+[原库重剪中间结果](source/)用于复算剪枝规则，保留原库取值。对弈、后续补白使用本页顶部的 CSV 和 TREE。[程序及复核方法](../../oldversion/v86/README.md) · [v76 以来的项目复盘](../../说明与进展/2.v76至v86项目进展与问题.md)
+
+
