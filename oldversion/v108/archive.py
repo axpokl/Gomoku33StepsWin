@@ -1,0 +1,58 @@
+"""Store the raw sixth-round records separately from the playable CSV files."""
+import csv, hashlib, zipfile, re
+from pathlib import Path
+from itertools import chain
+src = Path("map/v108")
+root = Path("map/archive")
+dest = root / "v108"
+dest.mkdir(exist_ok=True)
+def sha(x):
+    return hashlib.sha256(x).hexdigest()
+def table(name):
+    with (root/name).open(encoding='utf-8-sig',newline='') as f:
+        return [row for row in csv.reader(f) if not row[0].startswith(dest.as_posix()+'/')]
+def save(name,rows):
+    path=root/name
+    tmp=path.with_suffix('.tmp')
+    with tmp.open("w",newline="",encoding="utf-8") as f:
+        csv.writer(f,lineterminator='\n').writerows(rows)
+    tmp.replace(path)
+packages,entries=table('archives.csv'),table('entries.csv')
+paths=sorted(p for p in src.iterdir() if re.fullmatch(r'(?:result|local|deep\d+|ideas\d+)_\d\d\.(?:csv|proof)',p.name))
+assert len(paths)>=440
+paths.append(src/'new.csv')
+groups=[[]]
+total=0
+for p in paths:
+    assert not p.is_symlink() and p.is_file()
+    n=p.stat().st_size
+    if total and total+n>84000000:
+        groups.append([])
+        total=0
+    groups[-1].append(p)
+    total+=n
+for i,group in enumerate(groups):
+    target=dest/('evidence_%02d.zip'%i)
+    tmp=target.with_suffix('.partial')
+    with zipfile.ZipFile(tmp,'w',compression=zipfile.ZIP_DEFLATED,compresslevel=5) as z:
+        for p in group: z.write(p,p.as_posix())
+    with zipfile.ZipFile(tmp) as z:
+        assert z.namelist()==[p.as_posix() for p in group]
+        for p in group:
+            content=p.read_bytes()
+            assert z.read(p.as_posix())==content
+            entries.append([target.as_posix(),p.as_posix(),str(len(content)),sha(content)])
+    data=tmp.read_bytes()
+    assert len(data)<100000000
+    tmp.replace(target)
+    packages.append([target.as_posix(),str(len(group)),str(len(data)),sha(data)])
+    print(target,len(group),len(data),flush=True)
+save('archives.csv',packages)
+save('entries.csv',entries)
+print(len(packages)-1,len(entries)-1,sum(int(r[2]) for r in packages[1:]))
+
+
+
+
+
+

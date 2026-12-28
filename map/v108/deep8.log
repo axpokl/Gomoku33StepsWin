@@ -1,0 +1,20 @@
+tasks=16872 focus=6954
+P=16 logical, E=4 logical mask=ffff
+tasks=10 hit=9 nodes=359
+tasks=20 hit=19 nodes=917
+tasks=30 hit=24 nodes=1235
+tasks=40 hit=29 nodes=1435
+tasks=50 hit=37 nodes=1826
+tasks=60 hit=42 nodes=2055
+tasks=70 hit=49 nodes=2479
+tasks=80 hit=52 nodes=2670
+tasks=90 hit=55 nodes=2858
+tasks=100 hit=61 nodes=3205
+tasks=110 hit=64 nodes=3384
+tasks=120 hit=67 nodes=3557
+tasks=130 hit=73 nodes=3892
+tasks=140 hit=79 nodes=4192
+tasks=150 hit=85 nodes=4536
+tasks=160 hit=88 nodes=4743
+tasks=170 hit=91 nodes=4932
+done=173 hit=91 nodes=4932 wall=63.50

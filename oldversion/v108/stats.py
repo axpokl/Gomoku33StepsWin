@@ -1,0 +1,66 @@
+"""Rebuild Rapfi leaf keys from the final move list independently of the C buckets."""
+from pathlib import Path
+from collections import Counter,defaultdict
+import csv,re
+D=Path('map/v108')
+def read(f):
+    with (D/f).open(encoding='ascii', newline='') as h:
+        yield from csv.DictReader(h)
+def write(f,fields,rows):
+    with (D/f).open('w',newline='',encoding='ascii') as h:
+        w=csv.writer(h,lineterminator='\n');w.writerow(fields.split());w.writerows(rows)
+def point(s):
+    return ord(s[0])-97+15*(int(s[1:])-1)
+def points(s):
+    return [point(i)for i in re.findall(r'[a-o]\d+',s)]
+def bits(i,t):
+    x,y=i%15,i//15
+    if t&1:x,y=y,x
+    return 1<<((14-x if t&2 else x)+15*(14-y if t&4 else y))
+rb=[[bits(i,t)for i in range(225)] for t in range(8)]
+def key(b,w,t):
+    return b''.join(sum(rb[t][i]for i in a).to_bytes(32,'little')for a in (b,w))
+def bykey(f):
+    out={}
+    for r in read(f):
+        b,w=map(points,(r['black'],r['white']))
+        k=key(b,w,0)
+        assert k not in out and 0<len(w)==len(b)-1 and len(set(b+w))==len(b+w)
+        out[k]=int(r['limit'])
+    return out
+old=bykey('../v107/extended/pending_unique.csv')
+new=bykey('pending_unique.csv')
+assert len(old)==16792
+recalc={};owners=defaultdict(set);raw=list(read('priority.csv'))
+for r in raw:
+    b,w=points(r['black']),points(r['white'])
+    assert len(b)+len(w)==int(r['ply'])
+    seq=r['defenses'].split()
+    assert len(seq)==int(r['paths'])
+    seen=set()
+    for a in seq:
+        x,y,tot=a.split(':');x,y=point(x),point(y);d=int(tot)
+        assert x not in seen and x!=y and x not in b+w and y not in b+w
+        seen.add(x)
+        assert len(b+w)+2<d<=int(r['total'])<=33 and d%2
+        k=min(key(b+[y],w+[x],t)for t in range(8))
+        recalc[k]=min(recalc.get(k,99),d)
+        owners[k].add(int(r['id']))
+assert new==recalc
+single=Counter(next(iter(s))for s in owners.values()if len(s)==1)
+unique=Counter(i for s in owners.values()for i in s)
+def rank(r):
+    return (-single[int(r['id'])],-unique[int(r['id'])],int(r['id']))
+write('ranked.csv','id exclusive distinct ply total paths default default_paths black white defenses',
+    ([r['id'],single[int(r['id'])],unique[int(r['id'])]]+list(r.values())[1:] for r in sorted(raw,key=rank)))
+depth=lambda c:sum(b.bit_count()for b in c)
+a,b=Counter(map(depth,old)),Counter(map(depth,new));keep=Counter(map(depth,new.keys()&old.keys()))
+write('depth.csv','ply old new retained removed added',([d,a[d],b[d],keep[d],a[d]-keep[d],b[d]-keep[d]]for d in sorted(a.keys()|b.keys())))
+r=next(read('graph.csv'));u=next(read('unique.csv'));assert int(u['pending'])==len(new)and int(u['all'])==int(u['strict'])+len(new)and int(r['ai'])==sum(int(z['paths'])for z in raw)
+assert int(r['H8'])==33 and not int(r['conflicts'])
+
+print('paths',r['ai'],'rebuilt',len(recalc),'retained',sum(keep.values()),'removed',len(old)-sum(keep.values()),'added',len(new)-sum(keep.values()))
+print('distribution',sorted(b.items()))
+print('direct parents',len(raw),'one',sum(int(z['paths'])==1 for z in raw))
+print('shares',len(new)-sum(single.values()),'single',sum(single.values()))
+print('top',[list(r.values())[:8]for r in sorted(raw,key=rank)[:3]])

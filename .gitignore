@@ -36,3 +36,13 @@
 /map/v107/**/records_??.csv
 /map/v107/refine/*_??.csv
 /map/v107/final/play_00.csv
+
+# v108 replay-only files
+/map/v108/new.csv
+/map/v108/scratch/
+/map/v108/scratch*.bin
+/map/v108/*.proof
+/map/v108/ideas*_??.csv
+/map/v108/result_??.csv
+/map/v108/deep*_??.csv
+!/map/v108/*.log

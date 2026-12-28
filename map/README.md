@@ -1,10 +1,10 @@
 # 棋谱目录
 
-最新棋谱为 [v107 第六轮优化](v107/README.md)，还剩 16,792 个去重叶子需要独立证明。查看 [整谱应手表](v107/extended/play_00.csv)、[待证清单](v107/extended/pending_unique.csv)、[父局面排序](v107/extended/ranked.csv)、[H8 路径](v107/extended/paths.csv) 或 [归档与恢复](archive/README.md)。
+最新棋谱为 [v108](v108/README.md)，已无仅靠 Rapfi 的叶子。查看 [整谱应手表](v108/play_00.csv)、[目标组逐项对照](v108/focus.csv)、[批次统计](v108/stages.csv)、[全谱检查](v108/audit.log) 或 [归档与恢复](archive/README.md)。
 
 ## 当前棋谱怎么读
 
-棋谱按版本保存，后续版本只记录变化。v107 的文件需要和以下数据配套使用。
+棋谱按版本保存，后续版本只记录变化。v108 的文件需要和以下数据配套使用。
 
 |顺序|目录|作用|
 |---|---|---|
@@ -17,8 +17,9 @@
 |7|[v105](v105/README.md) 或 [v104](v104/README.md)|两版分别基于 v103，选择一组修改表。v105 继续换招并追溯第 13 手来源。|
 |8|[v106](v106/README.md)|接在 v105 后使用。第六轮全防与默认应手，再应用 optimized 的换招表和手数修正。|
 |9|[v107](v107/README.md)|接在 v106 换招后版本上，使用 extended 的修改表。走棋可直接读取完整应手表。|
+|10|[v108](v108/README.md)|接在 v107 的 extended 上。补齐待证防点，统一白后同型应手。|
 
-从当前数据读取棋谱无需把历史包全部解压。[读取和复核程序](../oldversion/v107/README.md) 以版本、层号和局面编号共同定位。单独的 pending_unique.csv 只列缺口，不能用作完整棋谱。
+从当前数据读取棋谱无需把历史包全部解压。[读取和复核程序](../oldversion/v108/README.md) 以版本、层号和局面编号共同定位。单独的 pending_unique.csv 只列缺口，不能用作完整棋谱。
 
 ## 原始资料与历史阶段
 
