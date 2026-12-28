@@ -54,3 +54,8 @@
 /map/v109/probe??.csv
 /map/v109/negative/
 !/map/v109/*.log
+
+# Reproducible v116 streams and v115 input deadlines
+/map/v115/cap115.bin
+/map/v116/final/proof??.dat
+/map/v116/final/limit??.tmp

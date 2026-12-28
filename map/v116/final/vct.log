@@ -19,4 +19,4 @@ rows=450000
 rows=475000
 rows=500000
 rows=525000
-five=12375177 vcf=85916291 vct=15598135 unresolved=0 length=12 over10=781 peak_us=93714 over5000=36 maxwork=10708 work=6273441986 wall=78.068
+five=12375177 vcf=85916291 vct=15598135 unresolved=0 length=12 over10=247 peak_us=56670 over5000=0 maxwork=5000 work=6273131082 wall=73.146

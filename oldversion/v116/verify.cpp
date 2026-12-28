@@ -223,4 +223,6 @@ int main(int argc,char**argv){
  if(argc==1||!strcmp(argv[1],"old"))verify("map/v115/proof115_%02d.dat");
  if(argc==1||!strcmp(argv[1],"new"))verify("map/v116/final/proof%02d.dat");
  if(argc>1)check(argc==2&&(!strcmp(argv[1],"old")||!strcmp(argv[1],"new")));
+ return 0;
 }
+

@@ -46,6 +46,13 @@ struct Memo {
  Mask pos[2],needed;bool covered;unsigned epoch;int depth,offset,size;bool success;
 };
 struct Engine{
+ int order=0;
+ int rank(int m)const{
+  if(!order)return m;
+  if(order>=8){unsigned a=(m+1)*0x9e3779b9U+order*0x6373fcdbU;a^=a>>16;a*=0x85ebca6bU;return (a^(a>>13))&0x7fffffff;}
+  int x=m%15,y=m/15;if(order&1)swap(x,y);
+  return (order&2?14-x:x)+15*(order&4?14-y:y);
+ }
  Mask stones[2];unsigned epoch=0;Memo cache[65536]{};vector<B> saved;
  unsigned long long key=0;
  State win[572];Bag set[41];B board[256]{};int nodes=0,budget=5000;bool three=false,cut=false;
@@ -131,13 +138,13 @@ struct Engine{
   }
   if(three)for(int i=0;i<set[2].n;i++){
    int k=set[2].ids[i];if(!(win[k].blank&1)||board[lines[k].beyond])continue;
-   for(int j=1;j<=2;j++){int m=gaps(k)[j];if(!points[m])list[n++]=m;points[m]+=350;}
+   for(int j=1;j<=2;j++){int m=gaps(k)[j];if(!points[m])list[n++]=m;points[m]+=(order>=64?(order>=128?1100:500):350);}
   }
   if(must>=0){if(!points[must])return -1;list[0]=must;n=1;}
   for(int i=0;i<n&&!cut;i++){
-   int best=i;for(int j=i+1;j<n;j++)if(points[list[j]]>points[list[best]]||(points[list[j]]==points[list[best]]&&list[j]<list[best]))best=j;
+   int best=i;for(int j=i+1;j<n;j++)if(points[list[j]]>points[list[best]]||(points[list[j]]==points[list[best]]&&rank(list[j])<rank(list[best])))best=j;
    swap(list[i],list[best]);int m=list[i];auto start=out.size();out.push_back(m);Mask local;
-   if(dep){local.add(m);if(points[m]%350==0&&three)for(int z=0;z<deg[m];z++){
+   if(dep){local.add(m);if(points[m]%(order>=64?(order>=128?1100:500):350)==0&&three)for(int z=0;z<deg[m];z++){
     int k=hit[m][z].id;if(win[k].score==2&&(win[k].blank&1)&&lines[k].point[0]!=m&&!board[lines[k].beyond]){
      local.add(lines[k].beyond);for(int j=0;j<3;j++)local.add(gaps(k)[j]);break;}
    }}
@@ -166,9 +173,12 @@ struct Engine{
    }
   }
   Mask counters;addholes(counters,24);
+  int startW=order>=32 && (order&16)?(order*47)%225:0;
   for(int phase=0;phase<2;phase++){
    Mask todo=required;for(int j=0;j<4;j++)todo.a[j]&=phase?~counters.a[j]:counters.a[j];
-   for(int w;(w=todo.take())>=0;){
+   for(int ix=0;ix<N;ix++){
+    int w;if(startW){w=(ix+startW)%N;if(!(todo.a[w/64]>>(w%64)&1))continue;}
+    else{w=todo.take();if(w<0)break;}
     OK(board[w]==0);out.push_back(w);update(w,8);int v=attack(left-1,dep);update(w,-8);
     if(v<0)return -1;
     out[start]++;worst=max(worst,v+1);
@@ -177,14 +187,14 @@ struct Engine{
  }
  int solve(int limit,int maxNodes){
   nodes=0;budget=maxNodes;cut=false;
-  for(int mode=0;mode<=2&&!cut;mode++){
+  for(int mode=order>=192?1:0;mode<=2&&!cut;mode++){
    if(mode!=2){++epoch;saved.clear();}out.clear();three=mode!=0;int v=defend(limit,true,nullptr,mode==2);
    if(v>=0){OK(v<=limit);return v;}
   }out.clear();return -1;
  }
 };
 
-struct Job{int id,ply;vector<pair<int,int>> stone;B move[N],cap[N],link[N]{};};
+struct Job{int id,ply;vector<pair<int,int>> stone;B move[N],cap[N],link[N]{},order[N]{};};
 vector<Job> jobs;atomic<int> current{0},progress{0};
 struct Tot{long long n[3]{},work=0,slow=0,high=0,fail=0,peak=0,longest=0,maxwork=0;} stats[W];
 int coord(char*&u){int x=*u++-'a';OK(x>=0&&x<15);char*e;int y=strtol(u,&e,10);OK(e!=u&&y>=1&&y<=15);u=e;return 15*(y-1)+x;}
@@ -215,7 +225,7 @@ void worker(int h){
    OK(!q.board[w]&&!q.board[m]&&m!=w&&limit>=0&&limit<=12);
    q.update(w,8);q.update(m,1);int kind=0,len=0,used=0;long long us=0;
    if(!q.set[5].n){
-    auto s=Clock::now();len=q.solve(limit,5000);used=q.nodes;
+    q.order=p.order[w];auto s=Clock::now();len=q.solve(limit,5000);used=q.nodes;
     if(len<0&&q.cut){len=q.solve(limit,2000000);used+=q.nodes;}
     us=chrono::duration_cast<chrono::microseconds>(Clock::now()-s).count();
     kind=q.three?2:1;
@@ -235,10 +245,16 @@ void worker(int h){
 }
 DWORD WINAPI run(LPVOID arg){worker(int(intptr_t(arg)));return 0;}
 int main(){
- setbuf(stdout,nullptr);init();load();auto start=Clock::now();
+ setbuf(stdout,nullptr);init();load();
+ {FILE*cfg=fopen("map/v116/order.csv","r");OK(cfg);
+ int i,w,t;while(fscanf(cfg,"%d,%d,%d",&i,&w,&t)==3){OK(i>=0&&i<(int)jobs.size()&&w>=0&&w<225&&t>=1&&t<256);jobs[i].order[w]=t;}
+ OK(feof(cfg));fclose(cfg);}
+ auto start=Clock::now();
  HANDLE pool[W];for(int i=0;i<W;i++){pool[i]=CreateThread(nullptr,0,run,(void*)intptr_t(i),0,nullptr);OK(pool[i]);}
  OK(WaitForMultipleObjects(W,pool,TRUE,INFINITE)==WAIT_OBJECT_0);
  Tot t;for(auto&s:stats){for(int i=0;i<3;i++)t.n[i]+=s.n[i];t.slow+=s.slow;t.high+=s.high;t.fail+=s.fail;t.work+=s.work;t.peak=max(t.peak,s.peak);t.maxwork=max(t.maxwork,s.maxwork);t.longest=max(t.longest,s.longest);}
  printf("five=%lld vcf=%lld vct=%lld unresolved=%lld length=%lld over10=%lld peak_us=%lld over5000=%lld maxwork=%lld work=%lld wall=%.3f\n",t.n[0],t.n[1],t.n[2],t.fail,t.longest,t.slow,t.peak,t.high,t.maxwork,t.work,chrono::duration<double>(Clock::now()-start).count());
  return t.fail?3:0;
 }
+
+
