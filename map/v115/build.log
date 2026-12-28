@@ -1,0 +1,17 @@
+parents=534650 links=562285 full_structure=1
+read=map/v114/over.csv count=4227 overlap=0 time=4227 work=0
+also_expand_changed=128
+round=1 targets=4355 parents_added=4345
+new terminal=213983 implicit=517533
+leaves=113787495 retries=930420 relinked=0
+checked=930420 changed=2049 over10=478 over5000=0 pending=478 peak_us=59166 peak_work=3874 missing=0 wall=0.96
+round=2 targets=477 parents_added=477
+new terminal=76706 implicit=24069
+leaves=113888134 retries=101116 relinked=0
+checked=101116 changed=0 over10=7 over5000=0 pending=7 peak_us=23291 peak_work=542 missing=0 wall=0.08
+round=3 targets=7 parents_added=7
+new terminal=1266 implicit=207
+leaves=113889603 retries=1476 relinked=0
+checked=1476 changed=0 over10=0 over5000=0 pending=0 peak_us=53 peak_work=8 missing=0 wall=0.06
+unreachable_removed=0
+stage=0 parents=539479 leaves=113889603 distinct=95171626 terminal=12375177 links=567125
