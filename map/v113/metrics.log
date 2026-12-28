@@ -1,0 +1,22 @@
+parents=451497 links=473823 full_structure=1
+recheck=95102843
+done=5000000 missing=0 wall=32.0
+done=10000000 missing=0 wall=38.0
+done=15000001 missing=0 wall=41.5
+done=20000000 missing=0 wall=44.8
+done=25000000 missing=0 wall=48.3
+done=30000000 missing=0 wall=51.4
+done=35000000 missing=0 wall=54.5
+done=40000000 missing=0 wall=58.0
+done=45000001 missing=0 wall=61.4
+done=50000000 missing=0 wall=65.4
+done=55000001 missing=0 wall=69.3
+done=60000000 missing=0 wall=72.4
+done=65000000 missing=0 wall=76.2
+done=70000000 missing=0 wall=81.8
+done=75000000 missing=0 wall=174.8
+done=80000000 missing=0 wall=212.5
+done=85000002 missing=0 wall=220.5
+done=90000000 missing=0 wall=223.7
+done=95000000 missing=0 wall=226.5
+checked=95102843 <=1=94490870 <=10=604558 <=25=7014 <=100=401 >100=0 failed=0 peak=76740 wall=227.06
