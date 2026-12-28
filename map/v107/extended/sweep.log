@@ -1,0 +1,13 @@
+direct candidates=295714
+verified plans=6963 pool=8785 local=2138703 max_us=99997 AI=10347
+moves=2096795 responses=2533710 existing=354364
+policy changes=339342 old changes=303852 blocked early AI=0 root=33 weighted=167572
+reachable=252520 new=3709 strictParents=228719 increased=14627 reduced=746 white=53556880 leaves=53290717 ai=16872 conflicts=0
+edits=112182 replacement=3094
+new=3709 rows=786854 edits=112182
+checked parents=252520 moves=53556880 raised=14627 H8=33 graph_ok=1
+P=16 logical, E=0 logical mask=ffff
+bucket rows=53290717
+total=44703383 pending=16792 replacement leaves=766106 pending=4551 old only pending=12241 AI edges pending=16872 shared strict=0 all AI=16872
+total parents=252520 local=228719 high=0
+H8 paths=9373

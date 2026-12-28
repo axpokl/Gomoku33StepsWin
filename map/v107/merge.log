@@ -1,0 +1,5 @@
+verified plans=6729 pool=8354 local=1752187 max_us=44981 AI=9902
+moves=1730663 responses=1839524 existing=55143
+policy changes=40542 old changes=6631 blocked early AI=2412 root=33 weighted=196472
+reachable=649783 new=3594 strictParents=622323 increased=3926 reduced=261 white=138392310 leaves=137698372 ai=20821 conflicts=0
+edits=6347 replacement=3173

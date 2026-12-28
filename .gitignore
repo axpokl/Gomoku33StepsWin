@@ -29,3 +29,10 @@
 /map/v106/*.dat
 /map/v106/*.proof
 /map/v106/*.miss
+
+# Recovered v107 evidence. Keep the current play_00.csv tracked.
+/map/v107/**/*.proof
+/map/v107/**/engine_??.csv
+/map/v107/**/records_??.csv
+/map/v107/refine/*_??.csv
+/map/v107/final/play_00.csv

@@ -1,0 +1,6 @@
+direct candidates=125697
+verified plans=6955 pool=8595 local=1928372 max_us=95284 AI=10251
+moves=1896029 responses=2152625 existing=183913
+policy changes=168902 old changes=133713 blocked early AI=0 root=33 weighted=175716
+reachable=488453 new=3593 strictParents=464626 increased=2566 reduced=1169 white=103984958 leaves=103467498 ai=18003 conflicts=0
+edits=123101 replacement=3105
