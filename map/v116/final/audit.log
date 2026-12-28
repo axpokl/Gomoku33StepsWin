@@ -1,0 +1,3 @@
+parents=539479 first_white=224 defenses=114456728 defaults=111503281 links=567125 leaves=113889603 distinct_white=96151603 conflicts=0
+checking map/v116/final/proof%02d.dat
+verified=539479 terminal=12375177 vcf=85916291 vct=15598135 tactical_positions=283713596 default_cases=22678672 implicit_forks=27792406630 max_remaining=12 H8=33 root_ok=1
