@@ -73,3 +73,9 @@
 /map/v118/*.tmp
 /map/v118/*.bits
 /map/v118/*.exe
+
+# v119 experimental, unpacked and compiled files
+/map/v119/*.tmp
+/map/v119/*.bin
+/map/v119/*.exe
+/map/v119/inspect.log

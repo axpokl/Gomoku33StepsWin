@@ -1,0 +1,14 @@
+stage1 leaves=114115627 unique=95391876
+parents=540539 first_white=224 defenses=114683814 defaults=111727202 links=568187 leaves=114115627 distinct_white=96372625 conflicts=0
+checking map/v117/final/proof%02d.dat
+verified=540539 terminal=12421580 vcf=86086179 vct=15607868 tactical_positions=283882086 default_cases=22669641 implicit_forks=27792012165 max_remaining=12 H8=33 root_ok=1
+nonflat=514767 rare_longer=463545 rare_shorter=48000 equal=28993
+stage=1 payload=5764642 policy=12902248
+stage=2 payload=5589790 policy=12727396
+stage=3 payload=7140551 policy=14278157
+stage=4 payload=5555929 policy=12693535
+stage=5 payload=5711298 policy=12848904
+stage=6 payload=5755647 policy=12893253
+stage=7 payload=5763449 policy=12901055
+stage=8 payload=5764444 policy=12902050
+stage=9 payload=5764601 policy=12902207
