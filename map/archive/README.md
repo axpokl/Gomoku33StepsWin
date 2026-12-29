@@ -1,7 +1,9 @@
-# 归档和恢复
+# 归档与恢复
 
-当前只保留原始导出、W/L、v117 全谱证明、v118 无损应手表、可选的去重任务索引与 v119 统一估值压缩表，共 6 个 ZIP，26 个成员。用 [archives.csv](archives.csv) 核对包哈希，用 [entries.csv](entries.csv) 核对成员。文件布局见[主线说明](../README.md)。
+[棋谱主线](../README.md) · [包校验表](archives.csv) · [成员校验表](entries.csv)
 
-在项目根目录运行 verify117.bat 会临时解包并回放。手动提取可在 PowerShell 运行 `.\map\archive\records.ps1 -Restore v117`，也可指定 v119、v118、wl、raw、original 或 all。raw 恢复为 map/history/00_rapfi_raw.csv。手工解出的数据包含超过 100 MB 的文件，保留相应 ZIP 即可。
+正常使用运行根目录的 Play.bat、verify117.bat 或 verify121.bat。脚本只解开当前用到的包，在项目内完成解码、校验与编译，退出时删除本次临时目录。
 
+手动恢复原始成员可用 `powershell -ExecutionPolicy Bypass -File map/archive/records.ps1 -Restore v121`。可选 wl、raw、original、v117、v118、v120、v121、all。v118 只保留 v117 的独立任务索引。v120 与 v121 的 group_eval.dat 需要通过 [run.ps1](../../source/v120/run.ps1) 中的 layout 和 codec 解码为 CSV。手动恢复的大文件无需提交。
 
+需要单独查看折叠谱时，运行 `verify121.bat -ExportBook` 即可核对并导出 `map/v121/play_00.csv`。不会覆盖内容不同的本地文件。

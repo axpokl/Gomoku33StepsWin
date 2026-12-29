@@ -1,81 +1,16 @@
-
-# Local exports recovered from map archives
+# Large raw members are kept in ZIP files
 /map/history/00_rapfi_raw.csv
-/map/history/v47_h8.csv
-/map/history/v47_h8_wl_33.csv
-/map/history/v47_h8_wl_33_black.csv
 /map/original/wl.csv
 /map/**/*.unpacking
-/map/v*/scratch_*.bin
-/map/v*/piece_*.csv
-
-# Recovered v103 per-worker search files (archived under map/archive/v103)
-/map/v103/root_0_*.csv
-/map/v103/gap_??.csv
-/map/v103/ai??_??.csv
-/map/v103/*.proof
-/map/v103/*.dat
-/map/v103/*.miss
-
-# Recovered v104 search files (archived under map/archive/v104)
-/map/v104/*_[0-9][0-9].csv
-/map/v104/*.proof
-/map/v104/second_pass.csv
-/map/v105/cert*_??.proof
-/map/v105/plans*_??.csv
-
-# Restored v106 worker logs and certificates
-/map/v106/*_[0-9][0-9].csv
-/map/v106/*.dat
-/map/v106/*.proof
-/map/v106/*.miss
-
-# Recovered v107 evidence. Keep the current play_00.csv tracked.
-/map/v107/**/*.proof
-/map/v107/**/engine_??.csv
-/map/v107/**/records_??.csv
-/map/v107/refine/*_??.csv
-/map/v107/final/play_00.csv
-
-# v108 replay-only files
-/map/v108/new.csv
-/map/v108/scratch/
-/map/v108/scratch*.bin
-/map/v108/*.proof
-/map/v108/ideas*_??.csv
-/map/v108/result_??.csv
-/map/v108/deep*_??.csv
-!/map/v108/*.log
-
-# Verification streams are distributed as checked ZIP archives
-/release/
-/map/v109/*.bin
-/map/v109/proof*.dat
-/map/v109/probe??.csv
-/map/v109/negative/
-!/map/v109/*.log
-
-# Reproducible v116 streams and v115 input deadlines
-/map/v115/cap115.bin
-/map/v116/final/proof??.dat
-/map/v116/final/limit??.tmp
-
-# Raw copies available via records.ps1
-/map/v11[0-4]/play_00.csv
-/map/v115/proof115_??.dat
-/map/v117/cap117.bin
-/map/v117/final/proof??.dat
-/map/v117/final/limit??.tmp
-
-# Only keep the v118 reproducible archives and reports
 /map/verify_*/
-/map/v118/*.bin
-/map/v118/*.tmp
-/map/v118/*.bits
-/map/v118/*.exe
-
-# v119 experimental, unpacked and compiled files
-/map/v119/*.tmp
-/map/v119/*.bin
-/map/v119/*.exe
+/map/v*/cap*.bin
+/map/v*/final/proof??.dat
+/map/v*/final/limit??.tmp
+/map/v*/unique.bits
+/map/v*/*.bin
+/map/v*/*.tmp
+/map/v*/*.exe
+/map/v12*/group*.dat
+/map/v121/play_00.csv
 /map/v119/inspect.log
+/release/

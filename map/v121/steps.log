@@ -1,0 +1,9 @@
+stage1 leaves=108805791 unique=90267201
+parents=515530 first_white=224 defenses=109348676 defaults=106478346 links=542885 leaves=108805791 distinct_white=91227843 conflicts=0
+checking map/v121/final/proof%02d.dat
+verified=515530 terminal=10922555 vcf=83105963 vct=14777273 tactical_positions=281416756 default_cases=23660497 implicit_forks=27850438431 max_remaining=12 H8=33 root_ok=1
+nonflat=493266 rare_longer=444671 rare_shorter=45370 equal=25488
+stage=1 payload=5568423 policy=12379740
+stage=2 payload=5213111 policy=12024428
+groups 872C56D8CB7DE52B39A4F8833EBE2075456D3E2AC7ED5D6810962BC3035FF78B
+group_eval 872C56D8CB7DE52B39A4F8833EBE2075456D3E2AC7ED5D6810962BC3035FF78B

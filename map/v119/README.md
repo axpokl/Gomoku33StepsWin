@@ -1,6 +1,8 @@
+> 历史实验报告。旧应手表已由 [v120 和 v121](../v121/README.md) 取代。
+
 # v119 · 不限数量的应手组与统一估值
 
-[正式主谱](../v117/play_00.csv) · [当前压缩表](../archive/v119/policy.zip) · [限手和证明](../archive/v117/proof.zip) · [核验日志](verify.log) · [实现与复算](../../oldversion/v119/README.md)
+[正式主谱](../v117/play_00.csv) · [后续压缩版](../archive/v120/policy.zip) · [限手和证明](../archive/v117/proof.zip) · [核验日志](verify.log) · [实现与复算](../../source/v119/README.md)
 
 ## 一、结论
 

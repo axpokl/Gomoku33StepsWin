@@ -1,0 +1,5 @@
+searched_links rejected=542890 timing_rejections=97
+removed_by=1 five=694012 vcf=674 vct=9
+removed_by=2 five=805013 vcf=2982880 vct=851925
+removed_by=3 five=0 vcf=0 vct=0
+parents=515530 applied_vcf=3338 applied_vct=21339 max_us=9426 max_work=5000 max_length=12 tightened=1422 root=33
