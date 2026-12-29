@@ -1,6 +1,7 @@
-param([switch]$ExportBook,[switch]$Smoke,[switch]$Folded,[switch]$Play,[switch]$TestGame,[switch]$Cross,[switch]$Search,[int]$Parent=-1)
+param([switch]$Recompute,[switch]$ExportBook,[switch]$Smoke,[switch]$Folded,[switch]$Play,[switch]$TestGame,[switch]$Cross,[switch]$Search,[int]$Parent=-1)
 $ErrorActionPreference='Stop'
 if($Smoke){$Play=$true}
+if($Recompute){$Folded=$true}
 if($Play -or $TestGame){$Folded=$true}
 if($Folded -and ($Parent -ge 0)){throw 'Use verify117.bat for Parent'}
 $strategy=if($Folded){'v121'}else{'v120'}
@@ -28,6 +29,18 @@ function Test-ArchiveDigest([string]$p,[string]$expected){
 }
 Push-Location -LiteralPath $work
 try {
+ if($TestGame){
+  Build-LocalChecker 'source/game/test.cpp' 'test.exe'
+  $env:GOMOKU_ROOT=$root
+  Push-Location -LiteralPath $root
+  try{& (Join-Path $work 'test.exe');if($LASTEXITCODE){throw 'games'}}finally{Pop-Location}
+  return
+ }
+ if($Play){
+  if($Smoke){& (Join-Path $root 'source/game/build.ps1') -Check}
+  else{& (Join-Path $root 'Play.bat')}
+  return
+ }
  Add-Type -AssemblyName System.IO.Compression.FileSystem
  $packs=Import-Csv -LiteralPath (Join-Path $root 'map/archive/archives.csv')
  foreach($row in $packs){
@@ -60,22 +73,15 @@ try {
   Write-Host "CSV $flat"
  }
  $env:GOMOKU_ROOT=$root
- if($TestGame){
-  Build-LocalChecker 'source/game/test.cpp' 'test.exe'
-  .\test.exe
-  if($LASTEXITCODE){throw 'games'}
-  return
- }
- if($Play){
-  & $compiler -std=c++17 -O3 -march=native -static -municode -mwindows (Join-Path $root 'source/game/main.cpp') -lgdiplus -lole32 -lcomdlg32 -o game.exe
-  if($LASTEXITCODE){throw 'game compile'}
-  if($Smoke){
-   $app=Start-Process -FilePath (Join-Path $work 'game.exe') -WorkingDirectory $work -WindowStyle Hidden -ArgumentList '--smoke' -PassThru -Wait
-   Write-Host "UI smoke exit code $($app.ExitCode)"
-  }else{
-   $app=Start-Process -FilePath (Join-Path $work 'game.exe') -WorkingDirectory $work -PassThru -Wait
+ if($Recompute){
+  foreach($tool in 'shorten','pack','check'){
+   Build-LocalChecker "source/game/$tool.cpp" "$tool.exe"
+   & ".\$tool.exe"
+   if($LASTEXITCODE){throw $tool}
+   if($tool -eq 'pack'){Copy-Item -LiteralPath game.book -Destination map/v121/game.book}
   }
-  if($app.ExitCode){throw 'game startup'}
+  Copy-Item -LiteralPath game.book -Destination (Join-Path $root 'map/v121/recomputed.book')
+  Write-Host 'Verified new candidate in map/v121/recomputed.book. The published game.book has not changed.'
   return
  }
  Build-LocalChecker "source/$proof/verify.cpp" 'checker.exe'

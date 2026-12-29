@@ -40,34 +40,34 @@ struct Page {
  Byte cap[225]{};
 };
 struct Book {
- struct Ref {int offset=0,index=0;};
- vector<Ref> entries;
- FILE *csv=nullptr,*caps=nullptr;
+ vector<int> entries;
+ vector<Byte> data;
+ int integer(int& off){
+  require(off>=0&&off+4<=(int)data.size());int v;memcpy(&v,data.data()+off,4);off+=4;return v;
+ }
  void open(){
-  csv=fopen("map/v121/play_00.csv","rb");caps=fopen("map/v121/cap121.bin","rb");
-  require(csv&&caps);char line[32768];require(fgets(line,sizeof line,csv));
-  entries.resize(3000000);int i=0;
-  for(;;){int offset=ftell(csv);if(!fgets(line,sizeof line,csv))break;
-   int id=atoi(line);require(id>=0&&id<int(entries.size())&&!entries[id].offset);
-   entries[id]={offset,i++};
-  }require(i==515530);
+  ifstream file("map/v121/game.book",ios::binary|ios::ate);
+  require(file.good()&&file.tellg()>8&&file.tellg()<100000000);
+  data.resize(file.tellg());file.seekg(0);require(bool(file.read((char*)data.data(),data.size())));
+  require(!memcmp(data.data(),"G33PLAY2",8));
+  int i=0,off=8;entries.resize(3000000);
+  while(off<int(data.size())){
+   int id=integer(off),len=integer(off);
+   require(id>=0&&id<int(entries.size())&&!entries[id]&&len>=5&&len<=2048);
+   entries[id]=off;off+=len;i++;
+  }
+  require(off==int(data.size())&&i==515530);
  }
  Page page(int id){
-  auto r=entries.at(id);require(r.offset>0);
-  Page p;char line[32768];require(!fseek(csv,r.offset,0)&&fgets(line,sizeof line,csv));
-  require(!fseek(caps,225*r.index,0)&&fread(p.cap,1,225,caps)==225);
-  line[strcspn(line,"\r\n")]=0;char*u=line;
-  for(int i=0;i<5;i++){u=strchr(u,',');require(u);++u;}
-  int first=tactics::coord(u);fill_n(p.move,225,first);
-  require(*u++==',');
-  while(*u!=','){
-   int w=tactics::coord(u);require(*u++==':');p.move[w]=tactics::coord(u);if(*u==' ')u++;
-  }
-  ++u;
-  while(*u){
-   int w=tactics::coord(u);require(*u++==':');int child=strtol(u,&u,10);require(*u++==':');
-   p.link[w]=child*8+strtol(u,&u,10);if(*u==' ')u++;
-  }
+  int off=entries.at(id);require(off>=16);Page p;
+  int first=data.at(off++),base=data.at(off++);require(first<225&&base<=33);
+  fill_n(p.move,225,first);fill_n(p.cap,225,base);
+  auto pairs=[&](auto*a,bool wide){
+   int n=data.at(off++);
+   while(n--){int w=data.at(off++);require(w<225);a[w]=wide?integer(off):data.at(off++);}
+  };
+  pairs(p.move,false);pairs(p.cap,false);pairs(p.link,true);
+  for(int z=0;z<225;z++)require(p.move[z]<225&&p.cap[z]<=33);
   vector<int> order;
   for(int w=0;w<225;w++)if(p.cap[w]&&!p.freq[p.move[w]]++)order.push_back(p.move[w]);
   sort(order.begin(),order.end(),[&](int a,int b){
@@ -78,7 +78,7 @@ struct Book {
   for(int i=0;i<int(order.size());i++)p.rank[order[i]]=1+i;
   return p;
  }
- ~Book(){if(csv)fclose(csv);if(caps)fclose(caps);}
+
 } book;
 auto solver=make_unique<tactics::Engine>();
 using Trace=vector<Byte>;
@@ -146,7 +146,16 @@ struct State {
    if(parent>=0){
     auto p=book.page(parent);int m=p.move[w];expected=frame[m];
     require(p.cap[w]>ply()&&p.cap[w]<=cap);cap=p.cap[w];group=p.rank[m];matches=p.freq[m];
-   }else defend(w);
+   }else{
+    defend(w);
+    if(won(expected,1))cap=ply()+1;
+    else if(trace.size()==1&&trace.front()==0){
+     board[expected]=1;int wins=0;
+     for(int z=0;z<225&&wins<2;z++)if(!board[z]&&won(z,1))++wins;
+     board[expected]=0;
+     if(wins>=2)cap=min(cap,ply()+3);
+    }
+   }
    require(!board[expected]);
   }else{
    expected=-1;
@@ -176,7 +185,7 @@ struct State {
  }
 };
 // Gomocup protocol, invoked only when a black move has departed from the book.
-int rapfi(const State&s){
+int rapfi(const State&s,int timeout=600){
  require(!s.in);
  wchar_t root[4096];DWORD nr=GetEnvironmentVariableW(L"GOMOKU_ROOT",root,4096);
  if(!nr||nr>=4096)return -1;
@@ -190,7 +199,7 @@ int rapfi(const State&s){
  BOOL ok=CreateProcessW(exe.c_str(),nullptr,nullptr,nullptr,TRUE,CREATE_NO_WINDOW,nullptr,dir.c_str(),&si,&pi);
  CloseHandle(ri);CloseHandle(wo);int result=-1;
  if(ok){
-  string b="START 15\nINFO rule 0\nINFO timeout_turn 600\nINFO time_left 60000\nBOARD\n";
+  string b="START 15\nINFO rule 0\nINFO timeout_turn "+to_string(timeout)+"\nINFO time_left 60000\nBOARD\n";
   for(int i=0;i<s.ply();i++){int z=s.moves[i].at;b+=to_string(z%15)+","+to_string(z/15)+","+to_string(1+((i^s.ply())&1))+"\n";}
   b+="DONE\nEND\n";DWORD count;WriteFile(wi,b.data(),DWORD(b.size()),&count,nullptr);
   auto start=GetTickCount64();string response;
@@ -198,7 +207,7 @@ int rapfi(const State&s){
    DWORD n=0;if(!PeekNamedPipe(ro,nullptr,0,nullptr,&n,nullptr))break;
    if(n){char buf[4096];if(!ReadFile(ro,buf,min(n,DWORD(sizeof buf)),&count,nullptr))break;response.append(buf,count);}
    else if(WaitForSingleObject(pi.hProcess,10)==WAIT_OBJECT_0){if(PeekNamedPipe(ro,nullptr,0,nullptr,&n,nullptr)&&n)continue;break;}
-   if(GetTickCount64()-start>5000){TerminateProcess(pi.hProcess,1);break;}
+   if(GetTickCount64()-start>ULONGLONG(timeout+4500)){TerminateProcess(pi.hProcess,1);break;}
   }
   CloseHandle(pi.hThread);CloseHandle(pi.hProcess);
   istringstream lines(response);string line;int x,y;

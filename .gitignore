@@ -14,3 +14,8 @@
 /map/v121/play_00.csv
 /map/v119/inspect.log
 /release/
+/map/game_cache/
+/map/v121/recomputed.book
+/*.exe
+/*.g33
+/preview.png
