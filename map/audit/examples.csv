@@ -1,0 +1,15 @@
+branch,layer,parent,white_local,black_before,black_after,before,after,source
+1,0,1977,f6,g9,g9,31,33,v94_ancestors
+1,0,4945,h6,i6,i6,31,33,v94_ancestors
+1,0,5103,i7,j8,j8,29,33,v94_ancestors
+1,0,5137,g8,i9,i9,27,33,v94_ancestors
+1,1,14845,g10,g11,g11,27,33,v94_ancestors
+1,2,115216,j8,h12,h12,27,33,v94_links
+1,v91,211224,f7,h9,h11,27,33,v94_extra
+2,0,1977,f6,g9,g9,31,33,v94_ancestors
+2,0,4945,h6,i6,i6,31,33,v94_ancestors
+2,0,5103,g8,i7,i7,31,33,v94_ancestors
+2,0,5858,j6,h10,h10,31,33,v94_ancestors
+2,1,15446,i9,j6,j6,29,33,v94_ancestors
+2,2,116854,e11,d8,d8,29,33,v94_links
+2,v91,315352,e7,f7,f7,29,33,v94_extra

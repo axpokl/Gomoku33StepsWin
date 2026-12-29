@@ -1,0 +1,4 @@
+game=515530 edges=109348676 links=542885 no_inversions=1
+pruned=10838 added_parents=9 entries=668826 independent=607686 terminal=242365 above_white2=0
+swaps=11 edges=11565 internal=53 leaves=11512 unique=11506 terminal=1937 need_rapfi=9569
+audited=11506 terminal=1937 rapfi_pass=9569 pending=0

@@ -1,0 +1,3 @@
+game=515530 edges=109348676 links=542885 no_inversions=1
+candidates=675320 shared=5728 failed_replay=2
+patch_edges=666910 reachable_parents=504705 tightened=677479 over_before=1833596 over_now=1135406 deep_over2=5928 white4_before=4252 white4_now=3836 white2_improved=0 white2_ok=12/224 root=33

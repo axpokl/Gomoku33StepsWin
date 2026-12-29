@@ -1,0 +1,30 @@
+game=515530 edges=109348676 links=542885 no_inversions=1
+pruned=10838 added_parents=9 entries=668826 independent=607686 terminal=242365 above_white2=0
+template_rows=619
+white=b2 goal=23 total=0 white4_ok=6 rows=619 leaves=134202
+white=a1 goal=25 total=25 white4_ok=222 rows=619 leaves=134202
+white=PASS goal=25 total=25 white4_ok=223 rows=620 leaves=135041
+white=h1 goal=23 total=0 white4_ok=186 rows=1160 leaves=251756
+white=c1 goal=23 total=0 white4_ok=191 rows=1156 leaves=250893
+white=b1 goal=23 total=0 white4_ok=197 rows=1164 leaves=252620
+white=d1 goal=25 total=0 white4_ok=198 rows=1159 leaves=251533
+white=e1 goal=25 total=0 white4_ok=186 rows=1161 leaves=251966
+white=g1 goal=25 total=0 white4_ok=189 rows=1162 leaves=252188
+white=f1 goal=25 total=0 white4_ok=198 rows=1164 leaves=252620
+white=d2 goal=25 total=0 white4_ok=170 rows=1164 leaves=252620
+white=c2 goal=33 total=0 white4_ok=97 rows=1164 leaves=252620
+white=c3 goal=29 total=0 white4_ok=11 rows=614 leaves=133121
+white=f2 goal=27 total=0 white4_ok=5 rows=1164 leaves=252620
+white=e2 goal=25 total=0 white4_ok=168 rows=1164 leaves=252620
+white=d4 goal=23 total=0 white4_ok=6 rows=593 leaves=127553
+white=g2 goal=27 total=0 white4_ok=168 rows=1164 leaves=252620
+white=h2 goal=25 total=0 white4_ok=164 rows=1164 leaves=252620
+white=g3 goal=31 total=0 white4_ok=150 rows=1164 leaves=252620
+white=d3 goal=25 total=0 white4_ok=83 rows=1164 leaves=252620
+white=h3 goal=25 total=0 white4_ok=167 rows=1164 leaves=252620
+white=e3 goal=21 total=0 white4_ok=81 rows=1164 leaves=252620
+white=f3 goal=27 total=0 white4_ok=6 rows=1164 leaves=252620
+white=e4 goal=25 total=0 white4_ok=4 rows=1164 leaves=252620
+white=g4 goal=25 total=0 white4_ok=52 rows=1164 leaves=252619
+white=f4 goal=27 total=0 white4_ok=1 rows=1163 leaves=252402
+peripheral=172 success=4

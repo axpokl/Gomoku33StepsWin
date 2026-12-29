@@ -1,0 +1,15 @@
+game=515530 edges=109348676 links=542885 no_inversions=1
+pruned=10838 added_parents=9 entries=668826 independent=607686 terminal=242365 above_white2=0
+swaps=11 edges=11565 internal=53 leaves=11512 unique=11506 terminal=1937 need_rapfi=9569
+CPU: performance mask 0xffff (16/20 logical CPUs), workers on performance cores 15/18
+start=1500 tasks=9569
+done=2172 passed=2083
+done=4325 passed=4129
+done=6459 passed=6246
+done=8656 passed=8324
+rapfi=9220 completed_five=1937 unresolved=349 white_mate=0 over_white2=0
+start=20000 tasks=349
+rapfi=9551 completed_five=1937 unresolved=18 white_mate=0 over_white2=0
+start=160000 tasks=18
+rapfi=9569 completed_five=1937 unresolved=0 white_mate=0 over_white2=0
+audited=11506 terminal=1937 rapfi_pass=9569 pending=0

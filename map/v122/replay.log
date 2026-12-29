@@ -1,0 +1,15 @@
+game=515530 edges=109348676 links=542885 no_inversions=1
+id=263620 white=j8 new=h7 cap=21
+id=1043608 white=j11 new=j8 cap=25
+id=1801377 white=g11 new=h11 cap=25
+id=1705845 white=f10 new=g10 cap=25
+id=1705599 white=f12 new=g7 cap=25
+id=1810641 white=e11 new=g6 cap=25
+id=1842867 white=k5 new=g10 cap=25
+shared conflict=1636693 j8 g6
+shared conflict=1625530 k10 k7
+shared conflict=1639936 k10 k7
+shared conflict=1811825 a1 i8
+shared conflict=1811826 a1 i8
+verified=2330 branches_used=5 conflicts_inside=0 conflicts_external_before=5 white2_ok=16 white4_over=3816 A1=25 root=33
+unified_groups=228 switched=5 conflicts_after=0 A1_bound=25 white2_ok=16/224

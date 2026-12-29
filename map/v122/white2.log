@@ -1,0 +1,29 @@
+game=515530 edges=109348676 links=542885 no_inversions=1
+over=1833596 links=106452 possible=1477988 deep_over_2=6722
+parent=0 tried=0 cuts=0
+parent=20000 tried=7751 cuts=242
+parent=40000 tried=16653 cuts=678
+parent=60000 tried=35104 cuts=7569
+parent=80000 tried=102861 cuts=60403
+parent=100000 tried=129694 cuts=78862
+parent=120000 tried=140205 cuts=82906
+parent=140000 tried=150048 cuts=87892
+parent=160000 tried=243948 cuts=104037
+parent=180000 tried=301300 cuts=150118
+parent=200000 tried=308179 cuts=154580
+parent=220000 tried=314158 cuts=158065
+parent=240000 tried=323026 cuts=161037
+parent=260000 tried=361838 cuts=182678
+parent=280000 tried=371555 cuts=188735
+parent=300000 tried=374500 cuts=190081
+parent=320000 tried=375803 cuts=190443
+parent=340000 tried=379422 cuts=191342
+parent=360000 tried=406582 cuts=203286
+parent=380000 tried=418033 cuts=206624
+parent=400000 tried=421617 cuts=207547
+parent=420000 tried=433603 cuts=213060
+parent=440000 tried=512202 cuts=278023
+parent=460000 tried=543788 cuts=302530
+parent=480000 tried=848561 cuts=478603
+parent=500000 tried=1058203 cuts=550865
+cuts_used=675320 changed_black=675294 uncut_leaves=1060276 parents_pending=94386 improved=684483 white2_ok=0 root_ok=0

@@ -1,0 +1,30 @@
+game=515530 edges=109348676 links=542885 no_inversions=1
+pruned=10838 added_parents=9 entries=668826 independent=607686 terminal=242365 above_white2=0
+audited=607686 terminal=242365 rapfi_pass=365316 pending=5
+CPU: performance mask 0xffff (16/20 logical CPUs), workers on performance cores 5/5
+start=300000 tasks=5
+task=150161 frame=1 max=23 budget=300000 ev=-M6 returned=21 target=21
+task=154677 frame=1 max=23 budget=300000 ev=-M6 returned=21 target=21
+task=243012 frame=1 max=29 budget=300000 ev=-M8 returned=27 target=27
+task=140498 frame=1 max=25 budget=300000 ev=-M10 returned=25 target=23
+task=155439 frame=1 max=25 budget=300000 ev=-M8 returned=23 target=23
+rapfi=365320 completed_five=242365 unresolved=1 white_mate=0 over_white2=0
+start=1500000 tasks=1
+task=140498 frame=2 max=225 budget=1500000 ev=-M10 returned=25 target=23
+rapfi=365320 completed_five=242365 unresolved=1 white_mate=0 over_white2=0
+start=1500000 tasks=1
+task=140498 frame=3 max=27 budget=1500000 ev=-M10 returned=25 target=23
+rapfi=365320 completed_five=242365 unresolved=1 white_mate=0 over_white2=0
+start=1500000 tasks=1
+task=140498 frame=4 max=25 budget=1500000 ev=-M10 returned=25 target=23
+rapfi=365320 completed_five=242365 unresolved=1 white_mate=0 over_white2=0
+start=1500000 tasks=1
+task=140498 frame=5 max=225 budget=1500000 ev=-M10 returned=25 target=23
+rapfi=365320 completed_five=242365 unresolved=1 white_mate=0 over_white2=0
+start=8000000 tasks=1
+task=140498 frame=6 max=27 budget=8000000 ev=-M10 returned=25 target=23
+rapfi=365320 completed_five=242365 unresolved=1 white_mate=0 over_white2=0
+start=8000000 tasks=1
+task=140498 frame=7 max=25 budget=8000000 ev=-M10 returned=25 target=23
+rapfi=365320 completed_five=242365 unresolved=1 white_mate=0 over_white2=0
+audited=607686 terminal=242365 rapfi_pass=365320 pending=1

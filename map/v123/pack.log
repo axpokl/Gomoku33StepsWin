@@ -1,0 +1,3 @@
+game=515530 edges=109348676 links=542885 no_inversions=1
+pruned=10838 added_parents=9 entries=668826 independent=607686 terminal=242365 above_white2=0
+rows=26224 leaves=668817 distinct=607677 rotated=187 groups=40647 inferred=8853 explicit=31794 retained_parents=9 raw_policy=4208029 total_with_proofs=11923506 compressed=1690852 roundtrip_ok=1

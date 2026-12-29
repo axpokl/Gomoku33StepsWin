@@ -1,0 +1,4 @@
+games=2240 first_defenses=224 max_ply=33 VC5=4480 VCF_states=2119 VCT_states=9564 max_ms=0.9981
+immediate_checks=2240 tighter_bounds=3764 monotonic=1
+Rapfi_white=112
+Rapfi_black=98

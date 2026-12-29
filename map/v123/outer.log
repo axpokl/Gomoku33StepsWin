@@ -1,0 +1,20 @@
+game=515530 edges=109348676 links=542885 no_inversions=1
+pruned=10838 added_parents=9 entries=668826 independent=607686 terminal=242365 above_white2=0
+template_jobs=10
+template_jobs=20
+template_jobs=30
+template_jobs=40
+template_jobs=50
+template_jobs=60
+template_jobs=70
+template_jobs=80
+template_jobs=90
+template_jobs=100
+template_jobs=110
+template_jobs=120
+template_jobs=130
+template_jobs=140
+template_jobs=150
+template_jobs=160
+template_jobs=170
+outer=172 reached=12 changed_black3=0 best_single_template_coverage=28908/38184 used=1568 old_missing=2320 new_missing=2156

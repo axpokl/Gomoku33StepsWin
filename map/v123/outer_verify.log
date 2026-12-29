@@ -1,0 +1,4 @@
+game=515530 edges=109348676 links=542885 no_inversions=1
+pruned=10838 added_parents=9 entries=668826 independent=607686 terminal=242365 above_white2=0
+gains=164 edges=112539 internal=537 leaves=112002 unique=91430 terminal=6151 need_rapfi=85279
+entries=112539 five=6231 vcf=97898 vct=8220 replayed=112349 unverified=0 folds=347 kept_parents=190 max_us=1998 max_nodes=4955 nodes=5633123

@@ -1,5 +1,6 @@
---smoke exit=0 ms=204
---preview exit=0 ms=126
---bench exit=0 ms=191
---bench exit=0 ms=192
---bench exit=0 ms=192
+--smoke exit=0 ms=805
+--preview exit=0 ms=389
+--preview-black exit=0 ms=345
+--bench exit=0 ms=403
+--bench exit=0 ms=410
+--bench exit=0 ms=406

@@ -1,0 +1,15 @@
+game=515530 edges=109348676 links=542885 no_inversions=1
+pruned=10838 added_parents=9 entries=668826 independent=607686 terminal=242365 above_white2=0
+targets=538 probes=58830 rows=25999
+task=0 found=0
+task=50 found=2
+task=100 found=3
+task=150 found=4
+task=200 found=5
+task=250 found=5
+task=300 found=6
+task=350 found=7
+task=400 found=7
+task=450 found=7
+task=500 found=9
+probe_hits=11/538

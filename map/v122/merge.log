@@ -1,0 +1,5 @@
+game=515530 edges=109348676 links=542885 no_inversions=1
+duplicate_boards=5494 black_variants=0 cap_variants=0
+reused=8471 pending=15651 over_limit=4348 overlap=2880 absent=8423 parents_done=3580 root_ok=0
+id=1977 cap=31 done=0 pending=222
+id=1080 cap=33 done=0 pending=222

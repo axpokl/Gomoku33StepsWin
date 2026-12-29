@@ -95,6 +95,42 @@ struct State {
  double ms=0,blackMs=0,whitePeak=0;
  Trace trace;
  bool in=true;
+#ifdef LIVE_ADVICE
+ // White has just played. Every alternate black move needs a new continuation.
+ // The search works entirely in the certificate's orientation.
+ void shorten(){
+  auto&q=*solver;
+  for(int j=0;j<225;j++)if(board[frame[j]])q.update(j,board[frame[j]]);
+  const auto start=Clock::now();
+  int choice=-1,d=0,used=0,k=0;Trace proof;
+  if(q.set[4].n){
+   choice=won(expected,1)?local(expected):*q.gaps(q.set[4].ids[0]);
+   d=1;k=1;
+  }else{
+   const int limit=min(13,cap-ply()-2);
+   q.nodes=0;q.cut=false;q.budget=5000;
+   for(int n=3;n<=limit&&!q.cut&&!d;n+=2){
+    for(int mode=0;mode<2&&!q.cut;mode++){
+     q.three=mode!=0;q.out.clear();++q.epoch;q.saved.clear();
+     int length=q.attack(n,nullptr);
+     if(length<3||q.cut)continue;
+     require(q.out.size()>=2&&length<=n);
+     choice=q.out.front();d=length;k=q.three?3:2;
+     proof.assign(q.out.begin()+1,q.out.end());
+     require(skipBranch(proof,0)==proof.size());break;
+    }
+   }
+   used=q.nodes;
+  }
+  double duration=chrono::duration<double,milli>(Clock::now()-start).count();
+  for(int j=0;j<225;j++)if(board[frame[j]])q.update(j,-board[frame[j]]);
+  if(!d||(d>1&&duration>10))return;
+  if(frame[choice]!=expected)group=matches=0;
+  expected=frame[choice];require(!board[expected]&&ply()+d<=cap);
+  parent=-1;trace=move(proof);cap=ply()+d;kind=k;
+  len=d-1;nodes=used;ms=duration;
+ }
+#endif
  State(){iota(frame.begin(),frame.end(),0);}
  int ply()const{return int(moves.size());}
  int local(int z)const{return int(find(frame.begin(),frame.end(),z)-frame.begin());}
@@ -128,7 +164,11 @@ struct State {
  void solveLeaf(){
   auto&q=*solver;
   for(int z=0;z<225;z++)if(board[frame[z]])q.update(z,board[frame[z]]);
-  auto t=Clock::now();len=q.solve(min(12,cap-ply()),5000);
+  auto t=Clock::now();q.order=0;len=q.solve(min(12,cap-ply()),5000);
+  if(len<0)for(int order:{1,2,3,4,5,6,7,48,64,80,128,144,192}){
+   q.order=order;len=q.solve(min(12,cap-ply()),5000);if(len>0)break;
+  }
+  q.order=0;
   ms=chrono::duration<double,milli>(Clock::now()-t).count();nodes=q.nodes;
   for(int z=0;z<225;z++)if(board[frame[z]])q.update(z,-board[frame[z]]);
   require(len>0&&len<=12&&len+ply()<=cap&&!q.out.empty());
@@ -157,6 +197,9 @@ struct State {
     }
    }
    require(!board[expected]);
+#ifdef LIVE_ADVICE
+   shorten();
+#endif
   }else{
    expected=-1;
    if(ply()==1)parent=0;

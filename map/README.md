@@ -1,6 +1,6 @@
 # 棋谱主线
 
-**查原文用 [v117 完整表](v117/play_00.csv)，对战用 [v121 折叠谱](archive/v121/policy.zip)。** [逐阶段对比](v121/README.md)给出了叶子数、独立盘面、验证成绩和 VCF 转 VCT 记录。
+**查原文用 [v117 完整表](v117/play_00.csv)，对战用 [v121 压缩实战谱](v121/game.g33p)和[四角修正](v123/corners.g33c)。** [逐阶段对比](v121/README.md)给出了叶子数、独立盘面、验证成绩和 VCF 转 VCT 记录。
 
 |阶段|保留的资料|用途|
 |---|---|---|
@@ -11,5 +11,7 @@
 |v117|[正式主谱](v117/play_00.csv) · [证明和限手](archive/v117/proof.zip) · [报告](v117/README.md)|全白防，逐条证明|
 |v120|[基线无损编码](archive/v120/policy.zip) · [索引](archive/v118/tasks.zip) · [分组覆盖](v120/coverage.csv)|先去重，再不限组数，最后统一估值，复用 v117 证明|
 |v121|[应手和限手](archive/v121/policy.zip) · [证明](archive/v121/proof.zip) · [索引](archive/v121/tasks.zip)|用短杀替换可折叠子树，重新压缩和全量核验|
+|v122|[手数回溯](v122/README.md) · [全部白 2](v122/final_limits.csv) · [未解决的白 4](v122/final_white4.csv)|冻结白 2 旧限，试算分支单独保存，未替换 v121|
+|v123|[新增节点复验和默认应手试验](v123/README.md)|仅四角修正及三处共用应手进入对战，其余增量独立复算|
 
 版本号与源码目录对应。archive 下的 policy 是应手表，proof 是证明流，tasks 是可选的任务索引。v116、v118、v119 目录只保留小型报告及诊断资料，旧压缩棋谱已移除。[归档恢复](archive/README.md) · [基线复验](../verify117.bat) · [折叠谱复验](../verify121.bat)

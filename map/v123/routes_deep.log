@@ -1,0 +1,30 @@
+old_entries=15651 strict_white2_searches=14643
+audited=14643 terminal=0 rapfi_pass=14630 pending=13
+CPU: performance mask 0xffff (16/20 logical CPUs), workers on performance cores 13/13
+start=7000000 tasks=13
+done=0 passed=0
+task=14641 frame=5 max=27 budget=7000000 ev=-606 returned=0 target=27
+task=14627 frame=5 max=33 budget=7000000 ev=-644 returned=0 target=33
+task=14629 frame=5 max=25 budget=7000000 ev=-M22 returned=25 target=25
+task=14630 frame=5 max=27 budget=7000000 ev=-M24 returned=27 target=27
+task=14636 frame=5 max=27 budget=7000000 ev=-M24 returned=27 target=27
+done=5 passed=3
+task=14642 frame=5 max=25 budget=7000000 ev=-M22 returned=25 target=25
+task=14635 frame=5 max=21 budget=7000000 ev=-1050 returned=0 target=21
+task=14632 frame=5 max=25 budget=7000000 ev=-M20 returned=23 target=25
+task=14625 frame=5 max=23 budget=7000000 ev=-M20 returned=23 target=23
+task=14628 frame=5 max=25 budget=7000000 ev=-M20 returned=23 target=25
+task=14626 frame=5 max=23 budget=7000000 ev=-M20 returned=23 target=23
+task=14622 frame=5 max=25 budget=7000000 ev=-M22 returned=0 target=25
+task=14640 frame=5 max=25 budget=7000000 ev=-M22 returned=25 target=25
+rapfi=14639 completed_five=0 unresolved=4 white_mate=0 over_white2=0
+start=14000000 tasks=4
+done=0 passed=0
+done=0 passed=0
+done=0 passed=0
+task=14635 frame=7 max=22 budget=14000000 ev=-947 returned=0 target=21
+task=14622 frame=7 max=26 budget=14000000 ev=-M20 returned=23 target=25
+task=14641 frame=7 max=28 budget=14000000 ev=-M24 returned=27 target=27
+task=14627 frame=7 max=34 budget=14000000 ev=-M24 returned=27 target=33
+rapfi=14642 completed_five=0 unresolved=1 white_mate=0 over_white2=0
+audited=14643 terminal=0 rapfi_pass=14642 pending=1

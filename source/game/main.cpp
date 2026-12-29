@@ -1,10 +1,15 @@
+#define _WIN32_WINNT 0x0A00
+#define LIVE_ADVICE
 #include "engine.hpp"
+#include "compact.hpp"
+#include <map>
 #include <gdiplus.h>
 #include <windowsx.h>
 #include <commdlg.h>
 #include <cmath>
 #include <thread>
 #include <mmsystem.h>
+#include "scan.hpp"
 using namespace Gdiplus;
 const int WIDTH=1220,HEIGHT=816,S=46,X=80,Y=127;
 struct Theme{int ink,paper,wood,grid,button,accent,soft;const wchar_t* name;};
@@ -22,19 +27,27 @@ const int BX=785,BY=443,BW=132,BH=45,GAP=7;
 bool soundOn=true,ai=true,review=false,reference=false,silent=false;
 unsigned ticket=0;
 wstring alert;
-int oldTarget[225]{},rapfiTarget[2][225]{};
+int oldTarget[225]{},oldMove[225]{},old4[2][225]{},move5[2][225]{},rapfiTarget[2][225]{};
 int parseCell(string p){
  if(p.size()<2||p.size()>3||p[0]<'A'||p[0]>'O')return -1;
  int n=atoi(p.c_str()+1);return n<1||n>15?-1:p[0]-'A'+15*(n-1);
 }
 void readReference(){
  auto p=book.page(0);
- ifstream f("map/v86/wl_v74_fix2_h8_33_mono_fast_few_sym_same_rapfi.csv");
- string line;
+ ifstream f("map/audit/openings.csv");
+ string line;getline(f,line);
  while(getline(f,line)){
-  int id,ply,target;
-  if(sscanf(line.c_str(),"%d,%*d,%d,%*[^,],%*[^,],%*d,%d",&id,&ply,&target)!=3||ply!=3)continue;
-  for(int w=0;w<225;w++)if(p.link[w]/8==id)oldTarget[w]=target;
+  istringstream row(line);string col[12];for(auto&c:col)getline(row,c,',');
+  int id=atoi(col[1].c_str()),v=atoi(col[7].c_str());
+  for(int i:{2,3,4})if(!col[i].empty())col[i][0]=toupper(col[i][0]);
+  int w=parseCell(col[2]),b=parseCell(col[3]),now=parseCell(col[4]);
+  if(w<0||b<0||v<3||v>33||v%2==0)continue;
+  int j=id==1977?0:id==1080?1:-1;
+  if(id&&j<0)continue;
+  auto page=id?book.page(id):p;
+  if(page.move[w]!=now||page.cap[w]!=atoi(col[10].c_str()))continue;
+  if(!id){oldMove[w]=b;oldTarget[w]=v;}
+  else{move5[j][w]=b;old4[j][w]=v;}
  }
  for(auto path:{"map/v121/opening_white4.csv","map/v121/opening_deep.csv"}){
   ifstream data(path);getline(data,line);
@@ -66,28 +79,33 @@ const wstring tacticsText[]={L"棋谱应手",L"VC5",L"VCF",L"VCT"};
 const wstring players[]={L"执白挑战",L"执黑练习",L"双人研究"};
 HWND window;
 float scale=1,ox=0,oy=0;
-int human=0,labels=0,hover=-1,button=-1;
-bool overlay=false,thinking=false;
+int human=0,labels=2,hover=-1,button=-1;
+int overlay=1; // 0 hidden, 1 all, 2 hide primary, 3 exceptions only
+bool thinking=false;
+int recommended=-1;
+wstring displayNames[]={L"隐藏提示",L"全盘显示",L"隐藏主默认",L"仅例外"};
 vector<State> trail(1),forwardMoves;
 State& game(){return trail.back();}
+// Restrict a historical number to its recorded black response.
+int referenceCap(const State& op,int white,int black){
+ if(!op.in||black<0||white<0)return 0;
+ int w=op.local(white),b=op.local(black);
+ if(op.parent==0)return oldMove[w]==b?oldTarget[w]:0;
+ int j=op.parent==1977?0:op.parent==1080?1:-1;
+ return j>=0&&move5[j][w]==b?old4[j][w]:0;
+}
 Clock::time_point tick=Clock::now();
 double seconds(){return chrono::duration<double>(Clock::now()-tick).count();}
 mt19937 rng(33);
-struct Hint{int cap=0,rank=0,kind=0,black=-1;};
-Hint hints[225];
-void analyze(){
- fill_n(hints,225,Hint{});auto&s=game();
- if(!s.in||s.winner||s.ply()%2==0)return;
- for(int z=0;z<225;z++)if(!s.board[z]){
-  State tmp=s;tmp.play(z);int m=tmp.expected;
-  if(overlay)tmp.play(m);
-  hints[z]={tmp.cap,tmp.group,tmp.kind,m};
- }
+#include "advice.hpp"
+bool visibleHint(const Hint&a){
+ return a.cap&&overlay&&!(overlay==2&&a.rank==1)&&!(overlay==3&&a.rank&&a.matches!=1);
 }
 wstring fmt(double v,int digits=2){
  wchar_t b[48];swprintf(b,48,L"%.*f",digits,v);return b;
 }
 Color col(int c){return Color(255,(c>>16)&255,(c>>8)&255,c&255);}
+#include "icons.hpp"
 struct Painter{
  Graphics& g;
  const Theme& theme=themes[skin];int Ink=theme.ink,Paper=theme.paper;
@@ -118,10 +136,15 @@ struct Painter{
   LinearGradientBrush b(Point(x-8,y-20),Point(x+9,y+18),col(dark?0x454E51:0xFFFFFF),col(dark?0x10181D:0xDDD8CA));
   g.FillEllipse(&b,x-20,y-20,40,40);
   int cap=m.cap;
-  if(reference&&i>=1&&i<=2&&m.cap&&oldTarget[game().moves[1].at])cap=oldTarget[game().moves[1].at];
+  if(reference&&i>=1&&i<=4&&m.cap){
+   int k=i<=2?1:3;
+   int black=game().ply()>k+1?game().moves[k+1].at:game().expected;
+   int w=game().moves[k].at;
+   int v=i==1?oldTarget[w]:referenceCap(trail.at(k),w,black);
+   if(v&&m.cap>i+2)cap=v;
+  }
   int val=labels==0?i+1:labels==1?cap:cap-(i+1);
-  if(dark||!m.rank)circle(x,y,13,dark?0xE6E3D7:0x394947);
-  int color=dark?0:m.rank?(67+min(19,m.rank-1)*6)*0x010101:White;
+  int color=dark?White:0x193B3A;
   text(labels&&!m.cap?L"–":to_wstring(val),x,y-1,val>99?12:16,color,true,1);
   if(m.kind)mark(x+14,y-14,5,m.kind,0xBD431A);
  }
@@ -131,8 +154,11 @@ struct Painter{
   auto&s=game();int ply=s.ply();
   rect(0,0,WIDTH,HEIGHT,Paper);
   rect(24,17,43,43,Ink,11);text(L"33",45,37,21,0xF5D59B,true,1);
-  text(L"五子棋33步必胜",78,35,25,Ink,true);text(L"自由规则    /    15 × 15",310,39,15,Muted);
-  text(players[human]+L"    ·    "+(s.in?L"谱内":L"自由对弈"),740,38,16,Ink,true,2);
+  text(L"五子棋33步必胜",78,35,25,Ink,true);text(L"自由规则  ·  15 × 15",284,39,14,Muted);
+  if(recommended>=0&&(!(ply%2)||visibleHint(hints[recommended]))){
+   circle(457,39,6,0x363C3C);text((ply%2?L"白防推荐  ":(s.in?L"唯一黑招  ":L"Rapfi 建议  "))+coordName(recommended),471,38,15,Ink,true);
+  }
+  text(s.in?L"谱内对局":L"自由对弈",740,38,16,Ink,true,2);
   rect(22,78,744,733,theme.grid,18);rect(22,74,744,733,theme.wood,18);
   for(int i=0;i<15;i++){
    int x=X+S*i,y=Y+S*i;
@@ -144,14 +170,24 @@ struct Painter{
   for(int z:{48,56,112,168,176})circle(X+z%15*S,Y+z/15*S,4,theme.grid);
   for(int z=0;z<225;z++){
    int x=X+z%15*S,y=Y+z/15*S;auto a=hints[z];
-   if(overlay&&a.cap){
-    circle(x,y,14,theme.soft);
-    int cap=reference&&ply==1&&oldTarget[z]?oldTarget[z]:a.cap;
+   if(visibleHint(a)){
+    bool main=z==recommended;
+    int shade=clamp(246-5*(a.cap-ply-2)-9*effort(a.nodes),60,246);
+    if(main){circle(x,y,21,0x242424);circle(x,y,19,White);shade=45;}
+    circle(x,y,main?17:15,shade*0x010101);
+    int v=reference&&ply<=3?(ply==1?oldTarget[z]:referenceCap(s,z,a.black)):0;
+    int cap=v&&a.cap>ply+2?v:a.cap;
     int value=labels==0?ply+1:labels==1?cap:cap-ply-1;
-    text(to_wstring(value),x,y,14,(58+min(19,max(0,a.rank-1))*5)*0x010101,true,1);
-    mark(x+13,y-13,4,a.kind,0xA34221);
+    text(to_wstring(value),x,y-1,main?16:14,shade<119?White:0x090909,true,1);
+    mark(x+13,y-13,4,a.kind,0x252525);
+    if(a.estimate)circle(x-12,y-12,3,0x1F5953);
    }
-   if(hover==z&&!s.board[z]&&!s.winner){circle(x,y,17,ply%2?White:Ink);circle(x,y,4,Gold);}
+   if(!(ply%2)&&z==recommended&&!s.winner){
+    circle(x,y,21,0x212121);circle(x,y,18,White);circle(x,y,15,0x14201F);
+    int val=labels==0||!s.in?ply+1:labels==1?s.cap:s.cap-ply-1;
+    text(to_wstring(val),x,y-1,15,White,true,1);
+   }
+   if(hover==z&&!s.board[z]&&!s.winner){mark(x,y,19,1,0x1E2B2B);if(z!=recommended&&!visibleHint(a))circle(x,y,4,Gold);}
   }
   for(int i=0;i<ply;i++){auto m=s.moves[i];stone(X+m.at%15*S,Y+m.at/15*S,i,m);}
   if(ply){
@@ -170,10 +206,10 @@ struct Painter{
   text(status,826,44,18,White,true);text(L"第 "+to_wstring(ply)+L" 手   /   "+(review?L"复盘":players[human]),1177,45,15,0xE5E8E4,false,2);
   text(s.in?(s.winner?L"第 "+to_wstring(ply)+L" 手成五":L"最迟 "+to_wstring(s.cap)+L" 手黑胜"):L"自由对弈",802,84,25,0xFAD38F,true);
   text(s.in?tacticsText[s.kind]:ai?L"Rapfi":L"手动",1177,84,18,White,true,2);
-  wstring detail=s.in?L"剩余上限 "+to_wstring(s.cap-ply)+L" 手    ·    v121 实战谱":L"已脱谱，本局无手数保证";
+  wstring detail=s.in?L"剩余上限 "+to_wstring(s.cap-ply)+L" 手    ·    实战谱 · 四角已更新":L"已脱谱，本局无手数保证";
   if(onOpening){
    detail=opening(w2)+L"   "+coordName(w2);
-   if(oldTarget[w2])detail+=L"    原谱目标 "+to_wstring(oldTarget[w2])+L" 手";
+   if(oldTarget[w2])detail+=L"    目标 "+coordName(oldMove[w2])+L" / "+to_wstring(oldTarget[w2])+L" 手";
    detail+=L"    证明 "+to_wstring(ply==1?hints[w2].cap:s.cap)+L" 手";
   }
   text(detail,804,120,15,0xE4EBDD,true);
@@ -194,26 +230,34 @@ struct Painter{
   for(int i=max(0,ply-7);i<ply;i++)seq+=(i%2?L"○":L"●")+coordName(s.moves[i].at)+L"  ";
   text(seq.empty()?L"点击棋盘开始":seq,802,336,15,Ink,true);
   rect(BX,379,410,52,theme.button,10);
-  wstring tip=review?L"复盘中，可另走分支或点继续":L"悬停查看白防与黑棋应手";
+  wstring tip=review?L"复盘中，可另走分支或点继续":L"深灰双圈为推荐点，悬停看手数和节点";
+  if(queued&&scanDone)tip=L"Rapfi 已算 "+to_wstring(scanDone)+L" / "+to_wstring(queued)+L" 类，找到 "+to_wstring(found)+L" 个短杀候选";
   if(s.winner)tip=L"棋局结束，可重玩或回退复盘";
   else if(!s.in)tip=ai?L"脱谱使用 Rapfi，限时 "+to_wstring(millis[aiTime])+L" ms":L"AI 已关，双方手动落子";
   else if(hover>=0&&hints[hover].cap){
-   auto a=hints[hover];tip=coordName(hover)+L" → "+coordName(a.black)+L"    证明 "+to_wstring(a.cap)+L" 手    "+(a.rank?L"默认 "+to_wstring(a.rank):L"非默认");
+   auto a=hints[hover];tip=coordName(hover)+L" → "+coordName(a.black)+L"   还需 "+to_wstring(a.cap-ply-1)+L" 手   总 "+to_wstring(a.cap)+L" 手   "+to_wstring(a.nodes)+L" 节点";
   }else if(s.expected>=0)tip=L"推荐黑棋    "+coordName(s.expected);
-  if(s.in&&ply>=3&&ply<=5){
+  if(s.in&&reference&&ply>=3&&ply<=5){
    auto&op=ply==3?s:trail.at(3);int j=op.parent==1977?0:op.parent==1080?1:-1;
    int z=ply==3?hover:s.moves[3].at;
    if(j>=0&&z>=0&&(ply!=3||hints[z].cap)){
-    int r=rapfiTarget[j][op.local(z)];
+    int w=op.local(z),r=rapfiTarget[j][w];
     if(r)tip=coordName(z)+L"    Rapfi 候选 "+to_wstring(r)+L" 手    证明 "+to_wstring(ply==3?hints[z].cap:s.cap)+L" 手";
+    if(reference&&old4[j][w]){
+     int now=ply==3?hints[z].black:ply==4?s.expected:s.moves[4].at;
+     tip=coordName(z)+L"    旧谱 "+coordName(op.frame[move5[j][w]])+L" / "+to_wstring(old4[j][w])+L" 手    实战 "+coordName(now)+L" / "+to_wstring(ply==3?hints[z].cap:s.cap)+L" 手";
+    }
    }
   }
-  if(!alert.empty())tip=alert;
+  if(!reference&&hover>=0&&hints[hover].estimate){
+   auto a=hints[hover];tip=L"已证 "+coordName(a.black)+L" / "+to_wstring(a.cap)+L" 手   Rapfi 候选 "+coordName(a.other)+L" / "+to_wstring(a.estimate)+L" 手";
+  }
+  if(!alert.empty()&&!(hover>=0&&hints[hover].cap))tip=alert;
   text(tip,990,404,15,theme.accent,true,1);
   const wstring names[]={L"新建",L"还原",L"保存",L"回到开局",L"退两手",L"退一手",L"到末尾",L"进两手",L"进一手",
    L"重玩",review?L"继续":L"暂停",players[human],
    ai?L"AI 算杀  开":L"AI 算杀  关",to_wstring(millis[aiTime])+L" ms",soundOn?L"音效  开":L"音效  关",
-   modes[labels],overlay?L"隐藏提示":L"全盘提示",reference?L"原谱参考":L"证明手数",
+   modes[labels],displayNames[overlay],reference?L"原谱参考":L"证明手数",
    wstring(L"皮肤 · ")+theme.name,L"提示一步",L"对局说明"};
   for(int i=0;i<21;i++){
    int x=BX+i%3*(BW+GAP),y=BY+i/3*(BH+GAP);
@@ -221,16 +265,9 @@ struct Painter{
    bool active=(i==0||i==11||(i==12&&ai)||(i==14&&soundOn)||(i==16&&overlay)||(i==17&&reference)||(i==10&&review));
    int c=dim?0x95A19E:button==i?0x29312D:active?White:Ink;
    rect(x,y,BW,BH,dim?0xEAECE9:button==i?0xEEC98D:active?Ink:theme.button,9);
-   bool nav=i>=3&&i<=8;
-   if(nav){
-    int dir=i<6?-1:1,n=i%3==1?2:1;
-    for(int k=0;k<n;k++){
-     int q=x+22+dir*k*6;
-     line(q,y+22,q-dir*6,y+16,c,2);line(q,y+22,q-dir*6,y+28,c,2);
-    }
-    if(i%3==0)line(x+22+dir*4,y+15,x+22+dir*4,y+29,c,2);
-   }
-   text(names[i],x+BW/2+(nav?10:0),y+21,16,c,true,1);
+   int icon=i==10&&review?21:i==14&&!soundOn?22:i==16&&!overlay?23:i==16&&overlay!=1?24:i;
+   buttons->draw(g,x+10,y+11,icon,c);
+   text(names[i],x+BW/2+13,y+21,names[i].size()>5?14:15,c,true,1);
   }
  }
 };
@@ -240,11 +277,12 @@ void refresh(){
  hover=-1;alert.clear();tick=Clock::now();analyze();InvalidateRect(window,nullptr,FALSE);
 }
 void cancel(){
- ++ticket;thinking=false;
+ ++ticket;thinking=false;panel::stop();
 }
 void play(int m,double elapsed){
  State s=game();bool black=s.ply()%2==0;auto start=Clock::now();
- s.play(m);if(black)s.blackMs=elapsed*1000+chrono::duration<double,milli>(Clock::now()-start).count();
+ if(!black&&s.in&&hints[m].cap)s=replies[m];else s.play(m);
+ if(black)s.blackMs=elapsed*1000+chrono::duration<double,milli>(Clock::now()-start).count();
  else s.whitePeak=max(s.whitePeak,elapsed);
  trail.push_back(move(s));forwardMoves.clear();refresh();
 }
@@ -253,7 +291,7 @@ void reply(bool suggest=false){
  if(thinking||game().winner||(!suggest&&!computer()))return;
  auto&s=game();auto start=Clock::now();alert.clear();
  if(s.in){
-  int m=s.ply()%2?s.whiteChoice(rng):s.expected;
+  int m=s.ply()%2?recommended:s.expected;
   if(suggest){alert=L"建议落子  "+coordName(m);InvalidateRect(window,nullptr,FALSE);}
   else play(m,chrono::duration<double>(Clock::now()-start).count());
   return;
@@ -284,11 +322,28 @@ void saveGame(bool writing,const wchar_t* testFile=nullptr){
  f.Flags=OFN_NOCHANGEDIR|(writing?OFN_OVERWRITEPROMPT:OFN_FILEMUSTEXIST);
  if(testFile)wcscpy(file,testFile);else if(!(writing?GetSaveFileNameW(&f):GetOpenFileNameW(&f)))return;
  if(writing){
-  ofstream out(file);out<<"G33\n";for(auto m:game().moves)out<<m.at<<"\n";out.close();require(bool(out));
+  ofstream out(file);out<<"G33v2\n";
+  for(size_t i=1;i<trail.size();i++){
+   auto&s=trail[i];out<<s.moves.back().at<<" "<<(s.in?s.expected:-1)<<" "<<(s.in?s.cap:0)<<"\n";
+  }
+  out.close();require(bool(out));
  }else{
-  ifstream fIn(file);string str;fIn>>str;require(str=="G33");
+  ifstream fIn(file);string str;fIn>>str;bool v2=str=="G33v2";require(v2||str=="G33");
   vector<State> temp(1);
-  while(fIn>>str){require(str.size()<=3&&str.find_first_not_of("0123456789")==string::npos);State a=temp.back();a.play(stoi(str));temp.push_back(move(a));}
+  while(fIn>>str){
+   require(str.size()<=3&&str.find_first_not_of("0123456789")==string::npos);
+   State a=temp.back();
+   if(v2&&a.in&&a.ply()%2)simulate(a,stoi(str));else a.play(stoi(str));
+   if(v2){
+    int choice,limit;require(bool(fIn>>choice>>limit)&&limit>=0&&limit<=33);
+    if(a.in&&choice>=0&&a.ply()&&!(a.ply()%2)&&(a.expected!=choice||a.cap>limit)){
+     // Never trust stored bounds. Recompute any optional tactical replacement.
+     require(acceptProof(a,choice,limit));
+    }
+   }
+   if(a.in)require(a.cap<=temp.back().cap);
+   temp.push_back(move(a));
+  }
   require(fIn.eof());cancel();review=true;trail.swap(temp);forwardMoves.clear();human=2;refresh();
  }
 }
@@ -301,16 +356,23 @@ void action(int cmd){
  if(cmd==5){cancel();human=0;review=false;ai=true;reply();}
  if(cmd>=10&&cmd<=12)labels=cmd-10;
  if(cmd==20)labels=(labels+1)%3;
- if(cmd==21){overlay=!overlay;analyze();}
+ if(cmd==21){overlay=(overlay+1)%4;}
  if(cmd==22||cmd==23)history(cmd==23,human==2?1:2);
  if(cmd==24||cmd==36)resetGame();
  if(cmd>=30&&cmd<=35)history(cmd>=33,(cmd-30)%3==0?225:(cmd-30)%3==1?2:1);
  if(cmd==37){cancel();review=!review;tick=Clock::now();reply();}
- if(cmd==38){cancel();human=(human+1)%3;review=false;reply();}
- if(cmd==39){cancel();ai=!ai;reply();}
+ if(cmd==38){
+  cancel();human=(human+1)%3;
+  if(human==2)review=false;
+  if(computer())review=true;
+  tick=Clock::now();
+  alert=review&&human!=2?L"模式已切换，点击继续才会自动应手":L"已切换为"+players[human]+L"，棋盘不变";
+ }
+ if(cmd==39){cancel();ai=!ai;if(!ai&&!game().in)recommended=-1;if(computer()){review=true;alert=L"已开启 AI，按继续恢复自动应手";}}
+ if((cmd==38||cmd==39)&&game().in)analyze();
  if(cmd==40){aiTime=(aiTime+1)%8;alert=L"脱谱 Rapfi 思考上限  "+to_wstring(millis[aiTime])+L" ms";}
  if(cmd==41){soundOn=!soundOn;if(!soundOn)mciSendStringW(L"close moveSound",nullptr,0,nullptr);}
- if(cmd==42){reference=!reference;if(labels==0)labels=1;overlay=true;analyze();}
+ if(cmd==42){reference=!reference;if(labels==0)labels=1;if(!overlay)overlay=1;}
  if(cmd==43)skin=(skin+1)%4;
  if(cmd==44)reply(true);
  if(cmd>=37&&cmd!=44)sound(L"click");
@@ -319,10 +381,10 @@ void action(int cmd){
  L"15 × 15 自由五子棋，黑先，无禁手，长连获胜。\n\n"
  L"新建与重玩会清空棋盘。还原读取 .g33 棋局。模式按钮依次切换执白、执黑、双人。回退与前进会暂停电脑，点击继续恢复，也可直接下出新分支。\n\n"
  L"AI 算杀开关控制自动应手。谱内使用本地证明谱和 VCT。脱谱后调用 Rapfi，点击毫秒按钮调整其思考时间。提示一步只建议落点。\n\n"
- L"Tab 切换手序、总上界和剩余上界。H 显示全盘。原谱参考只对有旧记录的开局显示 v86 目标，未列入的点用现有证明上界。目标值不保证可达。右上始终显示实际证明上界。\n\n"
+ L"Tab 切换手序、总上界和剩余上界。H 依次切换全盘、隐藏主默认、仅例外与关闭。原谱参考显示白 2 全部 224 个目标。原谱 52 点按原限，其余按首次补白值。花月、浦月还显示白 4 目标。黑招改变时黑子沿用实战值，悬停可对比旧招。目标尚未全部复验。右上始终显示实际证明上界。\n\n"
  L"○ VC5 成五    □ VCF 连续冲四    ◇ VCT 连续威胁\n"
- L"白字为非默认，灰字从深到浅表示默认 1 至 20。搜索数据取最近一次末段算杀。\n\n"
- L"滚轮或左右键进退一手，Page Up / Down 进退两手，Home / End 跳至首尾。",L"五子棋33步必胜",MB_OK);
+ L"灰底越深代表黑胜所需手数越多，同手数按搜索节点分档。深灰双圈为推荐白防，黑底白环为唯一黑招。每个白防先算成五和短 VCT，AI 开启时整盘再用约两秒以内试算 Rapfi。小绿点表示有更短候选，复验前不会替代证明。仅例外隐藏重复使用的默认应手，保留单点组。搜索数据取最近一次末段算杀。\n\n"
+ L"右键退两手，滚轮向上退一手、向下进一手，左右键进退一手，Page Up / Down 进退两手，Home / End 跳至首尾。",L"五子棋33步必胜",MB_OK);
 }
 HMENU menuBar(){
  HMENU bar=CreateMenu(),a=CreatePopupMenu(),b=CreatePopupMenu();
@@ -330,7 +392,7 @@ HMENU menuBar(){
  AppendMenuW(a,MF_SEPARATOR,0,nullptr);AppendMenuW(a,MF_STRING,103,L"保存棋局");AppendMenuW(a,MF_STRING,104,L"打开棋局");
  AppendMenuW(a,MF_STRING,105,L"电脑接手黑棋");
  for(int i=0;i<3;i++)AppendMenuW(b,MF_STRING,110+i,modes[i].c_str());
- AppendMenuW(b,MF_STRING,121,L"全盘提示\tH");
+ AppendMenuW(b,MF_STRING,121,L"切换防点显示\tH");
  AppendMenuW(bar,MF_POPUP,(UINT_PTR)a,L"对局");AppendMenuW(bar,MF_POPUP,(UINT_PTR)b,L"盘面");
  AppendMenuW(bar,MF_STRING,122,L"悔棋");AppendMenuW(bar,MF_STRING,123,L"重做");AppendMenuW(bar,MF_STRING,125,L"介绍");
  return bar;
@@ -368,23 +430,31 @@ LRESULT CALLBACK proc(HWND h,UINT msg,WPARAM w,LPARAM l){
   }
   EndPaint(h,&ps);return 0;}
  case WM_ERASEBKGND:return 1;
+ case panel::REPORT:
+  if(w==panel::generation){candidate(l&255,(l>>8)&255,(l>>16)&255);InvalidateRect(h,nullptr,FALSE);}return 0;
+ case panel::COMPLETE:
+  if(w==panel::generation){scanDone=l&65535;found=l>>16;InvalidateRect(h,nullptr,FALSE);}return 0;
  case ENGINE_FINISH:{
   if(w!=ticket)return 0;
   thinking=false;bool suggest=l>=256;int m=(l&255)-1;
   if(m<0){review=true;alert=L"Rapfi 未返回合法走法，已暂停";}
-  else if(suggest)alert=L"Rapfi 建议  "+coordName(m);
-  else{play(m,seconds());sound(L"set");}
+  else if(suggest){if(game().ply()%2==0)recommended=m;alert=L"Rapfi 建议  "+coordName(m);}
+  else{play(m,seconds());sound(L"set");if(ai&&!game().in&&!game().winner&&game().ply()%2==0&&!computer())reply(true);}
   InvalidateRect(h,nullptr,FALSE);return 0;}
  case WM_MOUSEMOVE:{int a=hover,b=button;locate(l);if(a!=hover||b!=button)InvalidateRect(h,nullptr,FALSE);return 0;}
  case WM_LBUTTONDOWN:
   locate(l);
   if(button>=0)action(cmdList[button]);
   else if(hover>=0&&!game().winner&&!game().board[hover]&&!computer()){
-   cancel();review=false;play(hover,seconds());reply();sound(L"set");
+   cancel();review=false;play(hover,seconds());reply();if(ai&&!game().in&&!game().winner&&game().ply()%2==0&&!computer())reply(true);sound(L"set");
   }
   return 0;
  case WM_COMMAND:action(LOWORD(w)-100);return 0;
- case WM_MOUSEWHEEL:action(GET_WHEEL_DELTA_WPARAM(w)<0?32:35);return 0;
+ case WM_RBUTTONDOWN:history(false,2);return 0;
+ case WM_MOUSEWHEEL:{
+  static int accum=0;accum+=GET_WHEEL_DELTA_WPARAM(w);
+  if(abs(accum)>=WHEEL_DELTA){history(accum<0,abs(accum)/WHEEL_DELTA);accum%=WHEEL_DELTA;}
+  return 0;}
  case WM_KEYDOWN:
   if(w==VK_LEFT)action(32);if(w==VK_RIGHT)action(35);if(w==VK_HOME)action(30);if(w==VK_END)action(33);
   if(w==VK_PRIOR)action(31);if(w==VK_NEXT)action(34);
@@ -400,17 +470,18 @@ int WINAPI wWinMain(HINSTANCE instance,HINSTANCE,PWSTR args,int show){
  try{
   wchar_t root[4096];DWORD nr=GetModuleFileNameW(nullptr,root,4096);require(nr&&nr<4096);
   wstring folder(root);folder.resize(folder.find_last_of(L"\\/"));
-  if(GetFileAttributesW((folder+L"\\map\\v121\\game.book").c_str())!=INVALID_FILE_ATTRIBUTES)SetCurrentDirectoryW(folder.c_str());
+  if(GetFileAttributesW((folder+L"\\map\\v121\\game.g33p").c_str())!=INVALID_FILE_ATTRIBUTES)SetCurrentDirectoryW(folder.c_str());
   GetCurrentDirectoryW(4096,root);SetEnvironmentVariableW(L"GOMOKU_ROOT",root);
-  silent=wcsstr(args,L"--smoke")||wcsstr(args,L"--preview");
-  book.open();tactics::init();readReference();
+  silent=wcsstr(args,L"--smoke")||wcsstr(args,L"--preview")||wcsstr(args,L"--bench");
+  ButtonImages images;buttons=&images;
+  openCompact(book);tactics::init();readReference();applyCorners(book);
   if(wcsstr(args,L"--preview")){
-   State s;s.play(112);s.play(97);s.play(s.expected);
-   for(int i=0;i<0&&!s.winner;i++)s.play(s.ply()%2?s.whiteChoice(rng):s.expected);
+   bool black=wcsstr(args,L"--preview-black")!=nullptr;
+   human=black?1:0;State s;s.play(112);s.play(97);if(!black)s.play(s.expected);
    trail.back()=s;analyze();
    Bitmap image(WIDTH,HEIGHT);{Graphics g(&image);Painter{g}.draw();}
    CLSID cls;CLSIDFromString(L"{557cf406-1a04-11d3-9a73-0000f81ef32e}",&cls);
-   return image.Save(L"preview.png",&cls,nullptr)==Ok?0:3;
+   return image.Save(black?L"source/game/black.png":L"source/game/preview.png",&cls,nullptr)==Ok?0:3;
   }
   WNDCLASSW wc{};wc.hInstance=instance;wc.lpfnWndProc=proc;wc.lpszClassName=L"Tianyuan33";
   wc.hCursor=LoadCursor(nullptr,IDC_ARROW);wc.hIcon=LoadIcon(nullptr,IDI_APPLICATION);RegisterClassW(&wc);
@@ -419,25 +490,58 @@ int WINAPI wWinMain(HINSTANCE instance,HINSTANCE,PWSTR args,int show){
   window=CreateWindowW(wc.lpszClassName,L"五子棋33步必胜",WS_OVERLAPPEDWINDOW,CW_USEDEFAULT,CW_USEDEFAULT,area.right-area.left,area.bottom-area.top,nullptr,menuBar(),instance,nullptr);
   require(window);resetGame();
   if(wcsstr(args,L"--smoke")){
-   require(game().ply()==1);
+   require(game().ply()==1&&overlay==1&&recommended>=0&&hints[recommended].cap==33);
+   action(38);require(human==1&&review&&game().ply()==1);action(38);require(human==2&&game().ply()==1);action(38);require(human==0&&!review&&game().ply()==1);
    scale=1;ox=oy=0;SendMessageW(window,WM_LBUTTONDOWN,0,MAKELPARAM(X,Y));
-   require(game().ply()==3&&game().moves[1].at==0);
+   require(game().ply()==3&&game().moves[1].at==0&&game().cap==25);
+   SendMessageW(window,WM_RBUTTONDOWN,0,0);require(game().ply()==1);
+   SendMessageW(window,WM_MOUSEWHEEL,MAKEWPARAM(0,-120),0);require(game().ply()==2);
+   SendMessageW(window,WM_MOUSEWHEEL,MAKEWPARAM(0,120),0);require(game().ply()==1);
+   action(34);require(game().ply()==3);
    action(22);require(game().ply()==1);action(23);require(game().ply()==3);
-   action(32);require(game().ply()==2);action(35);require(game().ply()==3);
+   action(32);require(game().ply()==2&&recommended==game().expected);action(38);action(38);action(38);require(game().ply()==2&&review&&recommended==game().expected);action(35);require(game().ply()==3);
    action(30);require(!game().ply());action(33);require(game().ply()==3);
    action(31);require(game().ply()==1);action(34);require(game().ply()==3);action(37);
    require(oldTarget[97]==31&&oldTarget[96]==33);
+   auto count=[](int*a){return count_if(a,a+225,[](int v){return v!=0;});};
+   require(count(oldTarget)==224&&count(old4[0])==222&&count(old4[1])==222);
+   require(referenceCap(trail.at(1),97,96)==31&&referenceCap(trail.at(1),96,98)==33);
+   for(int w:{28,196})require(oldMove[w]==96&&oldTarget[w]==23&&!referenceCap(trail.at(1),w,128));
    for(int k:{96,97,98,111,113,126,127,128})require(oldTarget[k]==(abs(k-112)==1||abs(k-112)==15?31:33));
    action(36);play(97,0);reply();require(game().parent==1977);action(36);play(96,0);reply();require(game().parent==1080);
    action(43);action(40);action(41);action(39);require(skin==1&&aiTime==3&&!soundOn&&!ai);
-   action(39);action(21);action(20);require(overlay&&labels==1);
+   action(39);action(21);require(overlay==2);
+   for(auto&h:hints)if(h.rank==1)require(!visibleHint(h));
+   action(21);require(overlay==3);for(auto&h:hints)if(h.matches>1)require(!visibleHint(h));
+   action(21);require(!overlay);action(21);require(overlay==1&&labels==2);
    while(!game().winner){int w=game().whiteChoice(rng);require(hints[w].cap>0);play(w,0.1);reply();}
    require(game().winner==1&&game().ply()<=33);
    action(36);require(game().ply()==1);action(42);require(reference&&overlay);
-   action(2);require(!game().ply());play(111,0);require(!game().in);
+   action(2);require(!game().ply()&&recommended==112);
+   unsigned oldTicket=ticket;action(38);require(review&&human==0&&game().ply()==0);
+   SendMessageW(window,ENGINE_FINISH,oldTicket,113);require(game().ply()==0);
+   action(38);action(38);require(human==2&&game().ply()==0&&!review);
+   for(int z=0;z<225;z++)if(z!=112){
+    State s;s.play(112);s.play(z);trail.back()=s;analyze();
+    require(recommended==s.expected&&recommended>=0&&!s.board[recommended]);
+   }
+   action(2);require(game().ply()==0);play(111,0);require(!game().in);
    action(22);require(game().in);action(23);require(!game().in);
    wchar_t tmp[MAX_PATH];require(GetTempFileNameW(L".",L"g33",0,tmp)!=0);
    saveGame(true,tmp);resetGame();saveGame(false,tmp);require(!game().in&&game().ply()==1);
+   require(DeleteFileW(tmp));
+   action(2);play(112,0);int cuts=0;
+   while(!game().winner){
+    int old=game().cap;
+    int w=0;while(game().board[w])w++;
+    play(w,0);require(game().cap<=old);cuts+=game().cap<old;
+    play(game().expected,0);require(game().cap<=old);
+   }
+   require(cuts&&game().winner==1);
+   vector<State> saved=trail;
+   require(GetTempFileNameW(L".",L"g33",0,tmp)!=0);
+   saveGame(true,tmp);saveGame(false,tmp);require(saved.size()==trail.size());
+   for(size_t k=0;k<saved.size();k++)require(trail[k].cap==saved[k].cap&&trail[k].board==saved[k].board&&trail[k].in);
    require(DeleteFileW(tmp));
    DestroyWindow(window);return 0;
   }
@@ -447,6 +551,6 @@ int WINAPI wWinMain(HINSTANCE instance,HINSTANCE,PWSTR args,int show){
    require(surface.mem!=nullptr);DestroyWindow(window);return 0;
   }SetTimer(window,1,250,nullptr);
   MSG msg;while(GetMessageW(&msg,nullptr,0,0)>0){TranslateMessage(&msg);DispatchMessageW(&msg);}
- }catch(...){if(wcsstr(args,L"--smoke")||wcsstr(args,L"--bench"))return 9;MessageBoxW(nullptr,L"请从项目根目录运行 Play.bat 并检查棋谱。",L"五子棋33步必胜",MB_ICONERROR);return 2;}
+ }catch(...){panel::stop();if(wcsstr(args,L"--smoke")||wcsstr(args,L"--bench"))return 9;MessageBoxW(nullptr,L"请从项目根目录运行 Play.bat 并检查棋谱。",L"五子棋33步必胜",MB_ICONERROR);return 2;}
  GdiplusShutdown(token);return 0;
 }

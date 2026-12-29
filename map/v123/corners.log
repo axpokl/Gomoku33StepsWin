@@ -1,0 +1,11 @@
+game=515530 edges=109348676 links=542885 no_inversions=1
+pruned=10838 added_parents=9 entries=668826 independent=607686 terminal=242365 above_white2=0
+rows=619 links=734 leaves=134202 alternate_order=1 missing=0 nodes=4980 us=1039 internal_conflicts=0
+shared corner_id=1827368 w=144 m=126
+overlap id=1827368 w=144 old=80 child=0 delta=126 cap=21 -> 19
+shared corner_id=1847147 w=84 m=113
+overlap id=1847147 w=84 old=81 child=0 delta=113 cap=23 -> 19
+shared corner_id=1849282 w=115 m=69
+overlap id=1849282 w=115 old=110 child=0 delta=69 cap=23 -> 21
+real_intersections=65275 conflicts=0
+raw=40171 compressed=15434 check=3027832579

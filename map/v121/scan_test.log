@@ -1,0 +1,17 @@
+ply=1 VCT_ms=0.950 remaining=35 rapfi=35 shorter=0 total_ms=1002.07
+ply=3 VCT_ms=4.594 remaining=222 
+ply=5 VCT_ms=79.725 remaining=220 
+ply=7 VCT_ms=7.856 remaining=218 rapfi=133 shorter=0 total_ms=1876.58
+ply=9 VCT_ms=11.031 remaining=216 
+ply=11 VCT_ms=2.840 remaining=2 rapfi=2 shorter=1 total_ms=375.79
+ply=13 VCT_ms=1.547 remaining=1 
+ply=15 VCT_ms=1.715 remaining=2 
+ply=17 VCT_ms=1.380 remaining=1 
+ply=19 VCT_ms=2.060 remaining=2 
+ply=21 VCT_ms=1.185 remaining=1 
+ply=23 VCT_ms=1.659 remaining=2 
+ply=25 VCT_ms=1.225 remaining=1 
+ply=27 VCT_ms=1.621 remaining=2 
+ply=29 VCT_ms=1.324 remaining=0 
+ply=31 VCT_ms=1.484 remaining=0 
+white_points=3344 immediate=1209 max_VCT_board_ms=79.725 winner=1 final=33

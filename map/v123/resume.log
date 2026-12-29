@@ -1,0 +1,11 @@
+game=515530 edges=109348676 links=542885 no_inversions=1
+pruned=10838 added_parents=9 entries=668826 independent=607686 terminal=242365 above_white2=0
+audited=607686 terminal=242365 rapfi_pass=365125 pending=196
+CPU: performance mask 0xffff (16/20 logical CPUs), workers on performance cores 15/18
+start=800000 tasks=196
+done=94 passed=90
+done=194 passed=183
+rapfi=365310 completed_five=242365 unresolved=11 white_mate=0 over_white2=0
+start=4000000 tasks=11
+rapfi=365316 completed_five=242365 unresolved=5 white_mate=0 over_white2=0
+audited=607686 terminal=242365 rapfi_pass=365316 pending=5

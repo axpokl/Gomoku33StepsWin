@@ -2,3 +2,13 @@ history.zip filter=lfs diff=lfs merge=lfs -text
 map/original/wl.csv filter=lfs diff=lfs merge=lfs -text
 map/v117/play_00.csv -text
 map/v121/game.book -text
+map/audit/v*.csv -text
+map/v122/*.dat -text
+map/v121/game.g33p -text
+map/v123/*.g33d -text
+map/v122/corner_new.csv -text
+map/v122/corner_deep.csv -text
+map/v122/unified.csv -text
+map/v123/*.g33c -text
+map/v123/*.proof -text
+map/v122/remaining.csv -text

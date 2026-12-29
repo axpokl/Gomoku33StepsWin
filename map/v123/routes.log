@@ -1,0 +1,30 @@
+old_entries=15651 strict_white2_searches=14643
+CPU: performance mask 0xffff (16/20 logical CPUs), workers on performance cores 15/18
+start=1500 tasks=14643
+done=2256 passed=1742
+done=4510 passed=3498
+done=6780 passed=4928
+done=9088 passed=6245
+done=11395 passed=6990
+done=13711 passed=7233
+rapfi=7233 completed_five=0 unresolved=7410 white_mate=0 over_white2=0
+start=20000 tasks=7410
+done=1510 passed=1331
+done=3020 passed=2702
+done=4624 passed=4064
+done=6192 passed=5271
+rapfi=12509 completed_five=0 unresolved=2134 white_mate=0 over_white2=0
+start=160000 tasks=2134
+done=274 passed=254
+done=582 passed=544
+done=886 passed=845
+done=1216 passed=1126
+done=1527 passed=1408
+done=1838 passed=1698
+done=2132 passed=1952
+rapfi=14461 completed_five=0 unresolved=182 white_mate=0 over_white2=0
+start=800000 tasks=182
+done=59 passed=56
+done=124 passed=121
+rapfi=14615 completed_five=0 unresolved=28 white_mate=0 over_white2=0
+audited=14643 terminal=0 rapfi_pass=14615 pending=28

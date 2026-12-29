@@ -1,0 +1,7 @@
+v87_to_v90 parents=6554 over=0 edges=1402772 up=0 down=1274 equal=1401498 other_black=1274 same_black_up=0
+old_links=7173 looser_than_edge=0 aliases=0
+v86_to_v87 original=7173 over=0
+game=515530 edges=109348676 links=542885 no_inversions=1
+game_vs_v87 parents=2399 over=1636 edges=517354 up=15349 down=64854 equal=437151 other_black=23380 same_black_up=7129
+retained edges=6927 up=3278 down=86 equal=3563 other_black=1841 same_black_up=2217
+added edges=510427 up=12071 down=64768 equal=433588 other_black=21539 same_black_up=4912
