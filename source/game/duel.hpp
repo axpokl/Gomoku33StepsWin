@@ -165,7 +165,7 @@ void analyze(const State&s,Clock::time_point start){
   {lock_guard<mutex> lock(handoff);ready=out;}
   if(id!=panel::generation)return;
   PostMessageW(target,LOCAL,id,0);
-  auto end=start+chrono::milliseconds(ms);
+  auto end=panel::deadline(start,ms);
   panel::Stats stats;
   if(!group.jobs.empty()&&Clock::now()<end){
    stats=panel::run(s,group.jobs,end,id,[&](int z,int m,int total){

@@ -1,7 +1,7 @@
 #define _WIN32_WINNT 0x0A00
 #define LIVE_ADVICE
 #include "engine.hpp"
-#include "compact.hpp"
+#include "published.hpp"
 #include <map>
 #include <gdiplus.h>
 #include <windowsx.h>
@@ -20,7 +20,9 @@ const Theme themes[]={
  {0x35452D,0xF3F4EB,0xC9D3AD,0x586443,0xE1E7D5,0x814B1E,0xE2EBCF,L"竹青"}
 };
 const int Gold=0xE4A04F,White=0xFFFFFF,Muted=0x607371;
-int skin=0,aiTime=2;
+int skin=0,aiTime=4;
+bool nodeTint=false;
+int hintGray(int value,int nodes);
 const int millis[]={100,300,600,1000,2000,5000,10000,30000};
 const int cmdList[]={24,4,3,30,31,32,33,34,35,36,37,38,39,40,41,20,21,42,43,44,25};
 const int BX=785,BY=443,BW=132,BH=45,GAP=7;
@@ -99,6 +101,9 @@ double seconds(){return chrono::duration<double>(Clock::now()-tick).count();}
 mt19937 rng(33);
 #include "duel.hpp"
 #include "advice.hpp"
+int hintGray(int value,int nodes){
+ return 252-2*(clamp(value,1,33)-1)-(nodeTint?4*effort(nodes):0);
+}
 
 wstring fmt(double v,int digits=2){
  wchar_t b[48];swprintf(b,48,L"%.*f",digits,v);return b;
@@ -129,10 +134,9 @@ struct Painter{
   if(k==2)g.DrawRectangle(&p,x-r,y-r,2*r,2*r);
   if(k==3){PointF a[]={{x-r,y},{x,y+r},{x+r,y},{x,y-r}};g.DrawPolygon(&p,a,4);}
  }
- // Flat 24 px hints stay distinct from the 40 px stones. Only the displayed
- // number determines white's shade, including in the reference view.
- void candidate(int x,int y,int value,bool black){
-  int shade=252-2*(clamp(value,1,33)-1);
+ // Keep the default view uniform for equal numbers. Search effort is opt-in.
+ void candidate(int x,int y,int value,bool black,int nodes=0){
+  int shade=hintGray(value,nodes);
   circle(x,y,12,black?0x262C30:shade*0x010101);
   text(to_wstring(value),x,y-1,13,black?White:0x212121,true,1);
  }
@@ -181,7 +185,7 @@ struct Painter{
     auto&c=duel::view.cell[z];bool black=!(ply%2);
     auto label=duel::label(c,ply,labels);
     int value=labels==0?ply+1:labels==1?c.total:c.distance(ply);
-    int shade=c.total?252-2*(clamp(value,1,33)-1):240;
+    int shade=c.total?hintGray(value,c.nodes):240;
     circle(x,y,12,black?0x262C30:shade*0x010101);
     text(label,x,y-1,label.size()>2?10:13,black?White:c.total?0x212121:0x687172,true,1);
     mark(x+11,y-11,3.5f,c.kind,0x404040);
@@ -191,7 +195,7 @@ struct Painter{
     int v=reference&&ply<=3?(ply==1?oldTarget[z]:referenceCap(s,z,a.black)):0;
     int cap=v&&a.cap>ply+2?v:a.cap;
     int value=labels==0?ply+1:labels==1?cap:cap-ply-1;
-    candidate(x,y,value,false);
+    candidate(x,y,value,false,a.nodes);
     mark(x+11,y-11,3.5f,a.kind,0x404040);
     if(a.estimate)circle(x-10,y-10,2.5f,0x1F5953);
    }
@@ -221,7 +225,7 @@ struct Painter{
   auto point=pos<0?duel::Cell{}:boardScan.cell[pos];
   wstring headline=s.in?L"最迟 "+to_wstring(s.cap)+L" 手黑胜":wstring(L"自由对弈");
   wstring tag=s.in?tacticsText[s.kind]:ai?L"Rapfi":L"手动";
-  wstring detail=s.in?L"剩余上限 "+to_wstring(s.cap-ply)+L" 手    ·    实战谱 · 四角已更新":L"已脱谱，本局无手数保证";
+  wstring detail=s.in?L"剩余上限 "+to_wstring(s.cap-ply)+L" 手    ·    已验证实战谱":L"已脱谱，本局无手数保证";
   if(s.winner)headline=L"第 "+to_wstring(ply)+(s.winner<0?L" 手和棋":L" 手成五");
   else if(freeBoard){
    headline=ply%2?L"白棋全盘防守":L"黑杀候选 "+to_wstring(duel::wins())+L" 个";
@@ -254,7 +258,10 @@ struct Painter{
    metric(802,250,L"算杀长度",point.total?to_wstring(point.distance(ply))+L" 手":L"—");
    metric(1000,250,L"算杀用时",point.ms?fmt(point.ms,3)+L" ms":L"—");
   }else{
-   metric(802,218,L"应手",s.group?L"默认 "+to_wstring(s.group)+(s.matches?L" / "+to_wstring(s.matches)+L" 点":L""):L"非默认");
+   if(s.in&&!s.winner&&ply%2){
+    auto a=hover>=0?hints[hover]:Hint{};
+    metric(802,218,L"应手组",a.cap?to_wstring(a.rank)+L" / "+to_wstring(a.matches)+L" 点":to_wstring(display::groups)+L" 组");
+   }else metric(802,218,L"黑棋应手",!s.winner&&s.in&&s.expected>=0?coordName(s.expected):L"—");
    metric(1000,218,L"搜索节点",s.len?to_wstring(s.nodes):L"—");
    metric(802,250,L"算杀长度",s.len?to_wstring(s.len)+L" 手":s.kind==1?L"成五":L"—");
    metric(1000,250,L"算杀用时",s.len?fmt(s.ms,3)+L" ms":L"—");
@@ -412,6 +419,11 @@ void action(int cmd){
  if(cmd==20)labels=(labels+1)%3;
  if(cmd==21)overlay=duel::active()?!overlay:(overlay+1)%5;
  if(cmd==45&&game().in)overlay=overlay==2?1:2;
+ if(cmd==46){
+  nodeTint=!nodeTint;
+  CheckMenuItem(GetMenu(window),146,MF_BYCOMMAND|(nodeTint?MF_CHECKED:MF_UNCHECKED));
+  alert=nodeTint?L"灰度按手数和搜索节点分级":L"灰度按手数分级，同手数同色";
+ }
  if(cmd==22||cmd==23)history(cmd==23,human==2?1:2);
  if(cmd==24||cmd==36)resetGame();
  if(cmd>=30&&cmd<=35)history(cmd>=33,(cmd-30)%3==0?225:(cmd-30)%3==1?2:1);
@@ -427,8 +439,8 @@ void action(int cmd){
  if(cmd==38||cmd==39||(cmd==37&&duel::active()))analyze();
  if(cmd==40){
   int&i=duel::budgetIndex();i=(i+1)%8;
-  alert=(human==2?L"脱谱全盘 Rapfi 预算  ":L"脱谱 Rapfi 思考上限  ")+to_wstring(millis[i])+L" ms";
-  if(duel::active())analyze();
+  alert=(game().in||human==2?L"全盘分析预算  ":L"脱谱 Rapfi 思考上限  ")+to_wstring(millis[i])+L" ms";
+  if(duel::active()||(game().in&&game().ply()%2&&ai))analyze();
  }
  if(cmd==41){soundOn=!soundOn;if(!soundOn)mciSendStringW(L"close moveSound",nullptr,0,nullptr);}
  if(cmd==42){reference=!reference;if(labels==0)labels=1;if(!overlay)overlay=1;}
@@ -439,8 +451,8 @@ void action(int cmd){
  if(cmd==25)MessageBoxW(window,
  L"15 × 15 自由五子棋，黑先，无禁手，长连获胜。\n\n"
  L"新建与重玩会清空棋盘。还原读取 .g33 棋局。模式按钮依次切换执白、执黑、双人。回退与前进会暂停电脑，点击继续恢复，也可直接下出新分支。\n\n"
- L"AI 算杀开关控制自动应手。谱内使用本地证明谱和 VCT。脱谱后调用 Rapfi，点击毫秒按钮调整其思考时间。提示一步只建议落点。\n\n"
- L"Tab 切换手序、总上界和剩余上界。谱内按 H 切换全盘、对称去重、隐藏主组、仅单点组、关闭。按 S 单独切换对称去重。双人脱谱按 H 开关提示。原谱参考显示白 2 全部 224 个目标。原谱 52 点按原限，其余按首次补白值。花月、浦月还显示白 4 目标。黑招改变时黑子沿用实战值，悬停可对比旧招。目标尚未全部复验。右上始终显示实际证明上界。\n\n"
+ L"AI 算杀开关控制自动应手。谱内先验 VCT，再让 Rapfi 寻找短杀。毫秒按钮设置全盘预算，脱谱人机时设置每手限时。提示一步只建议落点。\n\n"
+ L"Tab 切换手序、总上界和剩余上界。谱内按 H 切换全盘、对称去重、隐藏主组、仅单点组、关闭。按 S 单独切换对称去重。按 G 叠加搜索量灰度。应手组显示黑棋应手的组号与覆盖白点数，组号 1 覆盖最多。双人脱谱按 H 开关提示。原谱参考显示白 2 全部 224 个目标。原谱 52 点按原限，其余按首次补白值。花月、浦月还显示白 4 目标。黑招改变时黑子沿用实战值，悬停可对比旧招。目标尚未全部复验。右上始终显示实际证明上界。\n\n"
  L"○ VC5 成五    □ VCF 连续冲四    ◇ VCT 连续威胁\n"
  L"小圆点是候选，大棋子是已落子。白棋候选按显示手数分灰度，相同数字同色。需要建议时可点“提示一步”。谱内黑色小圆点为唯一黑招。每个白防先算成五和短 VCT，AI 开启时整盘再用约两秒以内试算 Rapfi。小绿点表示有更短候选，复验前不会替代证明。对称去重只合并能保持盘面不变的旋转和镜像。主组是黑方应手及其对称点覆盖的最大一组。单点组仅对应一个白点，不能据此认定其他走法无效。搜索数据取最近一次末段算杀。\n\n"
  L"双人脱谱时，黑棋显示所有已算出杀法的候选，手数含当前这一步。白棋全盘显示黑方剩余杀步，白字前缀表示白胜，? 表示尚未算出。绿点表示 Rapfi 的估计。双方都可以自由落子。\n\n"
@@ -453,6 +465,7 @@ HMENU menuBar(){
  AppendMenuW(a,MF_STRING,105,L"电脑接手黑棋");
  for(int i=0;i<3;i++)AppendMenuW(b,MF_STRING,110+i,modes[i].c_str());
  AppendMenuW(b,MF_STRING,121,L"切换防点显示\tH");AppendMenuW(b,MF_STRING,145,L"谱内对称去重\tS");
+ AppendMenuW(b,MF_STRING,146,L"灰度叠加搜索节点数\tG");
  AppendMenuW(bar,MF_POPUP,(UINT_PTR)a,L"对局");AppendMenuW(bar,MF_POPUP,(UINT_PTR)b,L"盘面");
  AppendMenuW(bar,MF_STRING,122,L"悔棋");AppendMenuW(bar,MF_STRING,123,L"重做");AppendMenuW(bar,MF_STRING,125,L"介绍");
  return bar;
@@ -524,7 +537,7 @@ LRESULT CALLBACK proc(HWND h,UINT msg,WPARAM w,LPARAM l){
  case WM_KEYDOWN:
   if(w==VK_LEFT)action(32);if(w==VK_RIGHT)action(35);if(w==VK_HOME)action(30);if(w==VK_END)action(33);
   if(w==VK_PRIOR)action(22);if(w==VK_NEXT)action(23);
-  if(w=='N')action(24);if(w=='Z')action(22);if(w=='Y')action(23);if(w=='H')action(21);if(w=='S')action(45);if(w==VK_TAB)action(20);return 0;
+  if(w=='N')action(24);if(w=='Z')action(22);if(w=='Y')action(23);if(w=='H')action(21);if(w=='S')action(45);if(w=='G')action(46);if(w==VK_TAB)action(20);return 0;
  case WM_TIMER:if(!game().winner&&!review){RECT r{LONG(ox+780*scale),LONG(oy+272*scale),LONG(ox+1200*scale),LONG(oy+313*scale)};InvalidateRect(h,&r,FALSE);}return 0;
  case WM_DESTROY:cancel();PostQuitMessage(0);return 0;
  }}catch(...){thinking=false;review=true;alert=L"操作失败，请检查棋局或文件";InvalidateRect(h,nullptr,FALSE);return 0;}
@@ -540,7 +553,7 @@ int WINAPI wWinMain(HINSTANCE instance,HINSTANCE,PWSTR args,int show){
   GetCurrentDirectoryW(4096,root);SetEnvironmentVariableW(L"GOMOKU_ROOT",root);
   silent=wcsstr(args,L"--smoke")||wcsstr(args,L"--preview")||wcsstr(args,L"--bench");
   ButtonImages images;buttons=&images;
-  openCompact(book);tactics::init();readReference();applyCorners(book);
+  openCompact(book);tactics::init();readReference();applyPublished(book);
   if(wcsstr(args,L"--preview")){
    bool black=wcsstr(args,L"--preview-black")!=nullptr;
    human=black?1:0;State s;s.play(112);s.play(97);if(!black)s.play(s.expected);
@@ -567,6 +580,7 @@ int WINAPI wWinMain(HINSTANCE instance,HINSTANCE,PWSTR args,int show){
    require(game().ply()==1&&overlay==1&&recommended>=0&&hints[recommended].cap==33);
    auto shown=[](){int n=0;for(int j=0;j<225;j++)n+=display::visible(j);return n;};
    require(shown()==224&&display::classes==35&&display::groups==4&&display::singles==0);
+   require(hints[17].matches==8&&hints[17].rank==4&&hints[0].matches==144&&hints[0].rank==1);
    action(45);require(shown()==35&&display::visible(17)&&!display::visible(31));
    action(21);require(shown()==80);action(21);require(shown()==0);action(21);action(21);
    require(overlay==1&&shown()==224);
@@ -588,7 +602,9 @@ int WINAPI wWinMain(HINSTANCE instance,HINSTANCE,PWSTR args,int show){
    for(int w:{28,196})require(oldMove[w]==96&&oldTarget[w]==23&&!referenceCap(trail.at(1),w,128));
    for(int k:{96,97,98,111,113,126,127,128})require(oldTarget[k]==(abs(k-112)==1||abs(k-112)==15?31:33));
    action(36);play(97,0);reply();require(game().parent==1977);action(36);play(96,0);reply();require(game().parent==1080);
-   action(43);action(40);action(41);action(39);require(skin==1&&aiTime==3&&!soundOn&&!ai);
+   require(hintGray(13,0)==hintGray(13,5000));
+   action(46);require(hintGray(13,0)>hintGray(13,5000));action(46);
+   action(43);action(40);action(41);action(39);require(skin==1&&aiTime==5&&!soundOn&&!ai);
    action(39);action(21);require(overlay==2);
    for(int z=0;z<225;z++)if(hints[z].cap)require(display::visible(z)==(display::representative[z]==z));
    action(21);require(overlay==3);

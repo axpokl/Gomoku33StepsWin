@@ -1,9 +1,9 @@
 #define _WIN32_WINNT 0x0A00
 #define LIVE_ADVICE
 #include "engine.hpp"
-#include "compact.hpp"
+#include "published.hpp"
 int main(){
- openCompact(book);applyCorners(book);tactics::init();mt19937 rng(1187);
+ openCompact(book);applyPublished(book);tactics::init();mt19937 rng(1187);
  int instant=0,changed=0;int kinds[4]{},longest=0;double slow=0;
  for(int i=0;i<2240;i++){
   State s;

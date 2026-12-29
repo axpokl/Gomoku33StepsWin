@@ -1,0 +1,9 @@
+id=607 signature=2595164421u white=141 twin=143 move=142 old=19 link=16811920
+id=130133 signature=3601729907u white=65 twin=155 move=117 old=21 link=16920880
+id=130133 signature=3601729907u white=97 twin=127 move=117 old=21 link=16920888
+id=131086 signature=214832821u white=83 twin=125 move=48 old=21 link=16921264
+id=131086 signature=214832821u white=130 twin=158 move=48 old=21 link=13161632
+id=131086 signature=214832821u white=145 twin=159 move=48 old=19 link=13219512
+max_moves=17 budget=20000 tasks=12
+rapfi=12 completed_five=0 unresolved=0 white_mate=0 over_white2=0
+audited=12 terminal=0 rapfi_pass=12 pending=0

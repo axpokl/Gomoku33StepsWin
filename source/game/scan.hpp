@@ -32,7 +32,7 @@ struct Session {
  ~Session(){
   if(process){
    if(WaitForSingleObject(process,0)==WAIT_TIMEOUT)TerminateProcess(process,0);
-   WaitForSingleObject(process,300);CloseHandle(process);
+   WaitForSingleObject(process,20);CloseHandle(process);
   }
   if(input)CloseHandle(input);if(output)CloseHandle(output);
  }
@@ -122,11 +122,16 @@ template<class F>Stats run(const State&s,const vector<Request>& jobs,Clock::time
  timeEndPeriod(1);
  return {finished,found};
 }
-void launch(HWND target,State s,vector<Request> jobs,Clock::time_point start){
- if(jobs.empty()||Clock::now()-start>=chrono::milliseconds(1850))return;
+Clock::time_point deadline(Clock::time_point start,int ms){
+ // Reserve time for process teardown and the final window message.
+ return start+chrono::milliseconds(ms-min(ms/10,150));
+}
+void launch(HWND target,State s,vector<Request> jobs,Clock::time_point start,int ms){
+ auto until=deadline(start,ms);
+ if(jobs.empty()||Clock::now()>=until)return;
  unsigned id=generation;
  pending=thread([=]{
-  auto stats=run(s,jobs,start+chrono::milliseconds(1850),id,[&](int w,int m,int n){
+  auto stats=run(s,jobs,until,id,[&](int w,int m,int n){
    if(generation==id)PostMessageW(target,REPORT,id,w|(m<<8)|(n<<16));
   });
   if(generation==id)PostMessageW(target,COMPLETE,id,stats.done|(stats.found<<16));

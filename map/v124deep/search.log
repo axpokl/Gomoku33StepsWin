@@ -1,0 +1,17 @@
+game=515530 edges=109348676 links=542885 no_inversions=1
+pruned=10838 added_parents=9 entries=668826 independent=607686 terminal=242365 above_white2=0
+white4=24 branches=6 target_edges=158
+ply=29 opened=0 complete=0 alternatives=0
+ply=27 opened=0 complete=0 alternatives=0
+ply=25 opened=15 complete=2 alternatives=0
+ply=23 opened=8 complete=2 alternatives=0
+ply=21 opened=11 complete=1 alternatives=0
+ply=19 opened=19 complete=7 alternatives=0
+ply=17 opened=18 complete=9 alternatives=63
+ply=15 opened=16 complete=9 alternatives=63
+ply=13 opened=16 complete=12 alternatives=49
+ply=11 opened=15 complete=12 alternatives=28
+ply=9 opened=14 complete=11 alternatives=12
+ply=7 opened=13 complete=10 alternatives=0
+ply=5 opened=7 complete=4 alternatives=0
+ply=3 opened=6 complete=3 alternatives=0

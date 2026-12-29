@@ -1,0 +1,31 @@
+game=515530 edges=109348676 links=542885 no_inversions=1
+pruned=10838 added_parents=9 entries=668826 independent=607686 terminal=242365 above_white2=0
+target_edges=494
+gains=128 remaining=0 selected=74 entries=35768 tasks=30791
+CPU: performance mask 0xffff (16/20 logical CPUs), workers on performance cores 14/14
+start=1500 tasks=28121
+done=1707 passed=1700
+done=3394 passed=3384
+done=5075 passed=5061
+done=6741 passed=6726
+done=8405 passed=8388
+done=10084 passed=10060
+done=11777 passed=11750
+done=13444 passed=13415
+done=15092 passed=15062
+done=16771 passed=16741
+done=18431 passed=18400
+done=20101 passed=20070
+done=21779 passed=21748
+done=23450 passed=23416
+done=25104 passed=25068
+done=26767 passed=26731
+rapfi=28085 completed_five=2670 unresolved=36 white_mate=0 over_white2=0
+start=20000 tasks=36
+rapfi=28117 completed_five=2670 unresolved=4 white_mate=0 over_white2=0
+start=160000 tasks=4
+rapfi=28121 completed_five=2670 unresolved=0 white_mate=0 over_white2=0
+audited=30791 terminal=2670 rapfi_pass=28121 pending=0
+entries=35768 five=2687 vcf=28895 vct=4011 replayed=35593 unverified=0 folds=0 kept_parents=175 max_us=1116 max_nodes=4603 nodes=241934
+changed_black_decisions=21
+rows=218 leaves=31953 distinct=30628 groups=664 inferred=390 explicit=274 links=175 compressed=70458 conflicts=0 roundtrip_ok=1

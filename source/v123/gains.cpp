@@ -1,3 +1,8 @@
+#ifdef WL_CHECK
+#include "../v124wl/gains.hpp"
+#elif defined(ADAPT_CHECK)
+#include "../v124/plans.hpp"
+#else
 #define TEMPLATE_LIB
 #include "default.cpp"
 // Re-materialize only A1 lines which cross a white2 deadline in the positive direction.
@@ -81,5 +86,4 @@ void prepareOuter(){
 #ifndef OUTER_CHECK
 int main(){prepareOuter();}
 #endif
-
-
+#endif

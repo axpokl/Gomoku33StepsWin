@@ -17,6 +17,16 @@ void classify(){
   groups++;singles+=size[z]==1;
   if(mainGroup<0||size[z]>size[mainGroup])mainGroup=z;
  }
+  // Rank once per reply orbit. A rank is display metadata, never a move selector.
+  vector<int> order;
+  for(int g=0;g<225;g++)if(size[g])order.push_back(g);
+  stable_sort(order.begin(),order.end(),[](int a,int b){return size[a]>size[b];});
+  int ranks[225]{};
+  for(int i=0;i<int(order.size());i++)ranks[order[i]]=i+1;
+  for(int w=0;w<225;w++)if(hints[w].cap){
+   int g=replyGroup[w];
+   hints[w].rank=ranks[g];hints[w].matches=size[g];
+  }
 }
 bool visible(int z){
  if(!hints[z].cap||!overlay)return false;
@@ -84,7 +94,7 @@ void analyze(){
  }
  chooseWhite();
  if(!silent&&ai&&(human!=1||review)){
-  auto jobs=requests();queued=int(jobs.size());panel::launch(window,s,move(jobs),start);
+  auto jobs=requests();queued=int(jobs.size());panel::launch(window,s,move(jobs),start,millis[duel::budgetIndex()]);
  }
 }
 bool acceptProof(State&b,int m,int total){

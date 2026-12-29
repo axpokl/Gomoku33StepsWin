@@ -1,0 +1,5 @@
+fixed_black_rapfi_17=12 unique_white_decisions=6 unique_black_positions=6 default_groups=3 rank1=10 policy_exact=10 explicit_fallback=2 changed_black=0 folded=6 no_expansion_required=1
+VCT_runs=36 disk_replay=12 max_len=10 max_nodes=4417 max_us=840 VCF_runs=0 VCT_only_runs=36
+old_pages=515616 old_white=109367544 old_links=542935 old_leaves=108824609 removed_pages=6 removed_leaves=1298 old_five=0 old_replayed=1298 old_slow=0 old_peak_us=383
+new_pages=515610 new_white=109366246 new_links=542929 new_leaves=108823317 changed_pages=3 changed_pairs=6 unchanged_defenses=109366240 child_max_equal=542929 parent_path_pages=9 ancestor_cap_changes=0 openings_unchanged=224 root=33
+runtime_paths=12 missing_white=0 invalid_link=0 cap_inversions=0 other_changed_branches=0 extra_decoded_bytes=1322

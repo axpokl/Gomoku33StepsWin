@@ -1,0 +1,35 @@
+game=515530 edges=109348676 links=542885 no_inversions=1
+pruned=10838 added_parents=9 entries=668826 independent=607686 terminal=242365 above_white2=0
+white4=8 branches=2 target_edges=500
+chains=21
+round=0 id=571314 w=k4 ply=13 calls=43 result=31 leaves=14502
+round=0 id=3515 w=e7 ply=11 calls=39 result=31 leaves=5132
+round=0 id=1800118 w=f10 ply=11 calls=71 result=31 leaves=2049
+round=0 id=139857 w=h10 ply=13 calls=101 result=31 leaves=2055
+round=0 id=571314 w=l7 ply=13 calls=43 result=31 leaves=14502
+round=0 id=3575 w=g8 ply=9 calls=156 result=31 leaves=4320
+round=0 id=357151 w=g12 ply=13 calls=168 result=31 leaves=6939
+round=0 id=137379 w=l12 ply=9 calls=251 result=0 leaves=0
+round=0 id=140118 w=h10 ply=11 calls=254 result=0 leaves=0
+round=0 id=348645 w=g8 ply=11 calls=259 result=0 leaves=0
+round=0 id=3478 w=i6 ply=9 calls=288 result=0 leaves=0
+round=0 id=1800645 w=i9 ply=13 calls=72 result=31 leaves=2039
+round=0 id=571314 w=j5 ply=13 calls=265 result=0 leaves=0
+round=0 id=571314 w=i6 ply=13 calls=252 result=0 leaves=0
+round=0 id=571314 w=k7 ply=13 calls=261 result=0 leaves=0
+round=0 id=3425 w=e6 ply=7 calls=113 result=0 leaves=0
+round=0 id=3425 w=g8 ply=7 calls=96 result=0 leaves=0
+round=0 id=2177 w=i6 ply=7 calls=99 result=0 leaves=0
+round=0 id=1654 w=f8 ply=7 calls=96 result=0 leaves=0
+round=0 id=571314 w=g10 ply=13 calls=263 result=0 leaves=0
+round=0 id=1617424 w=g10 ply=9 calls=216 result=31 leaves=1253
+round=1 id=2177 w=i6 ply=7 calls=115 result=0 leaves=0
+round=1 id=571314 w=j5 ply=13 calls=245 result=0 leaves=0
+round=1 id=571314 w=k7 ply=13 calls=266 result=0 leaves=0
+round=1 id=571314 w=i6 ply=13 calls=264 result=0 leaves=0
+round=1 id=571314 w=g10 ply=13 calls=287 result=0 leaves=0
+round=1 id=137379 w=l12 ply=9 calls=271 result=0 leaves=0
+round=1 id=348645 w=g8 ply=11 calls=256 result=0 leaves=0
+white4=i8 total=0
+white4=g9 total=31
+restored=1/2

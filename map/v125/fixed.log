@@ -1,0 +1,12 @@
+paths=27 unique=230
+CPU: performance mask 0xffff (16/20 logical CPUs), workers on performance cores 15/18
+start=1500 tasks=230
+rapfi=6 completed_five=0 unresolved=224 white_mate=0 over_white2=0
+start=20000 tasks=224
+rapfi=52 completed_five=0 unresolved=178 white_mate=0 over_white2=0
+start=160000 tasks=178
+rapfi=116 completed_five=0 unresolved=114 white_mate=0 over_white2=0
+start=800000 tasks=114
+done=73 passed=16
+rapfi=147 completed_five=0 unresolved=83 white_mate=0 over_white2=0
+audited=230 terminal=0 rapfi_pass=147 pending=83

@@ -2,7 +2,7 @@
 #include <mutex>
 int main(){
  setbuf(stdout,nullptr);silent=true;human=2;
- openCompact(book);tactics::init();readReference();applyCorners(book);
+ openCompact(book);tactics::init();readReference();applyPublished(book);
  State s;s.play(112);double slow=0;
  int spots=0,one=0,shown=0;
  for(int j=0;!s.winner&&j<17;j++){
@@ -11,7 +11,7 @@ int main(){
   slow=max(ms,slow);
   auto jobs=requests();
   if(!j){int n=0;for(auto&v:equivalents)n+=v.size();require(n==224&&jobs.size()==35);}
-  printf("ply=%d VCT_ms=%.3f remaining=%zu ",s.ply(),ms,jobs.size());
+  printf("ply=%d VCT_ms=%.3f remaining=%zu",s.ply(),ms,jobs.size());
   if((j==0||j==3||j==5)&&!jobs.empty()){
    vector<array<int,3>> batch;mutex guard;
    auto st=panel::run(s,jobs,first+chrono::milliseconds(1850),panel::generation,[&](int w,int b,int t){
@@ -20,7 +20,7 @@ int main(){
    for(auto a:batch)candidate(a[0],a[1],a[2]);
    auto time=chrono::duration<double,milli>(Clock::now()-first).count();
 
-   printf("rapfi=%d shorter=%d total_ms=%.2f",st.done,st.found,time);require(time<2100&&st.done>0);
+   printf(" rapfi=%d shorter=%d total_ms=%.2f",st.done,st.found,time);require(time<2100&&st.done>0);
   }
   puts("");
   for(int w=0;w<225;w++)if(!s.board[w]){

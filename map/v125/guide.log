@@ -1,0 +1,26 @@
+game=515530 edges=109348676 links=542885 no_inversions=1
+pruned=10838 added_parents=9 entries=668826 independent=607686 terminal=242365 above_white2=0
+white4=36 branches=9 target_edges=8423
+ply=27 tried=0 mate=0 proved=0 inherited_sum=0
+ply=25 tried=0 mate=0 proved=0 inherited_sum=0
+ply=23 tried=0 mate=0 proved=0 inherited_sum=0
+ply=21 tried=0 mate=0 proved=0 inherited_sum=0
+ply=19 tried=0 mate=0 proved=0 inherited_sum=0
+ply=17 tried=389 mate=134 proved=40 inherited_sum=0
+ply=15 tried=322 mate=183 proved=48 inherited_sum=38
+ply=13 tried=247 mate=191 proved=36 inherited_sum=114
+ply=11 tried=195 mate=158 proved=97 inherited_sum=219
+ply=9 tried=86 mate=55 proved=31 inherited_sum=404
+ply=7 tried=0 mate=0 proved=0 inherited_sum=598
+ply=5 tried=0 mate=0 proved=0 inherited_sum=609
+ply=3 tried=0 mate=0 proved=0 inherited_sum=609
+white4=e4 goal=31 upper=0
+white4=e6 goal=31 upper=0
+white4=f6 goal=31 upper=0
+white4=g6 goal=31 upper=0
+white4=f8 goal=31 upper=0
+white4=g8 goal=31 upper=0
+white4=i8 goal=31 upper=0
+white4=g9 goal=31 upper=0
+white4=i9 goal=31 upper=0
+closed=0/9 direct=252

@@ -1,0 +1,35 @@
+raw_singleton C2 -> G6 cap=33 orbit=C2
+raw_singleton M2 -> I6 cap=33 orbit=C2
+raw_singleton B3 -> F7 cap=33 orbit=C2
+raw_singleton N3 -> J7 cap=33 orbit=C2
+raw_singleton B13 -> F9 cap=33 orbit=C2
+raw_singleton N13 -> J9 cap=33 orbit=C2
+raw_singleton C14 -> G10 cap=33 orbit=C2
+raw_singleton M14 -> I10 cap=33 orbit=C2
+black_shape G6 count=8
+black_shape H6 count=20
+black_shape G7 count=144
+black_shape H7 count=52
+root white=224 classes=35 size4=14 size8=21 same_cap=224 equivalent_move_cap=224 same_child_id=224 matching_child_frame=224 all_fixed_transforms=1648/1792 raw_singletons=8
+different_limits row=607 path=H8 H5 G9 H12 I9 | G10 H10 (19,child=2101490) / I10 H10 (17,child=0) t=2 same_black_shape=1
+  shorter_check G10 total=17 length=10 nodes=4417 us=934 replay=ok
+  shorter_check I10 total=17 length=10 nodes=1802 us=400 replay=ok
+different_limits row=130133 path=H8 H4 G9 H1 I9 H5 H7 | E10 H3 (21,child=2115110) / K10 H3 (17,child=0) t=4 same_black_shape=1
+  shorter_check E10 total=17 length=8 nodes=174 us=54 replay=ok
+  shorter_check K10 total=17 length=8 nodes=222 us=53 replay=ok
+different_limits row=130133 path=H8 H4 G9 H1 I9 H5 H7 | G8 H3 (21,child=2115111) / I8 H3 (17,child=0) t=4 same_black_shape=1
+  shorter_check G8 total=17 length=8 nodes=166 us=38 replay=ok
+  shorter_check I8 total=17 length=8 nodes=166 us=39 replay=ok
+different_limits row=131086 path=H8 E5 I9 G7 I8 C3 H9 | I6 D4 (21,child=2115158) / F9 D4 (17,child=0) t=1 same_black_shape=1
+  shorter_check I6 total=17 length=8 nodes=1654 us=374 replay=ok
+  shorter_check F9 total=17 length=8 nodes=1966 us=442 replay=ok
+different_limits row=131086 path=H8 E5 I9 G7 I8 C3 H9 | K9 D4 (21,child=1645204) / I11 D4 (17,child=0) t=1 same_black_shape=1
+  shorter_check K9 total=17 length=8 nodes=1323 us=288 replay=ok
+  shorter_check I11 total=17 length=8 nodes=2294 us=527 replay=ok
+different_limits row=131086 path=H8 E5 I9 G7 I8 C3 H9 | K10 D4 (19,child=1652439) / J11 D4 (17,child=0) t=1 same_black_shape=1
+  shorter_check K10 total=17 length=8 nodes=1844 us=426 replay=ok
+  shorter_check J11 total=17 length=8 nodes=906 us=251 replay=ok
+reachable_rows=515616 shadowed_or_unreachable=533 max_parent_ply=27 white=109367544 links=542935 rotated_links=75735 reused=27320 leaves=108824609 direct_five=10920668 exact_caps=542935 conservative_caps=0 root_cap=33
+symmetric_rows=147 stabilizers_nonidentity=157 white_transforms=34224 different_black=1557 different_cap=12
+shorter_pass=12/12
+structural_check=PASS missing_white=0 illegal_move=0 premature_white_win=0 invalid_link=0 cap_inversions=0 full_vct_retest=0

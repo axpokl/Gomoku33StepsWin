@@ -1,0 +1,34 @@
+game=515530 edges=109348676 links=542885 no_inversions=1
+pruned=10838 added_parents=9 entries=668826 independent=607686 terminal=242365 above_white2=0
+white4=20 branches=5 target_edges=543
+guiding=24
+id=1617478 w=e11 ply=9 calls=12 branches=22 result=31 leaves=4525
+id=1422330 w=e5 ply=13 calls=15 branches=21 result=31 leaves=4262
+id=1427301 w=j6 ply=11 calls=52 branches=84 result=31 leaves=17099
+id=1427302 w=e5 ply=13 calls=79 branches=110 result=31 leaves=22121
+id=1637305 w=i8 ply=9 calls=6 branches=6 result=31 leaves=1253
+id=1803748 w=g5 ply=15 calls=52 branches=155 result=0 leaves=0
+id=1803723 w=j8 ply=15 calls=55 branches=158 result=0 leaves=0
+id=144449 w=h10 ply=11 calls=165 branches=301 result=0 leaves=0
+id=1617424 w=g10 ply=9 calls=155 branches=465 result=0 leaves=0
+id=1800645 w=i9 ply=13 calls=145 branches=438 result=0 leaves=0
+id=1800120 w=e5 ply=11 calls=202 branches=637 result=0 leaves=0
+id=147355 w=e11 ply=9 calls=189 branches=587 result=0 leaves=0
+id=1800118 w=f10 ply=11 calls=128 branches=379 result=0 leaves=0
+id=1800142 w=i9 ply=11 calls=138 branches=399 result=0 leaves=0
+id=4650 w=i6 ply=9 calls=165 branches=334 result=0 leaves=0
+id=1531138 w=f9 ply=15 calls=13 branches=35 result=31 leaves=7078
+id=1511723 w=j5 ply=15 calls=67 branches=200 result=31 leaves=817
+id=1800669 w=h6 ply=13 calls=158 branches=480 result=0 leaves=0
+id=1511723 w=h9 ply=15 calls=75 branches=218 result=0 leaves=0
+id=1800647 w=i7 ply=13 calls=224 branches=686 result=0 leaves=0
+id=1803726 w=h9 ply=15 calls=129 branches=396 result=0 leaves=0
+id=1531138 w=j8 ply=15 calls=105 branches=309 result=0 leaves=0
+id=1531138 w=j7 ply=15 calls=125 branches=403 result=0 leaves=0
+id=1531138 w=f7 ply=15 calls=114 branches=356 result=0 leaves=0
+white4=e4 limit=31
+white4=e6 limit=31
+white4=g6 limit=31
+white4=f8 limit=31
+white4=g9 limit=0
+restored=4/5

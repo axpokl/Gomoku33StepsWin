@@ -1,0 +1,17 @@
+game=515530 edges=109348676 links=542885 no_inversions=1
+pruned=10838 added_parents=9 entries=668826 independent=607686 terminal=242365 above_white2=0
+white4=36 branches=9 target_edges=8423
+ply=29 pass=0 inherited=0 trials=0 leaves=0
+ply=27 pass=2 inherited=0 trials=296 leaves=2
+ply=25 pass=4 inherited=0 trials=560 leaves=4
+ply=23 pass=131 inherited=0 trials=616 leaves=16847
+ply=21 pass=305 inherited=63 trials=581 leaves=55130
+ply=19 pass=1026 inherited=176 trials=1447 leaves=128612
+ply=17 pass=725 inherited=677 trials=514 leaves=10822
+ply=15 pass=614 inherited=564 trials=424 leaves=15025
+ply=13 pass=507 inherited=496 trials=337 leaves=2292
+ply=11 pass=368 inherited=366 trials=302 leaves=4352
+ply=9 pass=241 inherited=241 trials=271 leaves=0
+ply=7 pass=191 inherited=191 trials=235 leaves=0
+ply=5 pass=19 inherited=19 trials=38 leaves=0
+ply=3 pass=0 inherited=0 trials=9 leaves=0

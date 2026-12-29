@@ -1,0 +1,42 @@
+game=515530 edges=109348676 links=542885 no_inversions=1
+pruned=10838 added_parents=9 entries=668826 independent=607686 terminal=242365 above_white2=0
+white4=4 branches=1 target_edges=474
+chains=20
+round=0 id=1421867 w=i12 ply=15 calls=8 result=31 leaves=1830
+round=0 id=1509945 w=e11 ply=17 calls=50 result=0 leaves=0
+round=0 id=1425616 w=j5 ply=15 calls=88 result=0 leaves=0
+round=0 id=1422337 w=j6 ply=15 calls=123 result=0 leaves=0
+round=0 id=1516479 w=j6 ply=17 calls=70 result=0 leaves=0
+round=0 id=1508397 w=f10 ply=17 calls=7 result=31 leaves=1418
+round=0 id=1509946 w=f7 ply=19 calls=13 result=0 leaves=0
+round=0 id=1425616 w=j6 ply=15 calls=158 result=0 leaves=0
+round=0 id=1514583 w=e11 ply=17 calls=71 result=0 leaves=0
+round=0 id=1514584 w=f7 ply=19 calls=16 result=0 leaves=0
+round=0 id=1516480 w=e11 ply=19 calls=29 result=0 leaves=0
+round=0 id=1508601 w=j6 ply=19 calls=26 result=0 leaves=0
+round=0 id=1424203 w=e4 ply=19 calls=37 result=0 leaves=0
+round=0 id=1402935 w=h11 ply=17 calls=77 result=0 leaves=0
+round=0 id=791651 w=f12 ply=15 calls=261 result=0 leaves=0
+round=0 id=571314 w=g10 ply=13 calls=258 result=0 leaves=0
+round=0 id=348645 w=g8 ply=11 calls=268 result=0 leaves=0
+round=0 id=571314 w=k7 ply=13 calls=281 result=0 leaves=0
+round=0 id=571314 w=i6 ply=13 calls=261 result=0 leaves=0
+round=0 id=571314 w=j5 ply=13 calls=287 result=0 leaves=0
+round=1 id=1422337 w=j6 ply=15 calls=19 result=31 leaves=11090
+round=1 id=1509946 w=f7 ply=19 calls=22 result=0 leaves=0
+round=1 id=1516480 w=e11 ply=19 calls=32 result=0 leaves=0
+round=1 id=1514584 w=f7 ply=19 calls=22 result=0 leaves=0
+round=1 id=1514583 w=e11 ply=17 calls=30 result=0 leaves=0
+round=1 id=1516479 w=j6 ply=17 calls=51 result=0 leaves=0
+round=1 id=1425616 w=j5 ply=15 calls=58 result=0 leaves=0
+round=1 id=1509945 w=e11 ply=17 calls=49 result=0 leaves=0
+round=1 id=1424203 w=e4 ply=19 calls=38 result=0 leaves=0
+round=1 id=1425616 w=j6 ply=15 calls=107 result=0 leaves=0
+round=1 id=1402935 w=h11 ply=17 calls=69 result=0 leaves=0
+round=1 id=571314 w=i6 ply=13 calls=280 result=0 leaves=0
+round=1 id=571314 w=j5 ply=13 calls=273 result=0 leaves=0
+round=1 id=348645 w=g8 ply=11 calls=272 result=0 leaves=0
+round=1 id=571314 w=g10 ply=13 calls=283 result=0 leaves=0
+round=1 id=791651 w=f12 ply=15 calls=282 result=0 leaves=0
+white4=i8 total=0
+restored=0/1

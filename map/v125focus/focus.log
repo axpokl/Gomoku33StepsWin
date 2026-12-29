@@ -1,0 +1,23 @@
+game=515530 edges=109348676 links=542885 no_inversions=1
+pruned=10838 added_parents=9 entries=668826 independent=607686 terminal=242365 above_white2=0
+white4=20 branches=5 target_edges=543
+ply=29 chains=0 choices=0 repaired=0 left=0
+ply=27 chains=0 choices=0 repaired=0 left=24
+ply=25 chains=0 choices=0 repaired=0 left=41
+ply=23 chains=0 choices=0 repaired=0 left=47
+ply=21 chains=0 choices=0 repaired=0 left=24
+ply=19 chains=0 choices=0 repaired=0 left=18
+ply=17 chains=3 choices=33 repaired=0 left=16
+ply=15 chains=3 choices=33 repaired=0 left=10
+ply=13 chains=6 choices=45 repaired=1 left=5
+ply=11 chains=5 choices=41 repaired=0 left=5
+ply=9 chains=5 choices=41 repaired=0 left=5
+ply=7 chains=0 choices=0 repaired=0 left=5
+ply=5 chains=0 choices=0 repaired=0 left=5
+white4=e4 total=0
+white4=e6 total=0
+white4=g6 total=0
+white4=f8 total=0
+white4=g9 total=0
+ply=3 chains=0 choices=0 repaired=0 left=5
+restored=0/5

@@ -76,7 +76,11 @@ int main(){
   auto&r=all[it.first->second];auto old=r.edge.emplace(t.w,i);if(!old.second){
    auto&a=edges123[old.first->second];require(a.m==t.m);if(t.limit<a.limit)old.first->second=i;
   }
+  #ifdef WL_CHECK
+  if(t.d==g[ix.at(t.id)].d+2)root.push_back(it.first->second);
+#else
   if(t.d==5)root.push_back(it.first->second);
+#endif
  }
  require(f.peek()==EOF);
  for(int i=0;i<size;i++)if(edges123[i].order<0){

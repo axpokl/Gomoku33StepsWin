@@ -1,0 +1,16 @@
+game=515530 edges=109348676 links=542885 no_inversions=1
+pruned=10838 added_parents=9 entries=668826 independent=607686 terminal=242365 above_white2=0
+target_edges=494
+ply=27 edges=18 ok=0 inherited=0 gaps=18 new_leaves=0
+ply=25 edges=28 ok=2 inherited=0 gaps=26 new_leaves=2
+ply=23 edges=25 ok=7 inherited=0 gaps=18 new_leaves=803
+ply=21 edges=41 ok=20 inherited=3 gaps=21 new_leaves=4029
+ply=19 edges=58 ok=52 inherited=18 gaps=6 new_leaves=15354
+ply=17 edges=57 ok=48 inherited=37 gaps=9 new_leaves=3263
+ply=15 edges=48 ok=42 inherited=39 gaps=6 new_leaves=1645
+ply=13 edges=48 ok=44 inherited=42 gaps=4 new_leaves=834
+ply=11 edges=46 ok=42 inherited=42 gaps=4 new_leaves=0
+ply=9 edges=43 ok=39 inherited=39 gaps=4 new_leaves=0
+ply=7 edges=42 ok=38 inherited=38 gaps=4 new_leaves=0
+ply=5 edges=19 ok=15 inherited=15 gaps=4 new_leaves=0
+ply=3 edges=21 ok=16 inherited=16 gaps=5 new_leaves=0

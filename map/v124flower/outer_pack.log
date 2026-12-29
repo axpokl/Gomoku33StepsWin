@@ -1,0 +1,6 @@
+game=515530 edges=109348676 links=542885 no_inversions=1
+pruned=10838 added_parents=9 entries=668826 independent=607686 terminal=242365 above_white2=0
+white4=60 branches=15 target_edges=378
+gains=36 remaining=24 selected=27 entries=17105 tasks=16640
+changed_black_decisions=12
+rows=108 leaves=16621 distinct=16546 groups=313 inferred=166 explicit=147 links=84 compressed=37800 conflicts=0 roundtrip_ok=1

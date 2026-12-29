@@ -1,0 +1,10 @@
+game=515530 edges=109348676 links=542885 no_inversions=1
+pruned=10838 added_parents=9 entries=668826 independent=607686 terminal=242365 above_white2=0
+target_edges=494
+gains=128 remaining=0 selected=74 entries=35768 tasks=30791
+unified_retained=38
+pages=515823 edges=109410382 overlay=525 copied=321 changed=35822 unique_white=30809 overlaps=685 realigned=234 use_retained=213 conflicts=0
+adjusted_caps=76 release_pages=587
+v123_reused=14 additional=213
+needed_ai=28123 local=27896 covered=28123 missing=0
+pages=587 patched=91 new=496 raw=69281 compressed=32266 checksum=2033980474

@@ -1,0 +1,18 @@
+raw_singleton C2 -> G6 cap=33 orbit=C2
+raw_singleton M2 -> I6 cap=33 orbit=C2
+raw_singleton B3 -> F7 cap=33 orbit=C2
+raw_singleton N3 -> J7 cap=33 orbit=C2
+raw_singleton B13 -> F9 cap=33 orbit=C2
+raw_singleton N13 -> J9 cap=33 orbit=C2
+raw_singleton C14 -> G10 cap=33 orbit=C2
+raw_singleton M14 -> I10 cap=33 orbit=C2
+black_shape G6 count=8
+black_shape H6 count=20
+black_shape G7 count=144
+black_shape H7 count=52
+root white=224 classes=35 size4=14 size8=21 same_cap=224 equivalent_move_cap=224 same_child_id=224 matching_child_frame=224 all_fixed_transforms=1648/1792 raw_singletons=8
+reachable_rows=515806 shadowed_or_unreachable=839 max_parent_ply=27 white=109406886 links=543699 rotated_links=75790 reused=27894 leaves=108863187 direct_five=10925506 exact_caps=543699 conservative_caps=0 root_cap=33
+symmetric_rows=148 stabilizers_nonidentity=158 white_transforms=34444 different_black=1560 different_cap=0
+alternate_frame_matches=1560 no_equivalent_black_move=0
+shorter_pass=0/0
+structural_check=PASS missing_white=0 illegal_move=0 premature_white_win=0 invalid_link=0 cap_inversions=0 full_vct_retest=0

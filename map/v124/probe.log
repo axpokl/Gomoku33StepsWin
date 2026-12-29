@@ -1,0 +1,26 @@
+game=515530 edges=109348676 links=542885 no_inversions=1
+pruned=10838 added_parents=9 entries=668826 independent=607686 terminal=242365 above_white2=0
+targets=527 probes=75100 rows=44690
+task=0 found=0
+task=25 found=0
+task=50 found=2
+task=75 found=2
+task=100 found=4
+task=125 found=4
+task=150 found=5
+task=175 found=8
+task=200 found=8
+task=225 found=8
+task=250 found=9
+task=275 found=9
+task=300 found=9
+task=325 found=10
+task=350 found=13
+task=400 found=14
+task=425 found=14
+task=375 found=14
+task=450 found=17
+task=475 found=17
+task=500 found=19
+task=525 found=20
+probe_hits=21/527

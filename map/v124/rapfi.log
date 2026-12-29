@@ -1,0 +1,20 @@
+adaptive=21 edges=24185 links=111 leaves=24074 unique=23864 terminal=2576 need_rapfi=21288
+CPU: performance mask 0xffff (16/20 logical CPUs), workers on performance cores 15/18
+start=1500 tasks=21288
+done=2226 passed=2190
+done=4471 passed=4389
+done=6682 passed=6582
+done=8895 passed=8699
+done=11154 passed=10922
+done=13334 passed=12993
+done=15484 passed=15068
+done=17712 passed=17135
+done=19856 passed=19249
+rapfi=20668 completed_five=2576 unresolved=620 white_mate=0 over_white2=0
+start=20000 tasks=620
+rapfi=21238 completed_five=2576 unresolved=50 white_mate=0 over_white2=0
+start=160000 tasks=50
+rapfi=21285 completed_five=2576 unresolved=3 white_mate=0 over_white2=0
+start=800000 tasks=3
+rapfi=21288 completed_five=2576 unresolved=0 white_mate=0 over_white2=0
+audited=23864 terminal=2576 rapfi_pass=21288 pending=0

@@ -25,7 +25,7 @@ void mate(int z,int total){
 }
 int main(){
  setbuf(stdout,nullptr);human=2;ai=true;soundOn=false;
- tactics::init();openCompact(book);readReference();applyCorners(book);
+ tactics::init();openCompact(book);readReference();applyPublished(book);
  WNDCLASSW wc{};wc.lpfnWndProc=proc;wc.lpszClassName=L"G33DuelTest";wc.hInstance=GetModuleHandleW(NULL);
  require(RegisterClassW(&wc));window=CreateWindowW(wc.lpszClassName,L"",0,0,0,0,0,HWND_MESSAGE,nullptr,wc.hInstance,nullptr);
  require(window);

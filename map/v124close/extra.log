@@ -1,0 +1,28 @@
+game=515530 edges=109348676 links=542885 no_inversions=1
+pruned=10838 added_parents=9 entries=668826 independent=607686 terminal=242365 above_white2=0
+target_edges=494
+options=56
+attempt=6 id=1842896 ply=19 white=l10 first=k9 goal=29 total=0 leaves=0
+attempt=5 id=1706677 ply=17 white=i12 first=k10 goal=29 total=0 leaves=0
+attempt=3 id=1705699 ply=15 white=k11 first=i11 goal=29 total=0 leaves=0
+attempt=1 id=1643354 ply=13 white=i7 first=j10 goal=29 total=0 leaves=0
+attempt=0 id=1419193 ply=11 white=h9 first=i8 goal=29 total=0 leaves=0
+attempt=7 id=1419193 ply=11 white=h9 first=j10 goal=29 total=0 leaves=0
+attempt=4 id=479155 ply=7 white=j10 first=f7 goal=29 total=0 leaves=0
+attempt=2 id=903058 ply=9 white=j8 first=d4 goal=29 total=0 leaves=0
+attempt=8 id=1643354 ply=13 white=i7 first=h6 goal=29 total=0 leaves=0
+attempt=9 id=1643354 ply=13 white=i7 first=g5 goal=29 total=0 leaves=0
+attempt=11 id=1643354 ply=13 white=i7 first=k11 goal=29 total=0 leaves=0
+attempt=10 id=1643354 ply=13 white=i7 first=i12 goal=29 total=0 leaves=0
+attempt=12 id=1643354 ply=13 white=i7 first=i11 goal=29 total=0 leaves=0
+attempt=13 id=1643354 ply=13 white=i7 first=e8 goal=29 total=0 leaves=0
+attempt=14 id=1643354 ply=13 white=i7 first=f8 goal=29 total=0 leaves=0
+attempt=15 id=1419193 ply=11 white=h9 first=i12 goal=29 total=0 leaves=0
+attempt=23 id=903058 ply=9 white=j8 first=h9 goal=29 total=23 leaves=1054
+attempt=19 id=1419193 ply=11 white=h9 first=i11 goal=29 total=0 leaves=0
+attempt=22 id=903058 ply=9 white=j8 first=i11 goal=29 total=25 leaves=1054
+attempt=20 id=1419193 ply=11 white=h9 first=k11 goal=29 total=0 leaves=0
+attempt=18 id=1419193 ply=11 white=h9 first=i7 goal=29 total=0 leaves=0
+attempt=21 id=903058 ply=9 white=j8 first=f7 goal=29 total=0 leaves=0
+attempt=17 id=1419193 ply=11 white=h9 first=f8 goal=29 total=0 leaves=0
+attempt=16 id=1419193 ply=11 white=h9 first=e8 goal=29 total=0 leaves=0

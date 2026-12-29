@@ -1,0 +1,3 @@
+adaptive=21 edges=24185 links=111 leaves=24074 unique=23864 terminal=2576 need_rapfi=21288
+changed_black_decisions=318
+rows=101 leaves=19094 distinct=18737 groups=353 inferred=96 explicit=257 links=89 compressed=60394 conflicts=0 roundtrip_ok=1
