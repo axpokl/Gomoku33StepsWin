@@ -1,9 +1,36 @@
 struct Hint{int cap=0,rank=0,kind=0,black=-1,matches=0,nodes=0,estimate=0,other=-1;};
 Hint hints[225];
 State replies[225];
+// Display-only grouping. No legal move, book rank or proof is discarded.
+namespace display {
+array<int,225> representative,replyGroup,size;
+int mainGroup=-1,groups=0,classes=0,singles=0;
+void classify(){
+ auto frames=panel::framesOf(game());
+ groups=classes=singles=0;mainGroup=-1;size.fill(0);
+ auto canonical=[&](int z){int first=z;for(int t:frames)first=min(first,transform(t,z));return first;};
+ for(int z=0;z<225;z++)if(hints[z].cap){
+  representative[z]=canonical(z);classes+=representative[z]==z;
+  replyGroup[z]=canonical(hints[z].black);size[replyGroup[z]]++;
+ }
+ for(int z=0;z<225;z++)if(size[z]){
+  groups++;singles+=size[z]==1;
+  if(mainGroup<0||size[z]>size[mainGroup])mainGroup=z;
+ }
+}
+bool visible(int z){
+ if(!hints[z].cap||!overlay)return false;
+ if(overlay==2)return representative[z]==z;
+ if(overlay==3)return replyGroup[z]!=mainGroup;
+ if(overlay==4)return size[replyGroup[z]]==1;
+ return true;
+}
+}
+
 int scanDone=0,queued=0,found=0;
 int effort(int nodes){return nodes<=0?0:nodes<10?1:nodes<100?2:nodes<1000?3:4;}
 void chooseWhite(){
+ display::classify();
  recommended=-1;long long best=-1;
  for(int z=0;z<225;z++)if(hints[z].cap){
   auto&a=hints[z];
@@ -16,11 +43,7 @@ vector<pair<int,int>> equivalents[225];
 vector<panel::Request> requests(){
  vector<panel::Request> jobs;auto&s=game();
  for(auto&v:equivalents)v.clear();
- vector<int> frames;
- for(int t=0;t<8;t++){
-  bool same=true;for(int j=0;j<225;j++)if(s.board[j]!=s.board[transform(t,j)]){same=false;break;}
-  if(same)frames.push_back(t);
- }
+ auto frames=panel::framesOf(s);
  bool seen[225]{};
  for(int z=0;z<225;z++)if(!seen[z]&&hints[z].cap>s.ply()+4){
   int worst=0;
@@ -33,7 +56,7 @@ vector<panel::Request> requests(){
  stable_sort(jobs.begin(),jobs.end(),[&](auto a,auto b){
   auto key=[&](int w){return (s.ply()==1&&oldTarget[w]&&hints[w].cap>oldTarget[w]?100000:0)+
    1000*hints[w].cap-abs(w%15-7)-abs(w/15-7);};
-  return key(a.white)>key(b.white);
+  return key(a.square)>key(b.square);
  });return jobs;
 }
 void simulate(State&before,int z){
@@ -51,7 +74,9 @@ void simulate(State&before,int z){
 void analyze(){
  panel::stop();auto start=Clock::now();scanDone=queued=found=0;
  fill_n(hints,225,Hint{});auto&s=game();recommended=-1;
- if(!s.in||s.winner)return;
+ duel::reset();
+ if(s.winner)return;
+ if(!s.in){if(human==2)duel::analyze(s,start);return;}
  if(s.ply()%2==0){recommended=s.expected;return;}
  for(int z=0;z<225;z++)if(!s.board[z]){
   auto&before=replies[z];before=s;simulate(before,z);int m=before.expected;auto&after=before;
@@ -89,4 +114,3 @@ void candidate(int z,int m,int total){
  if(unsigned(z)<225&&unsigned(m)<225)
   for(auto[t,w]:equivalents[z])singleCandidate(w,transform(t,m),total);
 }
-

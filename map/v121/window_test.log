@@ -1,6 +1,7 @@
---smoke exit=0 ms=805
---preview exit=0 ms=389
---preview-black exit=0 ms=345
---bench exit=0 ms=403
---bench exit=0 ms=410
---bench exit=0 ms=406
+--smoke exit=0 ms=906
+--preview exit=0 ms=390
+--preview-black exit=0 ms=348
+--preview-duel exit=0 ms=353
+--preview-duel-white exit=0 ms=388
+--preview-symmetry exit=0 ms=354
+--bench exit=0 ms=409

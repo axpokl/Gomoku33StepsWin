@@ -1,0 +1,9 @@
+ply=6 local=219 candidates=2 engine=147/217 elapsed_ms=2025.7
+Rapfi ply=6 point=111 response=112 mate_ply=9 expected=9 searched=1
+ply=7 local=218 candidates=218 engine=0/0 elapsed_ms=33.6
+Rapfi ply=7 point=6 response=107 mate_ply=9 expected=9 searched=1
+ply=9 local=216 candidates=0 engine=0/0 elapsed_ms=33.6
+ply=8 local=217 candidates=0 engine=147/217 elapsed_ms=2024.1
+ply=34 local=191 candidates=191 engine=0/0 elapsed_ms=30.9
+ply=2 local=223 candidates=0 engine=126/223 elapsed_ms=2303.1
+two_player_ok=1 late_win=35 stale_ignored=1
