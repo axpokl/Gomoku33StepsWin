@@ -1,0 +1,19 @@
+parents=515806 edges=109406886 links=543699
+parents=515806 unique=509880
+overlap=2940 leaf_tighter=182
+ply=27 folded=0
+ply=25 folded=0
+ply=23 folded=11
+ply=21 folded=196
+ply=19 folded=258
+ply=17 folded=601
+ply=15 folded=2596
+ply=13 folded=4027
+ply=11 folded=34673
+ply=9 folded=7697
+ply=7 folded=21304
+ply=5 folded=0
+ply=3 folded=0
+ply=1 folded=0
+fold_candidates=71363 link_to_leaf=76549 leaf_to_link=0 improved_edges=898 lower_page_bounds=166
+phase=pruned pages=438516 leaves=92383778 links=462296 edges=92846074 root=33

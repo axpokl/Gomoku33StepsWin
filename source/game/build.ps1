@@ -6,9 +6,9 @@ try{
  $gcc='G:\Program Files\mingw64\bin\g++.exe'
  if(!(Test-Path -LiteralPath $gcc)){$gcc=(Get-Command g++.exe).Source}
  $env:Path=(Split-Path -Parent $gcc)+';'+$env:Path
- if(!(Test-Path map/v124close/close.g33c)){throw 'Missing map/v124close/close.g33c'}
- if(!(Test-Path map/v123/corners.g33c)){throw 'Missing map/v123/corners.g33c'}
- if(!(Test-Path map/v121/game.g33p)){throw 'Missing map/v121/game.g33p'}
+ foreach($file in 'map/v129/game.g33p','map/v129/search.g33h','map/v129/view.g33f','map/v129/release.hpp'){
+  if(!(Test-Path -LiteralPath $file)){throw "Missing $file"}
+ }
  & $gcc -std=c++17 -O3 -march=native -static -mwindows -municode source/game/main.cpp -lgdiplus -lole32 -lcomdlg32 -lwinmm -lcabinet -o 五子棋33步必胜.exe
  if($LASTEXITCODE){throw 'game compile'}
  if($Check){

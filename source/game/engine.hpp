@@ -81,6 +81,8 @@ struct Book {
 
 } book;
 auto solver=make_unique<tactics::Engine>();
+// Set by a book which ships a verified single-search order per entry.
+inline int (*bookSearchOrder)(int,int)=nullptr;
 using Trace=vector<Byte>;
 size_t skipBranch(const Trace& a,size_t i){
  int n=a.at(i++);while(n--)i=skipBranch(a,i+2);return i;
@@ -161,11 +163,12 @@ struct State {
   for(int z=0;z<225;z++)if(board[frame[z]])q.update(z,-board[frame[z]]);
   require(m>=0);expected=frame[m];trace={0};
  }
- void solveLeaf(){
+ void solveLeaf(int from=-1,int white=-1){
   auto&q=*solver;
   for(int z=0;z<225;z++)if(board[frame[z]])q.update(z,board[frame[z]]);
-  auto t=Clock::now();q.order=0;len=q.solve(min(12,cap-ply()),5000);
-  if(len<0)for(int order:{1,2,3,4,5,6,7,48,64,80,128,144,192}){
+  auto t=Clock::now();q.order=bookSearchOrder&&from>=0?bookSearchOrder(from,white):0;
+  len=q.solve(min(12,cap-ply()),5000);
+  if(len<0&&!bookSearchOrder)for(int order:{1,2,3,4,5,6,7,48,64,80,128,144,192}){
    q.order=order;len=q.solve(min(12,cap-ply()),5000);if(len>0)break;
   }
   q.order=0;
@@ -209,7 +212,7 @@ struct State {
     if(code){
      parent=code/8;auto old=frame;
      for(int j=0;j<225;j++)frame[j]=old[transform(code%8,j)];
-    }else{parent=-1;solveLeaf();}
+    }else{int from=parent;parent=-1;solveLeaf(from,local(moves[ply()-2].at));}
    }
   }
   moves.back()={z,cap,group,kind};

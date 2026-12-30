@@ -2,6 +2,8 @@
 #define LIVE_ADVICE
 #include "engine.hpp"
 #include "published.hpp"
+#include "../v129/shortcuts.hpp"
+#include "../../map/v129/release.hpp"
 #include <map>
 #include <gdiplus.h>
 #include <windowsx.h>
@@ -42,12 +44,12 @@ void readReference(){
   istringstream row(line);string col[12];for(auto&c:col)getline(row,c,',');
   int id=atoi(col[1].c_str()),v=atoi(col[7].c_str());
   for(int i:{2,3,4})if(!col[i].empty())col[i][0]=toupper(col[i][0]);
-  int w=parseCell(col[2]),b=parseCell(col[3]),now=parseCell(col[4]);
+  int w=parseCell(col[2]),b=parseCell(col[3]);
   if(w<0||b<0||v<3||v>33||v%2==0)continue;
   int j=id==1977?0:id==1080?1:-1;
   if(id&&j<0)continue;
   auto page=id?book.page(id):p;
-  if(page.move[w]!=now||page.cap[w]!=atoi(col[10].c_str()))continue;
+  if(!page.cap[w])continue; // Historical targets survive a change of the current strategy.
   if(!id){oldMove[w]=b;oldTarget[w]=v;}
   else{move5[j][w]=b;old4[j][w]=v;}
  }
@@ -561,11 +563,14 @@ int WINAPI wWinMain(HINSTANCE instance,HINSTANCE,PWSTR args,int show){
  try{
   wchar_t root[4096];DWORD nr=GetModuleFileNameW(nullptr,root,4096);require(nr&&nr<4096);
   wstring folder(root);folder.resize(folder.find_last_of(L"\\/"));
-  if(GetFileAttributesW((folder+L"\\map\\v121\\game.g33p").c_str())!=INVALID_FILE_ATTRIBUTES)SetCurrentDirectoryW(folder.c_str());
+  if(GetFileAttributesW((folder+L"\\map\\v129\\game.g33p").c_str())!=INVALID_FILE_ATTRIBUTES)SetCurrentDirectoryW(folder.c_str());
   GetCurrentDirectoryW(4096,root);SetEnvironmentVariableW(L"GOMOKU_ROOT",root);
   silent=wcsstr(args,L"--smoke")||wcsstr(args,L"--preview")||wcsstr(args,L"--bench");
   ButtonImages images;buttons=&images;
-  openCompact(book);tactics::init();readReference();applyPublished(book);
+  openCompactData(book,"map/v129/game.g33p",release129::pages,release129::raw,release129::bytes,release129::hash);
+  tactics::init();shortcuts129::load();bookSearchOrder=shortcuts129::order;
+  defaults127::view.load("map/v129/view.g33f",release129::pages);
+  readReference();
   if(wcsstr(args,L"--preview")){
    bool black=wcsstr(args,L"--preview-black")!=nullptr;
    human=black?1:0;State s;s.play(112);s.play(97);if(!black)s.play(s.expected);

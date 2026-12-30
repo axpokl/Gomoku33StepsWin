@@ -2,11 +2,11 @@
 // Recover occupied cells exclusively from the rooted graph, never infer a defense.
 #pragma once
 #include <compressapi.h>
-inline void openCompact(Book& dst){
- ifstream in("map/v121/game.g33p",ios::binary|ios::ate);require(in.good()&&in.tellg()==4685576);
+inline void openCompactData(Book& dst,const char* path,int N,int rawSize,int fileSize,unsigned hash){
+ ifstream in(path,ios::binary|ios::ate);require(in.good()&&in.tellg()==fileSize);
  vector<Byte> zipped(size_t(in.tellg()));in.seekg(0);require(in.read((char*)zipped.data(),zipped.size()).good());
- unsigned sum=2166136261u;for(auto c:zipped)sum=(sum^c)*16777619u;require(sum==2692289082u);
- int n;memcpy(&n,zipped.data()+8,4);require(!memcmp(zipped.data(),"G33CMP01",8)&&n==16167435);
+ unsigned sum=2166136261u;for(auto c:zipped)sum=(sum^c)*16777619u;require(sum==hash);
+ int n;memcpy(&n,zipped.data()+8,4);require(!memcmp(zipped.data(),"G33CMP01",8)&&n==rawSize);
  vector<Byte> bytes(n);DECOMPRESSOR_HANDLE h;SIZE_T count;
  require(CreateDecompressor(5,nullptr,&h));bool ok=Decompress(h,zipped.data()+12,zipped.size()-12,bytes.data(),bytes.size(),&count);
  CloseDecompressor(h);require(ok&&count==bytes.size());
@@ -18,7 +18,6 @@ inline void openCompact(Book& dst){
  require(n==offset);
  auto take=[&](int j){require(ptr[j]!=end[j]);return int(*ptr[j]++);};
  auto var=[&](int j){int v=0;for(int i=0;i<28;i+=7){int b=take(j);v|=(b&127)<<i;if(b<128)return (v>>1)^-(v&1);}throw runtime_error("varint");};
- constexpr int N=515530;
  struct Row{int id,off,links;Byte d=0,pos[32]{};};
  vector<Row> rows(N);vector<int> idx(3000000,-1);
  dst.entries.assign(3000000,0);auto&data=dst.data;data.clear();data.reserve(34000000);
@@ -58,6 +57,7 @@ inline void openCompact(Book& dst){
   data.insert(data.end(),raw.begin()+pos+1,raw.begin()+r.links+1+5*raw[r.links]);
  }
 }
+inline void openCompact(Book& dst){openCompactData(dst,"map/v121/game.g33p",515530,16167435,4685576,2692289082u);}
 // Fully verified four-corner overlay. The main table remains independently testable.
 inline void applyCorners(Book& dst){
  ifstream in("map/v123/corners.g33c",ios::binary|ios::ate);require(in.good()&&in.tellg()==15434);
@@ -78,4 +78,3 @@ inline void applyCorners(Book& dst){
  require(at==int(length));auto p=dst.page(0);
  for(int w:{0,14,210,224})require(p.cap[w]==25&&p.link[w]>0);
 }
-

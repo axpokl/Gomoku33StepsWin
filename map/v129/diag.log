@@ -1,0 +1,30 @@
+page=261972 white=k8 m=j10 cap=19 prior=19 link=2101556 frame=5
+Wn5 We8 Bh8 Wk8 Bg9 Bi9 Bj10 
+frame=6 bestnodes=4408 order=62 len=12
+frame=2 bestnodes=4046 order=55 len=12
+frame=7 bestnodes=4259 order=59 len=12
+frame=5 bestnodes=4133 order=17 len=12
+frame=4 bestnodes=5237 order=30 len=12
+frame=1 bestnodes=5020 order=50 len=12
+frame=3 bestnodes=4290 order=50 len=12
+frame=0 bestnodes=5536 order=12 len=12
+page=981 white=i12 m=i7 cap=19 prior=19 link=2104192 frame=0
+Wg6 Bi7 Bf8 Bh8 Bg9 Wj9 Wi12 
+frame=5 bestnodes=3751 order=48 len=12
+frame=6 bestnodes=3939 order=47 len=12
+frame=2 bestnodes=3881 order=49 len=12
+frame=7 bestnodes=4269 order=20 len=12
+frame=1 bestnodes=4206 order=59 len=12
+frame=4 bestnodes=4598 order=55 len=12
+frame=0 bestnodes=5276 order=55 len=12
+frame=3 bestnodes=4713 order=50 len=12
+page=133135 white=h7 m=i8 cap=17 prior=17 link=303164 frame=0
+Bg7 Wh7 Bh8 Bi8 Bg9 Bi10 Wj10 Wk10 Wl10 
+frame=0 bestnodes=1000000 order=-1 len=0
+frame=2 bestnodes=1000000 order=-1 len=0
+frame=1 bestnodes=1000000 order=-1 len=0
+frame=3 bestnodes=1000000 order=-1 len=0
+frame=5 bestnodes=1000000 order=-1 len=0
+frame=7 bestnodes=1000000 order=-1 len=0
+frame=4 bestnodes=1000000 order=-1 len=0
+frame=6 bestnodes=1000000 order=-1 len=0

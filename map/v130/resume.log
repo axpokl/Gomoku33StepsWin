@@ -1,0 +1,34 @@
+white=2776
+CPU: performance mask 0xffff (16/20 logical CPUs), workers on performance cores 15/18
+gap=4 checked=723 found=11 met=3
+progress=200
+gap=4 checked=823 found=66 met=47
+gap=4 checked=923 found=145 met=118
+progress=400
+gap=4 checked=1023 found=234 met=206
+gap=4 checked=1123 found=322 met=291
+gap=4 checked=1193 found=387 met=354
+progress=600
+gap=2 checked=1293 found=388 met=355
+gap=2 checked=1393 found=394 met=361
+progress=800
+gap=2 checked=1493 found=460 met=427
+gap=2 checked=1593 found=510 met=477
+progress=1000
+gap=2 checked=1693 found=547 met=514
+gap=2 checked=1793 found=602 met=569
+progress=1200
+gap=2 checked=1893 found=644 met=611
+gap=2 checked=1993 found=703 met=670
+progress=1400
+gap=2 checked=2093 found=784 met=751
+gap=2 checked=2193 found=860 met=827
+progress=1600
+gap=2 checked=2293 found=950 met=917
+gap=2 checked=2393 found=1017 met=984
+progress=1800
+gap=2 checked=2493 found=1064 met=1031
+gap=2 checked=2593 found=1155 met=1122
+progress=2000
+gap=2 checked=2693 found=1235 met=1202
+gap=2 checked=2776 found=1306 met=1273

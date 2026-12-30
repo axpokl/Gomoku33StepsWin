@@ -6,9 +6,9 @@
 
 > **[启动对战](Play.bat)** · [游戏说明](source/game/) · [完整棋谱 v117](map/v117/play_00.csv) · [压缩与折叠结果](map/v121/README.md)
 >
-> [全谱默认杀法](map/v127/README.md) · [白二限手试算](map/v127/white2_limits.csv) · [主要防点与空着检验](map/v126/README.md) · [实战谱](map/v124/README.md) · [花月限手进展](map/v125/README.md) · [白二逐点对照](map/v125/white2.csv) · [对称和全盘防守核验](map/v124/symmetry.log)
+> [v129 全谱复核与原谱差距](map/v129/README.md) · [白二逐点表](map/v129/white2.csv) · [待优化的复盘路径](map/v129/slower_paths.csv) · [上一版实战谱核验](map/v128/README.md)
 >
-> H8 最迟第 33 手黑胜。对战使用 [基础谱](map/v121/game.g33p)、[四角修正](map/v123/corners.g33c) 和 [G3、C3 修正](map/v124close/close.g33c)，合计 4,733,276 字节。全谱覆盖 515,806 个父局面和 108,863,187 条叶子入口。224 个白二都在 33 手以内，其中 28 个也满足各自的旧谱限手。另有 216 个白二在 Rapfi 试算中符合各自限手，与实战谱存在重叠，不能相加。
+> H8 最迟第 33 手黑胜。对战使用 [v129 压缩谱](map/v129/game.g33p)和[搜索顺序](map/v129/search.g33h)，共 4,945,596 字节。438,438 个父局面、92,367,300 个叶子入口均已复核。白二 224 点全覆盖，其中原始 wl 有明确限手的 52 点里，4 点达标，48 点还需要缩短。
 
 ## 一、最终想做成什么？
 

@@ -1,0 +1,12 @@
+parents=438438 edges=92829520 links=462220
+workers=16 performance_mask=ffff
+pages=50000 sec=60.8
+pages=100000 sec=80.9
+pages=150000 sec=85.3
+pages=200000 sec=90.7
+pages=250000 sec=92.7
+pages=300000 sec=95.7
+pages=350000 sec=98.0
+pages=400000 sec=100.1
+elapsed=102.31 root=33 missing=0 leaves=92367300 five=10264398 vcf=69743901 vct=12359001
+time_violations=0 node_violations=0 max_us=5206 max_nodes=5000 retries=0

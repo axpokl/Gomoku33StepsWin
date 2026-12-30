@@ -8,10 +8,10 @@ inline unsigned digest(const vector<Byte>&buf){
 struct View{
  bool tried=false,ready=false;
  vector<Byte> data;vector<int> offset;
- void load(){
+ void load(const char *file="map/v127/view.g33f",int expected=515806){
   if(tried)return;tried=true;
   try{
-   ifstream in("map/v127/view.g33f",ios::binary|ios::ate);
+   ifstream in(file,ios::binary|ios::ate);
    if(!in||in.tellg()<21||in.tellg()>20000000)return;
    vector<Byte> zip(size_t(in.tellg())-20);in.seekg(0);
    char head[8];unsigned words[3];
@@ -36,7 +36,7 @@ struct View{
     if(n>28)return;
     for(int i=0;i<n;i++)if(data.at(pos++)>=225)return;
    }
-   ready=pos==int(data.size())&&ct==515806;
+   ready=pos==int(data.size())&&ct==expected;
   }catch(...){ready=false;}
  }
  bool covered(int id,int w)const{

@@ -1,0 +1,8 @@
+gap=16 entries=1 no_longer_explicit=0 candidates=0 hitting_target=0
+gap=14 entries=12 no_longer_explicit=0 candidates=5 hitting_target=0
+gap=12 entries=62 no_longer_explicit=0 candidates=3 hitting_target=2
+gap=10 entries=193 no_longer_explicit=0 candidates=2 hitting_target=0
+gap=8 entries=295 no_longer_explicit=0 candidates=3 hitting_target=0
+gap=6 entries=506 no_longer_explicit=0 candidates=1 hitting_target=0
+gap=4 entries=1045 no_longer_explicit=0 candidates=97 hitting_target=5
+gap=2 entries=2627 no_longer_explicit=7 candidates=86 hitting_target=86

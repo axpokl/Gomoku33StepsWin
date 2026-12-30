@@ -1,0 +1,15 @@
+white=28 pages=354 shared=69685 missing=0 hints=0 seconds=0.03
+white=26 pages=1420 shared=281790 missing=0 hints=0 seconds=0.10
+white=24 pages=4313 shared=865063 missing=0 hints=9 seconds=0.44
+white=22 pages=15740 shared=3191295 missing=0 hints=149 seconds=1.28
+white=20 pages=28758 shared=5883595 missing=0 hints=2569 seconds=4.02
+white=18 pages=45030 shared=9296530 missing=0 hints=4236 seconds=8.82
+white=16 pages=66064 shared=13750863 missing=0 hints=10834 seconds=18.84
+white=14 pages=101943 shared=21436183 missing=0 hints=44528 seconds=50.32
+white=12 pages=100685 shared=21381702 missing=0 hints=246369 seconds=156.83
+white=10 pages=51656 shared=11019996 missing=1 hints=2514595 seconds=1044.83
+white=8 pages=15984 shared=3449073 missing=1 hints=182454 seconds=1139.36
+white=6 pages=6533 shared=1415910 missing=48 hints=1064122 seconds=1530.14
+white=4 pages=35 shared=6447 missing=42 hints=0 seconds=1530.21
+white=2 pages=1 shared=0 missing=100 hints=0 seconds=1530.23
+total=92846074 default=92048132 same=91620102 missing=192

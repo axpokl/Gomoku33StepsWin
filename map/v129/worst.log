@@ -1,0 +1,16 @@
+CPU: performance mask 0xffff (16/20 logical CPUs), workers on performance cores 15/18
+start=1500 tasks=221
+rapfi=0 completed_five=0 unresolved=221 white_mate=0 over_white2=0
+start=20000 tasks=221
+rapfi=0 completed_five=0 unresolved=221 white_mate=0 over_white2=0
+start=160000 tasks=221
+done=213 passed=0
+rapfi=0 completed_five=0 unresolved=221 white_mate=0 over_white2=0
+start=800000 tasks=221
+done=33 passed=0
+done=84 passed=0
+done=118 passed=0
+done=168 passed=0
+done=213 passed=0
+rapfi=0 completed_five=0 unresolved=221 white_mate=0 over_white2=0
+audited=221 terminal=0 rapfi_pass=0 pending=221

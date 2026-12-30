@@ -1,0 +1,3 @@
+accepted=197 rejected=0 white_changes=196 black_bounds=197
+changed=229 tighter=235 parent_to_leaf=30 lower_parents=3
+phase=next pages=438439 leaves=92367441 links=462215 edges=92829656 root=33

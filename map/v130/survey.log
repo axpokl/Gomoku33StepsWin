@@ -1,0 +1,12 @@
+white=2776
+CPU: performance mask 0xffff (16/20 logical CPUs), workers on performance cores 15/18
+gap=16 checked=1 found=1 met=0
+gap=14 checked=5 found=5 met=3
+gap=12 checked=41 found=38 met=30
+gap=10 checked=177 found=139 met=119
+progress=200
+gap=8 checked=340 found=274 met=240
+progress=400
+progress=600
+gap=6 checked=623 found=445 met=386
+progress=800

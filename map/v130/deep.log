@@ -1,0 +1,31 @@
+parents=438438 edges=92829520 links=462220
+CPU: performance mask 0xffff (16/20 logical CPUs), workers on performance cores 15/18
+processed=2 ready=1 total=867 last=94077 pages=4 reason=0
+processed=3 ready=3 total=3022 last=287076 pages=6 reason=0
+processed=7 ready=6 total=7551 last=92927 pages=11 reason=0
+processed=52 ready=30 total=43672 last=10729 pages=45 reason=3
+processed=80 ready=54 total=88776 last=91438 pages=25 reason=0
+processed=84 ready=57 total=101173 last=10726 pages=43 reason=0
+processed=160 ready=105 total=179792 last=10796 pages=14 reason=3
+processed=240 ready=155 total=252636 last=283949 pages=13 reason=0
+processed=320 ready=198 total=318487 last=97974 pages=14 reason=0
+processed=400 ready=256 total=386295 last=524489 pages=5 reason=0
+processed=480 ready=301 total=429247 last=96480 pages=1 reason=3
+processed=560 ready=356 total=473802 last=98068 pages=7 reason=0
+processed=640 ready=402 total=516370 last=286937 pages=7 reason=3
+processed=720 ready=471 total=582152 last=525173 pages=2 reason=0
+processed=800 ready=522 total=615904 last=1553110 pages=1 reason=0
+processed=880 ready=568 total=643759 last=-112 pages=15 reason=1
+processed=960 ready=636 total=686022 last=268967 pages=1 reason=3
+processed=1040 ready=705 total=725538 last=279692 pages=4 reason=0
+processed=1120 ready=766 total=761026 last=291708 pages=1 reason=0
+processed=1200 ready=834 total=800206 last=507684 pages=1 reason=0
+processed=1280 ready=910 total=820551 last=522525 pages=1 reason=0
+processed=1360 ready=986 total=842185 last=522694 pages=3 reason=0
+processed=1440 ready=1058 total=877928 last=773707 pages=1 reason=0
+processed=1520 ready=1128 total=913401 last=787216 pages=3 reason=0
+processed=1600 ready=1208 total=939165 last=1032239 pages=1 reason=0
+processed=1680 ready=1286 total=959765 last=1575573 pages=2 reason=0
+processed=1760 ready=1354 total=1031147 last=-73 pages=8 reason=0
+processed=1840 ready=1411 total=1109710 last=-233 pages=13 reason=0
+accepted=1459 tasks=1202718

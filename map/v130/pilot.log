@@ -1,0 +1,23 @@
+parents=438438 edges=92829520 links=462220
+jobs=2010
+done=96 ready=1 close=49 edges=221
+done=192 ready=2 close=98 edges=440
+done=288 ready=3 close=160 edges=661
+done=384 ready=7 close=231 edges=1537
+done=480 ready=9 close=297 edges=1760
+done=576 ready=19 close=373 edges=2424
+done=672 ready=22 close=446 edges=3075
+done=768 ready=22 close=527 edges=3075
+done=864 ready=27 close=609 edges=3936
+done=960 ready=47 close=666 edges=4828
+done=1056 ready=66 close=729 edges=5719
+done=1152 ready=67 close=819 edges=5936
+done=1248 ready=80 close=892 edges=6165
+done=1344 ready=81 close=977 edges=6380
+done=1440 ready=81 close=1072 edges=6380
+done=1536 ready=91 close=1148 edges=7246
+done=1632 ready=92 close=1239 edges=7247
+done=1728 ready=92 close=1334 edges=7247
+done=1824 ready=96 close=1399 edges=7251
+done=1920 ready=96 close=1419 edges=7251
+done=2010 ready=96 close=1427 edges=7251
