@@ -1,0 +1,14 @@
+incoming=94 unique=64
+audited=64 terminal=0 rapfi_pass=63 pending=1
+CPU: performance mask 0xffff (16/20 logical CPUs), workers on performance cores 8/8
+start=32000000 tasks=8
+task=70 frame=7 max=21 budget=32000000 ev=-M12 returned=17 target=17
+task=66 frame=3 max=19 budget=32000000 ev=-M12 returned=17 target=17
+task=64 frame=1 max=18 budget=32000000 ev=-M12 returned=17 target=17
+task=68 frame=5 max=18 budget=32000000 ev=-M12 returned=17 target=17
+task=65 frame=2 max=17 budget=32000000 ev=-M12 returned=17 target=17
+done=5 passed=5
+task=69 frame=6 max=17 budget=32000000 ev=-M12 returned=17 target=17
+task=67 frame=4 max=17 budget=32000000 ev=-M12 returned=17 target=17
+rapfi=64 completed_five=0 unresolved=0 white_mate=0 over_white2=0
+audited=64 terminal=0 rapfi_pass=64 pending=0

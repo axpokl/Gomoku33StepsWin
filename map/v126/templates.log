@@ -1,0 +1,15 @@
+old_links=7173
+base=h4 white=PASS ok=0
+done=50
+base=h4 white=h4 ok=0
+done=100
+done=150
+done=200
+base=e5 white=PASS ok=2
+done=250
+base=e5 white=e5 ok=2
+done=300
+done=350
+done=400
+pass_merged=2/223
+real_plans=892 outer=172 covered_white4=176/38184 full=0

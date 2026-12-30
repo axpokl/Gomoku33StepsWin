@@ -1,0 +1,11 @@
+already_met=180 real_tests=172 new_tasks=23
+CPU: performance mask 0xffff (16/20 logical CPUs), workers on performance cores 15/18
+start=1500 tasks=23
+rapfi=0 completed_five=0 unresolved=23 white_mate=0 over_white2=0
+start=20000 tasks=23
+rapfi=0 completed_five=0 unresolved=23 white_mate=0 over_white2=0
+start=160000 tasks=23
+rapfi=0 completed_five=0 unresolved=23 white_mate=0 over_white2=0
+start=800000 tasks=23
+rapfi=0 completed_five=0 unresolved=23 white_mate=0 over_white2=0
+audited=23 terminal=0 rapfi_pass=0 pending=23

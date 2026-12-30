@@ -1,0 +1,65 @@
+already_met=180 real_tests=172 new_tasks=23
+audited=23 terminal=0 rapfi_pass=0 pending=23
+CPU: performance mask 0xffff (16/20 logical CPUs), workers on performance cores 15/18
+start=7000000 tasks=23
+done=0 passed=0
+task=4 frame=5 max=27 budget=7000000 ev=-439 returned=0 target=27
+done=1 passed=0
+task=15 frame=5 max=29 budget=7000000 ev=-733 returned=0 target=29
+task=16 frame=5 max=29 budget=7000000 ev=-888 returned=0 target=29
+task=11 frame=5 max=25 budget=7000000 ev=-641 returned=0 target=25
+task=2 frame=5 max=25 budget=7000000 ev=-852 returned=0 target=25
+task=7 frame=5 max=27 budget=7000000 ev=-1125 returned=0 target=27
+task=5 frame=5 max=27 budget=7000000 ev=-630 returned=0 target=27
+task=3 frame=5 max=25 budget=7000000 ev=-M22 returned=25 target=25
+task=8 frame=5 max=27 budget=7000000 ev=-639 returned=0 target=27
+task=1 frame=5 max=25 budget=7000000 ev=-M22 returned=25 target=25
+task=9 frame=5 max=27 budget=7000000 ev=-M24 returned=27 target=27
+task=6 frame=5 max=27 budget=7000000 ev=-M22 returned=25 target=27
+task=0 frame=5 max=25 budget=7000000 ev=-529 returned=0 target=25
+task=12 frame=5 max=25 budget=7000000 ev=-M22 returned=25 target=25
+task=14 frame=5 max=29 budget=7000000 ev=-623 returned=0 target=29
+done=15 passed=5
+task=18 frame=5 max=29 budget=7000000 ev=-684 returned=0 target=29
+done=16 passed=5
+task=10 frame=5 max=25 budget=7000000 ev=-18 returned=0 target=25
+task=13 frame=5 max=29 budget=7000000 ev=-221 returned=0 target=29
+task=19 frame=5 max=33 budget=7000000 ev=-611 returned=0 target=33
+task=21 frame=5 max=31 budget=7000000 ev=-478 returned=0 target=31
+done=20 passed=5
+task=17 frame=5 max=29 budget=7000000 ev=-390 returned=0 target=29
+task=22 frame=5 max=31 budget=7000000 ev=-282 returned=0 target=31
+task=20 frame=5 max=33 budget=7000000 ev=-346 returned=0 target=33
+rapfi=5 completed_five=0 unresolved=18 white_mate=0 over_white2=0
+start=14000000 tasks=18
+done=0 passed=0
+done=0 passed=0
+done=0 passed=0
+done=0 passed=0
+task=14 frame=7 max=30 budget=14000000 ev=-680 returned=0 target=29
+task=11 frame=7 max=26 budget=14000000 ev=-M22 returned=25 target=25
+task=4 frame=7 max=28 budget=14000000 ev=-M24 returned=27 target=27
+task=8 frame=7 max=28 budget=14000000 ev=-M24 returned=27 target=27
+task=16 frame=7 max=30 budget=14000000 ev=-M24 returned=27 target=29
+task=0 frame=7 max=26 budget=14000000 ev=-627 returned=0 target=25
+task=18 frame=7 max=30 budget=14000000 ev=-M24 returned=27 target=29
+task=15 frame=7 max=30 budget=14000000 ev=-M24 returned=27 target=29
+task=7 frame=7 max=28 budget=14000000 ev=-M22 returned=25 target=27
+task=2 frame=7 max=26 budget=14000000 ev=-M22 returned=25 target=25
+task=5 frame=7 max=28 budget=14000000 ev=-M24 returned=27 target=27
+task=19 frame=7 max=34 budget=14000000 ev=-537 returned=0 target=33
+done=12 passed=9
+task=17 frame=7 max=30 budget=14000000 ev=-492 returned=0 target=29
+done=13 passed=9
+done=13 passed=9
+task=13 frame=7 max=30 budget=14000000 ev=-222 returned=0 target=29
+task=21 frame=7 max=32 budget=14000000 ev=-540 returned=0 target=31
+done=15 passed=9
+task=10 frame=7 max=26 budget=14000000 ev=-186 returned=0 target=25
+done=16 passed=9
+done=16 passed=9
+done=16 passed=9
+task=22 frame=7 max=32 budget=14000000 ev=-250 returned=0 target=31
+task=20 frame=7 max=34 budget=14000000 ev=-315 returned=0 target=33
+rapfi=14 completed_five=0 unresolved=9 white_mate=0 over_white2=0
+audited=23 terminal=0 rapfi_pass=14 pending=9

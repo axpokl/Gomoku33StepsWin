@@ -1,0 +1,22 @@
+parents=515806 edges=109406886 links=543699
+completed=25000 sec=2.1
+completed=50000 sec=3.3
+completed=75000 sec=4.8
+completed=100000 sec=5.5
+completed=125000 sec=6.1
+completed=150000 sec=6.7
+completed=175000 sec=7.1
+completed=200000 sec=7.4
+completed=225000 sec=7.7
+completed=250000 sec=8.1
+completed=275000 sec=8.2
+completed=300000 sec=8.4
+completed=325000 sec=8.6
+completed=350000 sec=8.9
+completed=375000 sec=9.1
+completed=400000 sec=9.3
+completed=425000 sec=9.5
+completed=450000 sec=9.7
+completed=475000 sec=9.8
+completed=500000 sec=10.0
+rows=515806 time=11.27 first=105743585 original=107263911 extra=61724 combined=107325635 other=2081251 max_len=12 max_nodes=5000 max_us=1657

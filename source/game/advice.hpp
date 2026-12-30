@@ -1,39 +1,54 @@
 struct Hint{int cap=0,rank=0,kind=0,black=-1,matches=0,nodes=0,estimate=0,other=-1;};
 Hint hints[225];
 State replies[225];
-// Display-only grouping. No legal move, book rank or proof is discarded.
+#include "focus126.hpp"
+#include "defaults127.hpp"
 namespace display {
-array<int,225> representative,replyGroup,size;
-int mainGroup=-1,groups=0,classes=0,singles=0;
+focus126::Selection focus;
+bool preferOriginal=true;
 void classify(){
- auto frames=panel::framesOf(game());
- groups=classes=singles=0;mainGroup=-1;size.fill(0);
- auto canonical=[&](int z){int first=z;for(int t:frames)first=min(first,transform(t,z));return first;};
- for(int z=0;z<225;z++)if(hints[z].cap){
-  representative[z]=canonical(z);classes+=representative[z]==z;
-  replyGroup[z]=canonical(hints[z].black);size[replyGroup[z]]++;
- }
- for(int z=0;z<225;z++)if(size[z]){
-  groups++;singles+=size[z]==1;
-  if(mainGroup<0||size[z]>size[mainGroup])mainGroup=z;
- }
-  // Rank once per reply orbit. A rank is display metadata, never a move selector.
-  vector<int> order;
-  for(int g=0;g<225;g++)if(size[g])order.push_back(g);
-  stable_sort(order.begin(),order.end(),[](int a,int b){return size[a]>size[b];});
-  int ranks[225]{};
-  for(int i=0;i<int(order.size());i++)ranks[order[i]]=i+1;
-  for(int w=0;w<225;w++)if(hints[w].cap){
-   int g=replyGroup[w];
-   hints[w].rank=ranks[g];hints[w].matches=size[g];
+ auto&s=game();focus126::load();focus={};
+ focus126::Grid board{},matches{};
+ for(int w=0;w<225;w++)board[w]=s.board[w];
+ auto old=focus126::original.find(board);
+ focus.recorded=preferOriginal&&old!=focus126::original.end();
+ if(focus.recorded)focus.show=old->second;
+ else{
+  if(s.parent>=0){
+   auto&view=defaults127::view;view.load();
+   auto p=book.page(s.parent);
+   for(int w=0;w<225;w++)if(p.cap[w]&&view.covered(s.parent,w)){
+    int z=s.frame[w];auto&h=hints[z];
+    // A newly shortened proof does not inherit a slower plan's coverage.
+    matches[z]=h.black==s.frame[p.move[w]]&&h.cap==p.cap[w];
+   }
+  }else if(!s.trace.empty()){
+   // Inside a tactical certificate use its actual fallback, never the
+   // frequency rank of the original book. Keep all explicit defenses.
+   bool explicitMove[225]{};int fallback=-1,freq[225]{};
+   for(size_t i=1;i<s.trace.size();i=skipBranch(s.trace,i+2)){
+    int w=s.trace.at(i);if(w==255)fallback=s.frame[s.trace.at(i+1)];
+    else explicitMove[s.frame[w]]=true;
+   }
+   for(int z=0;z<225;z++)if(hints[z].cap&&!explicitMove[z]){
+    auto&h=hints[z];
+    if(fallback>=0?h.black==fallback:h.cap==s.ply()+2&&s.won(h.black,1)){
+     matches[z]=1;freq[h.black]++;
+    }
+   }
+   for(int z=0;z<225;z++)if(matches[z]&&freq[hints[z].black]<2)matches[z]=0;
   }
+  auto frames=panel::framesOf(s);
+  for(int z=0;z<225;z++)if(hints[z].cap&&!matches[z])
+   for(int t:frames)focus.show[transform(t,z)]=1;
+ }
+ for(int w=0;w<225;w++)if(hints[w].cap){
+  if(!focus.recorded&&!focus.show[w]){focus.matches[w]=1;focus.covered++;}
+  focus.shown+=focus.show[w];
+ }
 }
 bool visible(int z){
- if(!hints[z].cap||!overlay)return false;
- if(overlay==2)return representative[z]==z;
- if(overlay==3)return replyGroup[z]!=mainGroup;
- if(overlay==4)return size[replyGroup[z]]==1;
- return true;
+ return hints[z].cap&&overlay&&(overlay==1||focus.show[z]);
 }
 }
 

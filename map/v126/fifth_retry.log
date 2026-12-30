@@ -1,0 +1,12 @@
+audited=334 terminal=0 rapfi_pass=329 pending=5
+CPU: performance mask 0xffff (16/20 logical CPUs), workers on performance cores 5/5
+start=7000000 tasks=5
+done=0 passed=0
+task=252 frame=5 max=21 budget=7000000 ev=-M16 returned=21 target=21
+task=49 frame=5 max=21 budget=7000000 ev=-M16 returned=21 target=21
+task=50 frame=5 max=21 budget=7000000 ev=-M16 returned=21 target=21
+task=263 frame=5 max=21 budget=7000000 ev=-M16 returned=21 target=21
+done=4 passed=4
+task=120 frame=5 max=21 budget=7000000 ev=-M16 returned=21 target=21
+rapfi=334 completed_five=0 unresolved=0 white_mate=0 over_white2=0
+audited=334 terminal=0 rapfi_pass=334 pending=0

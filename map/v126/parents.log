@@ -1,0 +1,8 @@
+parents=515806 edges=109406886 links=543699
+tested=0
+tested=100000
+tested=200000
+tested=300000
+tested=400000
+tested=500000
+verified_anchors=515806 direct_pass=514858 virtual_only=948 same_move_and_bound=95261220 others=14145666 original_pages=583 main_points=14098321

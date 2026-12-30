@@ -1,0 +1,258 @@
+real=892 unique=118
+audited=118 terminal=0 rapfi_pass=0 pending=118
+CPU: performance mask 0xffff (16/20 logical CPUs), workers on performance cores 15/18
+start=7000000 tasks=118
+task=12 frame=5 max=21 budget=7000000 ev=-887 returned=0 target=21
+task=3 frame=5 max=21 budget=7000000 ev=-M18 returned=21 target=21
+task=10 frame=5 max=21 budget=7000000 ev=-1032 returned=0 target=21
+task=17 frame=5 max=21 budget=7000000 ev=-802 returned=0 target=21
+task=11 frame=5 max=21 budget=7000000 ev=-1025 returned=0 target=21
+task=1 frame=5 max=21 budget=7000000 ev=-M18 returned=21 target=21
+task=8 frame=5 max=21 budget=7000000 ev=-665 returned=0 target=21
+task=6 frame=5 max=21 budget=7000000 ev=-M18 returned=21 target=21
+task=7 frame=5 max=21 budget=7000000 ev=-857 returned=0 target=21
+task=16 frame=5 max=21 budget=7000000 ev=-776 returned=0 target=21
+task=5 frame=5 max=21 budget=7000000 ev=-M18 returned=21 target=21
+task=4 frame=5 max=21 budget=7000000 ev=-726 returned=0 target=21
+task=9 frame=5 max=21 budget=7000000 ev=-1151 returned=0 target=21
+task=0 frame=5 max=21 budget=7000000 ev=-M18 returned=21 target=21
+task=2 frame=5 max=21 budget=7000000 ev=-M18 returned=21 target=21
+done=15 passed=6
+task=20 frame=5 max=21 budget=7000000 ev=-732 returned=0 target=21
+task=18 frame=5 max=21 budget=7000000 ev=-1016 returned=0 target=21
+task=25 frame=5 max=21 budget=7000000 ev=-885 returned=0 target=21
+task=22 frame=5 max=21 budget=7000000 ev=-1008 returned=0 target=21
+task=21 frame=5 max=21 budget=7000000 ev=-991 returned=0 target=21
+task=19 frame=5 max=21 budget=7000000 ev=-739 returned=0 target=21
+task=27 frame=5 max=21 budget=7000000 ev=-808 returned=0 target=21
+task=28 frame=5 max=21 budget=7000000 ev=-1166 returned=0 target=21
+task=24 frame=5 max=21 budget=7000000 ev=-960 returned=0 target=21
+task=26 frame=5 max=21 budget=7000000 ev=-1042 returned=0 target=21
+task=23 frame=5 max=21 budget=7000000 ev=-961 returned=0 target=21
+task=32 frame=5 max=21 budget=7000000 ev=-759 returned=0 target=21
+task=29 frame=5 max=21 budget=7000000 ev=-M18 returned=21 target=21
+task=31 frame=5 max=21 budget=7000000 ev=-M18 returned=21 target=21
+task=30 frame=5 max=21 budget=7000000 ev=-800 returned=0 target=21
+task=33 frame=5 max=21 budget=7000000 ev=-1107 returned=0 target=21
+task=35 frame=5 max=21 budget=7000000 ev=-840 returned=0 target=21
+task=38 frame=5 max=21 budget=7000000 ev=-912 returned=0 target=21
+done=33 passed=8
+task=34 frame=5 max=21 budget=7000000 ev=-887 returned=0 target=21
+task=36 frame=5 max=21 budget=7000000 ev=-750 returned=0 target=21
+task=40 frame=5 max=21 budget=7000000 ev=-935 returned=0 target=21
+task=41 frame=5 max=21 budget=7000000 ev=-980 returned=0 target=21
+task=39 frame=5 max=21 budget=7000000 ev=-755 returned=0 target=21
+task=42 frame=5 max=21 budget=7000000 ev=-534 returned=0 target=21
+task=43 frame=5 max=21 budget=7000000 ev=-801 returned=0 target=21
+task=37 frame=5 max=21 budget=7000000 ev=-926 returned=0 target=21
+task=44 frame=5 max=21 budget=7000000 ev=-632 returned=0 target=21
+task=46 frame=5 max=21 budget=7000000 ev=-900 returned=0 target=21
+task=45 frame=5 max=21 budget=7000000 ev=-633 returned=0 target=21
+task=47 frame=5 max=21 budget=7000000 ev=-810 returned=0 target=21
+task=50 frame=5 max=21 budget=7000000 ev=-869 returned=0 target=21
+task=51 frame=5 max=21 budget=7000000 ev=-916 returned=0 target=21
+task=49 frame=5 max=21 budget=7000000 ev=-645 returned=0 target=21
+task=48 frame=5 max=21 budget=7000000 ev=-632 returned=0 target=21
+task=52 frame=5 max=21 budget=7000000 ev=-858 returned=0 target=21
+task=53 frame=5 max=21 budget=7000000 ev=-769 returned=0 target=21
+task=54 frame=5 max=21 budget=7000000 ev=-M18 returned=21 target=21
+task=56 frame=5 max=21 budget=7000000 ev=-668 returned=0 target=21
+task=55 frame=5 max=21 budget=7000000 ev=-895 returned=0 target=21
+task=60 frame=5 max=21 budget=7000000 ev=-987 returned=0 target=21
+task=59 frame=5 max=21 budget=7000000 ev=-925 returned=0 target=21
+task=57 frame=5 max=21 budget=7000000 ev=-568 returned=0 target=21
+task=58 frame=5 max=21 budget=7000000 ev=-668 returned=0 target=21
+task=61 frame=5 max=21 budget=7000000 ev=-747 returned=0 target=21
+task=62 frame=5 max=21 budget=7000000 ev=-625 returned=0 target=21
+done=60 passed=9
+task=66 frame=5 max=21 budget=7000000 ev=-940 returned=0 target=21
+task=63 frame=5 max=21 budget=7000000 ev=-812 returned=0 target=21
+task=64 frame=5 max=21 budget=7000000 ev=-606 returned=0 target=21
+task=65 frame=5 max=21 budget=7000000 ev=-774 returned=0 target=21
+task=67 frame=5 max=21 budget=7000000 ev=-580 returned=0 target=21
+task=68 frame=5 max=21 budget=7000000 ev=-759 returned=0 target=21
+task=69 frame=5 max=21 budget=7000000 ev=-904 returned=0 target=21
+task=70 frame=5 max=21 budget=7000000 ev=-918 returned=0 target=21
+task=72 frame=5 max=21 budget=7000000 ev=-907 returned=0 target=21
+task=73 frame=5 max=21 budget=7000000 ev=-721 returned=0 target=21
+task=74 frame=5 max=21 budget=7000000 ev=-758 returned=0 target=21
+task=71 frame=5 max=21 budget=7000000 ev=-867 returned=0 target=21
+task=76 frame=5 max=21 budget=7000000 ev=-684 returned=0 target=21
+task=77 frame=5 max=21 budget=7000000 ev=-900 returned=0 target=21
+task=75 frame=5 max=21 budget=7000000 ev=-1182 returned=0 target=21
+task=14 frame=5 max=21 budget=7000000 ev=-1205 returned=0 target=21
+task=13 frame=5 max=21 budget=7000000 ev=-827 returned=0 target=21
+task=15 frame=5 max=21 budget=7000000 ev=-1026 returned=0 target=21
+task=79 frame=5 max=21 budget=7000000 ev=-977 returned=0 target=21
+done=79 passed=9
+task=80 frame=5 max=21 budget=7000000 ev=-652 returned=0 target=21
+task=83 frame=5 max=21 budget=7000000 ev=-760 returned=0 target=21
+task=81 frame=5 max=21 budget=7000000 ev=-924 returned=0 target=21
+task=78 frame=5 max=21 budget=7000000 ev=0 returned=0 target=21
+task=82 frame=5 max=21 budget=7000000 ev=-631 returned=0 target=21
+task=84 frame=5 max=21 budget=7000000 ev=-733 returned=0 target=21
+task=85 frame=5 max=21 budget=7000000 ev=-816 returned=0 target=21
+task=88 frame=5 max=21 budget=7000000 ev=-672 returned=0 target=21
+task=89 frame=5 max=21 budget=7000000 ev=-674 returned=0 target=21
+task=86 frame=5 max=21 budget=7000000 ev=-895 returned=0 target=21
+task=87 frame=5 max=21 budget=7000000 ev=-603 returned=0 target=21
+task=91 frame=5 max=21 budget=7000000 ev=-906 returned=0 target=21
+task=92 frame=5 max=21 budget=7000000 ev=-458 returned=0 target=21
+task=96 frame=5 max=21 budget=7000000 ev=-562 returned=0 target=21
+task=97 frame=5 max=21 budget=7000000 ev=-787 returned=0 target=21
+task=90 frame=5 max=21 budget=7000000 ev=0 returned=0 target=21
+task=102 frame=5 max=21 budget=7000000 ev=-259 returned=0 target=21
+task=104 frame=5 max=21 budget=7000000 ev=-550 returned=0 target=21
+task=98 frame=5 max=21 budget=7000000 ev=0 returned=0 target=21
+task=100 frame=5 max=21 budget=7000000 ev=-441 returned=0 target=21
+task=106 frame=5 max=21 budget=7000000 ev=-427 returned=0 target=21
+done=100 passed=9
+task=107 frame=5 max=21 budget=7000000 ev=0 returned=0 target=21
+task=103 frame=5 max=21 budget=7000000 ev=0 returned=0 target=21
+task=99 frame=5 max=21 budget=7000000 ev=0 returned=0 target=21
+task=101 frame=5 max=21 budget=7000000 ev=0 returned=0 target=21
+task=109 frame=5 max=21 budget=7000000 ev=0 returned=0 target=21
+task=105 frame=5 max=21 budget=7000000 ev=0 returned=0 target=21
+task=108 frame=5 max=21 budget=7000000 ev=0 returned=0 target=21
+done=107 passed=9
+task=110 frame=5 max=21 budget=7000000 ev=0 returned=0 target=21
+task=111 frame=5 max=21 budget=7000000 ev=0 returned=0 target=21
+task=113 frame=5 max=21 budget=7000000 ev=0 returned=0 target=21
+task=112 frame=5 max=21 budget=7000000 ev=0 returned=0 target=21
+task=115 frame=5 max=21 budget=7000000 ev=0 returned=0 target=21
+task=114 frame=5 max=21 budget=7000000 ev=0 returned=0 target=21
+task=117 frame=5 max=21 budget=7000000 ev=0 returned=0 target=21
+done=114 passed=9
+task=116 frame=5 max=21 budget=7000000 ev=0 returned=0 target=21
+task=94 frame=5 max=21 budget=7000000 ev=-626 returned=0 target=21
+task=93 frame=5 max=21 budget=7000000 ev=-622 returned=0 target=21
+done=117 passed=9
+done=117 passed=9
+task=95 frame=5 max=21 budget=7000000 ev=0 returned=0 target=21
+rapfi=9 completed_five=0 unresolved=109 white_mate=0 over_white2=0
+start=14000000 tasks=109
+done=0 passed=0
+task=13 frame=7 max=22 budget=14000000 ev=-902 returned=0 target=21
+task=19 frame=7 max=22 budget=14000000 ev=-1207 returned=0 target=21
+task=15 frame=7 max=22 budget=14000000 ev=-1156 returned=0 target=21
+task=8 frame=7 max=22 budget=14000000 ev=-M18 returned=21 target=21
+task=7 frame=7 max=22 budget=14000000 ev=-M18 returned=21 target=21
+task=11 frame=7 max=22 budget=14000000 ev=-1276 returned=0 target=21
+task=17 frame=7 max=22 budget=14000000 ev=-869 returned=0 target=21
+task=9 frame=7 max=22 budget=14000000 ev=-M18 returned=21 target=21
+task=12 frame=7 max=22 budget=14000000 ev=-1159 returned=0 target=21
+task=14 frame=7 max=22 budget=14000000 ev=-893 returned=0 target=21
+task=18 frame=7 max=22 budget=14000000 ev=-952 returned=0 target=21
+task=4 frame=7 max=22 budget=14000000 ev=-M18 returned=21 target=21
+task=16 frame=7 max=22 budget=14000000 ev=-888 returned=0 target=21
+task=10 frame=7 max=22 budget=14000000 ev=-976 returned=0 target=21
+task=20 frame=7 max=22 budget=14000000 ev=-850 returned=0 target=21
+done=15 passed=4
+task=26 frame=7 max=22 budget=14000000 ev=-1048 returned=0 target=21
+task=25 frame=7 max=22 budget=14000000 ev=-1068 returned=0 target=21
+task=27 frame=7 max=22 budget=14000000 ev=-M18 returned=21 target=21
+task=28 frame=7 max=22 budget=14000000 ev=-1242 returned=0 target=21
+task=34 frame=7 max=22 budget=14000000 ev=-M18 returned=21 target=21
+task=37 frame=7 max=22 budget=14000000 ev=-911 returned=0 target=21
+task=24 frame=7 max=22 budget=14000000 ev=-M18 returned=21 target=21
+task=30 frame=7 max=22 budget=14000000 ev=-M18 returned=21 target=21
+task=32 frame=7 max=22 budget=14000000 ev=-M18 returned=21 target=21
+task=36 frame=7 max=22 budget=14000000 ev=-765 returned=0 target=21
+task=38 frame=7 max=22 budget=14000000 ev=-M18 returned=21 target=21
+task=39 frame=7 max=22 budget=14000000 ev=-M18 returned=21 target=21
+task=35 frame=7 max=22 budget=14000000 ev=-M18 returned=21 target=21
+done=28 passed=12
+task=33 frame=7 max=22 budget=14000000 ev=-930 returned=0 target=21
+task=40 frame=7 max=22 budget=14000000 ev=-709 returned=0 target=21
+task=23 frame=7 max=22 budget=14000000 ev=-1160 returned=0 target=21
+task=21 frame=7 max=22 budget=14000000 ev=-914 returned=0 target=21
+task=22 frame=7 max=22 budget=14000000 ev=-839 returned=0 target=21
+task=41 frame=7 max=22 budget=14000000 ev=-710 returned=0 target=21
+task=44 frame=7 max=22 budget=14000000 ev=-M18 returned=21 target=21
+done=35 passed=13
+task=43 frame=7 max=22 budget=14000000 ev=-524 returned=0 target=21
+task=42 frame=7 max=22 budget=14000000 ev=-1028 returned=0 target=21
+task=46 frame=7 max=22 budget=14000000 ev=-M18 returned=21 target=21
+task=49 frame=7 max=22 budget=14000000 ev=-M18 returned=21 target=21
+task=48 frame=7 max=22 budget=14000000 ev=-M18 returned=21 target=21
+task=45 frame=7 max=22 budget=14000000 ev=-848 returned=0 target=21
+task=50 frame=7 max=22 budget=14000000 ev=-1298 returned=0 target=21
+task=53 frame=7 max=22 budget=14000000 ev=-729 returned=0 target=21
+task=51 frame=7 max=22 budget=14000000 ev=-847 returned=0 target=21
+task=52 frame=7 max=22 budget=14000000 ev=-635 returned=0 target=21
+task=47 frame=7 max=22 budget=14000000 ev=-793 returned=0 target=21
+task=55 frame=7 max=22 budget=14000000 ev=-M18 returned=21 target=21
+task=56 frame=7 max=22 budget=14000000 ev=-M18 returned=21 target=21
+done=48 passed=18
+task=60 frame=7 max=22 budget=14000000 ev=-615 returned=0 target=21
+task=61 frame=7 max=22 budget=14000000 ev=-631 returned=0 target=21
+task=62 frame=7 max=22 budget=14000000 ev=-588 returned=0 target=21
+task=63 frame=7 max=22 budget=14000000 ev=-761 returned=0 target=21
+task=65 frame=7 max=22 budget=14000000 ev=-870 returned=0 target=21
+task=67 frame=7 max=22 budget=14000000 ev=-633 returned=0 target=21
+task=66 frame=7 max=22 budget=14000000 ev=-608 returned=0 target=21
+task=64 frame=7 max=22 budget=14000000 ev=-698 returned=0 target=21
+task=68 frame=7 max=22 budget=14000000 ev=-585 returned=0 target=21
+task=69 frame=7 max=22 budget=14000000 ev=-726 returned=0 target=21
+task=71 frame=7 max=22 budget=14000000 ev=-860 returned=0 target=21
+task=73 frame=7 max=22 budget=14000000 ev=-931 returned=0 target=21
+task=72 frame=7 max=22 budget=14000000 ev=-987 returned=0 target=21
+task=70 frame=7 max=22 budget=14000000 ev=-661 returned=0 target=21
+done=62 passed=18
+task=74 frame=7 max=22 budget=14000000 ev=-957 returned=0 target=21
+done=63 passed=18
+task=75 frame=7 max=22 budget=14000000 ev=-M18 returned=21 target=21
+task=77 frame=7 max=22 budget=14000000 ev=-M18 returned=21 target=21
+task=76 frame=7 max=22 budget=14000000 ev=-641 returned=0 target=21
+task=79 frame=7 max=22 budget=14000000 ev=-768 returned=0 target=21
+task=83 frame=7 max=22 budget=14000000 ev=-620 returned=0 target=21
+task=81 frame=7 max=22 budget=14000000 ev=-588 returned=0 target=21
+task=80 frame=7 max=22 budget=14000000 ev=-584 returned=0 target=21
+task=78 frame=7 max=22 budget=14000000 ev=0 returned=0 target=21
+task=85 frame=7 max=22 budget=14000000 ev=-671 returned=0 target=21
+done=72 passed=20
+task=82 frame=7 max=22 budget=14000000 ev=0 returned=0 target=21
+task=84 frame=7 max=22 budget=14000000 ev=-519 returned=0 target=21
+task=58 frame=7 max=22 budget=14000000 ev=-M18 returned=21 target=21
+task=88 frame=7 max=22 budget=14000000 ev=-632 returned=0 target=21
+task=86 frame=7 max=22 budget=14000000 ev=-143 returned=0 target=21
+task=57 frame=7 max=22 budget=14000000 ev=-589 returned=0 target=21
+task=87 frame=7 max=22 budget=14000000 ev=-433 returned=0 target=21
+task=59 frame=7 max=22 budget=14000000 ev=-991 returned=0 target=21
+done=80 passed=21
+task=89 frame=7 max=22 budget=14000000 ev=0 returned=0 target=21
+done=81 passed=21
+task=93 frame=7 max=22 budget=14000000 ev=-934 returned=0 target=21
+task=91 frame=7 max=22 budget=14000000 ev=-584 returned=0 target=21
+task=94 frame=7 max=22 budget=14000000 ev=-M18 returned=21 target=21
+task=96 frame=7 max=22 budget=14000000 ev=-726 returned=0 target=21
+done=85 passed=22
+task=97 frame=7 max=22 budget=14000000 ev=-477 returned=0 target=21
+task=92 frame=7 max=22 budget=14000000 ev=0 returned=0 target=21
+task=98 frame=7 max=22 budget=14000000 ev=0 returned=0 target=21
+task=102 frame=7 max=22 budget=14000000 ev=0 returned=0 target=21
+task=100 frame=7 max=22 budget=14000000 ev=-373 returned=0 target=21
+task=107 frame=7 max=22 budget=14000000 ev=0 returned=0 target=21
+done=91 passed=22
+task=90 frame=7 max=22 budget=14000000 ev=0 returned=0 target=21
+task=95 frame=7 max=22 budget=14000000 ev=0 returned=0 target=21
+task=99 frame=7 max=22 budget=14000000 ev=0 returned=0 target=21
+task=103 frame=7 max=22 budget=14000000 ev=0 returned=0 target=21
+done=95 passed=22
+task=105 frame=7 max=22 budget=14000000 ev=0 returned=0 target=21
+task=109 frame=7 max=22 budget=14000000 ev=-216 returned=0 target=21
+task=101 frame=7 max=22 budget=14000000 ev=-136 returned=0 target=21
+task=108 frame=7 max=22 budget=14000000 ev=0 returned=0 target=21
+task=111 frame=7 max=22 budget=14000000 ev=0 returned=0 target=21
+task=113 frame=7 max=22 budget=14000000 ev=0 returned=0 target=21
+task=110 frame=7 max=22 budget=14000000 ev=0 returned=0 target=21
+task=104 frame=7 max=22 budget=14000000 ev=-336 returned=0 target=21
+task=106 frame=7 max=22 budget=14000000 ev=-596 returned=0 target=21
+done=104 passed=22
+task=112 frame=7 max=22 budget=14000000 ev=0 returned=0 target=21
+task=114 frame=7 max=22 budget=14000000 ev=0 returned=0 target=21
+task=115 frame=7 max=22 budget=14000000 ev=0 returned=0 target=21
+task=116 frame=7 max=22 budget=14000000 ev=0 returned=0 target=21
+task=117 frame=7 max=22 budget=14000000 ev=0 returned=0 target=21
+rapfi=31 completed_five=0 unresolved=87 white_mate=0 over_white2=0
+audited=118 terminal=0 rapfi_pass=31 pending=87

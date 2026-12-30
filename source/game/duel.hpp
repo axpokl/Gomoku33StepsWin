@@ -43,7 +43,7 @@ bool visible(int z){
 }
 wstring label(const Cell&c,int ply,int mode){
  if(!c.total)return L"?";
- int value=mode==0?ply+1:mode==1?c.total:c.distance(ply);
+ int value=moveNumber(mode,c.total,ply);
  return (c.black()?L"":L"白")+to_wstring(value);
 }
 void seed(const State&s,Analysis&out){

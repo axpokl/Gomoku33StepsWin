@@ -1,0 +1,30 @@
+parents=515806 edges=109406886 links=543699
+white=28 pages=457 added=4 remaining=517 missing=0 seconds=0.05
+white=26 pages=1849 added=903 remaining=2910 missing=0 seconds=0.13
+white=24 pages=5537 added=2984 remaining=7797 missing=0 seconds=0.52
+white=22 pages=17919 added=7335 remaining=23226 missing=0 seconds=1.32
+ply=19 pages=30000/30314 time=2.8
+white=20 pages=30314 added=13780 remaining=43471 missing=0 seconds=2.91
+ply=17 pages=30000/45840 time=4.3
+white=18 pages=45840 added=30702 remaining=71029 missing=0 seconds=5.23
+ply=15 pages=30000/68818 time=7.0
+ply=15 pages=60000/68818 time=9.1
+white=16 pages=68818 added=69113 remaining=124952 missing=0 seconds=9.74
+ply=13 pages=30000/106098 time=12.1
+ply=13 pages=60000/106098 time=13.5
+ply=13 pages=90000/106098 time=14.9
+white=14 pages=106098 added=88880 remaining=180359 missing=0 seconds=16.48
+ply=11 pages=30000/135505 time=24.2
+ply=11 pages=60000/135505 time=29.4
+ply=11 pages=90000/135505 time=33.9
+ply=11 pages=120000/135505 time=38.0
+white=12 pages=135505 added=272491 remaining=211162 missing=0 seconds=40.98
+ply=9 pages=30000/59449 time=105.4
+white=10 pages=59449 added=466169 remaining=142534 missing=0 seconds=126.52
+ply=7 pages=30000/37419 time=136.8
+white=8 pages=37419 added=127960 remaining=60506 missing=0 seconds=139.22
+white=6 pages=6565 added=100838 remaining=23635 missing=0 seconds=166.94
+white=4 pages=35 added=6429 remaining=1341 missing=0 seconds=166.97
+white=2 pages=1 added=0 remaining=224 missing=0 seconds=166.99
+mixed=526 remaining=893137 same_options=108044205
+base=109406886 missing=0 anchors=107976574 fast=107325635 extra_same=1096998 extra_changed=90590 remaining=893663 max_us=9615 max_nodes=5000
