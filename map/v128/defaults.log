@@ -1,0 +1,5 @@
+parents=515806 edges=109406886 links=543699
+covered=108513749 same=108044205 parent_distinct=509880 extra_parents=5926 duplicate_different_bound=24 exact_same=5726 rotated_links=75790 multiply_linked=26275 reused_links=27894
+per_entry_mode=0 eligible=102146125 slower=51468
+per_entry_mode=1 eligible=85560261 slower=53857
+per_entry_mode=2 eligible=85560261 slower=36596

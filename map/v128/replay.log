@@ -1,0 +1,12 @@
+parents=515806 edges=109406886 links=543699
+pages=50000 sec=49.8
+pages=100000 sec=104.5
+pages=150000 sec=114.2
+pages=200000 sec=119.2
+pages=250000 sec=125.1
+pages=300000 sec=127.2
+pages=350000 sec=129.7
+pages=400000 sec=132.2
+pages=450000 sec=134.2
+pages=500000 sec=136.1
+elapsed=137.34 root=33 missing=0 leaves=108863187 five=10925506 vcf=82996917 vct=14940764

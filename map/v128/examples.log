@@ -1,0 +1,5 @@
+parents=515806 edges=109406886 links=543699
+page=424 white=h7 move=j8 path=h8 f5 i9 h7 j8 cap=33
+page=133135 white=h7 move=i8 path=h8 f5 i9 f4 g9 f6 f7 i8 h7 cap=17
+page=133135 white=c6 move=g8 path=h8 f5 i9 f4 g9 f6 f7 j13 h9 cap=19
+paths=4741 exception_pass_to17=0 most_restored=0

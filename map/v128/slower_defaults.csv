@@ -1,0 +1,4 @@
+group,page,white_ply,black_stones,white_stones,default_white,default_black,default_total,ordinary_white,ordinary_black,ordinary_total,slower_by
+game_best,133135,8,g7h8g9i10,j10k10l10,c6,g8,19,h7,i8,17,2
+any_real_best,133135,8,g7h8g9i10,j10k10l10,c6,g8,19,h7,i8,17,2
+assigned_best,133135,8,g7h8g9i10,j10k10l10,a1,i7,19,h7,i8,17,2
