@@ -1,0 +1,21 @@
+parents=423946 edges=89756472 links=452540
+eligible=8860
+CPU: performance mask 0xffff (16/20 logical CPUs), workers on performance cores 5/5
+checked=500 closed=369 expanded=369 reused=0 open=131
+checked=1000 closed=702 expanded=702 reused=0 open=298
+checked=1500 closed=971 expanded=971 reused=0 open=529
+checked=2000 closed=1174 expanded=1174 reused=0 open=826
+checked=2500 closed=1458 expanded=1458 reused=0 open=1042
+checked=3000 closed=1654 expanded=1654 reused=0 open=1346
+checked=3500 closed=1945 expanded=1945 reused=0 open=1555
+checked=4000 closed=2101 expanded=2101 reused=0 open=1899
+checked=4500 closed=2450 expanded=2450 reused=0 open=2050
+checked=5000 closed=2620 expanded=2620 reused=0 open=2380
+checked=5500 closed=2911 expanded=2911 reused=0 open=2589
+checked=6000 closed=3185 expanded=3185 reused=0 open=2815
+checked=6500 closed=3325 expanded=3325 reused=0 open=3175
+checked=7000 closed=3473 expanded=3473 reused=0 open=3527
+checked=7500 closed=3590 expanded=3590 reused=0 open=3910
+checked=8000 closed=3677 expanded=3677 reused=0 open=4323
+checked=8500 closed=3877 expanded=3877 reused=0 open=4623
+checked=8860 closed=3910 expanded=3910 reused=0 open=4950

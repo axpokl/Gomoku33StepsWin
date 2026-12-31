@@ -1,0 +1,165 @@
+{
+  "time": "2026-12-31T22:34:35",
+  "tasks": 25167,
+  "admitted": 14565,
+  "unchanged_black": 13732,
+  "changed_black": 833,
+  "remaining": 10602,
+  "search": 8860,
+  "recheck": 112,
+  "engine_wait": 1622,
+  "engine_unconfirmed": 8,
+  "complete_parents": 4051,
+  "white2_bound_count": 0,
+  "root_closed": false
+}
+{
+  "time": "2026-12-31T22:36:49",
+  "tasks": 25167,
+  "admitted": 14629,
+  "unchanged_black": 13796,
+  "changed_black": 833,
+  "remaining": 10538,
+  "search": 4950,
+  "recheck": 118,
+  "engine_wait": 5462,
+  "engine_unconfirmed": 8,
+  "complete_parents": 4086,
+  "white2_bound_count": 0,
+  "root_closed": false
+}
+{
+  "time": "2026-12-31T22:42:42",
+  "tasks": 25167,
+  "admitted": 15129,
+  "unchanged_black": 14296,
+  "changed_black": 833,
+  "remaining": 10038,
+  "search": 4950,
+  "recheck": 118,
+  "engine_wait": 4962,
+  "engine_unconfirmed": 8,
+  "complete_parents": 4273,
+  "white2_bound_count": 0,
+  "root_closed": false
+}
+{
+  "time": "2026-12-31T22:48:36",
+  "tasks": 25167,
+  "admitted": 15428,
+  "unchanged_black": 14595,
+  "changed_black": 833,
+  "remaining": 9739,
+  "search": 4950,
+  "recheck": 118,
+  "engine_wait": 4663,
+  "engine_unconfirmed": 8,
+  "complete_parents": 4357,
+  "white2_bound_count": 0,
+  "root_closed": false
+}
+{
+  "time": "2026-12-31T22:54:29",
+  "tasks": 25167,
+  "admitted": 15837,
+  "unchanged_black": 15004,
+  "changed_black": 833,
+  "remaining": 9330,
+  "search": 4950,
+  "recheck": 118,
+  "engine_wait": 4254,
+  "engine_unconfirmed": 8,
+  "complete_parents": 4419,
+  "white2_bound_count": 0,
+  "root_closed": false
+}
+{
+  "time": "2026-12-31T23:00:22",
+  "tasks": 25167,
+  "admitted": 16187,
+  "unchanged_black": 15354,
+  "changed_black": 833,
+  "remaining": 8980,
+  "search": 4950,
+  "recheck": 118,
+  "engine_wait": 3904,
+  "engine_unconfirmed": 8,
+  "complete_parents": 4441,
+  "white2_bound_count": 0,
+  "root_closed": false
+}
+{
+  "time": "2026-12-31T23:06:16",
+  "tasks": 25167,
+  "admitted": 16430,
+  "unchanged_black": 15597,
+  "changed_black": 833,
+  "remaining": 8737,
+  "search": 4950,
+  "recheck": 118,
+  "engine_wait": 3661,
+  "engine_unconfirmed": 8,
+  "complete_parents": 4454,
+  "white2_bound_count": 0,
+  "root_closed": false
+}
+{
+  "time": "2026-12-31T23:12:09",
+  "tasks": 25167,
+  "admitted": 16599,
+  "unchanged_black": 15766,
+  "changed_black": 833,
+  "remaining": 8568,
+  "search": 4950,
+  "recheck": 118,
+  "engine_wait": 3492,
+  "engine_unconfirmed": 8,
+  "complete_parents": 4485,
+  "white2_bound_count": 0,
+  "root_closed": false
+}
+{
+  "time": "2026-12-31T23:18:03",
+  "tasks": 25167,
+  "admitted": 16870,
+  "unchanged_black": 16037,
+  "changed_black": 833,
+  "remaining": 8297,
+  "search": 4950,
+  "recheck": 118,
+  "engine_wait": 3221,
+  "engine_unconfirmed": 8,
+  "complete_parents": 4588,
+  "white2_bound_count": 0,
+  "root_closed": false
+}
+{
+  "time": "2026-12-31T23:23:57",
+  "tasks": 25167,
+  "admitted": 17177,
+  "unchanged_black": 16344,
+  "changed_black": 833,
+  "remaining": 7990,
+  "search": 4950,
+  "recheck": 118,
+  "engine_wait": 2914,
+  "engine_unconfirmed": 8,
+  "complete_parents": 4677,
+  "white2_bound_count": 0,
+  "root_closed": false
+}
+{
+  "time": "2026-12-31T23:29:51",
+  "tasks": 25167,
+  "admitted": 17369,
+  "unchanged_black": 16536,
+  "changed_black": 833,
+  "remaining": 7798,
+  "search": 4950,
+  "recheck": 118,
+  "engine_wait": 2721,
+  "engine_unconfirmed": 9,
+  "complete_parents": 4746,
+  "white2_bound_count": 0,
+  "root_closed": false
+}

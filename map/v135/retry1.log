@@ -1,0 +1,3 @@
+batches=12500 unique=169570
+CPU: performance mask 0xffff (16/20 logical CPUs), workers on performance cores 4/4
+complete=12480 moves=187332 unique_passed=169567 five=8720 excluded=20

@@ -1,0 +1,17 @@
+--smoke exit=0 ms=1272
+--preview exit=0 ms=492
+--preview-black exit=0 ms=449
+--preview-duel exit=0 ms=443
+--preview-duel-white exit=0 ms=485
+--preview-main exit=0 ms=463
+--preview-e5 exit=0 ms=514
+--preview-g7 exit=0 ms=495
+--preview-filter exit=0 ms=464
+--preview-short exit=0 ms=501
+--preview-h7 exit=0 ms=443
+--preview-outer exit=0 ms=507
+--preview-outer-main exit=0 ms=479
+--bench exit=0 ms=496
+--bench exit=0 ms=503
+--bench exit=0 ms=496
+confirmed=224 photo=216

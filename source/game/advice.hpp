@@ -1,4 +1,4 @@
-struct Hint{int cap=0,rank=0,kind=0,black=-1,matches=0,nodes=0,estimate=0,other=-1;};
+﻿struct Hint{int cap=0,rank=0,kind=0,black=-1,matches=0,nodes=0,estimate=0,other=-1;};
 Hint hints[225];
 State replies[225];
 #include "focus126.hpp"
@@ -20,8 +20,8 @@ void classify(){
    auto p=book.page(s.parent);
    for(int w=0;w<225;w++)if(p.cap[w]&&view.covered(s.parent,w)){
     int z=s.frame[w];auto&h=hints[z];
-    // A newly shortened proof does not inherit a slower plan's coverage.
-    matches[z]=h.black==s.frame[p.move[w]]&&h.cap==p.cap[w];
+    // The same certified reply remains usable when its continuation is shortened.
+    matches[z]=h.black==s.frame[p.move[w]]&&h.cap<=p.cap[w];
    }
   }else if(!s.trace.empty()){
    // Inside a tactical certificate use its actual fallback, never the
@@ -39,17 +39,26 @@ void classify(){
    }
    for(int z=0;z<225;z++)if(matches[z]&&freq[hints[z].black]<2)matches[z]=0;
   }
+  // H8 has no verified shared PASS. Filter supplementary opening
+  // points by the 52 original defenses without changing the proof mask.
   auto frames=panel::framesOf(s);
   for(int z=0;z<225;z++)if(hints[z].cap&&!matches[z])
    for(int t:frames)focus.show[transform(t,z)]=1;
  }
  for(int w=0;w<225;w++)if(hints[w].cap){
   if(!focus.show[w]){focus.matches[w]=1;focus.covered++;}
-  focus.shown+=focus.recorded?legacy[w]:focus.show[w];
+  focus.shown+=focus.recorded?legacy[w]&&!focus.matches[w]:focus.show[w];
  }
 }
+bool openingFilter(){
+ return game().ply()==1&&game().board[112]==1&&!focus.recorded;
+}
 bool visible(int z){
- return hints[z].cap&&overlay&&(overlay==1||(focus.recorded?legacy[z]:focus.show[z]));
+ if(overlay==2&&openingFilter()){
+  int x=abs(z%15-7),y=abs(z/15-7);
+  return hints[z].cap&&!focus.matches[z]&&((x<=3&&y<=3)||(x+y==4&&x*y==0));
+ }
+ return hints[z].cap&&overlay&&(overlay==1||(!focus.matches[z]&&(focus.recorded?legacy[z]:focus.show[z])));
 }
 }
 

@@ -2,8 +2,8 @@
 #define LIVE_ADVICE
 #include "engine.hpp"
 #include "published.hpp"
-#include "../v132/shortcuts.hpp"
-#include "../../map/v132/release.hpp"
+#include "../v134/shortcuts.hpp"
+#include "../../map/v134/release.hpp"
 #include <map>
 #include <gdiplus.h>
 #include <windowsx.h>
@@ -194,7 +194,7 @@ struct Painter{
   if(!duel::active()&&recommended>=0&&!(ply%2)){
    circle(457,39,6,0x363C3C);text((s.in?L"唯一黑招  ":L"Rapfi 建议  ")+coordName(recommended),471,38,15,Ink,true);
   }
-  text(s.in?L"谱内对局  ·  v132":L"自由对弈  ·  v132",740,38,16,Ink,true,2);
+  text(s.in?L"谱内对局  ·  v134":L"自由对弈  ·  v134",740,38,16,Ink,true,2);
   rect(22,78,744,733,theme.grid,18);rect(22,74,744,733,theme.wood,18);
   int peak=0,low=226,printed[225]{};
   const bool whiteTurn=ply%2&&!s.winner&&overlay;
@@ -304,7 +304,7 @@ struct Painter{
    if(s.in&&!s.winner&&ply%2){
     auto&f=display::focus;
     bool history=overlay==2&&f.recorded;
-    metric(802,218,history?L"旧谱记录":L"主要防点",to_wstring(history?f.shown:225-ply-f.covered)+L" / "+to_wstring(225-ply));
+    metric(802,218,history?L"旧谱记录":L"主要防点",to_wstring(history?f.shown:display::openingFilter()?52:225-ply-f.covered)+L" / "+to_wstring(225-ply));
    }else metric(802,218,L"黑棋应手",!s.winner&&s.in&&s.expected>=0?coordName(s.expected):L"—");
    metric(1000,218,L"搜索节点",s.len?to_wstring(s.nodes):L"—");
    metric(802,250,L"算杀长度",s.len?to_wstring(s.len)+L" 手":s.kind==1?L"成五":L"—");
@@ -320,7 +320,7 @@ struct Painter{
   wstring tip=review?L"复盘中，可另走分支或点继续":L"小圆点为候选，悬停看手数和节点";
   if(queued&&scanDone)tip=L"Rapfi 已算 "+to_wstring(scanDone)+L" / "+to_wstring(queued)+L" 类，找到 "+to_wstring(found)+L" 个短杀候选";
   if(s.in&&ply%2&&!s.winner&&overlay==2){
-   tip=display::focus.recorded?L"显示补白前记录，未列出的点仍可落子":L"已隐藏 "+to_wstring(display::focus.covered)+L" 个已验证默认防点，按 H 切换";
+   tip=display::openingFilter()?L"白二主线显示原谱 52 点，按 H 查看全部 224 点":display::focus.recorded?L"显示旧谱中尚需单独处理的防点":L"已隐藏 "+to_wstring(display::focus.covered)+L" 个已验证默认防点，按 H 切换";
   }
   if(s.winner)tip=L"棋局结束，可重玩或回退复盘";
   else if(freeBoard){
@@ -607,18 +607,18 @@ int WINAPI wWinMain(HINSTANCE instance,HINSTANCE,PWSTR args,int show){
  try{
   wchar_t root[4096];DWORD nr=GetModuleFileNameW(nullptr,root,4096);require(nr&&nr<4096);
   wstring folder(root);folder.resize(folder.find_last_of(L"\\/"));
-  if(GetFileAttributesW((folder+L"\\map\\v132\\game.g33p").c_str())!=INVALID_FILE_ATTRIBUTES)SetCurrentDirectoryW(folder.c_str());
+  if(GetFileAttributesW((folder+L"\\map\\v134\\game.g33p").c_str())!=INVALID_FILE_ATTRIBUTES)SetCurrentDirectoryW(folder.c_str());
   GetCurrentDirectoryW(4096,root);SetEnvironmentVariableW(L"GOMOKU_ROOT",root);
   silent=wcsstr(args,L"--smoke")||wcsstr(args,L"--preview")||wcsstr(args,L"--bench");
   ButtonImages images;buttons=&images;
-  openCompactData(book,"map/v132/game.g33p",release132::pages,release132::raw,release132::bytes,release132::hash);
-  tactics::init();shortcuts132::load();bookSearchOrder=shortcuts132::order;
-  defaults127::view.load("map/v132/view.g33f",release132::pages);
+  openCompactData(book,"map/v134/game.g33p",release134::pages,release134::raw,release134::bytes,release134::hash);
+  tactics::init();shortcuts134::load();bookSearchOrder=shortcuts134::order;
+  defaults127::view.load("map/v134/view.g33f",release134::pages);
   readReference();
   if(wcsstr(args,L"--preview")){
    bool black=wcsstr(args,L"--preview-black")!=nullptr;
    human=black?1:0;State s;s.play(112);s.play(97);if(!black)s.play(s.expected);
-   if(wcsstr(args,L"--preview-main")){s=State{};s.play(112);overlay=2;labels=2;reference=true;display::preferOriginal=true;}
+   if(wcsstr(args,L"--preview-main")){s=State{};s.play(112);overlay=2;labels=2;reference=true;}
    if(wcsstr(args,L"--preview-e5")||wcsstr(args,L"--preview-g7")||wcsstr(args,L"--preview-filter")){
     s=State{};s.play(112);s.play(wcsstr(args,L"--preview-e5")?64:96);s.play(s.expected);
     if(wcsstr(args,L"--preview-filter"))overlay=2;
@@ -626,6 +626,10 @@ int WINAPI wWinMain(HINSTANCE instance,HINSTANCE,PWSTR args,int show){
    if(wcsstr(args,L"--preview-h7")){
     human=1;s=State{};for(int z:{112,52,126,80,127,66,94,110,95,139})s.play(z);
     require(s.in&&s.expected==97&&s.cap==17);
+   }
+   if(wcsstr(args,L"--preview-outer")){
+    human=1;s=State{};for(int z:{112,172,96,140,97,156,124,110,125})s.play(z);
+    require(s.in);if(wcsstr(args,L"--preview-outer-main"))overlay=2;
    }
    if(wcsstr(args,L"--preview-short")){
     s=State{};for(int z:{112,52,126,80,127,66,94,110,95})s.play(z);
@@ -646,13 +650,14 @@ int WINAPI wWinMain(HINSTANCE instance,HINSTANCE,PWSTR args,int show){
    if(wcsstr(args,L"--preview-filter"))path=L"source/game/filter.png";
    if(wcsstr(args,L"--preview-short"))path=L"source/game/short.png";
    if(wcsstr(args,L"--preview-h7"))path=L"source/game/h7.png";
+   if(wcsstr(args,L"--preview-outer"))path=overlay==2?L"source/game/outer_main.png":L"source/game/outer.png";
    return image.Save(path,&cls,nullptr)==Ok?0:3;
   }
   WNDCLASSW wc{};wc.hInstance=instance;wc.lpfnWndProc=proc;wc.lpszClassName=L"Tianyuan33";
   wc.hCursor=LoadCursor(nullptr,IDC_ARROW);wc.hIcon=LoadIcon(nullptr,IDI_APPLICATION);RegisterClassW(&wc);
   float k=min(1.2f,min((GetSystemMetrics(SM_CXSCREEN)-70)/float(WIDTH),(GetSystemMetrics(SM_CYSCREEN)-140)/float(HEIGHT)));
   RECT area{0,0,LONG(WIDTH*k),LONG(HEIGHT*k)};AdjustWindowRect(&area,WS_OVERLAPPEDWINDOW,TRUE);
-  window=CreateWindowW(wc.lpszClassName,L"五子棋33步必胜  ·  v132",WS_OVERLAPPEDWINDOW,CW_USEDEFAULT,CW_USEDEFAULT,area.right-area.left,area.bottom-area.top,nullptr,menuBar(),instance,nullptr);
+  window=CreateWindowW(wc.lpszClassName,L"五子棋33步必胜  ·  v134",WS_OVERLAPPEDWINDOW,CW_USEDEFAULT,CW_USEDEFAULT,area.right-area.left,area.bottom-area.top,nullptr,menuBar(),instance,nullptr);
   require(window);resetGame();
   if(wcsstr(args,L"--smoke")){
    require(game().ply()==1&&overlay==1&&recommended>=0&&hints[recommended].cap==33);
@@ -660,7 +665,7 @@ int WINAPI wWinMain(HINSTANCE instance,HINSTANCE,PWSTR args,int show){
    require(shown()==224&&!display::focus.recorded&&defaults127::view.ready);
    {
     const auto openingPage=book.page(0);
-    ofstream log("map/v132/game_openings.csv");
+    ofstream log("map/v134/game_openings.csv");
     log<<"point,book_total,shown_total,black3,remaining\n";
     for(int w=0;w<225;w++)if(w!=112){
      int cap=hints[w].cap,m=hints[w].black;
@@ -670,7 +675,7 @@ int WINAPI wWinMain(HINSTANCE instance,HINSTANCE,PWSTR args,int show){
     log.close();require(log.good());
    }
    {
-    ofstream test("map/v132/ui_checks.csv");test<<"white2,black3,full,main,default,legacy,a1_main,i9_main,vc5,vcf,vct,max_total\n";
+    ofstream test("map/v134/ui_checks.csv");test<<"white2,black3,full,main,default,legacy,a1_main,i9_main,vc5,vcf,vct,max_total\n";
     for(int w:{64,96}){
      State op;op.play(112);op.play(w);op.play(op.expected);
      trail.back()=op;analyze();require(shown()==222);
@@ -689,7 +694,7 @@ int WINAPI wWinMain(HINSTANCE instance,HINSTANCE,PWSTR args,int show){
     require(test.good());
     // The photographed H4 line must be playable, including the old off-book E10.
     State sample;
-    ofstream example("map/v132/example.csv");
+    ofstream example("map/v134/example.csv");
     example<<"ply,move,total,remaining\n";
     for(int m:{112,52,126,80,127,66,94,110,95,139,97}){
      if(m==139){
@@ -701,7 +706,7 @@ int WINAPI wWinMain(HINSTANCE instance,HINSTANCE,PWSTR args,int show){
     }
     require(sample.cap<=17&&sample.ply()==11&&sample.parent>=0);
     const auto next=book.page(sample.parent);
-    ofstream responses("map/v132/h7_replies.csv");
+    ofstream responses("map/v134/h7_replies.csv");
     responses<<"white12,black13,cap\n";
     int tested=0;
     for(int w=0;w<225;w++)if(!sample.board[w]){
@@ -712,9 +717,18 @@ int WINAPI wWinMain(HINSTANCE instance,HINSTANCE,PWSTR args,int show){
      responses<<char('a'+w%15)<<1+w/15<<","<<char('a'+m%15)<<1+m/15<<","<<int(next.cap[x])<<"\n";tested++;
     }
     require(tested==214&&example&&responses);
+    State photo;for(int z:{112,172,96,140,97,156,124,110,125})photo.play(z);
+    require(photo.in);trail.back()=photo;analyze();require(shown()==216);
+    ofstream distribution("map/v134/all_white10.csv");distribution<<"point,move,cap,remaining,main,default"<<endl;
+    action(21);require(shown()<216);
+    for(int z=0;z<225;z++)if(hints[z].cap){
+     require(!display::focus.matches[z]||!display::visible(z));
+     auto&a=hints[z];distribution<<char('a'+z%15)<<1+z/15<<","<<char('a'+a.black%15)<<1+a.black/15<<","<<a.cap<<","<<moveNumber(2,a.cap,9)<<","<<display::visible(z)<<","<<int(display::focus.matches[z])<<endl;
+    }
+    action(21);action(21);require(shown()==216);
     State home;home.play(112);trail.back()=home;analyze();
    }
-   action(21);require(overlay==2&&!display::focus.recorded);
+   action(21);require(overlay==2&&!display::focus.recorded&&shown()==52);
    action(47);require(display::focus.recorded&&shown()==52);
    for(int z=0;z<225;z++){
     int x=abs(z%15-7),y=abs(z/15-7);
@@ -724,7 +738,7 @@ int WINAPI wWinMain(HINSTANCE instance,HINSTANCE,PWSTR args,int show){
    require(!display::visible(17)&&hints[17].cap&&display::visible(52)&&display::visible(64));
    require(oldTarget[52]==21&&oldTarget[64]==21);
    SendMessageW(window,WM_KEYDOWN,'S',0);require(shown()==52);
-   action(47);require(!display::focus.recorded&&shown()==224-display::focus.covered);
+   action(47);require(!display::focus.recorded&&shown()==52);
    action(21);require(shown()==0);action(21);
    require(overlay==1&&shown()==224);
    action(38);require(human==1&&review&&game().ply()==1);action(38);require(human==2&&game().ply()==1);action(38);require(human==0&&!review&&game().ply()==1);
@@ -751,11 +765,11 @@ int WINAPI wWinMain(HINSTANCE instance,HINSTANCE,PWSTR args,int show){
    action(39);action(21);require(overlay==2);
    require(!display::focus.recorded&&shown()<222&&shown()>0);
    require(display::visible(128)&&!display::visible(0));
-   action(47);require(display::focus.recorded&&shown()==70&&display::visible(0)&&!display::visible(128));
+   action(47);require(display::focus.recorded&&shown()<70&&!display::visible(0)&&!display::visible(128));
    action(47);require(!display::focus.recorded&&shown()<222&&shown()>0);
    for(int w=0;w<225;w++)if(hints[w].cap&&!display::visible(w)){
     int x=game().local(w);auto p=book.page(game().parent);
-    require(defaults127::view.covered(game().parent,x)&&game().frame[p.move[x]]==hints[w].black&&p.cap[x]==hints[w].cap);
+    require(defaults127::view.covered(game().parent,x)&&game().frame[p.move[x]]==hints[w].black&&p.cap[x]>=hints[w].cap);
    }
    for(int t:panel::framesOf(game()))for(int z=0;z<225;z++)require(display::visible(z)==display::visible(transform(t,z)));
    action(21);require(!overlay);action(21);require(overlay==1&&labels==2);
