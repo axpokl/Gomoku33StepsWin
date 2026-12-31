@@ -1,0 +1,11 @@
+parents=426579 edges=90318702 links=455245
+wl_rows=1219272 usable=129777
+tasks=3324
+CPU: performance mask 0xffff (16/20 logical CPUs), workers on performance cores 15/15
+searched=500 success=142
+searched=1000 success=184
+searched=1500 success=288
+searched=2000 success=462
+searched=2500 success=482
+searched=3000 success=488
+searched=3324 success=494
