@@ -1,0 +1,17 @@
+workers=14 performance_mask=ffff
+white=28 pages=228 shared=44905 missing=0 hints=0 seconds=0.02
+white=26 pages=1256 shared=249373 missing=0 hints=0 seconds=0.10
+white=24 pages=4133 shared=828970 missing=0 hints=6 seconds=0.45
+white=22 pages=15253 shared=3092636 missing=0 hints=102 seconds=1.32
+white=20 pages=27754 shared=5678549 missing=0 hints=1964 seconds=3.13
+white=18 pages=44018 shared=9087861 missing=0 hints=3866 seconds=6.01
+white=16 pages=64736 shared=13474422 missing=0 hints=10066 seconds=11.33
+white=14 pages=99705 shared=20965109 missing=0 hints=43265 seconds=19.79
+white=12 pages=97811 shared=20773533 missing=0 hints=242254 seconds=43.68
+white=10 pages=50493 shared=10771620 missing=0 hints=2497316 seconds=118.82
+white=8 pages=14782 shared=3189534 missing=0 hints=179492 seconds=131.08
+white=6 pages=6374 shared=1381880 missing=0 hints=1038474 seconds=156.92
+white=4 pages=35 shared=6533 missing=0 hints=0 seconds=156.99
+white=2 pages=1 shared=0 missing=0 hints=0 seconds=157.01
+total=90318702 default=89544925 same=89130499 missing=0
+all_shared=81927 no_shared=1 shared_slower=2 pass_slower=0

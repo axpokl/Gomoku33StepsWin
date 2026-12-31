@@ -5,15 +5,16 @@ State replies[225];
 #include "defaults127.hpp"
 namespace display {
 focus126::Selection focus;
-bool preferOriginal=true;
+bool preferOriginal=false;
+focus126::Grid legacy{};
 void classify(){
  auto&s=game();focus126::load();focus={};
  focus126::Grid board{},matches{};
  for(int w=0;w<225;w++)board[w]=s.board[w];
  auto old=focus126::original.find(board);
  focus.recorded=preferOriginal&&old!=focus126::original.end();
- if(focus.recorded)focus.show=old->second;
- else{
+ legacy=focus.recorded?old->second:focus126::Grid{};
+ {
   if(s.parent>=0){
    auto&view=defaults127::view;view.load();
    auto p=book.page(s.parent);
@@ -43,12 +44,12 @@ void classify(){
    for(int t:frames)focus.show[transform(t,z)]=1;
  }
  for(int w=0;w<225;w++)if(hints[w].cap){
-  if(!focus.recorded&&!focus.show[w]){focus.matches[w]=1;focus.covered++;}
-  focus.shown+=focus.show[w];
+  if(!focus.show[w]){focus.matches[w]=1;focus.covered++;}
+  focus.shown+=focus.recorded?legacy[w]:focus.show[w];
  }
 }
 bool visible(int z){
- return hints[z].cap&&overlay&&(overlay==1||focus.show[z]);
+ return hints[z].cap&&overlay&&(overlay==1||(focus.recorded?legacy[z]:focus.show[z]));
 }
 }
 

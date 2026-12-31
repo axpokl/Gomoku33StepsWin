@@ -1,0 +1,16 @@
+map/v132/checkgame.exe --bench exit=0 ms=984
+map/v132/checkgame.exe --smoke exit=0 ms=913
+verified=224 improved=16 regressions=0
+五子棋33步必胜.exe --bench exit=0 ms=549
+五子棋33步必胜.exe --smoke exit=0 ms=931
+五子棋33步必胜.exe --preview exit=0 ms=490
+五子棋33步必胜.exe --preview-black exit=0 ms=433
+五子棋33步必胜.exe --preview-main exit=0 ms=460
+五子棋33步必胜.exe --preview-e5 exit=0 ms=485
+五子棋33步必胜.exe --preview-g7 exit=0 ms=490
+五子棋33步必胜.exe --preview-filter exit=0 ms=452
+五子棋33步必胜.exe --preview-short exit=0 ms=492
+五子棋33步必胜.exe --preview-h7 exit=0 ms=433
+五子棋33步必胜.exe --preview-duel exit=0 ms=435
+五子棋33步必胜.exe --preview-duel-white exit=0 ms=472
+verified=224 improved=16 regressions=0

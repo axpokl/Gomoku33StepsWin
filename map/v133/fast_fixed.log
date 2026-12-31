@@ -1,0 +1,9 @@
+batches=43486 unique=41243
+CPU: performance mask 0xffff (16/20 logical CPUs), workers on performance cores 15/18
+checked=8000 passed=8000 pending=0 sec=45.1
+checked=16000 passed=16000 pending=0 sec=83.6
+checked=24000 passed=24000 pending=0 sec=122.0
+checked=32000 passed=32000 pending=0 sec=160.5
+checked=40000 passed=40000 pending=0 sec=197.0
+checked=41243 passed=41243 pending=0 sec=200.8
+complete=43486 moves=43486 unique_passed=41243 five=897 excluded=0

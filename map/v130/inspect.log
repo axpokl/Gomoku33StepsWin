@@ -1,0 +1,12 @@
+parents=438438 edges=92829520 links=462220
+origin=h4 id=1 ply=3 cap=33 target=31 children=7 pages=103 leaves=25 target=29 children=10 pages=217 leaves=467 target=27 children=13 pages=531 leaves=1860 target=25 children=20 pages=1791 leaves=5837 
+origin=e5 id=98 ply=3 cap=33 target=31 children=10 pages=63 leaves=11 target=29 children=15 pages=131 leaves=41 target=27 children=23 pages=276 leaves=95 target=25 children=25 pages=556 leaves=482 
+origin=f5 id=424 ply=3 cap=33 target=31 children=16 pages=305 leaves=1057 target=29 children=25 pages=637 leaves=3382 target=27 children=28 pages=1713 leaves=7631 target=25 children=35 pages=3855 leaves=24074 
+origin=h6 id=997 ply=3 cap=33 target=31 children=10 pages=456 leaves=288 target=29 children=25 pages=776 leaves=11517 target=27 children=33 pages=1231 leaves=27429 target=25 children=41 pages=2227 leaves=50229 
+origin=g5 id=465 ply=3 cap=33 target=31 children=13 pages=175 leaves=63 target=29 children=19 pages=299 leaves=1348 target=27 children=28 pages=515 leaves=5007 target=25 children=37 pages=1838 leaves=9624 
+origin=f6 id=652 ply=3 cap=33 target=31 children=13 pages=193 leaves=247 target=29 children=20 pages=335 leaves=1869 target=27 children=26 pages=568 leaves=3785 target=25 children=36 pages=2428 leaves=7567 
+origin=g6 id=826 ply=3 cap=33 target=31 children=14 pages=686 leaves=845 target=29 children=25 pages=1319 leaves=19131 target=27 children=32 pages=2828 leaves=43871 target=25 children=40 pages=4566 leaves=118299 
+origin=h5 id=557 ply=3 cap=33 target=31 children=12 pages=152 leaves=55 target=29 children=18 pages=413 leaves=1202 target=27 children=25 pages=747 leaves=4772 target=25 children=30 pages=1348 leaves=9606 
+origin=h7 id=1977 ply=3 cap=33 target=31 children=36 pages=7334 leaves=8116 target=29 children=109 pages=14257 leaves=89429 target=27 children=113 pages=22378 leaves=348728 target=25 children=123 pages=35829 leaves=782249 
+origin=h7 id=131416 ply=5 cap=33 target=31 children=1 pages=18 leaves=5 target=29 children=1 pages=32 leaves=603 target=27 children=2 pages=68 leaves=839 target=25 children=6 pages=161 leaves=2091 
+origin=i8 id=134056 ply=5 cap=29 target=27 children=1 pages=7 leaves=4 target=25 children=3 pages=19 leaves=51 target=23 children=6 pages=34 leaves=64 target=21 children=8 pages=39 leaves=284 

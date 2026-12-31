@@ -1,5 +1,5 @@
 #pragma once
-#include "../v129/base.hpp"
+#include "base.hpp"
 const string folder130="map/v130/";
 #define ROUTES_CHECK
 const string resultsDir="map/v130/";
@@ -11,23 +11,26 @@ void recover(){}
 #undef main
 
 struct Farm{
- int n;
+ int n;thread wake;atomic<bool> quit{false};
  Farm(int threads=18):n(threads){
-  group=CreateJobObjectA(nullptr,nullptr);require(group);
+  timeBeginPeriod(1);group=CreateJobObjectA(nullptr,nullptr);require(group);
   JOBOBJECT_EXTENDED_LIMIT_INFORMATION info{};info.BasicLimitInformation.LimitFlags=JOB_OBJECT_LIMIT_KILL_ON_JOB_CLOSE;
   require(SetInformationJobObject(group,JobObjectExtendedLimitInformation,&info,sizeof info));
   for(int i=0;i<n;i++){launch(engines+i);prefer_rapfi84(engines[i].process,i,n);}
+  wake=thread([&]{while(!quit){Sleep(5);for(int i=0;i<n;i++)if(waiting[i]>0&&waiting[i]++>2){DWORD w;WriteFile(engines[i].pipe,"ABOUT\n",6,&w,NULL);}}});
  }
  ~Farm(){
+  quit=true;wake.join();
   for(int i=0;i<n;i++){fputs("END\n",engines[i].in);fclose(engines[i].in);WaitForSingleObject(engines[i].process,3000);CloseHandle(engines[i].process);fclose(engines[i].out);}
-  CloseHandle(group);
+  CloseHandle(group);timeEndPeriod(1);
  }
 };
 struct Choice{int m=-1,total=0,depth=0;};
 Choice mate(Engine&e,const Board&b,int ply,int cap,int budget,int frame=0){
  bool white=ply%2;
+ int k=int(&e-engines);Sleep(1);waiting[k]=1;
  char sync[8192];fputs("ABOUT\n",e.in);fflush(e.in);
- do{require(fgets(sync,sizeof(sync),e.out));}while(!strstr(sync,"name="));
+ do{require(fgets(sync,sizeof(sync),e.out));}while(!strstr(sync,"name="));waiting[k]=0;
  fprintf(e.in,"INFO max_moves %d\nINFO max_node %d\nINFO time_left 50000000\nBOARD\n",cap,budget);
  int next[2]{};
  for(int n=0;n<ply;n++){

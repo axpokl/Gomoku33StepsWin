@@ -1,0 +1,18 @@
+parents=438043 edges=92747764 links=461995
+wl_rows=1219272 usable=129777
+CPU: performance mask 0xffff (16/20 logical CPUs), workers on performance cores 8/8
+tasks=14
+done=1 success=1 entries=4778 last=g5/j8 ok=1
+done=2 success=2 entries=8271 last=h4/g4 ok=1
+done=3 success=2 entries=8271 last=h5/j7 ok=0
+done=4 success=3 entries=15053 last=f6/f5 ok=1
+done=5 success=4 entries=26067 last=e5/d6 ok=1
+done=6 success=5 entries=37081 last=e5/f4 ok=1
+done=7 success=5 entries=37081 last=g6/e8 ok=0
+done=8 success=6 entries=39156 last=a2/h10 ok=1
+done=9 success=7 entries=50390 last=b3/d14 ok=1
+done=10 success=7 entries=50390 last=h6/j8 ok=0
+done=11 success=7 entries=50390 last=g6/f7 ok=0
+done=12 success=7 entries=50390 last=g7/h9 ok=0
+done=13 success=7 entries=50390 last=h6/i7 ok=0
+done=14 success=8 entries=69157 last=b3/e14 ok=1

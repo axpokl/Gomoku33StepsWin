@@ -1,0 +1,70 @@
+parents=438043 edges=92747764 links=461995
+wl_rows=1219272 usable=129777
+CPU: performance mask 0xffff (16/20 logical CPUs), workers on performance cores 15/15
+white2=h5 cap=33 goal=27 page=557
+white2=h6 cap=33 goal=29 page=997
+white2=g6 cap=33 goal=29 page=826
+white2=e5 cap=29 goal=21 page=98
+white2=h4 cap=31 goal=21 page=1
+white2=g7 cap=33 goal=33 page=1080
+white2=h7 cap=33 goal=31 page=1977
+white2=g5 cap=31 goal=27 page=465
+white2=f5 cap=31 goal=25 page=424
+white2=f6 cap=31 goal=25 page=652
+white2=a1 cap=25 goal=0 page=2999997
+white2=b3 cap=33 goal=0 page=130018
+white2=h1 cap=33 goal=0 page=130017
+white2=a2 cap=33 goal=0 page=130016
+tasks=473
+done=10 success=10 entries=10 last=siblings/j1 ok=1
+done=20 success=20 entries=20 last=siblings/e2 ok=1
+done=30 success=30 entries=30 last=siblings/o2 ok=1
+done=40 success=40 entries=40 last=siblings/j3 ok=1
+done=50 success=50 entries=50 last=siblings/f4 ok=1
+done=60 success=60 entries=60 last=siblings/h5 ok=1
+done=70 success=70 entries=70 last=siblings/n6 ok=1
+done=80 success=80 entries=80 last=siblings/k7 ok=1
+done=90 success=90 entries=90 last=siblings/n9 ok=1
+done=100 success=100 entries=105 last=siblings/k10 ok=1
+done=110 success=110 entries=124 last=siblings/m12 ok=1
+done=120 success=120 entries=134 last=siblings/d14 ok=1
+done=130 success=130 entries=144 last=siblings/c15 ok=1
+done=140 success=140 entries=154 last=siblings/m15 ok=1
+example fixed_h7=17 original=0
+done=144 success=144 entries=580 last=example/j11 ok=1
+done=145 success=145 entries=1394 last=g7/i9 ok=1
+done=150 success=150 entries=2872 last=siblings/j7 ok=1
+done=160 success=160 entries=14085 last=e5/g5 ok=1
+done=170 success=169 entries=25082 last=h4/f6 ok=1
+done=180 success=174 entries=30580 last=h7/e8 ok=0
+done=181 success=174 entries=30580 last=g7/h9 ok=0
+done=190 success=180 entries=34084 last=h7/f9 ok=1
+done=200 success=189 entries=44500 last=h7/j12 ok=1
+done=210 success=197 entries=52522 last=e5/d6 ok=0
+done=220 success=205 entries=57078 last=f5/f2 ok=1
+done=230 success=213 entries=64510 last=f5/f8 ok=1
+done=240 success=221 entries=85454 last=f5/i7 ok=0
+done=250 success=228 entries=93507 last=f6/h9 ok=1
+done=260 success=237 entries=100960 last=f6/h7 ok=1
+done=270 success=241 entries=104302 last=h5/g4 ok=0
+done=280 success=244 entries=108201 last=h5/g10 ok=1
+done=290 success=244 entries=108201 last=h5/j3 ok=0
+done=300 success=250 entries=122957 last=h6/g7 ok=1
+done=310 success=254 entries=126559 last=h6/g6 ok=0
+done=320 success=258 entries=143233 last=g6/g5 ok=1
+done=330 success=260 entries=150667 last=e5/e7 ok=0
+done=340 success=262 entries=156620 last=e5/h5 ok=0
+done=350 success=262 entries=156620 last=e5/g3 ok=0
+done=360 success=264 entries=160700 last=h4/h7 ok=0
+done=370 success=264 entries=160700 last=g7/l4 ok=0
+done=380 success=267 entries=170292 last=h7/e8 ok=0
+done=390 success=273 entries=186171 last=g7/f10 ok=1
+done=400 success=279 entries=198956 last=h7/e9 ok=1
+done=410 success=282 entries=206789 last=g5/e5 ok=0
+done=420 success=284 entries=213793 last=f5/g7 ok=0
+done=430 success=286 entries=226453 last=f6/d6 ok=1
+done=440 success=294 entries=247439 last=f6/f10 ok=1
+done=450 success=302 entries=256703 last=b3/g8 ok=1
+done=460 success=310 entries=265265 last=h1/o10 ok=1
+done=470 success=318 entries=279534 last=a1/n14 ok=1
+done=473 success=319 entries=281019 last=b3/e14 ok=0

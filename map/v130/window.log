@@ -1,0 +1,9 @@
+map/v130/checkgame.exe --bench exit=0 ms=933
+map/v130/checkgame.exe --smoke exit=0 ms=907
+verified=224 improved=28 regressions=0
+五子棋33步必胜.exe --bench exit=0 ms=851
+五子棋33步必胜.exe --smoke exit=0 ms=908
+verified=224 improved=28 regressions=0
+五子棋33步必胜.exe --preview exit=0 ms=539
+五子棋33步必胜.exe --preview-black exit=0 ms=438
+五子棋33步必胜.exe --preview-main exit=0 ms=457

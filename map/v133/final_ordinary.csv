@@ -1,0 +1,4 @@
+page,white_ply,ordinary_min,pass,pass_move,pass_anchor,pass_hits,shared_min,reason
+133135,8,17,17,i8,f7,1,19,slower
+131864,8,17,17,f10,j10,1,19,slower
+0,2,23,23,g7,a1,1,99,none

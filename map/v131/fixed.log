@@ -1,0 +1,32 @@
+batches=988 unique=225986
+CPU: performance mask 0xffff (16/20 logical CPUs), workers on performance cores 15/18
+checked=8000 passed=8000 pending=0 sec=38.5
+checked=16000 passed=16000 pending=0 sec=74.2
+checked=24000 passed=24000 pending=0 sec=109.2
+checked=32000 passed=32000 pending=0 sec=142.8
+checked=40000 passed=40000 pending=0 sec=179.5
+checked=48000 passed=48000 pending=0 sec=213.1
+checked=56000 passed=56000 pending=0 sec=249.8
+checked=64000 passed=64000 pending=0 sec=286.5
+checked=72000 passed=72000 pending=0 sec=324.3
+checked=80000 passed=80000 pending=0 sec=360.9
+checked=88000 passed=88000 pending=0 sec=396.5
+checked=96000 passed=96000 pending=0 sec=434.9
+checked=104000 passed=104000 pending=0 sec=471.4
+checked=112000 passed=112000 pending=0 sec=508.7
+checked=120000 passed=120000 pending=0 sec=547.1
+checked=128000 passed=128000 pending=0 sec=584.2
+checked=136000 passed=136000 pending=0 sec=621.4
+checked=144000 passed=144000 pending=0 sec=658.8
+checked=152000 passed=152000 pending=0 sec=695.0
+checked=160000 passed=160000 pending=0 sec=731.6
+checked=168000 passed=168000 pending=0 sec=767.2
+checked=176000 passed=176000 pending=0 sec=803.8
+checked=184000 passed=184000 pending=0 sec=842.6
+checked=192000 passed=192000 pending=0 sec=878.0
+checked=200000 passed=200000 pending=0 sec=916.1
+checked=208000 passed=208000 pending=0 sec=953.2
+checked=216000 passed=216000 pending=0 sec=989.8
+checked=224000 passed=224000 pending=0 sec=1028.4
+checked=225986 passed=225986 pending=0 sec=1038.2
+complete=988 moves=281019 unique_passed=225986 five=11564 excluded=0

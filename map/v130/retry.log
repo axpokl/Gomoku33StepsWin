@@ -1,0 +1,11 @@
+parents=438438 edges=92829520 links=462220
+CPU: performance mask 0xffff (16/20 logical CPUs), workers on performance cores 9/9
+done=1 successes=1 proposed=407 label=f5 white=f6 target=31 result=1
+done=2 successes=2 proposed=3723 label=h6 white=f10 target=31 result=1
+done=3 successes=3 proposed=9940 label=f5 white=h7 target=27 result=1
+done=4 successes=3 proposed=9940 label=g6 white=f7 target=31 result=0
+done=5 successes=3 proposed=9940 label=h5 white=j7 target=31 result=0
+done=6 successes=3 proposed=9940 label=g6 white=e8 target=31 result=0
+done=7 successes=3 proposed=9940 label=h6 white=j8 target=31 result=0
+done=8 successes=4 proposed=66687 label=g6 white=i8 target=31 result=1
+done=9 successes=4 proposed=66687 label=h6 white=i7 target=31 result=0

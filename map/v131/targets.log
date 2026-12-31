@@ -1,0 +1,10 @@
+wl_rows=1219272 usable=129777
+cases=24
+jobs=29
+CPU: performance mask 0xffff (16/20 logical CPUs), workers on performance cores 14/14
+done=5 solved=5
+done=10 solved=10
+done=15 solved=12
+done=20 solved=13
+done=25 solved=14
+done=29 solved=14

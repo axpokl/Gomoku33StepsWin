@@ -1,0 +1,10 @@
+id=0 w=h12 m=g7 cap=29 expected=g7 link=12
+id=1 w=f10 m=h7 cap=29 expected=h7 link=328
+id=41 w=g11 m=e9 cap=29 expected=e9 link=1042355
+id=130294 w=f8 m=f9 cap=21 expected=f9 link=2192584
+8=51 10=22 12=143  -> 8=51 10=22 12=143  shared=216
+id=0 w=h4 m=g9 cap=29 expected=g9 link=8
+id=1 w=f6 m=h9 cap=29 expected=h9 link=328
+id=41 w=g5 m=e7 cap=29 expected=e7 link=1042355
+id=130294 w=f8 m=f7 cap=21 expected=f7 link=2192584
+8=51 10=22 12=143  -> 8=51 10=22 12=143  shared=216

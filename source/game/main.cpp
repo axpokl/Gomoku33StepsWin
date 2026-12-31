@@ -2,8 +2,8 @@
 #define LIVE_ADVICE
 #include "engine.hpp"
 #include "published.hpp"
-#include "../v129/shortcuts.hpp"
-#include "../../map/v129/release.hpp"
+#include "../v132/shortcuts.hpp"
+#include "../../map/v132/release.hpp"
 #include <map>
 #include <gdiplus.h>
 #include <windowsx.h>
@@ -24,7 +24,7 @@ const Theme themes[]={
 const int Gold=0xE4A04F,White=0xFFFFFF,Muted=0x607371;
 int skin=0,aiTime=4;
 bool nodeTint=false;
-int hintGray(int value,int nodes);
+int hintGray(int value,int nodes,int peak=33,int low=1);
 const int millis[]={100,300,600,1000,2000,5000,10000,30000};
 const int cmdList[]={24,4,3,30,31,32,33,34,35,36,37,38,39,40,41,20,21,42,43,44,25};
 const int BX=785,BY=443,BW=132,BH=45,GAP=7;
@@ -109,8 +109,27 @@ static_assert(moveNumber(2,33,0)==33&&moveNumber(2,33,31)==2&&moveNumber(2,33,32
 static_assert(moveNumber(0,33,7)==8&&moveNumber(1,33,7)==33&&moveNumber(2,0,7)==0);
 #include "duel.hpp"
 #include "advice.hpp"
-int hintGray(int value,int nodes){
- return 252-2*(clamp(value,1,33)-1)-(nodeTint?4*effort(nodes):0);
+// Longer resistance is better for White. Keep tied best defenses white.
+int hintGray(int value,int nodes,int peak,int low){
+ if(value>=peak)return 255;
+ const int range=max(peak-low,2);
+ int delta=clamp(peak-value,0,range);
+ int penalty=nodeTint?min(3,effort(nodes))*min(3,42/range):0;
+ return max(150,255-(96*delta+range/2)/range-penalty);
+}
+int branchTone(bool shared,int kind){
+ // Three levels of board shading, independent of the candidate's number.
+ return kind?2:shared?1:0;
+}
+int squareColor(int wood,int tone){
+ // Tint the active skin, keeping the stone and the grid opaque.
+ int strength=tone==2?36:tone?16:0;
+ int value=0;
+ for(int shift:{0,8,16}){
+  int a=(wood>>shift)&255,b=(0x253334>>shift)&255;
+  value|=((a*(100-strength)+b*strength+50)/100)<<shift;
+ }
+ return value;
 }
 
 wstring fmt(double v,int digits=2){
@@ -143,8 +162,7 @@ struct Painter{
   if(k==3){PointF a[]={{x-r,y},{x,y+r},{x+r,y},{x,y-r}};g.DrawPolygon(&p,a,4);}
  }
  // Keep the default view uniform for equal numbers. Search effort is opt-in.
- void candidate(int x,int y,int value,bool black,int nodes=0){
-  int shade=hintGray(value,nodes);
+ void candidate(int x,int y,int value,bool black,int shade=255){
   circle(x,y,12,black?0x262C30:shade*0x010101);
   text(to_wstring(value),x,y-1,13,black?White:0x212121,true,1);
  }
@@ -176,8 +194,27 @@ struct Painter{
   if(!duel::active()&&recommended>=0&&!(ply%2)){
    circle(457,39,6,0x363C3C);text((s.in?L"唯一黑招  ":L"Rapfi 建议  ")+coordName(recommended),471,38,15,Ink,true);
   }
-  text(s.in?L"谱内对局":L"自由对弈",740,38,16,Ink,true,2);
+  text(s.in?L"谱内对局  ·  v132":L"自由对弈  ·  v132",740,38,16,Ink,true,2);
   rect(22,78,744,733,theme.grid,18);rect(22,74,744,733,theme.wood,18);
+  int peak=0,low=226,printed[225]{};
+  const bool whiteTurn=ply%2&&!s.winner&&overlay;
+  if(whiteTurn)for(int z=0;z<225;z++){
+   int cap=0,kind=0;bool shared=false;
+   if(s.in&&hints[z].cap){
+    const auto&a=hints[z];kind=a.kind;shared=display::focus.matches[z];
+    int v=reference&&ply<=3?(ply==1?oldTarget[z]:referenceCap(s,z,a.black)):0;
+    cap=v&&a.cap>ply+2?v:a.cap;
+   }else if(duel::visible(z)){
+    auto&c=duel::view.cell[z];cap=c.total;kind=c.kind;
+   }
+   if(cap<=0)continue;
+   printed[z]=cap;peak=max(peak,cap);low=min(low,cap);
+   int layer=branchTone(shared,kind);
+   if(overlay==1&&layer){
+    int x=X+z%15*S,y=Y+z/15*S;
+    rect(x-S/2,y-S/2,S,S,squareColor(theme.wood,layer));
+   }
+  }
   for(int i=0;i<15;i++){
    int x=X+S*i,y=Y+S*i;
    line(x,Y,x,Y+14*S,theme.grid,i==0||i==14?1.8f:1);
@@ -193,17 +230,15 @@ struct Painter{
     auto&c=duel::view.cell[z];bool black=!(ply%2);
     auto label=duel::label(c,ply,labels);
     int value=moveNumber(labels,c.total,ply);
-    int shade=c.total?hintGray(value,c.nodes):240;
+    int shade=c.total?hintGray(c.total,c.nodes,peak,low):216;
     circle(x,y,12,black?0x262C30:shade*0x010101);
     text(label,x,y-1,label.size()>2?10:13,black?White:c.total?0x212121:0x687172,true,1);
     mark(x+11,y-11,3.5f,c.kind,0x404040);
     if(c.engine)circle(x-10,y-10,2.5f,0x1F5953);
    }
    if(display::visible(z)){
-    int v=reference&&ply<=3?(ply==1?oldTarget[z]:referenceCap(s,z,a.black)):0;
-    int cap=v&&a.cap>ply+2?v:a.cap;
-    int value=moveNumber(labels,cap,ply);
-    candidate(x,y,value,false,a.nodes);
+    int cap=printed[z],value=moveNumber(labels,cap,ply);
+    candidate(x,y,value,false,hintGray(cap,a.nodes,peak,low));
     mark(x+11,y-11,3.5f,a.kind,0x404040);
     if(a.estimate)circle(x-10,y-10,2.5f,0x1F5953);
    }
@@ -268,7 +303,8 @@ struct Painter{
   }else{
    if(s.in&&!s.winner&&ply%2){
     auto&f=display::focus;
-    metric(802,218,f.recorded?L"原谱防点":L"主要防点",to_wstring(f.shown)+L" / "+to_wstring(225-ply));
+    bool history=overlay==2&&f.recorded;
+    metric(802,218,history?L"旧谱记录":L"主要防点",to_wstring(history?f.shown:225-ply-f.covered)+L" / "+to_wstring(225-ply));
    }else metric(802,218,L"黑棋应手",!s.winner&&s.in&&s.expected>=0?coordName(s.expected):L"—");
    metric(1000,218,L"搜索节点",s.len?to_wstring(s.nodes):L"—");
    metric(802,250,L"算杀长度",s.len?to_wstring(s.len)+L" 手":s.kind==1?L"成五":L"—");
@@ -284,7 +320,7 @@ struct Painter{
   wstring tip=review?L"复盘中，可另走分支或点继续":L"小圆点为候选，悬停看手数和节点";
   if(queued&&scanDone)tip=L"Rapfi 已算 "+to_wstring(scanDone)+L" / "+to_wstring(queued)+L" 类，找到 "+to_wstring(found)+L" 个短杀候选";
   if(s.in&&ply%2&&!s.winner&&overlay==2){
-   tip=display::focus.recorded?L"显示原谱防点，补白点仍可落子":L"仅隐藏已核实的同招默认防点，按 H 切换";
+   tip=display::focus.recorded?L"显示补白前记录，未列出的点仍可落子":L"已隐藏 "+to_wstring(display::focus.covered)+L" 个已验证默认防点，按 H 切换";
   }
   if(s.winner)tip=L"棋局结束，可重玩或回退复盘";
   else if(freeBoard){
@@ -294,11 +330,12 @@ struct Painter{
   }
   else if(!s.in)tip=ai?L"脱谱使用 Rapfi，限时 "+to_wstring(millis[aiTime])+L" ms":L"AI 已关，双方手动落子";
   else if(hover>=0&&hints[hover].cap){
-   auto a=hints[hover];tip=coordName(hover)+L" → "+coordName(a.black)+L"   含本手剩 "+to_wstring(moveNumber(2,a.cap,ply))+L" 手   总 "+to_wstring(a.cap)+L" 手   "+to_wstring(a.nodes)+L" 节点";
-   if(overlay==2){
-    auto&f=display::focus;
-    tip=coordName(hover)+L" → "+coordName(a.black)+(f.recorded?(f.show[hover]?L"   原谱防点":L"   后补防点"):(f.show[hover]?L"   主要防点":L"   默认应手"))+L"   总 "+to_wstring(a.cap)+L" 手";
-   }
+   auto a=hints[hover];auto&f=display::focus;
+   wstring type=f.matches[hover]?L"默认":L"主线";
+   if(a.kind)type+=L" · "+tacticsText[a.kind];
+   if(overlay==2&&f.recorded)type+=display::legacy[hover]?L" · 旧谱":L" · 后补";
+   tip=coordName(hover)+L" → "+coordName(a.black)+L"   "+type+L"   剩 "+to_wstring(moveNumber(2,a.cap,ply))+L" 手   总 "+to_wstring(a.cap)+L" 手";
+   if(a.nodes&&!(overlay==2&&f.recorded))tip+=L"   "+to_wstring(a.nodes)+L" 节点";
   }else if(s.expected>=0)tip=L"推荐黑棋    "+coordName(s.expected);
   if(s.in&&reference&&ply>=3&&ply<=5){
    auto&op=ply==3?s:trail.at(3);int j=op.parent==1977?0:op.parent==1080?1:-1;
@@ -316,11 +353,18 @@ struct Painter{
    auto a=hints[hover];tip=L"已证 "+coordName(a.black)+L" / "+to_wstring(a.cap)+L" 手   Rapfi 候选 "+coordName(a.other)+L" / "+to_wstring(a.estimate)+L" 手";
   }
   if(!alert.empty()&&pos<0&&!(hover>=0&&hints[hover].cap))tip=alert;
-  text(tip,990,404,15,theme.accent,true,1);
+  if(s.in&&whiteTurn&&overlay==1&&!(hover>=0&&hints[hover].cap)&&alert.empty()&&!review){
+   const wchar_t* labels[]={L"主线",L"默认",L"短杀"};
+   for(int i=0;i<3;i++){
+    int x=802+i*77;rect(x,396,16,16,squareColor(theme.wood,i),3);
+    text(labels[i],x+22,403,14,Ink,true);
+   }
+   text(L"越白，防守越强",1178,403,14,Ink,true,2);
+  }else text(tip,990,404,15,theme.accent,true,1);
   const wstring names[]={L"新建",L"还原",L"保存",L"回到开局",L"退两手",L"退一手",L"到末尾",L"进两手",L"进一手",
    L"重玩",review?L"继续":L"暂停",players[human],
    ai?L"AI 算杀  开":L"AI 算杀  关",to_wstring(millis[duel::budgetIndex()])+L" ms",soundOn?L"音效  开":L"音效  关",
-   modes[labels],displayNames[freeBoard&&overlay?1:overlay],reference?L"原谱参考":L"证明手数",
+   modes[labels],s.in&&ply%2&&overlay==2&&display::focus.recorded?L"旧谱记录":displayNames[freeBoard&&overlay?1:overlay],reference?L"原谱参考":L"证明手数",
    wstring(L"皮肤 · ")+theme.name,L"提示一步",L"对局说明"};
   for(int i=0;i<21;i++){
    int x=BX+i%3*(BW+GAP),y=BY+i/3*(BH+GAP);
@@ -430,12 +474,12 @@ void action(int cmd){
   display::preferOriginal=!display::preferOriginal;
   CheckMenuItem(GetMenu(window),147,MF_BYCOMMAND|(display::preferOriginal?MF_CHECKED:MF_UNCHECKED));
   if(game().in&&!game().winner&&game().ply()%2){overlay=2;display::classify();}
-  alert=display::preferOriginal?L"主要防点优先显示原谱":L"只隐藏已核实的同招默认应手";
+  alert=display::preferOriginal?L"旧谱记录模式，仅供对照":L"按当前证明显示主要防点";
  }
  if(cmd==46){
   nodeTint=!nodeTint;
   CheckMenuItem(GetMenu(window),146,MF_BYCOMMAND|(nodeTint?MF_CHECKED:MF_UNCHECKED));
-  alert=nodeTint?L"灰度按手数和搜索节点分级":L"灰度按手数分级，同手数同色";
+  alert=nodeTint?L"灰度按手数和搜索节点分级":L"手数越长越白，同手数同色";
  }
  if(cmd==22||cmd==23)history(cmd==23,human==2?1:2);
  if(cmd==24||cmd==36)resetGame();
@@ -465,9 +509,9 @@ void action(int cmd){
  L"15 × 15 自由五子棋，黑先，无禁手，长连获胜。\n\n"
  L"新建与重玩会清空棋盘。还原读取 .g33 棋局。模式按钮依次切换执白、执黑、双人。回退与前进会暂停电脑，点击继续恢复，也可直接下出新分支。\n\n"
  L"AI 算杀开关控制自动应手。谱内先验 VCT，再让 Rapfi 寻找短杀。毫秒按钮设置全盘预算，脱谱人机时设置每手限时。提示一步只建议落点。\n\n"
- L"Tab 切换手序、总上界和剩余上界。剩余手数含本手，最后一手显示 1。谱内按 H 切换全盘、主要防点、隐藏提示。主要防点优先显示补白前原谱记录，并还原全部对称点。可在盘面菜单取消原谱优先，只隐藏通过实盘复核且沿用相同黑招、手数上限的默认防点。所有隐藏点仍可落子。按 G 叠加搜索量灰度。双人脱谱按 H 开关提示。原谱参考显示白 2 全部 224 个目标。原谱 52 点按原限，其余按首次补白值。花月、浦月还显示白 4 目标。黑招改变时黑子沿用实战值，悬停可对比旧招。目标尚未全部复验。右上始终显示实际证明上界。\n\n"
+ L"Tab 切换手序、总上界和剩余上界。剩余手数含本手，最后一手显示 1。谱内按 H 切换全盘、主要防点、隐藏提示。主要防点只隐藏通过实盘复核且沿用相同黑招和限手的默认应手，并还原全部对称点。盘面菜单可单独对照补白前的旧谱记录。所有隐藏点仍可落子。按 G 叠加搜索量灰度。双人脱谱按 H 开关提示。原谱参考显示白 2 全部 224 个目标。原谱 52 点按原限，其余按首次补白值。花月、浦月还显示白 4 目标。黑招改变时黑子沿用实战值，悬停可对比旧招。目标尚未全部复验。右上始终显示实际证明上界。\n\n"
  L"○ VC5 成五    □ VCF 连续冲四    ◇ VCT 连续威胁\n"
- L"小圆点是候选，大棋子是已落子。白棋候选按显示手数分灰度，相同数字同色。需要建议时可点“提示一步”。谱内黑色小圆点为唯一黑招。每个白防先算成五和短 VCT，AI 开启时整盘再用约两秒以内试算 Rapfi。小绿点表示有更短候选，复验前不会替代证明。搜索数据取最近一次末段算杀。\n\n"
+ L"小圆点是候选，大棋子是已落子。白棋候选中，能把黑胜拖得最久的点为纯白，其余按手数变灰。全盘显示时，原色格为主线，较暗格为默认，最暗格为短杀（含 VC5、VCF 和 VCT）。需要建议时可点“提示一步”。谱内黑色小圆点为唯一黑招。每个白防先算成五和短 VCT，AI 开启时整盘再用约两秒以内试算 Rapfi。小绿点表示有更短候选，复验前不会替代证明。搜索数据取最近一次末段算杀。\n\n"
  L"双人脱谱时，黑棋显示所有已算出杀法的候选，手数含当前这一步。白棋全盘显示含本手的剩余手数，白字前缀表示白胜，? 表示尚未算出。绿点表示 Rapfi 的估计。双方都可以自由落子。\n\n"
  L"右键、悔棋和重做、Page Up / Down 在双人模式每次一手，人机模式两手。滚轮和左右键每次一手，Home / End 跳至首尾。",L"五子棋33步必胜",MB_OK);
 }
@@ -478,7 +522,7 @@ HMENU menuBar(){
  AppendMenuW(a,MF_STRING,105,L"电脑接手黑棋");
  for(int i=0;i<3;i++)AppendMenuW(b,MF_STRING,110+i,modes[i].c_str());
  AppendMenuW(b,MF_STRING,121,L"切换防点显示\tH");
- AppendMenuW(b,MF_STRING|MF_CHECKED,147,L"主要防点优先显示原谱");
+ AppendMenuW(b,MF_STRING,147,L"对照补白前的旧谱记录");
  AppendMenuW(b,MF_STRING,146,L"灰度叠加搜索节点数\tG");
  AppendMenuW(bar,MF_POPUP,(UINT_PTR)a,L"对局");AppendMenuW(bar,MF_POPUP,(UINT_PTR)b,L"盘面");
  AppendMenuW(bar,MF_STRING,122,L"悔棋");AppendMenuW(bar,MF_STRING,123,L"重做");AppendMenuW(bar,MF_STRING,125,L"介绍");
@@ -563,18 +607,30 @@ int WINAPI wWinMain(HINSTANCE instance,HINSTANCE,PWSTR args,int show){
  try{
   wchar_t root[4096];DWORD nr=GetModuleFileNameW(nullptr,root,4096);require(nr&&nr<4096);
   wstring folder(root);folder.resize(folder.find_last_of(L"\\/"));
-  if(GetFileAttributesW((folder+L"\\map\\v129\\game.g33p").c_str())!=INVALID_FILE_ATTRIBUTES)SetCurrentDirectoryW(folder.c_str());
+  if(GetFileAttributesW((folder+L"\\map\\v132\\game.g33p").c_str())!=INVALID_FILE_ATTRIBUTES)SetCurrentDirectoryW(folder.c_str());
   GetCurrentDirectoryW(4096,root);SetEnvironmentVariableW(L"GOMOKU_ROOT",root);
   silent=wcsstr(args,L"--smoke")||wcsstr(args,L"--preview")||wcsstr(args,L"--bench");
   ButtonImages images;buttons=&images;
-  openCompactData(book,"map/v129/game.g33p",release129::pages,release129::raw,release129::bytes,release129::hash);
-  tactics::init();shortcuts129::load();bookSearchOrder=shortcuts129::order;
-  defaults127::view.load("map/v129/view.g33f",release129::pages);
+  openCompactData(book,"map/v132/game.g33p",release132::pages,release132::raw,release132::bytes,release132::hash);
+  tactics::init();shortcuts132::load();bookSearchOrder=shortcuts132::order;
+  defaults127::view.load("map/v132/view.g33f",release132::pages);
   readReference();
   if(wcsstr(args,L"--preview")){
    bool black=wcsstr(args,L"--preview-black")!=nullptr;
    human=black?1:0;State s;s.play(112);s.play(97);if(!black)s.play(s.expected);
-   if(wcsstr(args,L"--preview-main")){s=State{};s.play(112);overlay=2;labels=2;reference=true;}
+   if(wcsstr(args,L"--preview-main")){s=State{};s.play(112);overlay=2;labels=2;reference=true;display::preferOriginal=true;}
+   if(wcsstr(args,L"--preview-e5")||wcsstr(args,L"--preview-g7")||wcsstr(args,L"--preview-filter")){
+    s=State{};s.play(112);s.play(wcsstr(args,L"--preview-e5")?64:96);s.play(s.expected);
+    if(wcsstr(args,L"--preview-filter"))overlay=2;
+   }
+   if(wcsstr(args,L"--preview-h7")){
+    human=1;s=State{};for(int z:{112,52,126,80,127,66,94,110,95,139})s.play(z);
+    require(s.in&&s.expected==97&&s.cap==17);
+   }
+   if(wcsstr(args,L"--preview-short")){
+    s=State{};for(int z:{112,52,126,80,127,66,94,110,95})s.play(z);
+    require(s.in);
+   }
    if(wcsstr(args,L"--preview-duel")){
     human=2;s=State{};for(int z:{108,0,109,2,110}){s.play(z);duel::annotate(s);}
     if(!wcsstr(args,L"--preview-duel-white")){s.play(4);duel::annotate(s);}
@@ -585,19 +641,81 @@ int WINAPI wWinMain(HINSTANCE instance,HINSTANCE,PWSTR args,int show){
    const wchar_t* path=black?L"source/game/black.png":L"source/game/preview.png";
    if(human==2)path=s.ply()%2?L"source/game/duel_white.png":L"source/game/duel_black.png";
    if(overlay==2)path=L"source/game/symmetry.png";
+   if(wcsstr(args,L"--preview-e5"))path=L"source/game/e5.png";
+   if(wcsstr(args,L"--preview-g7"))path=L"source/game/g7.png";
+   if(wcsstr(args,L"--preview-filter"))path=L"source/game/filter.png";
+   if(wcsstr(args,L"--preview-short"))path=L"source/game/short.png";
+   if(wcsstr(args,L"--preview-h7"))path=L"source/game/h7.png";
    return image.Save(path,&cls,nullptr)==Ok?0:3;
   }
   WNDCLASSW wc{};wc.hInstance=instance;wc.lpfnWndProc=proc;wc.lpszClassName=L"Tianyuan33";
   wc.hCursor=LoadCursor(nullptr,IDC_ARROW);wc.hIcon=LoadIcon(nullptr,IDI_APPLICATION);RegisterClassW(&wc);
   float k=min(1.2f,min((GetSystemMetrics(SM_CXSCREEN)-70)/float(WIDTH),(GetSystemMetrics(SM_CYSCREEN)-140)/float(HEIGHT)));
   RECT area{0,0,LONG(WIDTH*k),LONG(HEIGHT*k)};AdjustWindowRect(&area,WS_OVERLAPPEDWINDOW,TRUE);
-  window=CreateWindowW(wc.lpszClassName,L"五子棋33步必胜",WS_OVERLAPPEDWINDOW,CW_USEDEFAULT,CW_USEDEFAULT,area.right-area.left,area.bottom-area.top,nullptr,menuBar(),instance,nullptr);
+  window=CreateWindowW(wc.lpszClassName,L"五子棋33步必胜  ·  v132",WS_OVERLAPPEDWINDOW,CW_USEDEFAULT,CW_USEDEFAULT,area.right-area.left,area.bottom-area.top,nullptr,menuBar(),instance,nullptr);
   require(window);resetGame();
   if(wcsstr(args,L"--smoke")){
    require(game().ply()==1&&overlay==1&&recommended>=0&&hints[recommended].cap==33);
    auto shown=[](){int n=0;for(int j=0;j<225;j++)n+=display::visible(j);return n;};
-   require(shown()==224&&display::focus.recorded);
-   action(21);require(overlay==2&&shown()==52);
+   require(shown()==224&&!display::focus.recorded&&defaults127::view.ready);
+   {
+    const auto openingPage=book.page(0);
+    ofstream log("map/v132/game_openings.csv");
+    log<<"point,book_total,shown_total,black3,remaining\n";
+    for(int w=0;w<225;w++)if(w!=112){
+     int cap=hints[w].cap,m=hints[w].black;
+     require(display::visible(w)&&cap>0&&cap<=openingPage.cap[w]&&0<=m&&m<225&&m!=w&&m!=112);
+     log<<char('a'+w%15)<<1+w/15<<","<<int(openingPage.cap[w])<<","<<cap<<","<<char('a'+m%15)<<1+m/15<<","<<moveNumber(2,cap,1)<<"\n";
+    }
+    log.close();require(log.good());
+   }
+   {
+    ofstream test("map/v132/ui_checks.csv");test<<"white2,black3,full,main,default,legacy,a1_main,i9_main,vc5,vcf,vct,max_total\n";
+    for(int w:{64,96}){
+     State op;op.play(112);op.play(w);op.play(op.expected);
+     trail.back()=op;analyze();require(shown()==222);
+     int count[4]{},peak=0;
+     for(int j=0;j<225;j++)if(hints[j].cap){count[hints[j].kind]++;peak=max(peak,hints[j].cap);}
+     require(hintGray(peak,5000,peak,peak-2)==255&&hintGray(peak-2,0,peak,peak-2)<255);
+     require(squareColor(themes[0].wood,2)<squareColor(themes[0].wood,1)&&squareColor(themes[0].wood,1)<themes[0].wood);
+     action(21);int mainCount=shown(),covered=display::focus.covered;bool a1=display::visible(0),i9=display::visible(128);
+     require(mainCount+covered==222&&mainCount>0&&covered>0);
+     for(int t:panel::framesOf(op))for(int j=0;j<225;j++)require(display::visible(j)==display::visible(transform(t,j)));
+     if(w==96)require(!a1&&i9);
+     action(47);int legacyCount=shown();action(47);
+     test<<(w==96?"g7,i7":"e5,i9")<<",222,"<<mainCount<<","<<covered<<","<<legacyCount<<","<<a1<<","<<i9<<","<<count[1]<<","<<count[2]<<","<<count[3]<<","<<peak<<"\n";
+     action(21);action(21);
+    }
+    require(test.good());
+    // The photographed H4 line must be playable, including the old off-book E10.
+    State sample;
+    ofstream example("map/v132/example.csv");
+    example<<"ply,move,total,remaining\n";
+    for(int m:{112,52,126,80,127,66,94,110,95,139,97}){
+     if(m==139){
+      trail.back()=sample;analyze();require(shown()==216&&hints[m].black==97&&hints[m].cap==17);
+     }
+     sample.play(m);
+     example<<sample.ply()<<","<<char('a'+m%15)<<1+m/15<<","<<sample.cap<<","<<sample.cap-sample.ply()+1<<endl;
+     require(sample.in);
+    }
+    require(sample.cap<=17&&sample.ply()==11&&sample.parent>=0);
+    const auto next=book.page(sample.parent);
+    ofstream responses("map/v132/h7_replies.csv");
+    responses<<"white12,black13,cap\n";
+    int tested=0;
+    for(int w=0;w<225;w++)if(!sample.board[w]){
+     int x=sample.local(w),m=sample.frame[next.move[x]];
+     require(next.cap[x]>12&&next.cap[x]<=17&&m!=w&&!sample.board[m]);
+     State continuation=sample;continuation.play(w);continuation.play(continuation.expected);
+     require(continuation.in&&continuation.cap<=17);
+     responses<<char('a'+w%15)<<1+w/15<<","<<char('a'+m%15)<<1+m/15<<","<<int(next.cap[x])<<"\n";tested++;
+    }
+    require(tested==214&&example&&responses);
+    State home;home.play(112);trail.back()=home;analyze();
+   }
+   action(21);require(overlay==2&&!display::focus.recorded);
+   action(47);require(display::focus.recorded&&shown()==52);
    for(int z=0;z<225;z++){
     int x=abs(z%15-7),y=abs(z/15-7);
     require(display::visible(z)==(z!=112&&((x<=3&&y<=3)||(x+y==4&&x*y==0))));
@@ -605,14 +723,13 @@ int WINAPI wWinMain(HINSTANCE instance,HINSTANCE,PWSTR args,int show){
    }
    require(!display::visible(17)&&hints[17].cap&&display::visible(52)&&display::visible(64));
    require(oldTarget[52]==21&&oldTarget[64]==21);
-   action(47);require(defaults127::view.ready&&!display::focus.recorded&&shown()==224);
-   action(47);require(display::focus.recorded&&shown()==52);
    SendMessageW(window,WM_KEYDOWN,'S',0);require(shown()==52);
+   action(47);require(!display::focus.recorded&&shown()==224-display::focus.covered);
    action(21);require(shown()==0);action(21);
    require(overlay==1&&shown()==224);
    action(38);require(human==1&&review&&game().ply()==1);action(38);require(human==2&&game().ply()==1);action(38);require(human==0&&!review&&game().ply()==1);
    scale=1;ox=oy=0;SendMessageW(window,WM_LBUTTONDOWN,0,MAKELPARAM(X,Y));
-   require(game().ply()==3&&game().moves[1].at==0&&game().cap==25);
+   require(game().ply()==3&&game().moves[1].at==0&&game().cap==book.page(0).cap[0]&&game().cap<=25);
    SendMessageW(window,WM_RBUTTONDOWN,0,0);require(game().ply()==1);
    SendMessageW(window,WM_MOUSEWHEEL,MAKEWPARAM(0,-120),0);require(game().ply()==2);
    SendMessageW(window,WM_MOUSEWHEEL,MAKEWPARAM(0,120),0);require(game().ply()==1);
@@ -632,13 +749,14 @@ int WINAPI wWinMain(HINSTANCE instance,HINSTANCE,PWSTR args,int show){
    action(46);require(hintGray(13,0)>hintGray(13,5000));action(46);
    action(43);action(40);action(41);action(39);require(skin==1&&aiTime==5&&!soundOn&&!ai);
    action(39);action(21);require(overlay==2);
-   require(display::focus.recorded&&shown()>=70&&shown()<222);
+   require(!display::focus.recorded&&shown()<222&&shown()>0);
+   require(display::visible(128)&&!display::visible(0));
+   action(47);require(display::focus.recorded&&shown()==70&&display::visible(0)&&!display::visible(128));
    action(47);require(!display::focus.recorded&&shown()<222&&shown()>0);
    for(int w=0;w<225;w++)if(hints[w].cap&&!display::visible(w)){
     int x=game().local(w);auto p=book.page(game().parent);
     require(defaults127::view.covered(game().parent,x)&&game().frame[p.move[x]]==hints[w].black&&p.cap[x]==hints[w].cap);
    }
-   action(47);
    for(int t:panel::framesOf(game()))for(int z=0;z<225;z++)require(display::visible(z)==display::visible(transform(t,z)));
    action(21);require(!overlay);action(21);require(overlay==1&&labels==2);
    while(!game().winner){int w=game().whiteChoice(rng);require(hints[w].cap>0);play(w,0.1);reply();}

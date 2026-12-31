@@ -1,0 +1,5 @@
+parents=438043 edges=92747764 links=461995
+parents=438043 unique_parents=438043 duplicate_parents=0
+after=white entries=92747764 unique=79361811 duplicates=13385953 different_cap=0 conflicts=0 parent_also_leaf=0
+after=black_leaf entries=92285769 unique=78495543 duplicates=13790226 different_cap=0 conflicts=0 parent_also_leaf=0
+different_cap_classes_white=0 different_cap_classes_leaf=0 shared_parent_leaf_classes=0 total_distinct_black=78933586

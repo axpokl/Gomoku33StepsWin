@@ -1,0 +1,21 @@
+wl_rows=1219272 usable=129777
+jobs=18
+CPU: performance mask 0xffff (16/20 logical CPUs), workers on performance cores 15/15
+task=10 pass=1 entries=1
+task=15 pass=1 entries=3
+task=7 pass=1 entries=205
+task=3 pass=1 entries=205
+task=4 pass=1 entries=205
+task=13 pass=1 entries=206
+task=9 pass=1 entries=814
+task=17 pass=1 entries=206
+task=8 pass=1 entries=203
+task=2 pass=1 entries=1207
+task=6 pass=1 entries=1230
+task=14 pass=1 entries=1012
+task=0 pass=1 entries=3901
+task=11 pass=1 entries=1239
+task=12 pass=1 entries=2281
+task=5 pass=1 entries=19239
+task=1 pass=0 entries=0
+task=16 pass=0 entries=0

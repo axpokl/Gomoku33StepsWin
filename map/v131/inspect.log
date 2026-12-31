@@ -1,0 +1,12 @@
+parents=438043 edges=92747764 links=461995
+h8 page=0 original=52 shared=0
+h8 h4 g9 page=1 original=91 shared=183
+h8 e5 i9 page=98 original=199 shared=165
+h8 g7 i7 page=1080 original=70 shared=185
+ply=2 page=0 w=h4 m=g9 cap=31
+ply=4 page=1 w=f6 m=h9 cap=31
+ply=6 page=41 w=g5 m=e7 cap=31
+ply=8 page=130294 w=f8 m=f7 cap=31
+ply=10 page=274073 w=e10 m=i3 cap=31
+last=e10 page=274073 local=j11 move=i3 cap=31
+CPU: performance mask 0xffff (16/20 logical CPUs), workers on performance cores 10/10

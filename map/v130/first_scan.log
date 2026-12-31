@@ -1,0 +1,17 @@
+white=28 pages=301 shared=59275 missing=0 hints=0 seconds=0.02
+white=26 pages=1401 shared=278074 missing=0 hints=0 seconds=0.10
+white=24 pages=4335 shared=869444 missing=0 hints=7 seconds=0.42
+white=22 pages=15748 shared=3192874 missing=0 hints=147 seconds=2.86
+white=20 pages=28635 shared=5858530 missing=0 hints=2394 seconds=10.05
+white=18 pages=44884 shared=9266430 missing=0 hints=4129 seconds=21.30
+white=16 pages=65996 shared=13736348 missing=0 hints=10730 seconds=42.58
+white=14 pages=101801 shared=21406275 missing=0 hints=44526 seconds=77.05
+white=12 pages=100809 shared=21408097 missing=0 hints=246591 seconds=174.31
+UNSOLVED page=279212 w=98 m=49 d=11 cap=23
+white=10 pages=51642 shared=11016987 missing=1 hints=2513238 seconds=496.32
+white=8 pages=15921 shared=3435554 missing=1 hints=182113 seconds=507.16
+white=6 pages=6534 shared=1416253 missing=2 hints=1062592 seconds=528.63
+white=4 pages=35 shared=6479 missing=6 hints=0 seconds=528.70
+white=2 pages=1 shared=0 missing=20 hints=0 seconds=528.72
+total=92747764 default=91950620 same=91521746 missing=30
+all_shared=82036 no_shared=1 shared_slower=1 pass_slower=0
