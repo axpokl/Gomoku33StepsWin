@@ -1,0 +1,9 @@
+task,previous,ply,deadline,found,estimate,reply,depth,last_budget,path
+24214,engine_failed,3,31,31,31,g8,26,10000000,h8 b3 f7
+24226,engine_failed,3,31,29,29,k7,26,10000000,h8 n3 j7
+24200,engine_failed,3,31,29,29,h7,28,10000000,h8 c2 g6
+24311,engine_failed,3,31,31,31,g8,28,10000000,h8 b13 f9
+24327,engine_failed,3,31,31,31,h9,29,10000000,h8 c14 g10
+24323,engine_failed,3,31,31,31,i8,28,10000000,h8 n13 j9
+24337,engine_failed,3,31,31,31,i8,26,10000000,h8 m14 i10
+24210,engine_failed,3,31,27,27,h7,35,24000000,h8 m2 i6

@@ -1,0 +1,7 @@
+﻿"kind","ply","goal","confirmed","depth","orientation","budget","reply","position"
+"ancestor","11","21","0","57","7","19500000","j7","h8 g7 i7 i8 g9 f10 j8 k9 j6 k5 k7"
+"ancestor","13","21","0","70","7","19500000","k6","h8 g7 i7 i8 g9 f10 j8 k9 j6 k5 k7 j7 h6"
+"ancestor","13","21","0","67","7","19500000","l6","h8 g7 i7 i8 g9 f10 j8 k9 j6 k5 k7 j9 i9"
+"ancestor","13","21","0","65","7","19500000","h7","h8 g7 i7 i8 g9 f10 j8 k9 j6 k5 k7 l7 h6"
+"preceding","14","21","0","64","7","19500000","h7","h8 g7 i7 i8 g9 f10 j8 k9 j6 k5 k7 j9 i9 l6"
+"defense","9","19","0","29","7","19500000","e9","h8 h4 g9 f6 h9 i3 e7 h10 e8"

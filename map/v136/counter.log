@@ -1,0 +1,27 @@
+CPU: performance mask 0xffff (16/20 logical CPUs), workers on performance cores 5/5
+ply=13 cap=21 engine=0 depth=41 budget=950000 next=h7 line=h8 g7 i7 i8 g9 f10 j8 k9 j6 k5 k7 l7 h6
+ply=13 cap=21 engine=0 depth=43 budget=950000 next=h7 line=h8 g7 i7 i8 g9 f10 j8 k9 j6 k5 k7 j7 h6
+ply=14 cap=21 engine=0 depth=43 budget=950000 next=h7 line=h8 g7 i7 i8 g9 f10 j8 k9 j6 k5 k7 j9 i9 l6
+ply=13 cap=21 engine=0 depth=45 budget=950000 next=h10 line=h8 g7 i7 i8 g9 f10 j8 k9 j6 k5 k7 j9 i9
+ply=9 cap=19 engine=0 depth=29 budget=950000 next=e9 line=h8 h4 g9 f6 h9 i3 e7 h10 e8
+ply=9 cap=19 engine=0 depth=29 budget=3600000 next=e9 line=h8 h4 g9 f6 h9 i3 e7 h10 e8
+ply=9 cap=19 engine=0 depth=29 budget=9500000 next=e9 line=h8 h4 g9 f6 h9 i3 e7 h10 e8
+ply=9 cap=19 engine=0 depth=29 budget=19500000 next=e9 line=h8 h4 g9 f6 h9 i3 e7 h10 e8
+ply=13 cap=21 engine=0 depth=53 budget=3600000 next=l6 line=h8 g7 i7 i8 g9 f10 j8 k9 j6 k5 k7 j9 i9
+ply=13 cap=21 engine=0 depth=52 budget=3600000 next=h7 line=h8 g7 i7 i8 g9 f10 j8 k9 j6 k5 k7 l7 h6
+ply=14 cap=21 engine=0 depth=51 budget=3600000 next=h7 line=h8 g7 i7 i8 g9 f10 j8 k9 j6 k5 k7 j9 i9 l6
+ply=13 cap=21 engine=0 depth=61 budget=3600000 next=k6 line=h8 g7 i7 i8 g9 f10 j8 k9 j6 k5 k7 j7 h6
+ply=11 cap=21 engine=0 depth=39 budget=950000 next=j7 line=h8 g7 i7 i8 g9 f10 j8 k9 j6 k5 k7
+ply=11 cap=21 engine=0 depth=46 budget=3600000 next=j7 line=h8 g7 i7 i8 g9 f10 j8 k9 j6 k5 k7
+ply=14 cap=21 engine=0 depth=56 budget=9500000 next=h6 line=h8 g7 i7 i8 g9 f10 j8 k9 j6 k5 k7 j9 i9 l6
+ply=13 cap=21 engine=0 depth=59 budget=9500000 next=h7 line=h8 g7 i7 i8 g9 f10 j8 k9 j6 k5 k7 l7 h6
+ply=13 cap=21 engine=0 depth=62 budget=9500000 next=h10 line=h8 g7 i7 i8 g9 f10 j8 k9 j6 k5 k7 j9 i9
+ply=13 cap=21 engine=0 depth=62 budget=9500000 next=h9 line=h8 g7 i7 i8 g9 f10 j8 k9 j6 k5 k7 j7 h6
+ply=11 cap=21 engine=0 depth=52 budget=9500000 next=j7 line=h8 g7 i7 i8 g9 f10 j8 k9 j6 k5 k7
+ply=14 cap=21 engine=0 depth=64 budget=19500000 next=h7 line=h8 g7 i7 i8 g9 f10 j8 k9 j6 k5 k7 j9 i9 l6
+ply=7 cap=19 engine=19 depth=35 budget=950000 next=h10 line=h8 h4 g9 f6 h9 i3 e7
+ply=6 cap=19 engine=19 depth=26 budget=950000 next=e7 line=h8 h4 g9 f6 h9 i3
+ply=13 cap=21 engine=0 depth=65 budget=19500000 next=h7 line=h8 g7 i7 i8 g9 f10 j8 k9 j6 k5 k7 l7 h6
+ply=13 cap=21 engine=0 depth=67 budget=19500000 next=l6 line=h8 g7 i7 i8 g9 f10 j8 k9 j6 k5 k7 j9 i9
+ply=13 cap=21 engine=0 depth=70 budget=19500000 next=k6 line=h8 g7 i7 i8 g9 f10 j8 k9 j6 k5 k7 j7 h6
+ply=11 cap=21 engine=0 depth=57 budget=19500000 next=j7 line=h8 g7 i7 i8 g9 f10 j8 k9 j6 k5 k7

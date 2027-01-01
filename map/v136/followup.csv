@@ -1,0 +1,27 @@
+kind,ply,goal,confirmed,depth,orientation,budget,reply,position
+ancestor,13,21,0,41,1,950000,h7,h8 g7 i7 i8 g9 f10 j8 k9 j6 k5 k7 l7 h6
+ancestor,13,21,0,43,1,950000,h7,h8 g7 i7 i8 g9 f10 j8 k9 j6 k5 k7 j7 h6
+preceding,14,21,0,43,1,950000,h7,h8 g7 i7 i8 g9 f10 j8 k9 j6 k5 k7 j9 i9 l6
+ancestor,13,21,0,45,1,950000,h10,h8 g7 i7 i8 g9 f10 j8 k9 j6 k5 k7 j9 i9
+defense,9,19,0,29,1,950000,e9,h8 h4 g9 f6 h9 i3 e7 h10 e8
+defense,9,19,0,29,4,3600000,e9,h8 h4 g9 f6 h9 i3 e7 h10 e8
+defense,9,19,0,29,6,9500000,e9,h8 h4 g9 f6 h9 i3 e7 h10 e8
+defense,9,19,0,29,7,19500000,e9,h8 h4 g9 f6 h9 i3 e7 h10 e8
+ancestor,13,21,0,53,4,3600000,l6,h8 g7 i7 i8 g9 f10 j8 k9 j6 k5 k7 j9 i9
+ancestor,13,21,0,52,4,3600000,h7,h8 g7 i7 i8 g9 f10 j8 k9 j6 k5 k7 l7 h6
+preceding,14,21,0,51,4,3600000,h7,h8 g7 i7 i8 g9 f10 j8 k9 j6 k5 k7 j9 i9 l6
+ancestor,13,21,0,61,4,3600000,k6,h8 g7 i7 i8 g9 f10 j8 k9 j6 k5 k7 j7 h6
+ancestor,11,21,0,39,1,950000,j7,h8 g7 i7 i8 g9 f10 j8 k9 j6 k5 k7
+ancestor,11,21,0,46,4,3600000,j7,h8 g7 i7 i8 g9 f10 j8 k9 j6 k5 k7
+preceding,14,21,0,56,6,9500000,h6,h8 g7 i7 i8 g9 f10 j8 k9 j6 k5 k7 j9 i9 l6
+ancestor,13,21,0,59,6,9500000,h7,h8 g7 i7 i8 g9 f10 j8 k9 j6 k5 k7 l7 h6
+ancestor,13,21,0,62,6,9500000,h10,h8 g7 i7 i8 g9 f10 j8 k9 j6 k5 k7 j9 i9
+ancestor,13,21,0,62,6,9500000,h9,h8 g7 i7 i8 g9 f10 j8 k9 j6 k5 k7 j7 h6
+ancestor,11,21,0,52,6,9500000,j7,h8 g7 i7 i8 g9 f10 j8 k9 j6 k5 k7
+preceding,14,21,0,64,7,19500000,h7,h8 g7 i7 i8 g9 f10 j8 k9 j6 k5 k7 j9 i9 l6
+ancestor,7,19,19,35,1,950000,h10,h8 h4 g9 f6 h9 i3 e7
+ancestor,6,19,19,26,1,950000,e7,h8 h4 g9 f6 h9 i3
+ancestor,13,21,0,65,7,19500000,h7,h8 g7 i7 i8 g9 f10 j8 k9 j6 k5 k7 l7 h6
+ancestor,13,21,0,67,7,19500000,l6,h8 g7 i7 i8 g9 f10 j8 k9 j6 k5 k7 j9 i9
+ancestor,13,21,0,70,7,19500000,k6,h8 g7 i7 i8 g9 f10 j8 k9 j6 k5 k7 j7 h6
+ancestor,11,21,0,57,7,19500000,j7,h8 g7 i7 i8 g9 f10 j8 k9 j6 k5 k7

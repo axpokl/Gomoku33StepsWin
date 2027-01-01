@@ -140,17 +140,18 @@ int main(int argc,char**argv){
  orders<<"task,edge,order\n";
   // Add a higher-budget fixed-move confirmation only on the exact starting board.
  map<int,pair<int,Board>> renewed;
- ifstream previous(dest136+"fixed_roots.csv");require(getline(previous,line));
+ ifstream previous(dest136+"opening31.csv");require(getline(previous,line));
  int former=0;
  while(getline(previous,line)){
   auto c=split(line);if(c[1]!="engine_failed")continue;
   former++;int task=stoi(c[0]),total=stoi(c[4]);
   if(total)renewed[task]={total,decode130(c[9])};
  }
- require(former==8);
+ require(former==8&&renewed.size()==8);
  int rounds=argc>1?stoi(argv[1]):7;require(rounds>=5&&rounds<=9);
  for(int n=1;n<=rounds;n++){
   const string& folder=n<=5?dest135:dest136;
+  if(n==8)continue;
   if(n==5){
    ifstream latest(dest135+"round5.csv");
    string row;int cnt=0;
@@ -201,7 +202,7 @@ int main(int argc,char**argv){
   while(get130(bin,id,proof)){
    auto [i,w,lim]=gaps135.at(id-1);auto&a=base[i];
    const auto&top=proof.back();
-   require(!candidate.at(id)&&top.b==a.pos&&top.w==w&&(n==3||top.m==a.move[w]));
+   require(!candidate.at(id)&&top.b==a.pos&&top.w==w&&(n==3||n==9||top.m==a.move[w]));
    Check135 test;
    for(int j=0;j+1<proof.size();j++){
     auto&e=proof[j];auto entry=test.extra[e.b].emplace(e.w,&e);
@@ -267,7 +268,7 @@ int main(int argc,char**argv){
   else if(!strict[id])conflict++;
   else{
    pool[i][w]=actual[id];
-   if(candidate[id]!=3)orderOnly[i][w]=actual[id];
+   if(candidate[id]!=3&&candidate[id]!=9)orderOnly[i][w]=actual[id];
    if(admit[id]){ready[i][w]=actual[id];continue;}
    waiting++;
   }
@@ -305,6 +306,7 @@ int main(int argc,char**argv){
  for(auto&b:ready)state.write((char*)b.data(),225);
  state.close();require(state.good());
 }
+
 
 
 

@@ -1,0 +1,5 @@
+six_ply_examined=50 counterexamples=50
+six_ply_examined=100 counterexamples=100
+six_ply_examined=150 counterexamples=150
+six_ply_examined=200 counterexamples=200
+six_ply_examined=231 counterexamples=231
