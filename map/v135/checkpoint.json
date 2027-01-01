@@ -1,15 +1,15 @@
 {
-  "time": "2026-12-31T23:29:51",
+  "time": "2027-01-01T01:43:13",
   "tasks": 25167,
-  "admitted": 17369,
-  "unchanged_black": 16536,
+  "admitted": 20091,
+  "unchanged_black": 19258,
   "changed_black": 833,
-  "remaining": 7798,
+  "remaining": 5076,
   "search": 4950,
   "recheck": 118,
-  "engine_wait": 2721,
-  "engine_unconfirmed": 9,
-  "complete_parents": 4746,
+  "engine_wait": 0,
+  "engine_unconfirmed": 8,
+  "complete_parents": 5212,
   "white2_bound_count": 0,
   "root_closed": false
 }

@@ -2,8 +2,8 @@ parents=423946 edges=89756472 links=452540
 wl_rows=1219272 usable=129777
 v90_edges_above_wl=312
 round=1 tasks=12500 rechecked=12500 strict=12409 admitted=12401 pages=867 tactics=174929 refs=25022
-round=2 tasks=2951 rechecked=2951 strict=2936 admitted=2927 pages=4579 tactics=888059 refs=89873
+round=2 tasks=2951 rechecked=2951 strict=2936 admitted=2936 pages=4579 tactics=888059 refs=89873
 round=3 tasks=839 rechecked=839 strict=833 admitted=833 pages=0 tactics=399 refs=440
 round=4 tasks=17 rechecked=17 strict=17 admitted=17 pages=7 tactics=1495 refs=11
-round=5 tasks=3910 rechecked=3910 strict=3904 admitted=1191 pages=10396 tactics=1801801 refs=410295
-unresolved=4950 recheck=118 engine_gate=2730
+round=5 tasks=3910 rechecked=3910 strict=3904 admitted=3904 pages=10396 tactics=1801801 refs=410295
+unresolved=4950 recheck=118 engine_gate=8
