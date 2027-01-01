@@ -1,0 +1,40 @@
+parents=423946 edges=89756472 links=452540
+eligible=3627
+CPU: performance mask 0xffff (16/20 logical CPUs), workers on performance cores 9/9
+checked=100 closed=41 expanded=41 reused=0 open=59
+checked=200 closed=81 expanded=81 reused=0 open=119
+checked=300 closed=112 expanded=112 reused=0 open=188
+checked=400 closed=160 expanded=160 reused=0 open=240
+checked=500 closed=251 expanded=251 reused=0 open=249
+checked=600 closed=304 expanded=304 reused=0 open=296
+checked=700 closed=333 expanded=333 reused=0 open=367
+checked=800 closed=362 expanded=362 reused=0 open=438
+checked=900 closed=379 expanded=379 reused=0 open=521
+checked=1000 closed=393 expanded=393 reused=0 open=607
+checked=1100 closed=433 expanded=433 reused=0 open=667
+checked=1200 closed=450 expanded=450 reused=0 open=750
+checked=1300 closed=470 expanded=470 reused=0 open=830
+checked=1400 closed=492 expanded=492 reused=0 open=908
+checked=1500 closed=513 expanded=512 reused=1 open=987
+checked=1600 closed=539 expanded=538 reused=1 open=1061
+checked=1700 closed=569 expanded=565 reused=4 open=1131
+checked=1800 closed=626 expanded=621 reused=5 open=1174
+checked=1900 closed=646 expanded=641 reused=5 open=1254
+checked=2000 closed=661 expanded=656 reused=5 open=1339
+checked=2100 closed=683 expanded=678 reused=5 open=1417
+checked=2200 closed=719 expanded=714 reused=5 open=1481
+checked=2300 closed=735 expanded=730 reused=5 open=1565
+checked=2400 closed=752 expanded=747 reused=5 open=1648
+checked=2500 closed=768 expanded=763 reused=5 open=1732
+checked=2600 closed=790 expanded=785 reused=5 open=1810
+checked=2700 closed=813 expanded=807 reused=6 open=1887
+checked=2800 closed=835 expanded=829 reused=6 open=1965
+checked=2900 closed=882 expanded=863 reused=19 open=2018
+checked=3000 closed=920 expanded=901 reused=19 open=2080
+checked=3100 closed=936 expanded=916 reused=20 open=2164
+checked=3200 closed=945 expanded=925 reused=20 open=2255
+checked=3300 closed=967 expanded=947 reused=20 open=2333
+checked=3400 closed=984 expanded=963 reused=21 open=2416
+checked=3500 closed=1000 expanded=974 reused=26 open=2500
+checked=3600 closed=1012 expanded=974 reused=38 open=2588
+checked=3627 closed=1017 expanded=978 reused=39 open=2610

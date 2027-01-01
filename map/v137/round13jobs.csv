@@ -1,0 +1,25 @@
+task,deadline,path,ply,parent,found,block,reason
+24186,25,h8 d1 g9,3,0,21,,search
+24189,25,h8 g1 i9,3,0,21,,search
+24204,27,h8 g2 g7,3,0,21,,search
+24202,25,h8 e2 g7,3,0,21,,search
+24223,21,h8 k3 g7,3,0,21,,search
+24236,27,h8 j4 h6,3,0,27,,search
+24241,25,h8 o4 g7,3,0,21,,search
+24244,21,h8 c5 g9,3,0,21,,search
+24217,21,h8 e3 i7,3,0,21,,search
+24252,27,h8 c6 g9,3,0,23,,search
+24253,27,h8 d6 f8,3,0,27,,search
+24279,25,h8 o9 g7,3,0,21,,search
+24284,27,h8 l10 j8,3,0,27,,search
+24289,25,h8 b11 g9,3,0,21,,search
+24290,21,h8 c11 g7,3,0,21,,search
+24247,21,h8 m5 i9,3,0,21,,search
+24296,25,h8 a12 i9,3,0,21,,search
+24314,21,h8 e13 i9,3,0,21,,search
+24303,25,h8 i12 h7,3,0,23,,search
+24315,27,h8 f13 i9,3,0,23,,search
+24320,21,h8 k13 g9,3,0,21,,search
+24293,21,h8 m11 i7,3,0,21,,search
+24334,27,h8 j14 h10,3,0,25,,search
+24348,25,h8 i15 g7,3,0,21,,search
