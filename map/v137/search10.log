@@ -1,0 +1,4 @@
+parents=423946 edges=89756472 links=452540
+eligible=3
+CPU: performance mask 0xffff (16/20 logical CPUs), workers on performance cores 3/3
+checked=3 closed=2 expanded=2 reused=0 open=1

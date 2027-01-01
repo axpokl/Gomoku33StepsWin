@@ -1,0 +1,9 @@
+wl_rows=1219272 usable=129777
+tested=100 fixed_refuted=10 before_black_refuted=7 direct_source=0
+tested=200 fixed_refuted=10 before_black_refuted=7 direct_source=0
+tested=300 fixed_refuted=67 before_black_refuted=63 direct_source=0
+tested=400 fixed_refuted=167 before_black_refuted=163 direct_source=0
+tested=500 fixed_refuted=263 before_black_refuted=216 direct_source=0
+tested=600 fixed_refuted=363 before_black_refuted=216 direct_source=0
+tested=700 fixed_refuted=446 before_black_refuted=216 direct_source=0
+tested=712 fixed_refuted=447 before_black_refuted=216 direct_source=0

@@ -1,0 +1,4 @@
+task,parent,white,black,ply,deadline,remaining_gaps,reuse,entries,total
+18413,525,n5,f7,7,17,4,0,3223,17
+21267,1036,l11,i8,7,17,3,0,2793,17
+17432,353,b8,d6,7,19,8,208,0,0

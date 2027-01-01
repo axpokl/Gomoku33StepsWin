@@ -1,0 +1,13 @@
+CPU: performance mask 0xffff (16/20 logical CPUs), workers on performance cores 8/8
+cases=50/558 fixed_fail=0 all_fail=0 within=50
+cases=100/558 fixed_fail=0 all_fail=0 within=100
+cases=150/558 fixed_fail=0 all_fail=0 within=150
+cases=200/558 fixed_fail=0 all_fail=0 within=200
+cases=250/558 fixed_fail=0 all_fail=0 within=250
+cases=300/558 fixed_fail=0 all_fail=0 within=300
+cases=350/558 fixed_fail=0 all_fail=0 within=350
+cases=400/558 fixed_fail=0 all_fail=0 within=400
+cases=450/558 fixed_fail=0 all_fail=0 within=450
+cases=500/558 fixed_fail=0 all_fail=0 within=500
+cases=550/558 fixed_fail=0 all_fail=0 within=550
+cases=558/558 fixed_fail=0 all_fail=0 within=558

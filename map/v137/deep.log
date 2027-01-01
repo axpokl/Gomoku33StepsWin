@@ -1,0 +1,13 @@
+CPU: performance mask 0xffff (16/20 logical CPUs), workers on performance cores 5/5
+probed=8/268 within=0 unconfirmed=8
+probed=25/268 within=2 unconfirmed=23
+probed=50/268 within=10 unconfirmed=40
+probed=75/268 within=32 unconfirmed=43
+probed=100/268 within=52 unconfirmed=48
+probed=125/268 within=75 unconfirmed=50
+probed=150/268 within=94 unconfirmed=56
+probed=175/268 within=114 unconfirmed=61
+probed=200/268 within=129 unconfirmed=71
+probed=225/268 within=130 unconfirmed=95
+probed=250/268 within=130 unconfirmed=120
+probed=268/268 within=130 unconfirmed=138

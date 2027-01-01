@@ -1,0 +1,15 @@
+parents=423946 edges=89756472 links=452540
+wl_rows=1219272 usable=129777
+v90_edges_above_wl=312
+round=1 tasks=12500 rechecked=12500 strict=12409 admitted=12409 pages=867 tactics=174929 refs=25022
+round=2 tasks=2951 rechecked=2951 strict=2936 admitted=2936 pages=4579 tactics=888059 refs=89873
+round=3 tasks=839 rechecked=839 strict=833 admitted=833 pages=0 tactics=399 refs=440
+round=4 tasks=17 rechecked=17 strict=17 admitted=17 pages=7 tactics=1495 refs=11
+round=5 tasks=3910 rechecked=3910 strict=3904 admitted=3904 pages=10396 tactics=1801801 refs=410295
+round=6 tasks=49 rechecked=49 strict=49 admitted=49 pages=212 tactics=37518 refs=6461
+round=7 tasks=51 rechecked=51 strict=51 admitted=51 pages=254 tactics=32113 refs=20692
+round=8 tasks=820 rechecked=820 strict=753 admitted=753 pages=3022 tactics=509353 refs=133985
+round=9 tasks=0 rechecked=0 strict=0 admitted=0 pages=0 tactics=0 refs=0
+round=10 tasks=2 rechecked=2 strict=2 admitted=2 pages=28 tactics=5988 refs=0
+round=11 tasks=4 rechecked=4 strict=4 admitted=4 pages=16 tactics=2578 refs=848
+unresolved=4102 recheck=107 engine_gate=0

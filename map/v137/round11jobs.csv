@@ -1,0 +1,7 @@
+task,deadline,path,ply,parent,found,block,reason
+4561,25,h8 h7 g7 g8 i6 i7 j7 j6 f9 m3 i9 k5 l4,13,3938,0,,search
+4599,25,h8 h7 g7 g8 i6 i7 j7 j6 f9 k5 i9 m3 l4,13,3956,0,,search
+23729,17,h8 h6 g9 c1 f8,5,997,0,,search
+23743,17,h8 h6 g9 b2 f8,5,997,0,,search
+24001,19,h8 g7 i7 d14 h6,5,1080,0,,search
+24045,21,h8 h7 g7 f2 f6,5,1977,0,,search
