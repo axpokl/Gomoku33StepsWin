@@ -1,0 +1,3 @@
+CPU: performance mask 0xffff (16/20 logical CPUs), workers on performance cores 2/2
+white=h8 g7 i7 i8 g9 f10 j8 k9 j6 k5 k7 j9 total=0 candidate=l8
+white=h8 g7 i7 i8 g9 f10 j8 k9 j6 k5 k7 j7 total=0 candidate=h6

@@ -1,0 +1,2704 @@
+task,deadline,path,ply,parent,found,block,reason
+172,27,h8 h7 g7 i9 f6 g8 i6 j9 f7 k9 h9 h6 h5 k10 g6 l11 i8,17,3059,27,,search
+225,29,h8 h7 g7 i9 f6 g8 i6 j9 f7 k9 h9 h6 h5 g5 f4 f3 e5,17,3110,29,,search
+583,27,h8 h7 g7 f6 g9 g6 i7 j6 i8 i6 h6 g8 f9 j4 j5 e9 i11,17,6261,27,,search
+594,31,h8 g7 i7 g9 i6 g6 g5 i5 h6 j8 h5 h7 g4 f3 k5,15,1354,31,,search
+665,27,h8 h7 g7 i9 f6 g8 i6 f5 g6 h6 e7 d8 h5 e8 g4,15,2357,27,,search
+829,27,h8 h7 g7 i9 f6 g8 i6 g6 f5 f4 e7 e5 f8 f9 e9,15,2583,27,,search
+839,29,h8 h7 g7 i9 f6 g8 i6 g6 f5 f4 e7 g5 f8 h6 i7,15,2585,29,,search
+841,29,h8 h7 g7 i9 f6 g8 i6 g6 f5 f4 e7 g5 f8 f9 i5,15,2585,29,,search
+1499,27,h8 h7 g7 i9 f6 g8 i6 j9 f7 k9 h9 k10 g6 l11 i8,15,3171,27,,search
+1535,29,h8 h7 g7 i9 f6 g8 i6 j9 f7 k9 h9 l9 m9 g6 f5,15,3180,29,,search
+1625,29,h8 h7 g7 g8 i6 h6 j7 i8 j9 i9 k8 h5 i10 l7 k10,15,4243,29,,search
+1626,27,h8 h7 g7 g8 i6 h6 j7 i8 j9 i9 k8 h5 i10 h11 l7,15,4243,27,,search
+1629,29,h8 h7 g7 f8 f6 e5 i7 j6 i9 j10 j8 i8 g9 f5 j9,15,4772,29,,search
+1630,29,h8 h7 g7 f8 f6 e5 i7 j6 i9 j10 j8 i8 g9 g6 j9,15,4772,29,,search
+1657,29,h8 h7 g7 f6 g9 h6 i6 i8 j9 l5 i7 f10 j10 i9 j7,15,5175,29,,search
+1668,29,h8 h7 g7 f6 g9 h6 i6 i8 j9 g6 j10 e4 f5 i9 j12,15,5194,29,,search
+1670,29,h8 h7 g7 f6 g9 h6 i6 i8 j9 g6 j10 e4 f5 k11 h9,15,5194,29,,search
+1671,29,h8 h7 g7 f6 g9 h6 i6 i8 j9 g6 j10 f5 e4 d6 e6,15,5195,29,,search
+1675,29,h8 h7 g7 f6 g9 h6 i6 i8 j9 g6 j10 f5 e4 i9 f10,15,5195,29,,recheck
+1686,29,h8 h7 g7 f6 g9 h6 i6 i8 j9 g6 j10 d6 e6 f5 e4,15,5197,29,,search
+1691,29,h8 h7 g7 f6 g9 h6 i6 i8 j9 g6 j10 d6 e6 k11 h9,15,5197,29,,search
+1702,27,h8 h7 g7 f6 g9 h6 i6 i8 j9 g6 j10 h9 j11 j12 h11,15,5709,27,,search
+1924,29,h8 h7 g7 f6 g9 h6 i6 i8 j9 e6 j10 i9 f10 i7 i10,15,5715,29,,search
+1939,25,h8 h7 g7 f6 g9 h6 i6 i8 j9 k7 i7 f10 i10 g6 j7,15,5726,25,,search
+1940,29,h8 h7 g7 f6 g9 h6 i6 i8 j9 k7 i7 f10 i10 f7 j7,15,5726,29,,search
+1942,27,h8 h7 g7 f6 g9 h6 i6 i8 j9 k7 i7 f10 i10 f8 f7,15,5726,27,,search
+1945,27,h8 h7 g7 f6 g9 h6 i6 i8 j9 k7 i7 f10 i10 f9 k8,15,5726,27,,search
+1981,29,h8 h7 g7 f6 g9 h6 i6 i8 j9 j8 i7 j6 i10 g10 h9,15,5750,29,,search
+1986,29,h8 h7 g7 f6 g9 h6 i6 i8 j9 j8 i7 f10 k8 h5 i9,15,5751,29,,search
+1993,31,h8 h7 g7 f6 g9 h6 i6 i8 j9 j8 i7 f10 k8 f8 k7,15,5751,31,,search
+2007,29,h8 h7 g7 f6 g9 h6 i6 i8 j9 k9 i7 f10 j7 j6 j10,15,5765,29,,search
+2042,27,h8 h7 g7 f6 g9 h6 i6 i8 j9 j10 i7 j6 f10 e11 h10,15,5780,27,,search
+2056,29,h8 h7 g7 f6 g9 h6 i6 i8 j9 g10 j7 j10 j6 k5 k8,15,5790,29,,search
+2453,29,h8 g7 i7 g9 i6 g6 g5 i5 h6 g8 g10 j8 h5,13,1221,29,,search
+2471,31,h8 g7 i7 g9 i6 g6 g5 h9 g8 f9 i9 i8 h6,13,1397,31,,recheck
+2479,31,h8 g7 i7 g9 i6 g6 g5 h9 g8 i9 j9 h6 f9,13,1399,31,,search
+2539,29,h8 g7 i7 j6 h9 h6 f8 g6 i6 g9 g8 i8 i10,13,1843,29,,search
+2542,31,h8 g7 i7 j6 h9 h6 f8 g6 i6 i8 g9 g4 g5,13,1844,31,,search
+2782,25,h8 h7 g7 i9 f6 g6 f5 e5 f8 f7 e7 e8 d9,13,2268,25,,search
+2788,27,h8 h7 g7 i9 f6 g6 f5 e5 f8 f9 g9 g8 i6,13,2269,27,,search
+2844,29,h8 h7 g7 i9 f6 g8 i6 g6 f5 f7 e6 f3 d7,13,2512,29,,search
+2846,31,h8 h7 g7 i9 f6 g8 i6 g6 f5 f7 e6 g4 e5,13,2512,31,,search
+2847,31,h8 h7 g7 i9 f6 g8 i6 g6 f5 f7 e6 e5 g4,13,2512,31,,search
+2848,31,h8 h7 g7 i9 f6 g8 i6 g6 f5 f7 e6 h5 e5,13,2512,31,,search
+2882,23,h8 h7 g7 i9 f6 g8 i6 g6 f5 e5 i5 e10 i3,13,2750,23,,search
+2884,23,h8 h7 g7 i9 f6 g8 i6 g6 f5 e5 i5 d11 f4,13,2750,23,,search
+2970,27,h8 h7 g7 i9 f6 g8 i6 h6 h4 i3 e5 d4 f4,13,2799,27,,search
+3104,25,h8 h7 g7 i9 f6 g8 i6 h6 h4 e10 g5 i3 h5,13,2872,25,,search
+3201,27,h8 h7 g7 i9 f6 g8 i6 j9 f7 l9 k9 h6 h5,13,2981,27,,search
+3208,27,h8 h7 g7 i9 f6 g8 i6 j9 f7 l9 k9 f9 g6,13,2981,27,,search
+3212,27,h8 h7 g7 i9 f6 g8 i6 j9 f7 l9 k9 k10 g6,13,2981,27,,search
+3260,29,h8 h7 g7 i9 f6 g8 i6 j9 f7 k9 h9 g6 f5,13,2982,29,,search
+3431,27,h8 h7 g7 i9 f6 g8 i6 j9 f7 h9 g9 i8 g6,13,3310,27,,search
+3453,29,h8 h7 g7 i9 f6 g8 i6 j9 f7 h9 g9 e10 g6,13,3310,27,,search
+3473,25,h8 h7 g7 i9 f6 g8 i6 j9 f7 h9 g9 j11 f5,13,3310,25,,search
+3489,25,h8 h7 g7 i9 f6 g8 i6 j9 f7 h9 g9 k12 f5,13,3310,25,,search
+3548,25,h8 h7 g7 i9 f6 g8 i6 j9 f7 f9 f5 h9 g9,13,3312,25,,search
+3575,25,h8 h7 g7 i8 f6 e5 g6 g8 g5 e10 g4 g3 i6,13,3487,25,,search
+3589,25,h8 h7 g7 i8 f6 e5 g6 g8 g5 e7 f7 f5 f9,13,3504,25,,search
+3593,29,h8 h7 g7 i8 f6 e5 g6 g8 g5 e7 f7 i6 f9,13,3504,29,,search
+3611,25,h8 h7 g7 i8 f6 e5 g6 g8 g5 h6 h4 i3 f9,13,3514,25,,search
+3624,27,h8 h7 g7 i8 f6 e5 g6 g8 g5 i6 f9 m1 i9,13,3515,25,,search
+3629,25,h8 h7 g7 i8 f6 e5 g6 g8 g5 i6 f9 c2 i9,13,3515,25,,search
+3631,25,h8 h7 g7 i8 f6 e5 g6 g8 g5 i6 f9 e2 h4,13,3515,25,,search
+3644,25,h8 h7 g7 i8 f6 e5 g6 g8 g5 i6 f9 c3 i9,13,3515,25,,search
+3646,23,h8 h7 g7 i8 f6 e5 g6 g8 g5 i6 f9 e3 f8,13,3515,23,,search
+3647,25,h8 h7 g7 i8 f6 e5 g6 g8 g5 i6 f9 f3 i9,13,3515,25,,search
+3649,27,h8 h7 g7 i8 f6 e5 g6 g8 g5 i6 f9 h3 i9,13,3515,27,,search
+3663,25,h8 h7 g7 i8 f6 e5 g6 g8 g5 i6 f9 g4 f8,13,3515,25,,search
+3665,27,h8 h7 g7 i8 f6 e5 g6 g8 g5 i6 f9 i4 f8,13,3515,27,,search
+3669,25,h8 h7 g7 i8 f6 e5 g6 g8 g5 i6 f9 m4 i9,13,3515,25,,search
+3676,27,h8 h7 g7 i8 f6 e5 g6 g8 g5 i6 f9 f5 i7,13,3515,27,,search
+3678,25,h8 h7 g7 i8 f6 e5 g6 g8 g5 i6 f9 i5 i4,13,3515,25,,search
+3679,27,h8 h7 g7 i8 f6 e5 g6 g8 g5 i6 f9 j5 k4,13,3515,27,,search
+3683,25,h8 h7 g7 i8 f6 e5 g6 g8 g5 i6 f9 n5 f7,13,3515,23,,search
+3686,25,h8 h7 g7 i8 f6 e5 g6 g8 g5 i6 f9 b6 f7,13,3515,25,,search
+3691,25,h8 h7 g7 i8 f6 e5 g6 g8 g5 i6 f9 j6 i9,13,3515,25,,search
+3701,27,h8 h7 g7 i8 f6 e5 g6 g8 g5 i6 f9 e7 e8,13,3515,27,,search
+3702,27,h8 h7 g7 i8 f6 e5 g6 g8 g5 i6 f9 f7 h4,13,3515,27,,search
+3705,25,h8 h7 g7 i8 f6 e5 g6 g8 g5 i6 f9 k7 i9,13,3515,25,,search
+3712,25,h8 h7 g7 i8 f6 e5 g6 g8 g5 i6 f9 c8 i9,13,3515,25,,search
+3713,27,h8 h7 g7 i8 f6 e5 g6 g8 g5 i6 f9 d8 f8,13,3515,25,,search
+3718,25,h8 h7 g7 i8 f6 e5 g6 g8 g5 i6 f9 l8 i9,13,3515,25,,search
+3729,25,h8 h7 g7 i8 f6 e5 g6 g8 g5 i6 f9 i9 i7,13,3515,25,,search
+3733,25,h8 h7 g7 i8 f6 e5 g6 g8 g5 i6 f9 m9 e7,13,3515,23,,search
+3734,25,h8 h7 g7 i8 f6 e5 g6 g8 g5 i6 f9 n9 f7,13,3515,23,,search
+3737,25,h8 h7 g7 i8 f6 e5 g6 g8 g5 i6 f9 b10 f7,13,3515,25,,search
+3746,27,h8 h7 g7 i8 f6 e5 g6 g8 g5 i6 f9 k10 h4,13,3515,27,,search
+3748,23,h8 h7 g7 i8 f6 e5 g6 g8 g5 i6 f9 m10 e7,13,3515,23,,search
+3752,25,h8 h7 g7 i8 f6 e5 g6 g8 g5 i6 f9 b11 f7,13,3515,23,,search
+3762,25,h8 h7 g7 i8 f6 e5 g6 g8 g5 i6 f9 l11 f8,13,3515,25,,search
+3770,25,h8 h7 g7 i8 f6 e5 g6 g8 g5 i6 f9 e12 f7,13,3515,23,,search
+3772,25,h8 h7 g7 i8 f6 e5 g6 g8 g5 i6 f9 g12 f7,13,3515,23,,search
+3779,25,h8 h7 g7 i8 f6 e5 g6 g8 g5 i6 f9 n12 i9,13,3515,25,,search
+3788,25,h8 h7 g7 i8 f6 e5 g6 g8 g5 i6 f9 h13 f7,13,3515,23,,search
+3790,25,h8 h7 g7 i8 f6 e5 g6 g8 g5 i6 f9 j13 i9,13,3515,25,,search
+3793,25,h8 h7 g7 i8 f6 e5 g6 g8 g5 i6 f9 m13 f7,13,3515,23,,search
+3803,25,h8 h7 g7 i8 f6 e5 g6 g8 g5 i6 f9 h14 i9,13,3515,25,,search
+3817,25,h8 h7 g7 i8 f6 e5 g6 g8 g5 i6 f9 g15 i9,13,3515,25,,search
+3822,25,h8 h7 g7 i8 f6 e5 g6 g8 g5 i6 f9 l15 i9,13,3515,25,,search
+3832,25,h8 h7 g7 i8 f6 e5 g6 g8 g5 g4 f9 i6 f8,13,3533,25,,search
+3849,23,h8 h7 g7 i8 f6 e5 g6 g8 g5 i3 f9 f8 d7,13,3546,23,,search
+3851,23,h8 h7 g7 i8 f6 e5 g6 g8 g5 i3 f9 k10 h6,13,3546,23,,search
+3852,23,h8 h7 g7 i8 f6 e5 g6 g8 g5 i3 f9 l11 h6,13,3546,23,,search
+3853,27,h8 h7 g7 h6 f6 e5 g9 g8 i9 j10 f10 e11 h10,13,3633,27,,search
+3870,25,h8 h7 g7 g8 i6 i8 i5 h6 h4 g5 i4 i7 f4,13,3795,25,,search
+4092,27,h8 h7 g7 g8 i6 i8 i5 h6 h4 i7 f6 e5 g5,13,3809,27,,search
+4093,25,h8 h7 g7 g8 i6 i8 i5 h6 h4 i7 f6 i9 g3,13,3809,25,,search
+4555,23,h8 h7 g7 g8 i6 i7 j7 j6 f9 m6 i9 f6 g10,13,3935,23,,search
+4556,23,h8 h7 g7 g8 i6 i7 j7 j6 f9 m6 i9 j10 e8,13,3935,23,,search
+4557,23,h8 h7 g7 g8 i6 i7 j7 j6 f9 m5 f6 e5 e8,13,3936,23,,search
+4560,23,h8 h7 g7 g8 i6 i7 j7 j6 f9 m4 i9 j10 e8,13,3937,23,,search
+4562,25,h8 h7 g7 g8 i6 i7 j7 j6 f9 m3 i9 f6 g10,13,3938,25,,search
+4563,25,h8 h7 g7 g8 i6 i7 j7 j6 f9 m3 i9 j10 e8,13,3938,25,,search
+4565,23,h8 h7 g7 g8 i6 i7 j7 j6 f9 l12 i9 j10 e8,13,3939,23,,search
+4566,25,h8 h7 g7 g8 i6 i7 j7 j6 f9 l11 f6 e5 g6,13,3940,25,,search
+4568,25,h8 h7 g7 g8 i6 i7 j7 j6 f9 l10 f6 e5 h5,13,3941,25,,search
+4571,23,h8 h7 g7 g8 i6 i7 j7 j6 f9 l9 i9 j10 e8,13,3942,23,,search
+4576,23,h8 h7 g7 g8 i6 i7 j7 j6 f9 l6 i9 f6 g10,13,3945,23,,search
+4578,23,h8 h7 g7 g8 i6 i7 j7 j6 f9 l5 f6 e5 e8,13,3946,23,,search
+4581,25,h8 h7 g7 g8 i6 i7 j7 j6 f9 l4 i9 f6 g10,13,3947,25,,search
+4582,25,h8 h7 g7 g8 i6 i7 j7 j6 f9 l4 i9 j10 f6,13,3947,25,,search
+4584,23,h8 h7 g7 g8 i6 i7 j7 j6 f9 l3 i9 j10 e8,13,3948,23,,search
+4587,23,h8 h7 g7 g8 i6 i7 j7 j6 f9 k11 f6 e5 g6,13,3950,23,,search
+4589,25,h8 h7 g7 g8 i6 i7 j7 j6 f9 k10 f6 e5 g6,13,3951,25,,search
+4590,25,h8 h7 g7 g8 i6 i7 j7 j6 f9 k10 f6 i9 h5,13,3951,25,,search
+4597,23,h8 h7 g7 g8 i6 i7 j7 j6 f9 k6 f6 e5 g6,13,3955,23,,search
+4601,25,h8 h7 g7 g8 i6 i7 j7 j6 f9 k5 i9 f6 g10,13,3956,25,,search
+4602,25,h8 h7 g7 g8 i6 i7 j7 j6 f9 k5 i9 j10 e8,13,3956,25,,search
+4603,23,h8 h7 g7 g8 i6 i7 j7 j6 f9 k4 f6 e5 e8,13,3957,23,,search
+4612,25,h8 h7 g7 g8 i6 i7 j7 j6 f9 j9 f6 e5 g6,13,3961,25,,search
+4613,27,h8 h7 g7 g8 i6 i7 j7 j6 f9 j9 f6 i9 h5,13,3961,27,,search
+4617,23,h8 h7 g7 g8 i6 i7 j7 j6 f9 j5 i9 j10 e8,13,3963,23,,search
+4619,23,h8 h7 g7 g8 i6 i7 j7 j6 f9 j4 i9 j10 e8,13,3964,23,,search
+4621,23,h8 h7 g7 g8 i6 i7 j7 j6 f9 j3 i9 j10 e8,13,3965,23,,search
+4622,23,h8 h7 g7 g8 i6 i7 j7 j6 f9 i12 f6 e5 e8,13,3966,23,,search
+4624,25,h8 h7 g7 g8 i6 i7 j7 j6 f9 i11 h5 g4 i9,13,3967,25,,search
+4625,25,h8 h7 g7 g8 i6 i7 j7 j6 f9 i11 h5 k8 f6,13,3967,25,,search
+4670,25,h8 h7 g7 g8 i6 i7 j7 j6 f9 i9 f7 m3 e8,13,3969,25,,search
+4684,29,h8 h7 g7 g8 i6 i7 j7 j6 f9 i9 f7 l4 f8,13,3969,27,,search
+4707,27,h8 h7 g7 g8 i6 i7 j7 j6 f9 i9 f7 e6 f8,13,3969,27,,search
+4742,27,h8 h7 g7 g8 i6 i7 j7 j6 f9 i9 f7 d9 f8,13,3969,27,,search
+4843,25,h8 h7 g7 g8 i6 i7 j7 j6 f9 i8 i9 j10 f6,13,3970,25,,search
+4850,25,h8 h7 g7 g8 i6 i7 j7 j6 f9 h12 k8 l9 f6,13,3974,25,,search
+4853,23,h8 h7 g7 g8 i6 i7 j7 j6 f9 h10 f6 e5 e8,13,3976,23,,search
+4857,29,h8 h7 g7 g8 i6 i7 j7 j6 f9 h6 k8 h5 i9,13,3978,29,,search
+4865,25,h8 h7 g7 g8 i6 i7 j7 j6 f9 g12 f6 e5 h5,13,3982,25,,search
+4872,27,h8 h7 g7 g8 i6 i7 j7 j6 f9 g9 i9 j10 f6,13,3985,27,,search
+4882,23,h8 h7 g7 g8 i6 i7 j7 j6 f9 f12 i9 j10 e8,13,3990,23,,search
+4887,25,h8 h7 g7 g8 i6 i7 j7 j6 f9 f10 e6 l4 f6,13,3992,23,,search
+4892,25,h8 h7 g7 g8 i6 i7 j7 j6 f9 f10 e6 g6 e5,13,3992,25,,search
+4911,25,h8 h7 g7 g8 i6 i7 j7 j6 f9 f7 h9 j10 e9,13,3994,25,,search
+4931,23,h8 h7 g7 g8 i6 i7 j7 j6 f9 f6 e9 e2 e8,13,3995,23,,search
+4934,23,h8 h7 g7 g8 i6 i7 j7 j6 f9 f6 e9 h2 e8,13,3995,23,,search
+4938,23,h8 h7 g7 g8 i6 i7 j7 j6 f9 f6 e9 l2 e8,13,3995,23,,search
+4954,29,h8 h7 g7 g8 i6 i7 j7 j6 f9 f6 e9 m3 h9,13,3995,29,,search
+4958,23,h8 h7 g7 g8 i6 i7 j7 j6 f9 f6 e9 b4 e8,13,3995,23,,search
+4965,23,h8 h7 g7 g8 i6 i7 j7 j6 f9 f6 e9 i4 e8,13,3995,23,,search
+4968,25,h8 h7 g7 g8 i6 i7 j7 j6 f9 f6 e9 l4 g10,13,3995,25,,search
+4982,29,h8 h7 g7 g8 i6 i7 j7 j6 f9 f6 e9 k5 h9,13,3995,27,,search
+4983,23,h8 h7 g7 g8 i6 i7 j7 j6 f9 f6 e9 l5 e8,13,3995,23,,search
+4994,25,h8 h7 g7 g8 i6 i7 j7 j6 f9 f6 e9 k6 e8,13,3995,25,,search
+4997,25,h8 h7 g7 g8 i6 i7 j7 j6 f9 f6 e9 n6 h9,13,3995,25,,search
+5004,25,h8 h7 g7 g8 i6 i7 j7 j6 f9 f6 e9 f7 h9,13,3995,25,,search
+5012,25,h8 h7 g7 g8 i6 i7 j7 j6 f9 f6 e9 c8 e8,13,3995,23,,search
+5026,27,h8 h7 g7 g8 i6 i7 j7 j6 f9 f6 e9 d9 h9,13,3995,27,,search
+5027,29,h8 h7 g7 g8 i6 i7 j7 j6 f9 f6 e9 g9 g10,13,3995,29,,search
+5041,23,h8 h7 g7 g8 i6 i7 j7 j6 f9 f6 e9 f10 d7,13,3995,23,,search
+5052,23,h8 h7 g7 g8 i6 i7 j7 j6 f9 f6 e9 b11 e8,13,3995,23,,search
+5056,25,h8 h7 g7 g8 i6 i7 j7 j6 f9 f6 e9 f11 e8,13,3995,25,,search
+5058,27,h8 h7 g7 g8 i6 i7 j7 j6 f9 f6 e9 h11 d9,13,3995,27,,search
+5059,27,h8 h7 g7 g8 i6 i7 j7 j6 f9 f6 e9 i11 e8,13,3995,27,,search
+5073,23,h8 h7 g7 g8 i6 i7 j7 j6 f9 f6 e9 h12 e8,13,3995,23,,search
+5075,23,h8 h7 g7 g8 i6 i7 j7 j6 f9 f6 e9 j12 e8,13,3995,23,,search
+5133,23,h8 h7 g7 g8 i6 i7 j7 j6 f9 e12 i9 j10 e8,13,3999,23,,search
+5136,23,h8 h7 g7 g8 i6 i7 j7 j6 f9 e10 f6 e5 e8,13,4001,23,,search
+5139,27,h8 h7 g7 g8 i6 i7 j7 j6 f9 e9 f6 i9 e6,13,4002,27,,search
+5158,23,h8 h7 g7 g8 i6 i7 j7 j6 f9 d11 f6 e5 g6,13,4010,23,,search
+5161,23,h8 h7 g7 g8 i6 i7 j7 j6 f9 d10 i9 j10 e8,13,4011,23,,search
+5176,23,h8 h7 g7 g8 i6 i7 j7 j6 f9 d4 i9 j10 e8,13,4017,23,,search
+5180,23,h8 h7 g7 g8 i6 i7 j7 j6 f9 c12 i9 j10 e8,13,4019,23,,search
+5181,23,h8 h7 g7 g8 i6 i7 j7 j6 f9 c11 f6 e5 e8,13,4020,23,,search
+5184,23,h8 h7 g7 g8 i6 i7 j7 j6 f9 c10 i9 j10 e8,13,4021,23,,search
+5188,23,h8 h7 g7 g8 i6 i7 j7 j6 f9 c8 i9 j10 e8,13,4023,23,,search
+5202,23,h8 h7 g7 g8 i6 i7 j7 j6 f9 c4 i9 f6 g10,13,4026,23,,search
+5203,23,h8 h7 g7 g8 i6 i7 j7 j6 f9 c4 i9 j10 e8,13,4026,23,,search
+5205,23,h8 h7 g7 g8 i6 i7 j7 j6 f9 c3 i9 j10 e8,13,4027,23,,search
+5286,25,h8 h7 g7 g8 i6 h6 j7 k11 i9 j10 k8 h5 i8,13,4193,25,,search
+5305,25,h8 h7 g7 g8 i6 h6 j7 l9 i9 j10 h5 g4 i5,13,4224,25,,search
+5309,25,h8 h7 g7 g8 i6 h6 j7 i8 j9 j10 h5 k8 g5,13,4236,25,,search
+5332,29,h8 h7 g7 g8 i6 h6 j7 k8 j6 i8 j9 j10 f6,13,4298,29,,search
+5334,29,h8 h7 g7 g8 i6 h6 j7 k8 j6 i7 f6 i9 h4,13,4299,29,,search
+5366,25,h8 h7 g7 g8 i6 h6 j7 f4 i9 j10 k8 h5 j8,13,4376,25,,search
+5387,23,h8 h7 g7 g8 i6 i5 j6 e5 i9 j10 i7 g9 j7,13,4550,23,,search
+5446,25,h8 h7 g7 f6 g9 i8 f10 e11 j9 f9 j8 j7 i9,13,5018,25,,search
+5447,25,h8 h7 g7 f6 g9 i8 f10 e11 j9 f9 j8 j10 h10,13,5018,25,,search
+5463,27,h8 h7 g7 f6 g9 i8 f10 e11 j9 g10 h9 i9 i10,13,5028,27,,search
+5464,29,h8 h7 g7 f6 g9 i8 f10 e11 j9 g8 j10 f9 i6,13,5029,29,,search
+5491,27,h8 h7 g7 f6 g9 i8 f10 e11 j9 h9 f8 g10 f11,13,5039,27,,search
+5511,23,h8 h7 g7 f6 g9 i8 f10 e11 j9 i9 i10 e10 e9,13,5048,23,,search
+5512,27,h8 h7 g7 f6 g9 i8 f10 e11 j9 i9 i10 g10 h9,13,5048,27,,search
+5554,31,h8 h7 g7 f6 g9 i8 f10 i7 i9 g10 f8 g6 j9,13,5094,31,,search
+5565,21,h8 h7 g7 f6 g9 h6 i6 j6 i9 g6 j9 f9 j8,13,5127,21,,search
+5566,21,h8 h7 g7 f6 g9 h6 i6 j6 i9 g6 j9 h9 j8,13,5127,21,,search
+5567,21,h8 h7 g7 f6 g9 h6 i6 j6 i9 g6 j9 k9 j8,13,5127,21,,search
+5575,29,h8 h7 g7 f6 g9 h6 i6 i8 j9 h3 i7 f10 i9,13,5144,29,,search
+5580,25,h8 h7 g7 f6 g9 h6 i6 i8 j9 l4 i7 j6 i10,13,5156,25,,search
+5589,31,h8 h7 g7 f6 g9 h6 i6 i8 j9 e4 i7 g6 f5,13,5169,31,,search
+5594,25,h8 h7 g7 f6 g9 h6 i6 i8 j9 j5 j10 i9 h10,13,5177,25,,search
+5602,27,h8 h7 g7 f6 g9 h6 i6 i8 j9 k6 i7 f10 j7,13,5190,27,,search
+5605,27,h8 h7 g7 f6 g9 h6 i6 i8 j9 d6 g6 g8 j10,13,5719,27,,search
+5619,29,h8 h7 g7 f6 g9 h6 i6 i8 j9 i7 j8 j7 h10,13,5731,29,,search
+5623,29,h8 h7 g7 f6 g9 h6 i6 i8 j9 i7 j8 i9 i10,13,5731,29,,search
+5630,27,h8 h7 g7 f6 g9 h6 i6 i8 j9 m8 i7 f10 j10,13,5746,27,,search
+5634,27,h8 h7 g7 f6 g9 h6 i6 i8 j9 k8 i9 k9 g10,13,5748,27,,search
+5670,25,h8 h7 g7 f6 g9 h6 i6 i8 j9 l10 i9 h9 g10,13,5775,25,,search
+5687,25,h8 h7 g7 f6 g9 h6 i6 i8 j9 e10 j10 i9 i10,13,5809,25,,search
+5690,29,h8 h7 g7 f6 g9 h6 i6 i8 j9 k11 i7 f10 i10,13,5814,29,,search
+5691,25,h8 h7 g7 f6 g9 h6 i6 i8 j9 j11 j10 h9 i10,13,5816,25,,search
+5696,25,h8 h7 g7 f6 g9 h6 i6 i8 j9 h11 i9 h9 g10,13,5819,25,,search
+6131,27,h8 h7 g7 f6 g9 g6 i7 f10 i8 f8 i6 f9 f7,13,5967,27,,search
+6892,27,h8 h7 g7 f6 g9 g8 f10 e11 f9 h9 i10 k4 g10,13,6392,27,,search
+6897,27,h8 h7 g7 f6 g9 g8 f10 e11 f9 h9 i10 e7 g10,13,6392,27,,search
+6898,29,h8 h7 g7 f6 g9 g8 f10 e11 f9 h9 i10 f7 h10,13,6392,29,,search
+6901,29,h8 h7 g7 f6 g9 g8 f10 e11 f9 h9 i10 g10 f11,13,6392,29,,search
+6902,29,h8 h7 g7 f6 g9 g8 f10 e11 f9 h9 i10 h10 h11,13,6392,29,,search
+6903,27,h8 h7 g7 f6 g9 g8 f10 e11 f9 h9 i10 j10 g10,13,6392,27,,search
+6904,29,h8 h7 g7 f6 g9 g8 f10 e11 f9 h9 i10 f11 g10,13,6392,29,,search
+6922,21,h8 g6 g9 g7 i7 f10 i8 g8 i9 i10 k7,11,900,21,,search
+7156,27,h8 g7 i7 g9 i6 g6 g5 h5 i8 i9 h9,11,1218,27,,search
+7168,29,h8 g7 i7 g9 i6 g6 g5 h7 h6 g8 g10,11,1373,29,,search
+7169,29,h8 g7 i7 g9 i6 g6 g5 h7 h6 j8 i5,11,1373,29,,search
+7175,29,h8 g7 i7 g9 i6 g6 g5 g8 g10 i8 h6,11,1382,29,,search
+7176,29,h8 g7 i7 g9 i6 g6 g5 i8 h6 f4 h7,11,1384,29,,search
+7177,29,h8 g7 i7 g9 i6 g6 g5 i8 h6 g8 g10,11,1384,29,,search
+7178,23,h8 g7 i7 g9 i6 g6 g5 j8 i5 i4 h5,11,1386,23,,search
+7180,25,h8 g7 i7 g9 i6 g6 g5 j8 i5 i8 i3,11,1386,25,,search
+7240,31,h8 g7 i7 g9 i6 i8 h6 j7 g5 j8 j6,11,1560,31,,search
+7270,27,h8 g7 i7 h7 g9 j6 h9 i8 f9 e9 j9,11,1634,27,,search
+7384,25,h8 g7 i7 i6 g9 j6 f8 h6 g6 k6 l6,11,1805,25,,search
+7420,25,h8 g7 i7 i6 g9 j6 f8 h6 g6 f9 h10,11,1805,25,,search
+7449,23,h8 g7 i7 i6 g9 j6 f8 h6 g6 f11 h10,11,1805,23,,search
+7586,25,h8 g7 i7 j6 h9 h6 f8 i6 g6 e4 g8,11,1840,25,,search
+7591,25,h8 g7 i7 j6 h9 h6 f8 i6 g6 j4 h10,11,1840,25,,search
+7602,23,h8 g7 i7 j6 h9 h6 f8 i6 g6 f5 g8,11,1840,23,,search
+7643,25,h8 g7 i7 j6 h9 h6 f8 i6 g6 j8 h10,11,1840,25,,search
+7644,25,h8 g7 i7 j6 h9 h6 f8 i6 g6 k8 h10,11,1840,23,,search
+7657,25,h8 g7 i7 j6 h9 h6 f8 i6 g6 j9 g8,11,1840,23,,search
+7673,21,h8 g7 i7 j6 h9 h6 f8 i6 g6 k10 g8,11,1840,21,,search
+7689,21,h8 g7 i7 j6 h9 h6 f8 i6 g6 l11 g8,11,1840,21,,search
+7701,21,h8 g7 i7 j6 h9 h6 f8 i6 g6 i12 g8,11,1840,21,,search
+7998,25,h8 h7 g7 j9 f6 i9 g6 g9 h9 e6 f7,11,2010,25,,search
+8007,25,h8 h7 g7 j9 f6 i9 g6 h9 g9 g8 i7,11,2013,25,,search
+8235,21,h8 h7 g7 j9 f6 i9 g6 l9 k9 g9 e6,11,2028,21,,search
+8237,25,h8 h7 g7 j9 f6 i9 g6 l9 k9 l11 g5,11,2028,25,,search
+8251,25,h8 h7 g7 i9 f6 i6 f8 k4 g8 i8 i5,11,2098,25,,search
+8254,27,h8 h7 g7 i9 f6 i6 f8 j5 e5 d4 g8,11,2109,27,,search
+8255,25,h8 h7 g7 i9 f6 i6 f8 i5 g8 i8 i7,11,2110,25,,search
+8261,27,h8 h7 g7 i9 f6 i6 f8 h6 f5 f9 g8,11,2119,27,,search
+8265,29,h8 h7 g7 i9 f6 i6 f8 i7 i8 g8 f9,11,2127,29,,search
+8269,29,h8 h7 g7 i9 f6 i6 f8 i8 i5 h6 f5,11,2134,29,,search
+8276,27,h8 h7 g7 i9 f6 i6 f8 g8 f9 f7 e9,11,2135,27,,search
+8280,23,h8 h7 g7 i9 f6 i6 f8 k9 g8 i8 i5,11,2140,23,,search
+8288,27,h8 h7 g7 i9 f6 i6 f8 e9 g8 i8 i7,11,2145,27,,search
+8289,27,h8 h7 g7 i9 f6 i6 f8 i10 g8 i8 i7,11,2151,27,,search
+8291,23,h8 h7 g7 i9 f6 i6 f8 g10 g8 i8 i5,11,2153,23,,search
+8296,21,h8 h7 g7 i9 f6 i6 f8 d12 e9 d10 d8,11,2175,21,,search
+8354,23,h8 h7 g7 i9 f6 g6 f5 f8 e5 d4 f3,11,2242,23,,search
+8368,29,h8 h7 g7 i9 f6 g6 f5 f7 f4 f3 e5,11,2250,27,,search
+8372,27,h8 h7 g7 i9 f6 g6 f5 f7 f4 d4 h5,11,2250,27,,search
+8377,29,h8 h7 g7 i9 f6 g6 f5 f7 f4 e5 h4,11,2250,29,,search
+8379,29,h8 h7 g7 i9 f6 g6 f5 f7 f4 h5 e5,11,2250,29,,search
+8391,25,h8 h7 g7 i9 f6 g6 f5 f7 f4 d9 e5,11,2250,25,,search
+8393,25,h8 h7 g7 i9 f6 g6 f5 f7 f4 c10 e5,11,2250,25,,search
+8431,27,h8 h7 g7 i9 f6 g6 f5 d4 f4 f7 h5,11,2280,27,,search
+8469,23,h8 h7 g7 i9 f6 g8 i6 g3 h6 g6 f5,11,2306,23,,search
+8470,23,h8 h7 g7 i9 f6 g8 i6 h3 h6 g6 f5,11,2307,23,,search
+8476,25,h8 h7 g7 i9 f6 g8 i6 j3 h6 g6 f5,11,2310,25,,search
+8477,23,h8 h7 g7 i9 f6 g8 i6 k3 f5 f7 e6,11,2311,23,,search
+8486,21,h8 h7 g7 i9 f6 g8 i6 e4 h6 j6 g5,11,2316,21,,search
+8487,29,h8 h7 g7 i9 f6 g8 i6 f4 i5 h6 i4,11,2317,29,,search
+8492,23,h8 h7 g7 i9 f6 g8 i6 g4 h6 g6 f5,11,2318,23,,search
+8501,23,h8 h7 g7 i9 f6 g8 i6 j4 g6 h6 h5,11,2321,23,,search
+8503,23,h8 h7 g7 i9 f6 g8 i6 k4 h6 g6 f5,11,2322,23,,search
+8504,23,h8 h7 g7 i9 f6 g8 i6 l4 f5 f7 e6,11,2323,23,,search
+8509,23,h8 h7 g7 i9 f6 g8 i6 d5 h6 e6 f7,11,2326,23,,search
+8511,23,h8 h7 g7 i9 f6 g8 i6 e5 i5 h6 h4,11,2327,23,,search
+8580,29,h8 h7 g7 i9 f6 g8 i6 g5 e6 f5 e5,11,2443,27,,search
+8644,23,h8 h7 g7 i9 f6 g8 i6 g5 e6 e10 f4,11,2443,23,,search
+8657,29,h8 h7 g7 i9 f6 g8 i6 g5 e6 d11 e5,11,2443,25,,search
+8736,23,h8 h7 g7 i9 f6 g8 i6 i5 g4 g3 h4,11,2445,23,,search
+8743,21,h8 h7 g7 i9 f6 g8 i6 i5 g4 j6 h4,11,2445,21,,search
+8749,23,h8 h7 g7 i9 f6 g8 i6 j5 h6 g6 f5,11,2446,23,,search
+8751,23,h8 h7 g7 i9 f6 g8 i6 l5 f5 f7 e5,11,2448,23,,search
+8755,23,h8 h7 g7 i9 f6 g8 i6 c6 h6 g6 f5,11,2450,23,,search
+8756,23,h8 h7 g7 i9 f6 g8 i6 d6 h6 g6 f5,11,2451,23,,search
+8762,27,h8 h7 g7 i9 f6 g8 i6 e6 i5 f7 h9,11,2452,27,,search
+8889,23,h8 h7 g7 i9 f6 g8 i6 j6 g5 f9 f5,11,2899,23,,search
+8890,23,h8 h7 g7 i9 f6 g8 i6 j6 g5 e10 f5,11,2899,23,,search
+8891,23,h8 h7 g7 i9 f6 g8 i6 j6 g5 d11 e7,11,2899,23,,search
+8894,23,h8 h7 g7 i9 f6 g8 i6 d7 h6 g6 f5,11,2902,23,,search
+8905,25,h8 h7 g7 i9 f6 g8 i6 f7 e6 e5 i5,11,2904,25,,search
+8909,31,h8 h7 g7 i9 f6 g8 i6 f7 e6 g6 f5,11,2904,31,,search
+8948,29,h8 h7 g7 i9 f6 g8 i6 i8 g6 h6 e5,11,2913,29,,search
+8956,25,h8 h7 g7 i9 f6 g8 i6 e9 g6 h6 g5,11,2919,25,,search
+8959,27,h8 h7 g7 i9 f6 g8 i6 h9 h6 e6 f7,11,2921,27,,search
+8965,27,h8 h7 g7 i9 f6 g8 i6 e10 h6 g6 i5,11,3351,27,,search
+8969,23,h8 h7 g7 i9 f6 g8 i6 g10 f5 f7 e6,11,3353,23,,search
+8970,21,h8 h7 g7 i9 f6 g8 i6 g10 f5 f9 f7,11,3353,21,,search
+8974,21,h8 h7 g7 i9 f6 g8 i6 g10 f5 g11 h5,11,3353,21,,search
+8975,23,h8 h7 g7 i9 f6 g8 i6 g10 f5 g12 e5,11,3353,23,,search
+8978,29,h8 h7 g7 i9 f6 g8 i6 i10 h6 g6 i5,11,3355,29,,search
+8983,27,h8 h7 g7 i9 f6 g8 i6 d11 h6 g6 i5,11,3359,27,,search
+8988,23,h8 h7 g7 i9 f6 g8 i6 h11 h6 g6 f5,11,3362,23,,search
+8993,23,h8 h7 g7 i9 f6 g8 i6 d12 h6 g6 f5,11,3367,23,,search
+8995,23,h8 h7 g7 i9 f6 g8 i6 g12 h6 g6 f5,11,3369,23,,search
+8996,23,h8 h7 g7 i9 f6 g8 i6 h12 h6 g6 f5,11,3370,23,,search
+9235,23,h8 h7 g7 i8 f6 e5 g6 e7 h6 e6 e8,11,3566,23,,search
+9240,23,h8 h7 g7 i8 f6 e5 g6 e6 f9 e3 e7,11,3575,23,,search
+9241,23,h8 h7 g7 i8 f6 e5 g6 e6 f9 e4 e7,11,3575,23,,search
+9245,27,h8 h7 g7 i8 f6 e5 g6 e6 f9 g8 f7,11,3575,27,,search
+9258,23,h8 h7 g7 i8 f6 e5 g6 g5 g9 d5 f5,11,3585,23,,search
+9259,27,h8 h7 g7 i8 f6 e5 g6 g5 g9 f5 h5,11,3585,27,,search
+9269,25,h8 h7 g7 i8 f6 e5 g6 i5 g8 g5 f7,11,3587,25,,search
+9322,23,h8 h7 g7 g8 i6 j9 h6 g6 i8 i7 k7,11,3706,23,,search
+9418,27,h8 h7 g7 g8 i6 i8 i5 g6 f5 f4 h6,11,3846,27,,search
+9432,25,h8 h7 g7 g8 i6 i8 i5 g6 f5 e5 i4,11,3846,25,,search
+9472,23,h8 h7 g7 g8 i6 i8 i5 g6 f5 f8 f6,11,3846,23,,search
+9484,25,h8 h7 g7 g8 i6 i8 i5 g6 f5 f9 h5,11,3846,25,,search
+9489,23,h8 h7 g7 g8 i6 i8 i5 g6 f5 k9 h6,11,3846,23,,search
+9498,25,h8 h7 g7 g8 i6 i8 i5 g6 f5 e10 i4,11,3846,25,,search
+9504,23,h8 h7 g7 g8 i6 i8 i5 g6 f5 k10 j9,11,3846,23,,search
+9512,25,h8 h7 g7 g8 i6 i8 i5 g6 f5 d11 h5,11,3846,25,,search
+10273,23,h8 h7 g7 g8 i6 i7 j7 l4 f6 i9 f5,11,3907,23,,search
+10280,29,h8 h7 g7 g8 i6 i7 j7 i4 h5 g4 j6,11,3910,25,,search
+10307,23,h8 h7 g7 g8 i6 i7 j7 l5 f6 e5 j6,11,3917,23,,search
+10309,23,h8 h7 g7 g8 i6 i7 j7 k5 f6 i9 f5,11,3918,23,,search
+10311,23,h8 h7 g7 g8 i6 i7 j7 i5 h5 g4 j8,11,3920,23,,search
+10319,27,h8 h7 g7 g8 i6 i7 j7 h5 j8 j9 i9,11,3921,27,,search
+10324,27,h8 h7 g7 g8 i6 i7 j7 f5 k8 h5 j8,11,3923,27,,search
+10325,27,h8 h7 g7 g8 i6 i7 j7 f5 k8 l9 i8,11,3923,27,,search
+10331,25,h8 h7 g7 g8 i6 i7 j7 d5 f6 e5 h6,11,3925,25,,search
+10460,25,h8 h7 g7 g8 i6 i7 j7 f6 k6 h5 j6,11,4112,25,,search
+10486,27,h8 h7 g7 g8 i6 i7 j7 f7 j6 h9 i10,11,4118,27,,search
+10511,29,h8 h7 g7 g8 i6 i7 j7 i8 h6 g6 j9,11,4125,29,,search
+10530,23,h8 h7 g7 g8 i6 i7 j7 d8 h5 g4 k6,11,4128,23,,search
+10533,25,h8 h7 g7 g8 i6 i7 j7 l9 f6 e5 j6,11,4130,25,,search
+10535,29,h8 h7 g7 g8 i6 i7 j7 j9 f6 e5 h5,11,4132,29,,search
+10540,21,h8 h7 g7 g8 i6 i7 j7 g9 k6 h6 j8,11,4135,19,,search
+10546,23,h8 h7 g7 g8 i6 i7 j7 g9 k6 d11 i9,11,4135,23,,search
+10547,21,h8 h7 g7 g8 i6 i7 j7 g9 k6 g11 k8,11,4135,21,,search
+10549,25,h8 h7 g7 g8 i6 i7 j7 f9 h5 g4 j6,11,4136,25,,search
+10550,25,h8 h7 g7 g8 i6 i7 j7 f9 h5 k8 f6,11,4136,25,,search
+10555,21,h8 h7 g7 g8 i6 i7 j7 e9 j6 d11 k8,11,4137,21,,search
+10583,23,h8 h7 g7 g8 i6 i7 j7 d10 h6 g6 j6,11,4148,23,,search
+10685,23,h8 h7 g7 g8 i6 i7 j7 d11 j8 j6 k8,11,4159,23,,search
+10723,23,h8 h7 g7 g8 i6 i7 j7 d11 j8 j9 i9,11,4159,23,,search
+10738,21,h8 h7 g7 g8 i6 i7 j7 d11 j8 j10 j6,11,4159,21,,search
+10753,21,h8 h7 g7 g8 i6 i7 j7 d11 j8 k11 j6,11,4159,21,,search
+10819,25,h8 h7 g7 g8 i6 k7 h6 g6 i5 j4 i7,11,4163,25,,search
+10823,21,h8 h7 g7 g8 i6 e6 j6 i5 h6 g6 i9,11,4171,21,,search
+10826,23,h8 h7 g7 g8 i6 f6 j6 i5 k6 h6 j7,11,4179,23,,search
+10835,23,h8 h7 g7 g8 i6 h6 j7 i11 h5 g4 j6,11,4190,23,,search
+10840,25,h8 h7 g7 g8 i6 h6 j7 e10 h5 k8 i5,11,4197,25,,search
+10853,23,h8 h7 g7 g8 i6 h6 j7 h10 j8 i9 k8,11,4202,23,,search
+10856,25,h8 h7 g7 g8 i6 h6 j7 j10 h5 g4 j5,11,4205,25,,search
+10857,25,h8 h7 g7 g8 i6 h6 j7 j10 h5 k8 g4,11,4205,23,,search
+10860,25,h8 h7 g7 g8 i6 h6 j7 k10 i8 i9 k8,11,4206,25,,search
+10873,27,h8 h7 g7 g8 i6 h6 j7 i9 h5 g4 j6,11,4219,27,,search
+10874,29,h8 h7 g7 g8 i6 h6 j7 i9 h5 k8 i4,11,4219,29,,search
+10883,21,h8 h7 g7 g8 i6 h6 j7 e8 j6 c8 i7,11,4228,21,,search
+10884,21,h8 h7 g7 g8 i6 h6 j7 e8 j6 d8 i7,11,4228,21,,search
+10894,23,h8 h7 g7 g8 i6 h6 j7 l8 j6 i7 g5,11,4340,23,,search
+10913,23,h8 h7 g7 g8 i6 h6 j7 m7 h5 g4 j6,11,4348,23,,search
+10918,25,h8 h7 g7 g8 i6 h6 j7 e6 i9 j10 i8,11,4350,25,,search
+10925,25,h8 h7 g7 g8 i6 h6 j7 l6 i9 j10 i5,11,4357,25,,search
+10930,21,h8 h7 g7 g8 i6 h6 j7 e5 j6 e10 h5,11,4360,21,,search
+10931,21,h8 h7 g7 g8 i6 h6 j7 e5 j6 d11 h5,11,4360,21,,search
+11008,27,h8 h7 g7 g8 i6 h6 j7 h5 j6 i5 i9,11,4364,25,,search
+11033,27,h8 h7 g7 g8 i6 h6 j7 h5 j6 i7 j8,11,4364,27,,search
+11045,25,h8 h7 g7 g8 i6 h6 j7 h5 j6 i8 j9,11,4364,25,,search
+11059,27,h8 h7 g7 g8 i6 h6 j7 h5 j6 i9 k6,11,4364,27,,search
+11075,23,h8 h7 g7 g8 i6 h6 j7 h5 j6 j10 k6,11,4364,23,,search
+11162,27,h8 h7 g7 g8 i6 h6 j7 i5 j6 h5 i9,11,4365,25,,search
+11165,21,h8 h7 g7 g8 i6 h6 j7 i5 j6 m5 i8,11,4365,21,,search
+11167,21,h8 h7 g7 g8 i6 h6 j7 i5 j6 g6 i8,11,4365,21,,search
+11173,23,h8 h7 g7 g8 i6 h6 j7 i5 j6 i9 k6,11,4365,23,,search
+11176,23,h8 h7 g7 g8 i6 h6 j7 i5 j6 j10 k6,11,4365,23,,search
+11177,27,h8 h7 g7 g8 i6 h6 j7 i5 j6 d11 k8,11,4365,25,,search
+11186,25,h8 h7 g7 g8 i6 h6 j7 l4 i9 j10 j8,11,4384,25,,search
+11188,25,h8 h7 g7 g8 i6 h6 j7 d3 i9 j10 j8,11,4386,23,,search
+11190,23,h8 h7 g7 g8 i6 h6 j7 f3 i9 j10 j8,11,4388,23,,search
+11196,25,h8 h7 g7 g8 i6 h6 j7 h3 h5 k8 i5,11,4390,23,,search
+11211,23,h8 h7 g7 g8 i6 j6 i5 e5 h5 i7 i4,11,4408,23,,search
+11212,21,h8 h7 g7 g8 i6 j6 i5 e5 h5 f9 g4,11,4408,21,,search
+11213,21,h8 h7 g7 g8 i6 j6 i5 e5 h5 e10 i4,11,4408,21,,search
+11214,21,h8 h7 g7 g8 i6 j6 i5 e5 h5 d11 i4,11,4408,21,,search
+11230,25,h8 h7 g7 g8 i6 j6 i5 f5 f6 i9 i4,11,4419,25,,search
+11238,21,h8 h7 g7 g8 i6 j6 i5 f8 h5 c8 g6,11,4422,21,,search
+11241,23,h8 h7 g7 g8 i6 j6 i5 f8 h5 f9 j7,11,4422,23,,search
+11257,21,h8 h7 g7 g8 i6 j6 i5 h4 h6 f8 h5,11,4434,21,,search
+11259,27,h8 h7 g7 g8 i6 j6 i5 h6 i9 f6 j10,11,4436,27,,search
+11266,27,h8 h7 g7 g8 i6 j6 i5 i7 h5 j4 g6,11,4445,27,,search
+11268,23,h8 h7 g7 g8 i6 j6 i5 i7 h5 e5 i4,11,4445,23,,search
+11276,25,h8 h7 g7 g8 i6 j6 i5 i7 h5 j7 f6,11,4445,25,,search
+11316,21,h8 h7 g7 g8 i6 j6 i5 l11 f6 i9 f5,11,4473,21,,search
+11329,25,h8 h7 g7 g8 i6 g5 h6 g6 i5 j4 i8,11,4489,25,,search
+11339,23,h8 h7 g7 g8 i6 i5 j6 j10 j7 h6 k6,11,4501,23,,search
+11340,21,h8 h7 g7 g8 i6 i5 j6 j10 j7 f9 k8,11,4501,21,,search
+11341,21,h8 h7 g7 g8 i6 i5 j6 j10 j7 e10 k8,11,4501,21,,search
+11342,21,h8 h7 g7 g8 i6 i5 j6 j10 j7 d11 k5,11,4501,21,,search
+11344,21,h8 h7 g7 g8 i6 i5 j6 h10 j7 f9 k5,11,4503,21,,search
+11345,21,h8 h7 g7 g8 i6 i5 j6 h10 j7 e10 k8,11,4503,21,,search
+11346,21,h8 h7 g7 g8 i6 i5 j6 h10 j7 d11 k6,11,4503,21,,search
+11362,23,h8 h7 g7 g8 i6 i5 j6 g9 i9 f6 j7,11,4513,23,,search
+11376,27,h8 h7 g7 g8 i6 i5 j6 i7 f6 i9 g5,11,4526,27,,search
+11384,21,h8 h7 g7 g8 i6 i5 j6 m5 j7 h6 i8,11,4537,21,,search
+11386,21,h8 h7 g7 g8 i6 i5 j6 m5 j7 e10 k8,11,4537,21,,search
+11388,27,h8 h7 g7 g8 i6 i5 j6 k5 i9 f6 j7,11,4540,27,,search
+11398,19,h8 h7 g7 g8 i6 i5 j6 i4 i9 f6 j8,11,4557,19,,search
+11419,19,h8 h7 g7 g8 i6 i5 j6 i2 i9 f6 j8,11,4577,19,,search
+11430,25,h8 h7 g7 g8 i6 k5 f6 e5 h6 g6 i5,11,4586,25,,search
+11433,25,h8 h7 g7 g8 i6 j4 i9 j10 i7 i8 j6,11,4598,25,,search
+11451,25,h8 h7 g7 g6 i9 j10 i8 j6 g8 j8 f6,11,4632,25,,search
+11463,27,h8 h7 g7 g6 i9 j10 i8 j8 f8 j9 j7,11,4634,27,,search
+11466,23,h8 h7 g7 g6 i9 j10 i8 j8 f8 j11 j9,11,4634,23,,search
+11467,23,h8 h7 g7 g6 i9 j10 i8 j8 f8 j12 h9,11,4634,23,,search
+11471,27,h8 h7 g7 g6 i9 j10 i8 i7 j8 g8 j7,11,4638,27,,search
+11477,27,h8 h7 g7 g6 i9 j10 i8 i10 i7 g8 j6,11,4639,27,,search
+11501,29,h8 h7 g7 g6 i9 j10 i8 g8 j8 i6 f9,11,4650,29,,search
+11502,29,h8 h7 g7 g6 i9 j10 i8 g8 j8 l6 f9,11,4650,25,,search
+11503,27,h8 h7 g7 g6 i9 j10 i8 g8 j8 i7 j7,11,4650,27,,search
+11506,25,h8 h7 g7 g6 i9 j10 i8 g8 j8 k8 f9,11,4650,25,,search
+11514,29,h8 h7 g7 g6 i9 j10 i8 g8 j8 h10 k9,11,4650,29,,search
+11515,27,h8 h7 g7 g6 i9 j10 i8 g8 j8 i10 h10,11,4650,27,,search
+11519,23,h8 h7 g7 g6 i9 j10 i8 g8 j8 d11 k7,11,4650,23,,search
+11554,27,h8 h7 g7 f9 g8 i8 g6 g9 e9 i9 e8,11,4678,27,,search
+11559,23,h8 h7 g7 f9 g8 g6 i8 f8 f10 d3 g10,11,4681,23,,search
+11563,27,h8 h7 g7 f9 g8 g6 i8 f8 f10 f7 g9,11,4681,27,,search
+11590,25,h8 h7 g7 f8 f6 e5 i7 i8 g6 g8 i6,11,4759,25,,search
+11597,21,h8 h7 g7 f8 f6 e5 i7 i10 i6 g6 i8,11,4762,21,,search
+11612,27,h8 h7 g7 f6 g9 i6 i9 i8 f10 i7 f9,11,4967,27,,search
+11621,27,h8 h7 g7 f6 g9 i8 f10 i7 i9 g6 j9,11,5093,27,,search
+11622,27,h8 h7 g7 f6 g9 i8 f10 i7 i9 i6 f9,11,5093,27,,search
+11628,27,h8 h7 g7 f6 g9 i8 f10 i7 i9 f9 g10,11,5093,27,,search
+11630,29,h8 h7 g7 f6 g9 i8 f10 i7 i9 j9 g6,11,5093,29,,search
+11633,27,h8 h7 g7 f6 g9 i8 f10 i7 i9 i10 e9,11,5093,27,,search
+11636,25,h8 h7 g7 f6 g9 i8 f10 i7 i9 k11 f9,11,5093,25,,search
+11661,21,h8 h7 g7 f6 g9 h6 i6 j6 i9 h3 g8,11,5126,21,,search
+11662,21,h8 h7 g7 f6 g9 h6 i6 j6 i9 h4 g8,11,5126,21,,search
+11663,21,h8 h7 g7 f6 g9 h6 i6 j6 i9 h5 g8,11,5126,21,,search
+11664,23,h8 h7 g7 f6 g9 h6 i6 j6 i9 d6 j8,11,5126,23,,search
+11668,23,h8 h7 g7 f6 g9 h6 i6 j6 i9 g8 h10,11,5126,23,,search
+11682,27,h8 h7 g7 f6 g9 h6 i6 i7 j8 d6 i8,11,5137,27,,search
+11683,27,h8 h7 g7 f6 g9 h6 i6 i7 j8 e6 i8,11,5137,27,,search
+11689,27,h8 h7 g7 f6 g9 h6 i6 i7 j8 g8 i9,11,5137,27,,search
+11690,29,h8 h7 g7 f6 g9 h6 i6 i7 j8 i8 j9,11,5137,29,,search
+11830,31,h8 h7 g7 f6 g9 h6 i6 g8 i7 j6 h10,11,5858,31,,search
+11879,23,h8 h7 g7 f6 g9 h6 i6 d6 i7 f10 i8,11,5884,23,,search
+11886,27,h8 h7 g7 f6 g9 g6 i7 f10 i8 f9 j8,11,5907,27,,search
+11902,25,h8 h7 g7 f6 g9 e6 i7 j6 f10 e11 f8,11,6487,25,,search
+11907,23,h8 h7 g7 f4 i9 f6 j10 k11 i8 f2 i10,11,6518,23,,search
+11909,27,h8 h7 g7 f4 i9 f6 j10 k11 i8 f5 f7,11,6518,27,,search
+11910,27,h8 h7 g7 f4 i9 f6 j10 k11 i8 f7 f8,11,6518,27,,search
+11911,23,h8 h7 g7 f4 i9 f6 j10 k11 i8 f8 i10,11,6518,23,,search
+11934,19,h8 e5 i9 e3 h9 e4 e6 d1 h10,9,174,19,,search
+11940,19,h8 e5 i9 e3 h9 e4 e6 j1 g9,9,174,19,,search
+11941,19,h8 e5 i9 e3 h9 e4 e6 k1 g9,9,174,19,,search
+11942,19,h8 e5 i9 e3 h9 e4 e6 l1 g9,9,174,19,,search
+11943,19,h8 e5 i9 e3 h9 e4 e6 m1 g9,9,174,19,,search
+11944,19,h8 e5 i9 e3 h9 e4 e6 n1 g9,9,174,19,,search
+11945,19,h8 e5 i9 e3 h9 e4 e6 o1 g9,9,174,19,,search
+11946,19,h8 e5 i9 e3 h9 e4 e6 a2 g9,9,174,19,,search
+11954,19,h8 e5 i9 e3 h9 e4 e6 i2 g9,9,174,19,,search
+11955,19,h8 e5 i9 e3 h9 e4 e6 j2 g9,9,174,19,,search
+11956,19,h8 e5 i9 e3 h9 e4 e6 k2 g7,9,174,19,,search
+11958,19,h8 e5 i9 e3 h9 e4 e6 m2 g9,9,174,19,,search
+11959,19,h8 e5 i9 e3 h9 e4 e6 n2 g9,9,174,19,,search
+11960,19,h8 e5 i9 e3 h9 e4 e6 o2 g9,9,174,19,,search
+11969,19,h8 e5 i9 e3 h9 e4 e6 j3 h7,9,174,19,,search
+11970,19,h8 e5 i9 e3 h9 e4 e6 k3 h7,9,174,19,,search
+11971,19,h8 e5 i9 e3 h9 e4 e6 l3 h7,9,174,19,,search
+11972,19,h8 e5 i9 e3 h9 e4 e6 m3 g9,9,174,19,,search
+11973,19,h8 e5 i9 e3 h9 e4 e6 n3 h10,9,174,19,,search
+11974,19,h8 e5 i9 e3 h9 e4 e6 o3 h10,9,174,19,,search
+11983,19,h8 e5 i9 e3 h9 e4 e6 j4 g9,9,174,19,,search
+11984,19,h8 e5 i9 e3 h9 e4 e6 k4 h7,9,174,19,,search
+11985,19,h8 e5 i9 e3 h9 e4 e6 l4 g9,9,174,19,,search
+11986,19,h8 e5 i9 e3 h9 e4 e6 m4 h7,9,174,19,,search
+11987,19,h8 e5 i9 e3 h9 e4 e6 n4 h10,9,174,19,,search
+11988,19,h8 e5 i9 e3 h9 e4 e6 o4 g8,9,174,19,,search
+11997,19,h8 e5 i9 e3 h9 e4 e6 j5 g9,9,174,19,,search
+11998,19,h8 e5 i9 e3 h9 e4 e6 k5 h7,9,174,19,,search
+11999,19,h8 e5 i9 e3 h9 e4 e6 l5 h7,9,174,19,,search
+12000,19,h8 e5 i9 e3 h9 e4 e6 m5 h7,9,174,19,,search
+12001,19,h8 e5 i9 e3 h9 e4 e6 n5 g9,9,174,19,,search
+12002,19,h8 e5 i9 e3 h9 e4 e6 o5 g9,9,174,19,,search
+12003,19,h8 e5 i9 e3 h9 e4 e6 a6 g9,9,174,19,,search
+12010,19,h8 e5 i9 e3 h9 e4 e6 i6 g8,9,174,19,,search
+12011,19,h8 e5 i9 e3 h9 e4 e6 j6 h7,9,174,19,,search
+12013,19,h8 e5 i9 e3 h9 e4 e6 l6 h7,9,174,19,,search
+12014,19,h8 e5 i9 e3 h9 e4 e6 m6 g9,9,174,19,,search
+12015,19,h8 e5 i9 e3 h9 e4 e6 n6 g9,9,174,19,,search
+12016,19,h8 e5 i9 e3 h9 e4 e6 o6 g9,9,174,19,,search
+12020,19,h8 e5 i9 e3 h9 e4 e6 d7 g9,9,174,19,,search
+12021,19,h8 e5 i9 e3 h9 e4 e6 e7 g9,9,174,19,,search
+12022,19,h8 e5 i9 e3 h9 e4 e6 f7 i8,9,174,19,,search
+12026,19,h8 e5 i9 e3 h9 e4 e6 j7 g9,9,174,19,,search
+12027,19,h8 e5 i9 e3 h9 e4 e6 k7 h7,9,174,19,,search
+12028,19,h8 e5 i9 e3 h9 e4 e6 l7 h7,9,174,19,,search
+12029,19,h8 e5 i9 e3 h9 e4 e6 m7 h7,9,174,19,,search
+12030,19,h8 e5 i9 e3 h9 e4 e6 n7 h7,9,174,19,,search
+12031,19,h8 e5 i9 e3 h9 e4 e6 o7 g9,9,174,19,,search
+12034,19,h8 e5 i9 e3 h9 e4 e6 c8 g7,9,174,19,,search
+12036,19,h8 e5 i9 e3 h9 e4 e6 e8 g9,9,174,19,,search
+12037,21,h8 e5 i9 e3 h9 e4 e6 f8 h10,9,174,21,,search
+12038,19,h8 e5 i9 e3 h9 e4 e6 g8 i7,9,174,19,,search
+12040,19,h8 e5 i9 e3 h9 e4 e6 j8 g9,9,174,19,,search
+12041,19,h8 e5 i9 e3 h9 e4 e6 k8 h7,9,174,19,,search
+12042,19,h8 e5 i9 e3 h9 e4 e6 l8 g9,9,174,19,,search
+12043,19,h8 e5 i9 e3 h9 e4 e6 m8 h7,9,174,19,,search
+12044,19,h8 e5 i9 e3 h9 e4 e6 n8 h7,9,174,19,,search
+12045,19,h8 e5 i9 e3 h9 e4 e6 o8 g9,9,174,19,,search
+12048,19,h8 e5 i9 e3 h9 e4 e6 c9 g9,9,174,19,,search
+12049,19,h8 e5 i9 e3 h9 e4 e6 d9 g9,9,174,19,,search
+12050,19,h8 e5 i9 e3 h9 e4 e6 e9 h7,9,174,19,,search
+12051,19,h8 e5 i9 e3 h9 e4 e6 f9 h10,9,174,19,,search
+12053,19,h8 e5 i9 e3 h9 e4 e6 j9 h10,9,174,19,,search
+12054,19,h8 e5 i9 e3 h9 e4 e6 k9 h10,9,174,19,,search
+12058,19,h8 e5 i9 e3 h9 e4 e6 o9 g9,9,174,19,,search
+12059,19,h8 e5 i9 e3 h9 e4 e6 a10 g7,9,174,19,,search
+12060,19,h8 e5 i9 e3 h9 e4 e6 b10 g9,9,174,19,,search
+12061,19,h8 e5 i9 e3 h9 e4 e6 c10 g8,9,174,19,,search
+12062,19,h8 e5 i9 e3 h9 e4 e6 d10 g8,9,174,19,,search
+12063,19,h8 e5 i9 e3 h9 e4 e6 e10 g9,9,174,19,,search
+12064,19,h8 e5 i9 e3 h9 e4 e6 f10 h10,9,174,19,,search
+12065,19,h8 e5 i9 e3 h9 e4 e6 g10 g8,9,174,19,,search
+12066,19,h8 e5 i9 e3 h9 e4 e6 h10 g9,9,174,19,,search
+12067,19,h8 e5 i9 e3 h9 e4 e6 i10 j9,9,174,19,,search
+12068,19,h8 e5 i9 e3 h9 e4 e6 j10 g8,9,174,19,,search
+12069,19,h8 e5 i9 e3 h9 e4 e6 k10 g7,9,174,19,,search
+12070,19,h8 e5 i9 e3 h9 e4 e6 l10 g9,9,174,19,,search
+12071,19,h8 e5 i9 e3 h9 e4 e6 m10 h7,9,174,19,,search
+12072,19,h8 e5 i9 e3 h9 e4 e6 n10 g9,9,174,19,,search
+12073,19,h8 e5 i9 e3 h9 e4 e6 o10 g9,9,174,19,,search
+12075,19,h8 e5 i9 e3 h9 e4 e6 b11 g8,9,174,19,,search
+12076,19,h8 e5 i9 e3 h9 e4 e6 c11 g7,9,174,19,,search
+12077,19,h8 e5 i9 e3 h9 e4 e6 d11 h7,9,174,19,,search
+12079,19,h8 e5 i9 e3 h9 e4 e6 f11 g8,9,174,19,,search
+12080,19,h8 e5 i9 e3 h9 e4 e6 g11 g8,9,174,19,,search
+12081,19,h8 e5 i9 e3 h9 e4 e6 h11 g8,9,174,19,,search
+12082,19,h8 e5 i9 e3 h9 e4 e6 i11 g9,9,174,19,,search
+12083,17,h8 e5 i9 e3 h9 e4 e6 j11 j8,9,174,17,,search
+12084,19,h8 e5 i9 e3 h9 e4 e6 k11 h7,9,174,19,,search
+12085,19,h8 e5 i9 e3 h9 e4 e6 l11 h7,9,174,19,,search
+12086,19,h8 e5 i9 e3 h9 e4 e6 m11 h10,9,174,19,,search
+12087,19,h8 e5 i9 e3 h9 e4 e6 n11 g9,9,174,19,,search
+12088,19,h8 e5 i9 e3 h9 e4 e6 o11 g9,9,174,19,,search
+12091,19,h8 e5 i9 e3 h9 e4 e6 c12 h7,9,174,19,,search
+12092,17,h8 e5 i9 e3 h9 e4 e6 d12 j8,9,174,17,,search
+12093,19,h8 e5 i9 e3 h9 e4 e6 e12 g8,9,174,19,,search
+12095,19,h8 e5 i9 e3 h9 e4 e6 g12 g9,9,174,19,,search
+12097,19,h8 e5 i9 e3 h9 e4 e6 i12 g9,9,174,19,,search
+12098,19,h8 e5 i9 e3 h9 e4 e6 j12 g8,9,174,19,,search
+12099,17,h8 e5 i9 e3 h9 e4 e6 k12 j8,9,174,17,,search
+12100,19,h8 e5 i9 e3 h9 e4 e6 l12 g7,9,174,19,,search
+12101,19,h8 e5 i9 e3 h9 e4 e6 m12 g9,9,174,19,,search
+12102,19,h8 e5 i9 e3 h9 e4 e6 n12 g9,9,174,19,,search
+12103,19,h8 e5 i9 e3 h9 e4 e6 o12 g9,9,174,19,,search
+12104,19,h8 e5 i9 e3 h9 e4 e6 a13 h7,9,174,19,,search
+12106,19,h8 e5 i9 e3 h9 e4 e6 c13 g9,9,174,19,,search
+12107,19,h8 e5 i9 e3 h9 e4 e6 d13 g9,9,174,19,,search
+12108,19,h8 e5 i9 e3 h9 e4 e6 e13 g9,9,174,19,,search
+12109,19,h8 e5 i9 e3 h9 e4 e6 f13 g9,9,174,19,,search
+12110,19,h8 e5 i9 e3 h9 e4 e6 g13 g9,9,174,19,,search
+12111,19,h8 e5 i9 e3 h9 e4 e6 h13 h7,9,174,19,,search
+12112,19,h8 e5 i9 e3 h9 e4 e6 i13 h7,9,174,19,,search
+12113,19,h8 e5 i9 e3 h9 e4 e6 j13 g9,9,174,19,,search
+12114,19,h8 e5 i9 e3 h9 e4 e6 k13 g9,9,174,19,,search
+12115,19,h8 e5 i9 e3 h9 e4 e6 l13 g9,9,174,19,,search
+12116,19,h8 e5 i9 e3 h9 e4 e6 m13 g7,9,174,19,,search
+12117,19,h8 e5 i9 e3 h9 e4 e6 n13 g9,9,174,19,,search
+12120,19,h8 e5 i9 e3 h9 e4 e6 b14 g9,9,174,19,,search
+12121,19,h8 e5 i9 e3 h9 e4 e6 c14 g9,9,174,19,,search
+12124,19,h8 e5 i9 e3 h9 e4 e6 f14 g9,9,174,19,,search
+12125,19,h8 e5 i9 e3 h9 e4 e6 g14 h7,9,174,19,,search
+12126,19,h8 e5 i9 e3 h9 e4 e6 h14 g9,9,174,19,,search
+12127,19,h8 e5 i9 e3 h9 e4 e6 i14 g9,9,174,19,,search
+12128,19,h8 e5 i9 e3 h9 e4 e6 j14 g9,9,174,19,,search
+12129,19,h8 e5 i9 e3 h9 e4 e6 k14 g9,9,174,19,,search
+12131,19,h8 e5 i9 e3 h9 e4 e6 m14 g9,9,174,19,,search
+12132,19,h8 e5 i9 e3 h9 e4 e6 n14 g9,9,174,19,,search
+12133,19,h8 e5 i9 e3 h9 e4 e6 o14 g9,9,174,19,,search
+12134,19,h8 e5 i9 e3 h9 e4 e6 a15 g9,9,174,19,,search
+12135,19,h8 e5 i9 e3 h9 e4 e6 b15 g9,9,174,19,,search
+12136,19,h8 e5 i9 e3 h9 e4 e6 c15 g9,9,174,19,,search
+12137,19,h8 e5 i9 e3 h9 e4 e6 d15 g9,9,174,19,,search
+12138,19,h8 e5 i9 e3 h9 e4 e6 e15 g9,9,174,19,,search
+12139,19,h8 e5 i9 e3 h9 e4 e6 f15 g9,9,174,19,,search
+12140,19,h8 e5 i9 e3 h9 e4 e6 g15 g9,9,174,19,,search
+12141,19,h8 e5 i9 e3 h9 e4 e6 h15 g9,9,174,19,,search
+12142,19,h8 e5 i9 e3 h9 e4 e6 i15 g9,9,174,19,,search
+12143,19,h8 e5 i9 e3 h9 e4 e6 j15 g9,9,174,19,,search
+12144,19,h8 e5 i9 e3 h9 e4 e6 k15 g9,9,174,19,,search
+12145,19,h8 e5 i9 e3 h9 e4 e6 l15 g9,9,174,19,,search
+12148,19,h8 e5 i9 e3 h9 e4 e6 o15 g9,9,174,19,,search
+12150,19,h8 e5 i9 e3 h9 e6 e4 e7 i8,9,202,19,,search
+12153,19,h8 e5 i9 e3 h9 e6 e4 e8 j8,9,202,19,,search
+12154,19,h8 e5 i9 e3 h9 e6 e4 e9 i7,9,202,19,,search
+12155,19,h8 e5 i9 e3 h9 e6 e4 g9 i8,9,202,19,,search
+12162,19,h8 e5 i9 e3 h9 e7 e6 e1 g9,9,217,19,,search
+12163,19,h8 e5 i9 e3 h9 e7 e6 e2 g9,9,217,19,,search
+12164,19,h8 e5 i9 e3 h9 e7 e6 e4 g9,9,217,19,,search
+12190,25,h8 f5 i9 i7 g7 f6 h10 f2 j8,9,447,25,,search
+12191,23,h8 f5 i9 i7 g7 f6 h10 f3 f4,9,447,23,,search
+12192,25,h8 f5 i9 i7 g7 f6 h10 f4 f7,9,447,25,,search
+12193,23,h8 f5 i9 i7 g7 f6 h10 f7 f8,9,447,23,,search
+12194,25,h8 f5 i9 i7 g7 f6 h10 f8 j10,9,447,23,,search
+12197,21,h8 f5 i9 i7 g7 j10 g8 i8 h9,9,450,21,,recheck
+12217,21,h8 g5 i8 i10 h7 g8 h9 h10 g6,9,509,21,,search
+12329,19,h8 h5 g9 f7 h10 g6 e8 d8 h9,9,590,19,,search
+12448,21,h8 h5 g9 i9 h10 i7 i10 i5 g10,9,623,21,,search
+12449,19,h8 h5 g9 i9 h10 i7 i10 i6 g10,9,623,19,,search
+12450,19,h8 h5 g9 i9 h10 i7 i10 i8 g10,9,623,19,,search
+12453,21,h8 h5 g9 i8 f8 i9 h10 i11 i10,9,630,21,,search
+12462,19,h8 h5 g9 i6 i9 j7 k8 f1 j9,9,634,19,,search
+12463,19,h8 h5 g9 i6 i9 j7 k8 g1 j9,9,634,19,,search
+12466,19,h8 h5 g9 i6 i9 j7 k8 j1 j9,9,634,19,,search
+12473,19,h8 h5 g9 i6 i9 j7 k8 b2 j9,9,634,19,,search
+12549,17,h8 h5 g9 i6 i9 j7 k8 e7 h10,9,634,17,,search
+12566,23,h8 h5 g9 i6 i9 j7 k8 i8 f10,9,634,23,,search
+12568,21,h8 h5 g9 i6 i9 j7 k8 l8 h9,9,634,21,,search
+12580,17,h8 h5 g9 i6 i9 j7 k8 k9 h10,9,634,17,,search
+12592,17,h8 h5 g9 i6 i9 j7 k8 h10 i10,9,634,17,,search
+12597,19,h8 h5 g9 i6 i9 j7 k8 m10 j9,9,634,19,,search
+12600,19,h8 h5 g9 i6 i9 j7 k8 a11 j9,9,634,19,,search
+12648,19,h8 h5 g9 i6 i9 j7 k8 d14 j9,9,634,19,,search
+12652,19,h8 h5 g9 i6 i9 j7 k8 h14 j9,9,634,19,,search
+12658,19,h8 h5 g9 i6 i9 j7 k8 n14 j9,9,634,19,,search
+12708,23,h8 h5 g9 j7 g7 i6 k8 d3 i9,9,646,21,,search
+12714,21,h8 h5 g9 j7 g7 i6 k8 j3 i9,9,646,21,,search
+12723,21,h8 h5 g9 j7 g7 i6 k8 d4 i9,9,646,21,,search
+12742,21,h8 h5 g9 j7 g7 i6 k8 i5 i9,9,646,21,,search
+12747,23,h8 h5 g9 j7 g7 i6 k8 n5 i9,9,646,21,,search
+12749,21,h8 h5 g9 j7 g7 i6 k8 a6 h9,9,646,21,,search
+12778,23,h8 h5 g9 j7 g7 i6 k8 c8 i9,9,646,21,,search
+12782,27,h8 h5 g9 j7 g7 i6 k8 g8 i9,9,646,27,,search
+12789,21,h8 h5 g9 j7 g7 i6 k8 a9 i9,9,646,21,,search
+12793,21,h8 h5 g9 j7 g7 i6 k8 e9 h9,9,646,21,,search
+12796,23,h8 h5 g9 j7 g7 i6 k8 i9 g8,9,646,23,,search
+12797,25,h8 h5 g9 j7 g7 i6 k8 j9 j8,9,646,25,,search
+12802,21,h8 h5 g9 j7 g7 i6 k8 o9 i9,9,646,21,,search
+12812,21,h8 h5 g9 j7 g7 i6 k8 j10 g8,9,646,21,,search
+12836,21,h8 h5 g9 j7 g7 i6 k8 d12 i9,9,646,21,,search
+12855,21,h8 h5 g9 j7 g7 i6 k8 h13 i9,9,646,21,,search
+12873,21,h8 h5 g9 j7 g7 i6 k8 k14 i9,9,646,21,,search
+12891,21,h8 h5 g9 j7 g7 i6 k8 n15 i9,9,646,21,,search
+12941,21,h8 f6 g9 i7 h9 h7 h10 g7 f7,9,751,21,,search
+12966,21,h8 f6 g9 g7 i7 j6 h9 h6 f9,9,770,21,,search
+12967,21,h8 f6 g9 g7 i7 j6 h9 i6 f8,9,770,21,,search
+12974,19,h8 f6 g9 i8 g10 h9 g8 g11 f8,9,779,19,,search
+12980,21,h8 f6 g9 f10 h9 i8 i9 f9 j10,9,804,21,,search
+13009,23,h8 g6 g9 f7 i9 i5 g7 f6 h9,9,873,23,,search
+13015,23,h8 g6 g9 f7 i9 g4 g7 f6 i7,9,877,23,,search
+13016,23,h8 g6 g9 f7 i9 f11 g7 f6 i7,9,878,23,,search
+13020,25,h8 g6 g9 f7 i9 f10 h10 e8 d9,9,879,25,,search
+13028,19,h8 g6 g9 f7 i9 d9 e8 i4 f9,9,883,19,,search
+13030,23,h8 g6 g9 f7 i9 d5 g7 f6 h9,9,885,23,,search
+13038,21,h8 g6 g9 g7 i7 f10 i8 i6 h9,9,899,21,,search
+13039,19,h8 g6 g9 g7 i7 f10 i8 j6 h9,9,899,19,,search
+13044,21,h8 g6 g9 g7 i7 j6 f8 g4 g8,9,901,21,,search
+13045,21,h8 g6 g9 g7 i7 j6 f8 g5 g8,9,901,21,,search
+13048,21,h8 g6 g9 g7 i7 j6 f8 i6 h6,9,901,21,,search
+13062,25,h8 g6 g9 h9 f8 g8 f7 f6 e7,9,926,25,,search
+13075,29,h8 g6 g9 h7 i8 i7 j8 g8 j7,9,951,29,,search
+13087,25,h8 g6 g9 i8 f8 h7 j9 a1 i7,9,968,25,,search
+13090,21,h8 g6 g9 i8 f8 h7 j9 d1 h10,9,968,21,,search
+13091,21,h8 g6 g9 i8 f8 h7 j9 e1 h10,9,968,21,,search
+13094,25,h8 g6 g9 i8 f8 h7 j9 h1 i7,9,968,25,,search
+13100,23,h8 g6 g9 i8 f8 h7 j9 n1 i7,9,968,23,,search
+13103,19,h8 g6 g9 i8 f8 h7 j9 b2 j8,9,968,19,,search
+13105,21,h8 g6 g9 i8 f8 h7 j9 d2 h10,9,968,21,,search
+13110,21,h8 g6 g9 i8 f8 h7 j9 i2 h9,9,968,21,,search
+13112,21,h8 g6 g9 i8 f8 h7 j9 k2 h10,9,968,21,,search
+13116,23,h8 g6 g9 i8 f8 h7 j9 o2 e7,9,968,23,,search
+13118,21,h8 g6 g9 i8 f8 h7 j9 b3 h10,9,968,21,,search
+13120,21,h8 g6 g9 i8 f8 h7 j9 d3 h10,9,968,21,,search
+13125,25,h8 g6 g9 i8 f8 h7 j9 i3 f10,9,968,25,,search
+13127,21,h8 g6 g9 i8 f8 h7 j9 k3 h10,9,968,21,,search
+13131,21,h8 g6 g9 i8 f8 h7 j9 o3 h10,9,968,21,,search
+13141,25,h8 g6 g9 i8 f8 h7 j9 j4 f10,9,968,25,,search
+13145,21,h8 g6 g9 i8 f8 h7 j9 n4 h10,9,968,21,,search
+13147,21,h8 g6 g9 i8 f8 h7 j9 a5 h10,9,968,21,,search
+13149,21,h8 g6 g9 i8 f8 h7 j9 c5 h10,9,968,21,,search
+13152,27,h8 g6 g9 i8 f8 h7 j9 f5 e4,9,968,27,,search
+13156,25,h8 g6 g9 i8 f8 h7 j9 j5 i9,9,968,25,,search
+13157,21,h8 g6 g9 i8 f8 h7 j9 k5 h10,9,968,21,,search
+13163,21,h8 g6 g9 i8 f8 h7 j9 b6 h10,9,968,21,,search
+13169,27,h8 g6 g9 i8 f8 h7 j9 i6 h10,9,968,27,,search
+13171,21,h8 g6 g9 i8 f8 h7 j9 k6 h9,9,968,21,,search
+13172,21,h8 g6 g9 i8 f8 h7 j9 l6 h10,9,968,21,,search
+13179,23,h8 g6 g9 i8 f8 h7 j9 d7 i9,9,968,23,,search
+13180,27,h8 g6 g9 i8 f8 h7 j9 e7 i9,9,968,27,,search
+13181,25,h8 g6 g9 i8 f8 h7 j9 f7 i7,9,968,25,,search
+13182,25,h8 g6 g9 i8 f8 h7 j9 g7 i7,9,968,25,,search
+13183,25,h8 g6 g9 i8 f8 h7 j9 i7 i9,9,968,25,,search
+13184,21,h8 g6 g9 i8 f8 h7 j9 j7 h9,9,968,21,,search
+13185,23,h8 g6 g9 i8 f8 h7 j9 k7 i9,9,968,23,,search
+13188,21,h8 g6 g9 i8 f8 h7 j9 n7 h10,9,968,21,,search
+13189,23,h8 g6 g9 i8 f8 h7 j9 o7 i7,9,968,23,,search
+13192,21,h8 g6 g9 i8 f8 h7 j9 c8 h10,9,968,21,,search
+13196,23,h8 g6 g9 i8 f8 h7 j9 j8 h10,9,968,23,,search
+13197,25,h8 g6 g9 i8 f8 h7 j9 k8 f10,9,968,25,,search
+13199,25,h8 g6 g9 i8 f8 h7 j9 m8 f10,9,968,25,,search
+13207,27,h8 g6 g9 i8 f8 h7 j9 f9 h10,9,968,27,,search
+13208,23,h8 g6 g9 i8 f8 h7 j9 h9 g10,9,968,23,,search
+13209,27,h8 g6 g9 i8 f8 h7 j9 i9 h10,9,968,27,,search
+13215,21,h8 g6 g9 i8 f8 h7 j9 a10 h10,9,968,21,,search
+13220,21,h8 g6 g9 i8 f8 h7 j9 f10 i9,9,968,21,,search
+13222,23,h8 g6 g9 i8 f8 h7 j9 h10 g7,9,968,23,,search
+13224,27,h8 g6 g9 i8 f8 h7 j9 j10 h10,9,968,23,,search
+13228,25,h8 g6 g9 i8 f8 h7 j9 n10 f10,9,968,25,,search
+13231,21,h8 g6 g9 i8 f8 h7 j9 b11 h10,9,968,21,,search
+13234,21,h8 g6 g9 i8 f8 h7 j9 e11 i9,9,968,21,,search
+13238,27,h8 g6 g9 i8 f8 h7 j9 i11 i9,9,968,25,,search
+13240,25,h8 g6 g9 i8 f8 h7 j9 k11 f10,9,968,25,,search
+13244,21,h8 g6 g9 i8 f8 h7 j9 o11 h10,9,968,21,,search
+13248,21,h8 g6 g9 i8 f8 h7 j9 d12 h10,9,968,21,,search
+13249,23,h8 g6 g9 i8 f8 h7 j9 e12 i7,9,968,23,,search
+13254,25,h8 g6 g9 i8 f8 h7 j9 j12 i7,9,968,23,,search
+13255,25,h8 g6 g9 i8 f8 h7 j9 k12 f10,9,968,25,,search
+13261,21,h8 g6 g9 i8 f8 h7 j9 b13 h10,9,968,21,,search
+13262,23,h8 g6 g9 i8 f8 h7 j9 c13 i7,9,968,23,,search
+13263,21,h8 g6 g9 i8 f8 h7 j9 d13 h10,9,968,21,,search
+13264,21,h8 g6 g9 i8 f8 h7 j9 e13 h10,9,968,21,,search
+13267,21,h8 g6 g9 i8 f8 h7 j9 h13 i9,9,968,21,,search
+13274,23,h8 g6 g9 i8 f8 h7 j9 o13 i7,9,968,23,,search
+13277,19,h8 g6 g9 i8 f8 h7 j9 c14 j8,9,968,19,,search
+13278,21,h8 g6 g9 i8 f8 h7 j9 d14 h10,9,968,21,,search
+13280,21,h8 g6 g9 i8 f8 h7 j9 f14 h10,9,968,21,,search
+13285,19,h8 g6 g9 i8 f8 h7 j9 k14 j8,9,968,19,,search
+13287,23,h8 g6 g9 i8 f8 h7 j9 m14 j6,9,968,23,,search
+13292,21,h8 g6 g9 i8 f8 h7 j9 c15 h10,9,968,21,,search
+13293,25,h8 g6 g9 i8 f8 h7 j9 d15 f10,9,968,25,,search
+13296,25,h8 g6 g9 i8 f8 h7 j9 g15 i7,9,968,23,,search
+13298,25,h8 g6 g9 i8 f8 h7 j9 i15 f10,9,968,25,,search
+13303,21,h8 g6 g9 i8 f8 h7 j9 n15 h10,9,968,21,,search
+13306,23,h8 g6 g9 i8 f8 i9 i7 f10 h7,9,969,23,,search
+13308,25,h8 g6 g9 i7 i9 h7 g7 j10 f8,9,971,25,,search
+13324,21,h8 g6 g9 j3 h9 f7 i7 h5 i4,9,989,21,,search
+13325,21,h8 g6 g9 j3 h9 f7 i7 j6 f9,9,989,21,,search
+13331,23,h8 h6 g9 i9 h10 g10 f8 i11 e8,9,1016,23,,search
+13333,23,h8 h6 g9 i7 f8 i5 h10 e7 h9,9,1019,23,,search
+13338,25,h8 h6 g9 i7 f8 g8 h10 i11 h9,9,1022,25,,search
+13345,23,h8 h6 g9 h7 f8 g8 h10 e7 f10,9,1038,23,,search
+13364,19,h8 g7 i7 d10 h6 g9 g6 f8 j8,9,1087,19,,search
+13365,19,h8 g7 i7 d10 h6 g9 g6 g8 i6,9,1087,19,,search
+13385,21,h8 g7 i7 g4 g9 f10 i8 i6 j7,9,1097,21,,search
+13389,21,h8 g7 i7 g4 g9 j6 f8 f7 h10,9,1100,21,,search
+13392,19,h8 g7 i7 g4 g9 j6 f8 g5 g6,9,1100,19,,search
+13393,21,h8 g7 i7 g4 g9 j6 f8 g6 g8,9,1100,21,,search
+13402,21,h8 g7 i7 d4 g9 j6 h9 c3 h10,9,1109,21,,search
+13403,21,h8 g7 i7 d4 g9 j6 h9 e5 h10,9,1109,21,,search
+13409,25,h8 g7 i7 e9 g9 f10 j8 h6 f8,9,1113,25,,search
+13410,23,h8 g7 i7 e9 g9 f10 j8 c7 d8,9,1113,23,,search
+13411,25,h8 g7 i7 e9 g9 f10 j8 d8 g11,9,1113,25,,search
+13413,21,h8 g7 i7 e9 g9 f10 j8 d10 h6,9,1113,21,,search
+13415,25,h8 g7 i7 e9 g9 f10 j8 g11 h12,9,1113,25,,search
+13425,23,h8 g7 i7 e9 g9 j6 i8 f8 h6,9,1117,21,,search
+13429,21,h8 g7 i7 e9 g9 j6 i8 i9 h10,9,1117,21,,search
+13441,19,h8 g7 i7 g5 g9 j6 f8 e11 h9,9,1123,19,,search
+13442,21,h8 g7 i7 g5 g9 j6 f8 f7 h10,9,1123,21,,search
+13445,19,h8 g7 i7 g5 g9 j6 f8 g4 g6,9,1123,19,,search
+13446,21,h8 g7 i7 g5 g9 j6 f8 g6 g8,9,1123,21,,search
+13447,19,h8 g7 i7 g5 g9 j6 f8 g8 f9,9,1123,19,,search
+13474,21,h8 g7 i7 f9 h6 g9 g6 c9 i6,9,1142,21,,search
+13475,21,h8 g7 i7 f9 h6 g9 g6 d9 h9,9,1142,21,,search
+13476,21,h8 g7 i7 f9 h6 g9 g6 e9 h9,9,1142,21,,search
+13477,27,h8 g7 i7 f9 h6 g9 g6 h9 i9,9,1142,27,,search
+13480,25,h8 g7 i7 g11 j6 g9 k5 l4 i5,9,1148,25,,search
+13489,23,h8 g7 i7 j7 g9 j6 f8 j4 j8,9,1150,23,,search
+13490,23,h8 g7 i7 j7 g9 j6 f8 j5 j8,9,1150,23,,search
+13491,27,h8 g7 i7 j7 g9 j6 f8 j8 j9,9,1150,27,,search
+13492,21,h8 g7 i7 j7 g9 j6 f8 j9 j8,9,1150,21,,search
+13493,21,h8 g7 i7 j7 g9 j6 f8 j10 f10,9,1150,21,,search
+13506,19,h8 g7 i7 g9 i6 h3 h6 g8 g6,9,1158,19,,search
+13510,19,h8 g7 i7 g9 i6 f3 h6 g8 g6,9,1161,19,,search
+13515,23,h8 g7 i7 g9 i6 k4 i8 i9 g6,9,1165,23,,search
+13525,23,h8 g7 i7 g9 i6 j5 i8 i9 g6,9,1174,23,,search
+13526,21,h8 g7 i7 g9 i6 i5 h6 g3 j8,9,1175,21,,search
+13528,25,h8 g7 i7 g9 i6 i5 h6 g5 g8,9,1175,25,,search
+13529,27,h8 g7 i7 g9 i6 i5 h6 h5 g6,9,1175,27,,search
+13534,21,h8 g7 i7 g9 i6 i5 h6 g8 g6,9,1175,21,,search
+13546,27,h8 g7 i7 g9 i6 h5 j6 g8 g6,9,1177,27,,search
+13548,21,h8 g7 i7 g9 i6 h5 j6 g10 g8,9,1177,21,,search
+13563,27,h8 g7 i7 g9 i6 j6 i8 i9 g8,9,1184,25,,search
+13564,27,h8 g7 i7 g9 i6 h6 i5 i4 i8,9,1185,27,,search
+13565,27,h8 g7 i7 g9 i6 h6 i5 i8 h5,9,1185,27,,search
+13594,27,h8 g7 i7 g9 i6 k7 i8 i9 j8,9,1529,27,,search
+13596,27,h8 g7 i7 g9 i6 h7 i5 i8 i4,9,1530,27,,search
+13605,25,h8 g7 i7 g9 i6 e7 h6 f8 h10,9,1531,25,,search
+13617,25,h8 g7 i7 g9 i6 l8 j6 g8 g6,9,1536,25,,search
+13627,21,h8 g7 i7 g9 i6 j8 j6 g6 g8,9,1538,21,,search
+13632,23,h8 g7 i7 g9 i6 j8 j6 g8 g6,9,1538,23,,search
+13636,21,h8 g7 i7 g9 i6 j8 j6 g11 k6,9,1538,21,,search
+13655,17,h8 g7 i7 g9 i6 g8 g6 a1 h5,9,1569,17,,search
+13656,17,h8 g7 i7 g9 i6 g8 g6 b1 h5,9,1569,17,,search
+13657,17,h8 g7 i7 g9 i6 g8 g6 c1 h5,9,1569,17,,search
+13658,17,h8 g7 i7 g9 i6 g8 g6 d1 h5,9,1569,17,,search
+13659,17,h8 g7 i7 g9 i6 g8 g6 e1 h5,9,1569,17,,search
+13660,25,h8 g7 i7 g9 i6 g8 g6 f1 j6,9,1569,23,,search
+13661,19,h8 g7 i7 g9 i6 g8 g6 g1 h6,9,1569,19,,search
+13662,17,h8 g7 i7 g9 i6 g8 g6 h1 h5,9,1569,17,,search
+13663,17,h8 g7 i7 g9 i6 g8 g6 i1 h5,9,1569,17,,search
+13664,17,h8 g7 i7 g9 i6 g8 g6 j1 h5,9,1569,17,,search
+13665,19,h8 g7 i7 g9 i6 g8 g6 k1 h6,9,1569,19,,search
+13666,19,h8 g7 i7 g9 i6 g8 g6 l1 h6,9,1569,19,,search
+13667,19,h8 g7 i7 g9 i6 g8 g6 m1 h6,9,1569,19,,search
+13668,17,h8 g7 i7 g9 i6 g8 g6 n1 h5,9,1569,17,,search
+13669,17,h8 g7 i7 g9 i6 g8 g6 o1 h5,9,1569,17,,search
+13670,17,h8 g7 i7 g9 i6 g8 g6 a2 h5,9,1569,17,,search
+13671,19,h8 g7 i7 g9 i6 g8 g6 b2 h6,9,1569,19,,search
+13672,19,h8 g7 i7 g9 i6 g8 g6 c2 h6,9,1569,19,,search
+13673,17,h8 g7 i7 g9 i6 g8 g6 d2 h5,9,1569,17,,search
+13674,17,h8 g7 i7 g9 i6 g8 g6 e2 h5,9,1569,17,,search
+13676,19,h8 g7 i7 g9 i6 g8 g6 g2 h6,9,1569,19,,search
+13677,19,h8 g7 i7 g9 i6 g8 g6 h2 h6,9,1569,19,,search
+13678,17,h8 g7 i7 g9 i6 g8 g6 i2 h5,9,1569,17,,search
+13679,17,h8 g7 i7 g9 i6 g8 g6 j2 h5,9,1569,17,,search
+13680,19,h8 g7 i7 g9 i6 g8 g6 k2 h6,9,1569,19,,search
+13681,17,h8 g7 i7 g9 i6 g8 g6 l2 h5,9,1569,17,,search
+13682,17,h8 g7 i7 g9 i6 g8 g6 m2 h5,9,1569,17,,search
+13683,19,h8 g7 i7 g9 i6 g8 g6 n2 h6,9,1569,19,,search
+13684,17,h8 g7 i7 g9 i6 g8 g6 o2 h5,9,1569,17,,search
+13685,17,h8 g7 i7 g9 i6 g8 g6 a3 h5,9,1569,17,,search
+13686,19,h8 g7 i7 g9 i6 g8 g6 b3 h6,9,1569,19,,search
+13688,19,h8 g7 i7 g9 i6 g8 g6 d3 h6,9,1569,19,,search
+13689,19,h8 g7 i7 g9 i6 g8 g6 e3 h6,9,1569,19,,search
+13696,19,h8 g7 i7 g9 i6 g8 g6 l3 h6,9,1569,19,,search
+13698,17,h8 g7 i7 g9 i6 g8 g6 n3 h5,9,1569,17,,search
+13699,19,h8 g7 i7 g9 i6 g8 g6 o3 h6,9,1569,19,,search
+13700,17,h8 g7 i7 g9 i6 g8 g6 a4 h5,9,1569,17,,search
+13701,19,h8 g7 i7 g9 i6 g8 g6 b4 h6,9,1569,19,,search
+13704,19,h8 g7 i7 g9 i6 g8 g6 e4 h6,9,1569,19,,search
+13706,19,h8 g7 i7 g9 i6 g8 g6 g4 h6,9,1569,19,,search
+13711,17,h8 g7 i7 g9 i6 g8 g6 l4 h5,9,1569,17,,search
+13712,19,h8 g7 i7 g9 i6 g8 g6 m4 h6,9,1569,19,,search
+13713,17,h8 g7 i7 g9 i6 g8 g6 n4 h5,9,1569,17,,search
+13714,17,h8 g7 i7 g9 i6 g8 g6 o4 h5,9,1569,17,,search
+13715,17,h8 g7 i7 g9 i6 g8 g6 a5 h5,9,1569,17,,search
+13716,17,h8 g7 i7 g9 i6 g8 g6 b5 h5,9,1569,17,,search
+13723,21,h8 g7 i7 g9 i6 g8 g6 i5 h6,9,1569,21,,search
+13726,17,h8 g7 i7 g9 i6 g8 g6 l5 h5,9,1569,17,,search
+13727,17,h8 g7 i7 g9 i6 g8 g6 m5 h5,9,1569,17,,search
+13728,17,h8 g7 i7 g9 i6 g8 g6 n5 h5,9,1569,17,,search
+13729,17,h8 g7 i7 g9 i6 g8 g6 o5 h5,9,1569,17,,search
+13730,17,h8 g7 i7 g9 i6 g8 g6 a6 h5,9,1569,17,,search
+13731,17,h8 g7 i7 g9 i6 g8 g6 b6 h5,9,1569,17,,search
+13732,19,h8 g7 i7 g9 i6 g8 g6 c6 h6,9,1569,19,,search
+13736,29,h8 g7 i7 g9 i6 g8 g6 h6 i5,9,1569,29,,search
+13739,17,h8 g7 i7 g9 i6 g8 g6 l6 h5,9,1569,17,,search
+13740,17,h8 g7 i7 g9 i6 g8 g6 m6 h5,9,1569,17,,search
+13741,17,h8 g7 i7 g9 i6 g8 g6 n6 h5,9,1569,17,,search
+13742,17,h8 g7 i7 g9 i6 g8 g6 o6 h5,9,1569,17,,search
+13744,17,h8 g7 i7 g9 i6 g8 g6 b7 h5,9,1569,17,,search
+13752,17,h8 g7 i7 g9 i6 g8 g6 l7 h5,9,1569,17,,search
+13754,19,h8 g7 i7 g9 i6 g8 g6 n7 h6,9,1569,19,,search
+13755,17,h8 g7 i7 g9 i6 g8 g6 o7 h5,9,1569,17,,search
+13756,17,h8 g7 i7 g9 i6 g8 g6 a8 h5,9,1569,17,,search
+13757,17,h8 g7 i7 g9 i6 g8 g6 b8 h5,9,1569,17,,search
+13766,17,h8 g7 i7 g9 i6 g8 g6 m8 h5,9,1569,17,,search
+13767,17,h8 g7 i7 g9 i6 g8 g6 n8 h5,9,1569,17,,search
+13768,17,h8 g7 i7 g9 i6 g8 g6 o8 h5,9,1569,17,,search
+13769,17,h8 g7 i7 g9 i6 g8 g6 a9 h5,9,1569,17,,search
+13770,17,h8 g7 i7 g9 i6 g8 g6 b9 h5,9,1569,17,,search
+13780,19,h8 g7 i7 g9 i6 g8 g6 n9 h6,9,1569,19,,search
+13781,19,h8 g7 i7 g9 i6 g8 g6 o9 h6,9,1569,19,,search
+13782,17,h8 g7 i7 g9 i6 g8 g6 a10 h5,9,1569,17,,search
+13783,17,h8 g7 i7 g9 i6 g8 g6 b10 h7,9,1569,17,,search
+13784,19,h8 g7 i7 g9 i6 g8 g6 c10 h6,9,1569,19,,search
+13788,27,h8 g7 i7 g9 i6 g8 g6 g10 g11,9,1569,27,,search
+13791,19,h8 g7 i7 g9 i6 g8 g6 j10 i5,9,1569,19,,search
+13793,19,h8 g7 i7 g9 i6 g8 g6 l10 h6,9,1569,19,,search
+13794,17,h8 g7 i7 g9 i6 g8 g6 m10 h5,9,1569,17,,search
+13795,19,h8 g7 i7 g9 i6 g8 g6 n10 h6,9,1569,19,,search
+13797,19,h8 g7 i7 g9 i6 g8 g6 a11 h6,9,1569,19,,search
+13798,19,h8 g7 i7 g9 i6 g8 g6 b11 i5,9,1569,19,,search
+13808,17,h8 g7 i7 g9 i6 g8 g6 l11 h5,9,1569,17,,search
+13809,17,h8 g7 i7 g9 i6 g8 g6 m11 h5,9,1569,17,,search
+13810,17,h8 g7 i7 g9 i6 g8 g6 n11 h5,9,1569,17,,search
+13811,17,h8 g7 i7 g9 i6 g8 g6 o11 h5,9,1569,17,,search
+13812,17,h8 g7 i7 g9 i6 g8 g6 a12 h5,9,1569,17,,search
+13813,19,h8 g7 i7 g9 i6 g8 g6 b12 h6,9,1569,19,,search
+13819,19,h8 g7 i7 g9 i6 g8 g6 h12 h6,9,1569,19,,search
+13823,17,h8 g7 i7 g9 i6 g8 g6 l12 h5,9,1569,17,,search
+13824,17,h8 g7 i7 g9 i6 g8 g6 m12 h5,9,1569,17,,search
+13825,17,h8 g7 i7 g9 i6 g8 g6 n12 h5,9,1569,17,,search
+13826,17,h8 g7 i7 g9 i6 g8 g6 o12 h5,9,1569,17,,search
+13827,17,h8 g7 i7 g9 i6 g8 g6 a13 h5,9,1569,17,,search
+13828,17,h8 g7 i7 g9 i6 g8 g6 b13 h5,9,1569,17,,search
+13831,19,h8 g7 i7 g9 i6 g8 g6 e13 h6,9,1569,19,,search
+13832,17,h8 g7 i7 g9 i6 g8 g6 f13 h5,9,1569,17,,search
+13833,19,h8 g7 i7 g9 i6 g8 g6 g13 h6,9,1569,19,,search
+13836,19,h8 g7 i7 g9 i6 g8 g6 j13 i4,9,1569,19,,search
+13838,17,h8 g7 i7 g9 i6 g8 g6 l13 h5,9,1569,17,,search
+13839,19,h8 g7 i7 g9 i6 g8 g6 m13 i4,9,1569,19,,search
+13840,17,h8 g7 i7 g9 i6 g8 g6 n13 h5,9,1569,17,,search
+13841,17,h8 g7 i7 g9 i6 g8 g6 o13 h5,9,1569,17,,search
+13842,17,h8 g7 i7 g9 i6 g8 g6 a14 h5,9,1569,17,,search
+13843,19,h8 g7 i7 g9 i6 g8 g6 b14 h6,9,1569,19,,search
+13844,19,h8 g7 i7 g9 i6 g8 g6 c14 h6,9,1569,19,,search
+13845,19,h8 g7 i7 g9 i6 g8 g6 d14 h6,9,1569,19,,search
+13846,17,h8 g7 i7 g9 i6 g8 g6 e14 h5,9,1569,17,,search
+13847,17,h8 g7 i7 g9 i6 g8 g6 f14 h5,9,1569,17,,search
+13848,19,h8 g7 i7 g9 i6 g8 g6 g14 h6,9,1569,19,,search
+13849,17,h8 g7 i7 g9 i6 g8 g6 h14 h5,9,1569,17,,search
+13850,17,h8 g7 i7 g9 i6 g8 g6 i14 h5,9,1569,17,,search
+13852,19,h8 g7 i7 g9 i6 g8 g6 k14 h6,9,1569,19,,search
+13853,19,h8 g7 i7 g9 i6 g8 g6 l14 i5,9,1569,19,,search
+13854,17,h8 g7 i7 g9 i6 g8 g6 m14 h5,9,1569,17,,search
+13855,19,h8 g7 i7 g9 i6 g8 g6 n14 h6,9,1569,19,,search
+13856,17,h8 g7 i7 g9 i6 g8 g6 o14 h5,9,1569,17,,search
+13857,17,h8 g7 i7 g9 i6 g8 g6 a15 h5,9,1569,17,,search
+13858,19,h8 g7 i7 g9 i6 g8 g6 b15 h6,9,1569,19,,search
+13859,19,h8 g7 i7 g9 i6 g8 g6 c15 h6,9,1569,19,,search
+13861,17,h8 g7 i7 g9 i6 g8 g6 e15 h5,9,1569,17,,search
+13864,21,h8 g7 i7 g9 i6 g8 g6 h15 h6,9,1569,19,,search
+13865,17,h8 g7 i7 g9 i6 g8 g6 i15 h5,9,1569,17,,search
+13866,19,h8 g7 i7 g9 i6 g8 g6 j15 h6,9,1569,19,,search
+13867,19,h8 g7 i7 g9 i6 g8 g6 k15 h6,9,1569,19,,search
+13868,19,h8 g7 i7 g9 i6 g8 g6 l15 h6,9,1569,19,,search
+13869,17,h8 g7 i7 g9 i6 g8 g6 m15 h5,9,1569,17,,search
+13870,17,h8 g7 i7 g9 i6 g8 g6 n15 h5,9,1569,17,,search
+13871,17,h8 g7 i7 g9 i6 g8 g6 o15 h7,9,1569,17,,search
+13875,25,h8 g7 i7 g9 i6 f8 h6 e7 h10,9,1571,25,,search
+13880,25,h8 g7 i7 g9 i6 f8 h6 h10 e7,9,1571,25,,search
+13883,21,h8 g7 i7 g9 i6 f8 h6 i11 h10,9,1571,21,,search
+13884,21,h8 g7 i7 g9 i6 f8 h6 j12 g6,9,1571,21,,search
+13885,23,h8 g7 i7 g9 i6 e8 i8 i9 g6,9,1573,23,,search
+13887,19,h8 g7 i7 g9 i6 d8 h6 g8 g6,9,1574,19,,search
+13896,27,h8 g7 i7 g9 i6 j9 h6 h9 i9,9,1578,27,,search
+13906,31,h8 g7 i7 g9 i6 i9 h6 h9 j9,9,1581,31,,search
+13921,31,h8 g7 i7 g9 i6 h9 h6 g6 g8,9,1583,31,,search
+13925,23,h8 g7 i7 g9 i6 h9 h6 g8 g6,9,1583,23,,search
+13927,25,h8 g7 i7 g9 i6 h9 h6 e9 f9,9,1583,25,,search
+13928,25,h8 g7 i7 g9 i6 h9 h6 f9 i9,9,1583,25,,search
+13929,31,h8 g7 i7 g9 i6 h9 h6 i9 j9,9,1583,31,,search
+13930,27,h8 g7 i7 g9 i6 h9 h6 j9 i9,9,1583,27,,search
+13933,25,h8 g7 i7 g9 i6 h9 h6 g11 g8,9,1583,25,,search
+13934,27,h8 g7 i7 g9 i6 d9 i8 i9 i5,9,1586,27,,search
+13940,19,h8 g7 i7 g9 i6 j10 h6 g10 g6,9,1589,19,,search
+13952,21,h8 g7 i7 g9 i6 i11 h6 f8 h10,9,1597,21,,search
+13963,21,h8 g7 i7 g9 i6 g11 h6 c1 g6,9,1601,21,,search
+13966,21,h8 g7 i7 g9 i6 g11 h6 f1 g6,9,1601,21,,search
+13975,21,h8 g7 i7 g9 i6 g11 h6 o1 g6,9,1601,21,,search
+13997,21,h8 g7 i7 g9 i6 g11 h6 g3 g6,9,1601,21,,search
+14003,21,h8 g7 i7 g9 i6 g11 h6 m3 g6,9,1601,21,,search
+14015,21,h8 g7 i7 g9 i6 g11 h6 j4 g6,9,1601,21,,search
+14017,21,h8 g7 i7 g9 i6 g11 h6 l4 g6,9,1601,21,,search
+14030,21,h8 g7 i7 g9 i6 g11 h6 j5 g6,9,1601,21,,search
+14071,21,h8 g7 i7 g9 i6 g11 h6 m8 g6,9,1601,21,,search
+14080,25,h8 g7 i7 g9 i6 g11 h6 h9 g8,9,1601,25,,search
+14088,21,h8 g7 i7 g9 i6 g11 h6 a10 g6,9,1601,21,,search
+14098,21,h8 g7 i7 g9 i6 g11 h6 k10 g6,9,1601,21,,search
+14118,21,h8 g7 i7 g9 i6 g11 h6 b12 g6,9,1601,21,,search
+14119,21,h8 g7 i7 g9 i6 g11 h6 c12 g6,9,1601,21,,search
+14123,19,h8 g7 i7 g9 i6 g11 h6 g12 g8,9,1601,19,,search
+14128,21,h8 g7 i7 g9 i6 g11 h6 l12 g6,9,1601,21,,search
+14135,21,h8 g7 i7 g9 i6 g11 h6 d13 g6,9,1601,21,,search
+14138,19,h8 g7 i7 g9 i6 g11 h6 g13 g8,9,1601,19,,search
+14143,21,h8 g7 i7 g9 i6 g11 h6 l13 g6,9,1601,21,,search
+14182,21,h8 g7 i7 g9 i6 j12 h6 f8 g6,9,1607,21,,search
+14185,23,h8 g7 i7 g9 i6 j12 h6 h10 i11,9,1607,23,,search
+14191,19,h8 g7 i7 g9 i6 i12 h6 g10 g6,9,1610,19,,search
+14202,19,h8 g7 i7 g9 i6 e12 h6 g10 g6,9,1614,19,,search
+14206,19,h8 g7 i7 h7 g9 f10 i8 e7 i6,9,1617,19,,search
+14208,25,h8 g7 i7 h7 g9 f10 i8 i6 j8,9,1617,25,,search
+14210,25,h8 g7 i7 h7 g9 f10 i8 j8 i9,9,1617,25,,recheck
+14214,19,h8 g7 i7 h7 g9 j6 h9 d11 i8,9,1620,19,,recheck
+14215,21,h8 g7 i7 h7 g9 j6 h9 e10 i8,9,1620,21,,recheck
+14219,27,h8 g7 i7 h7 g9 j6 h9 f9 h10,9,1620,27,,search
+14233,19,h8 g7 i7 h7 g9 j6 h9 l10 i8,9,1620,19,,recheck
+14239,21,h8 g7 i7 i8 g9 j6 h10 g6 f10,9,1790,21,,recheck
+14246,19,h8 g7 i7 h6 j6 g9 i5 g5 g8,9,1792,19,,search
+14251,25,h8 g7 i7 h6 j6 g9 i5 g8 g6,9,1792,25,,search
+14254,19,h8 g7 i7 h6 j6 g9 i5 g10 g8,9,1792,19,,search
+14257,19,h8 g7 i7 h5 g9 j6 h10 h7 i8,9,1794,19,,search
+14267,21,h8 g7 i7 k9 g9 f10 i8 i9 j7,9,1800,21,,search
+14268,21,h8 g7 i7 i6 g9 j6 f8 f6 f9,9,1802,21,,search
+14269,21,h8 g7 i7 i6 g9 j6 f8 g6 h6,9,1802,21,,search
+14270,23,h8 g7 i7 i6 g9 j6 f8 k6 h6,9,1802,23,,search
+14271,23,h8 g7 i7 i6 g9 j6 f8 l6 h6,9,1802,23,,search
+14273,23,h8 g7 i7 i6 g9 j6 f8 e7 f7,9,1802,23,,search
+14279,21,h8 g7 i7 i6 g9 f10 j8 g5 k7,9,1806,21,,search
+14284,21,h8 g7 i7 i6 g9 f10 j8 h7 j9,9,1806,21,,search
+14285,25,h8 g7 i7 i6 g9 f10 j8 j7 i9,9,1806,25,,search
+14308,25,h8 g7 i7 j8 j6 k5 h9 h7 g10,9,1814,25,,search
+14311,27,h8 g7 i7 j8 j6 k5 h9 g9 g8,9,1814,27,,search
+14325,19,h8 g7 i7 j6 h9 l4 g9 n2 h10,9,1819,19,,search
+14326,19,h8 g7 i7 j6 h9 l4 g9 m3 i8,9,1819,19,,search
+14327,19,h8 g7 i7 j6 h9 l4 g9 k5 h10,9,1819,19,,search
+14329,19,h8 g7 i7 j6 h9 l4 g9 f9 i8,9,1819,19,,search
+14338,25,h8 g7 i7 j6 h9 i5 f8 g3 h4,9,1825,25,,search
+14340,25,h8 g7 i7 j6 h9 i5 f8 h4 k7,9,1825,25,,search
+14344,25,h8 g7 i7 j6 h9 i5 f8 k7 h4,9,1825,25,,search
+14347,23,h8 g7 i7 j6 h9 i5 f8 l8 k7,9,1825,23,,search
+14348,25,h8 g7 i7 j6 h9 i5 f8 m9 h10,9,1825,25,,search
+14358,25,h8 g7 i7 j6 h9 i6 h6 h7 g8,9,1827,25,,search
+14367,23,h8 g7 i7 j6 h9 g6 i8 h6 i6,9,1876,23,,search
+14379,25,h8 g7 i7 j6 h9 j8 g9 j5 j9,9,1883,25,,search
+14380,23,h8 g7 i7 j6 h9 j8 g9 j7 j9,9,1883,23,,search
+14385,21,h8 g7 i7 j6 h9 j8 g9 j9 j7,9,1883,21,,search
+14391,25,h8 g7 i7 j6 h9 f8 h10 h7 f10,9,1933,25,,search
+14392,23,h8 g7 i7 j6 h9 i9 h10 h7 g10,9,1936,23,,search
+14401,21,h8 g7 i7 j6 h9 e11 g9 f9 i8,9,1945,19,,recheck
+14402,23,h8 g7 i7 j6 h9 e11 g9 i9 h10,9,1945,23,,search
+14409,27,h8 g7 i7 k8 j6 k5 i8 i6 h9,9,1953,27,,search
+14410,25,h8 g7 i7 k8 j6 k5 i8 k6 k7,9,1953,25,,search
+14421,25,h8 g7 i7 k8 j6 k5 i8 i9 h9,9,1953,25,,search
+14430,23,h8 g7 i7 k8 j6 g9 k5 l4 i5,9,1954,23,,search
+14438,23,h8 g7 i7 k6 g9 j6 f8 i6 h6,9,1960,23,,search
+14449,21,h8 h7 g7 j10 f6 i9 g5 k11 g6,9,1987,21,,search
+14450,21,h8 h7 g7 j10 f6 i9 g5 l12 g6,9,1987,21,,search
+14451,19,h8 h7 g7 j10 f6 i9 g5 m13 g8,9,1987,19,,search
+14455,23,h8 h7 g7 j10 f6 e5 f8 g6 e8,9,1988,23,,search
+14464,21,h8 h7 g7 j9 f6 e5 f8 f5 g6,9,2034,21,,search
+14468,27,h8 h7 g7 j9 f6 e5 f8 g8 e9,9,2034,27,,search
+14469,19,h8 h7 g7 j9 f6 e5 f8 i8 g6,9,2034,19,,search
+14499,25,h8 h7 g7 i9 f6 l6 f8 j8 k7,9,2049,25,,search
+14504,23,h8 h7 g7 i9 f6 l7 g6 j7 e6,9,2051,21,,search
+14508,23,h8 h7 g7 i9 f6 l9 g6 h9 e5,9,2053,23,,search
+14509,25,h8 h7 g7 i9 f6 l9 g6 k9 j9,9,2053,25,,search
+14516,21,h8 h7 g7 i9 f6 l12 g6 j10 e6,9,2057,19,,search
+14517,19,h8 h7 g7 i9 f6 l12 g6 k11 f8,9,2057,19,,search
+14518,19,h8 h7 g7 i9 f6 l12 g6 m13 f8,9,2057,19,,search
+14524,21,h8 h7 g7 i9 f6 k7 g6 m5 e6,9,2062,21,,search
+14525,21,h8 h7 g7 i9 f6 k7 g6 l6 j8,9,2062,21,,search
+14529,27,h8 h7 g7 i9 f6 k7 g6 j8 h10,9,2062,27,,search
+14535,25,h8 h7 g7 i9 f6 k9 g6 l9 j9,9,2066,25,,search
+14538,19,h8 h7 g7 i9 f6 k11 g6 l12 f8,9,2068,19,,search
+14539,23,h8 h7 g7 i9 f6 k11 g6 m13 g5,9,2068,23,,search
+14556,23,h8 h7 g7 i9 f6 j7 g6 l7 e6,9,2073,21,,search
+14558,25,h8 h7 g7 i9 f6 j8 f8 l6 k7,9,2075,25,,search
+14559,25,h8 h7 g7 i9 f6 j8 f8 k7 h10,9,2075,25,,search
+14564,25,h8 h7 g7 i9 f6 j8 f8 h10 g11,9,2075,25,,search
+14566,23,h8 h7 g7 i9 f6 j8 f8 g11 h10,9,2075,23,,search
+14576,21,h8 h7 g7 i9 f6 i5 g6 i8 e6,9,2084,21,,search
+14586,31,h8 h7 g7 i9 f6 i7 g5 i6 i8,9,2176,31,,search
+14591,29,h8 h7 g7 i9 f6 i7 g5 i8 e5,9,2176,29,,search
+14593,21,h8 h7 g7 i9 f6 i7 g5 i11 e7,9,2176,21,,search
+14595,21,h8 h7 g7 i9 f6 i8 g6 i5 e6,9,2177,21,,search
+14598,29,h8 h7 g7 i9 f6 i8 g6 i6 e5,9,2177,29,,search
+14601,23,h8 h7 g7 i9 f6 i8 g6 i10 i7,9,2177,23,,search
+14603,23,h8 h7 g7 i9 f6 i8 g6 i11 i7,9,2177,23,,search
+14613,23,h8 h7 g7 i9 f6 i10 g6 i8 i7,9,2180,23,,search
+14619,21,h8 h7 g7 i9 f6 i11 g5 i7 e7,9,2181,21,,search
+14634,25,h8 h7 g7 i9 f6 h5 e5 d4 e8,9,2185,25,,search
+14644,21,h8 h7 g7 i9 f6 h6 e7 h4 f8,9,2186,21,,search
+14651,21,h8 h7 g7 i9 f6 h6 e7 h5 f8,9,2186,21,,search
+14678,29,h8 h7 g7 i9 f6 h9 g6 f9 g9,9,2187,29,,search
+14679,23,h8 h7 g7 i9 f6 h9 g6 g9 f9,9,2187,23,,search
+14681,23,h8 h7 g7 i9 f6 h9 g6 l9 e5,9,2187,23,,search
+14686,25,h8 h7 g7 i9 f6 h10 f8 j8 g11,9,2188,25,,search
+14689,25,h8 h7 g7 i9 f6 h10 f8 g11 j8,9,2188,25,,search
+14874,25,h8 h7 g7 i9 f6 g8 i6 h4 f5,9,2301,25,,search
+14885,23,h8 h7 g7 i9 f6 g8 i6 k6 e5,9,2301,23,,recheck
+14977,23,h8 h7 g7 i9 f6 g9 g6 e9 e6,9,3375,21,,search
+14978,29,h8 h7 g7 i9 f6 g9 g6 f9 h9,9,3375,29,,search
+14979,23,h8 h7 g7 i9 f6 g9 g6 h9 f9,9,3375,23,,search
+14988,23,h8 h7 g7 i9 f6 g11 g5 j8 h10,9,3377,23,,search
+14990,23,h8 h7 g7 i9 f6 g11 g5 f12 h10,9,3377,23,,search
+15003,29,h8 h7 g7 i9 f6 f8 g5 g6 e5,9,3386,27,,search
+15010,27,h8 h7 g7 i9 f6 f9 f4 d4 g6,9,3388,27,,search
+15013,29,h8 h7 g7 i9 f6 f9 f4 e5 g6,9,3388,29,,search
+15023,29,h8 h7 g7 i9 f6 f9 f4 g8 i6,9,3388,27,,search
+15025,29,h8 h7 g7 i9 f6 f9 f4 g9 h9,9,3388,25,,search
+15026,29,h8 h7 g7 i9 f6 f9 f4 h9 g9,9,3388,27,,search
+15027,25,h8 h7 g7 i9 f6 f9 f4 j9 f5,9,3388,25,,search
+15028,25,h8 h7 g7 i9 f6 f9 f4 e10 e5,9,3388,25,,search
+15037,21,h8 h7 g7 i9 f6 f12 g5 h10 g11,9,3390,21,,search
+15038,23,h8 h7 g7 i9 f6 f12 g5 g11 h10,9,3390,23,,search
+15039,21,h8 h7 g7 i9 f6 f12 g5 e13 e7,9,3390,21,,search
+15044,21,h8 h7 g7 i9 f6 e4 g5 d4 f4,9,3392,21,,search
+15057,25,h8 h7 g7 i9 f6 e5 f8 g8 e9,9,3393,25,,search
+15066,29,h8 h7 g7 i9 f6 e6 g5 f5 g6,9,3396,29,,search
+15068,27,h8 h7 g7 i9 f6 e6 g5 f7 h4,9,3396,27,,search
+15087,21,h8 h7 g7 i9 f6 e9 g5 f9 e7,9,3399,21,,search
+15088,21,h8 h7 g7 i9 f6 e9 g5 g9 e7,9,3399,21,,search
+15091,23,h8 h7 g7 i9 f6 e10 f8 g8 f9,9,3400,23,,recheck
+15092,25,h8 h7 g7 i9 f6 e10 f8 i8 h6,9,3400,25,,search
+15093,23,h8 h7 g7 i9 f6 e10 f8 e9 f9,9,3400,23,,search
+15108,23,h8 h7 g7 i9 f6 d5 f8 g8 f9,9,3406,23,,search
+15125,23,h8 h7 g7 i9 f6 d11 g6 g8 f9,9,3413,23,,search
+15162,21,h8 h7 g7 h5 i9 f6 j8 h3 k7,9,3635,21,,search
+15163,21,h8 h7 g7 h5 i9 f6 j8 h4 h10,9,3635,21,,search
+15238,23,h8 h7 g7 g8 i6 d11 j6 k5 h6,9,3639,21,,search
+15261,21,h8 h7 g7 g8 i6 d11 j6 i7 h6,9,3639,21,,search
+15287,21,h8 h7 g7 g8 i6 d11 j6 g9 h6,9,3639,21,,search
+15300,19,h8 h7 g7 g8 i6 d11 j6 e10 f9,9,3639,19,,search
+15327,21,h8 h7 g7 g8 i6 d11 j6 c12 h6,9,3639,21,,search
+15341,19,h8 h7 g7 g8 i6 d11 j6 b13 f9,9,3639,19,,search
+15355,19,h8 h7 g7 g8 i6 d11 j6 a14 i5,9,3639,19,,search
+15406,17,h8 h7 g7 g8 i6 k11 i5 f9 j6,9,3659,17,,search
+15409,23,h8 h7 g7 g8 i6 l11 f6 e5 i5,9,3662,23,,search
+15481,21,h8 h7 g7 g8 i6 e10 j6 k5 f6,9,3666,21,,search
+15504,21,h8 h7 g7 g8 i6 e10 j6 i7 h6,9,3666,21,,search
+15556,19,h8 h7 g7 g8 i6 e10 j6 d11 f9,9,3666,19,,search
+15570,21,h8 h7 g7 g8 i6 e10 j6 c12 h6,9,3666,21,,search
+15584,21,h8 h7 g7 g8 i6 e10 j6 b13 h6,9,3666,21,,search
+15598,19,h8 h7 g7 g8 i6 e10 j6 a14 f9,9,3666,19,,search
+15650,21,h8 h7 g7 g8 i6 j10 i5 h6 h4,9,3680,21,,search
+15655,23,h8 h7 g7 g8 i6 k10 j6 f6 i7,9,3683,21,,recheck
+15657,23,h8 h7 g7 g8 i6 k10 j6 i8 j9,9,3683,23,,search
+15677,17,h8 h7 g7 g8 i6 f9 j6 d1 i5,9,3692,17,,search
+15687,17,h8 h7 g7 g8 i6 f9 j6 n1 i5,9,3692,17,,search
+15688,19,h8 h7 g7 g8 i6 f9 j6 o1 f6,9,3692,19,,search
+15690,19,h8 h7 g7 g8 i6 f9 j6 b2 f6,9,3692,19,,search
+15743,21,h8 h7 g7 g8 i6 f9 j6 k5 f6,9,3692,21,,search
+15760,19,h8 h7 g7 g8 i6 f9 j6 a7 f6,9,3692,19,,search
+15766,21,h8 h7 g7 g8 i6 f9 j6 i7 h6,9,3692,21,,search
+15799,17,h8 h7 g7 g8 i6 f9 j6 o9 i5,9,3692,17,,search
+15811,19,h8 h7 g7 g8 i6 f9 j6 l10 f6,9,3692,19,,search
+15841,19,h8 h7 g7 g8 i6 f9 j6 l12 k6,9,3692,19,,search
+15849,19,h8 h7 g7 g8 i6 f9 j6 e13 f6,9,3692,19,,search
+15853,19,h8 h7 g7 g8 i6 f9 j6 i13 f6,9,3692,19,,search
+15860,19,h8 h7 g7 g8 i6 f9 j6 a14 f6,9,3692,19,,search
+15881,17,h8 h7 g7 g8 i6 f9 j6 g15 i5,9,3692,17,,search
+15884,19,h8 h7 g7 g8 i6 f9 j6 j15 k6,9,3692,19,,search
+15888,19,h8 h7 g7 g8 i6 f9 j6 n15 f6,9,3692,19,,search
+15889,19,h8 h7 g7 g8 i6 f9 j6 o15 f6,9,3692,19,,search
+15893,21,h8 h7 g7 g8 i6 g9 i5 h6 g5,9,3695,21,,search
+15896,23,h8 h7 g7 g8 i6 g9 i5 i9 h6,9,3695,21,,recheck
+15914,25,h8 h7 g7 g8 i6 i9 i5 j4 j6,9,3701,25,,search
+15919,21,h8 h7 g7 g8 i6 i9 i5 k6 h5,9,3701,19,,search
+15920,25,h8 h7 g7 g8 i6 i9 i5 i7 h4,9,3701,25,,search
+15923,23,h8 h7 g7 g8 i6 i9 i5 g9 h6,9,3701,21,,recheck
+15938,25,h8 h7 g7 g8 i6 k9 f6 e5 i5,9,3707,25,,search
+15956,21,h8 h7 g7 g8 i6 f8 j6 i7 j8,9,3717,21,,search
+15991,21,h8 h7 g7 g8 i6 f7 j6 j11 h6,9,3892,21,,search
+15992,23,h8 h7 g7 g8 i6 i7 j7 a1 k8,9,3895,23,,search
+15997,23,h8 h7 g7 g8 i6 i7 j7 f1 f6,9,3895,23,,search
+16000,23,h8 h7 g7 g8 i6 i7 j7 i1 k8,9,3895,23,,search
+16002,23,h8 h7 g7 g8 i6 i7 j7 k1 i9,9,3895,23,,search
+16006,21,h8 h7 g7 g8 i6 i7 j7 o1 j8,9,3895,21,,search
+16012,21,h8 h7 g7 g8 i6 i7 j7 f2 j8,9,3895,21,,search
+16014,21,h8 h7 g7 g8 i6 i7 j7 h2 j8,9,3895,21,,search
+16020,23,h8 h7 g7 g8 i6 i7 j7 n2 f6,9,3895,23,,search
+16022,27,h8 h7 g7 g8 i6 i7 j7 a3 h6,9,3895,25,,search
+16025,29,h8 h7 g7 g8 i6 i7 j7 n3 h6,9,3895,29,,search
+16029,21,h8 h7 g7 g8 i6 i7 j7 c4 j8,9,3895,21,,search
+16030,21,h8 h7 g7 g8 i6 i7 j7 n4 j8,9,3895,21,,search
+16042,21,h8 h7 g7 g8 i6 i7 j7 a7 j8,9,3895,21,,search
+16047,21,h8 h7 g7 g8 i6 i7 j7 a8 j8,9,3895,21,,search
+16048,21,h8 h7 g7 g8 i6 i7 j7 b8 j8,9,3895,21,,search
+16049,25,h8 h7 g7 g8 i6 i7 j7 c8 k8,9,3895,23,,search
+16064,23,h8 h7 g7 g8 i6 i7 j7 c11 k8,9,3895,23,,search
+16067,23,h8 h7 g7 g8 i6 i7 j7 a12 k8,9,3895,23,,search
+16068,23,h8 h7 g7 g8 i6 i7 j7 b12 k8,9,3895,23,,search
+16073,29,h8 h7 g7 g8 i6 i7 j7 g12 h6,9,3895,29,,search
+16077,29,h8 h7 g7 g8 i6 i7 j7 k12 h6,9,3895,25,,search
+16083,23,h8 h7 g7 g8 i6 i7 j7 b13 j6,9,3895,23,,search
+16087,23,h8 h7 g7 g8 i6 i7 j7 f13 k8,9,3895,23,,search
+16088,23,h8 h7 g7 g8 i6 i7 j7 g13 k8,9,3895,23,,search
+16089,23,h8 h7 g7 g8 i6 i7 j7 h13 h5,9,3895,23,,search
+16091,23,h8 h7 g7 g8 i6 i7 j7 j13 k6,9,3895,23,,search
+16092,29,h8 h7 g7 g8 i6 i7 j7 k13 h6,9,3895,29,,search
+16101,23,h8 h7 g7 g8 i6 i7 j7 e14 k8,9,3895,23,,search
+16102,21,h8 h7 g7 g8 i6 i7 j7 f14 j8,9,3895,21,,search
+16103,29,h8 h7 g7 g8 i6 i7 j7 g14 h6,9,3895,25,,search
+16111,23,h8 h7 g7 g8 i6 i7 j7 o14 h5,9,3895,23,,search
+16112,25,h8 h7 g7 g8 i6 i7 j7 a15 h5,9,3895,25,,search
+16114,21,h8 h7 g7 g8 i6 i7 j7 c15 j8,9,3895,21,,search
+16120,23,h8 h7 g7 g8 i6 i7 j7 i15 f6,9,3895,23,,search
+16121,23,h8 h7 g7 g8 i6 i7 j7 j15 k8,9,3895,23,,search
+16124,23,h8 h7 g7 g8 i6 i7 j7 m15 k8,9,3895,23,,search
+16126,23,h8 h7 g7 g8 i6 i7 j7 o15 h5,9,3895,23,,search
+16148,21,h8 h7 g7 g8 i6 e6 j6 d5 f7,9,4169,21,,search
+16159,25,h8 h7 g7 g8 i6 f6 j6 k5 i5,9,4172,25,,search
+16160,25,h8 h7 g7 g8 i6 f6 j6 h6 k7,9,4172,25,,search
+16169,23,h8 h7 g7 g8 i6 f6 j6 k10 i7,9,4172,21,,recheck
+16175,23,h8 h7 g7 g8 i6 g6 i8 f6 i7,9,4180,23,,search
+16176,27,h8 h7 g7 g8 i6 g6 i8 i7 j7,9,4180,27,,recheck
+16178,27,h8 h7 g7 g8 i6 g6 i8 i9 i5,9,4180,27,,search
+16185,23,h8 h7 g7 g8 i6 h6 j7 c1 j6,9,4181,23,,search
+16190,31,h8 h7 g7 g8 i6 h6 j7 h1 k8,9,4181,25,,search
+16194,25,h8 h7 g7 g8 i6 h6 j7 l1 k8,9,4181,25,,search
+16195,31,h8 h7 g7 g8 i6 h6 j7 m1 i8,9,4181,25,,search
+16197,25,h8 h7 g7 g8 i6 h6 j7 o1 k8,9,4181,25,,search
+16199,23,h8 h7 g7 g8 i6 h6 j7 b2 h5,9,4181,23,,search
+16202,25,h8 h7 g7 g8 i6 h6 j7 e2 j6,9,4181,23,,search
+16204,23,h8 h7 g7 g8 i6 h6 j7 g2 j6,9,4181,23,,search
+16205,23,h8 h7 g7 g8 i6 h6 j7 h2 j6,9,4181,23,,search
+16206,25,h8 h7 g7 g8 i6 h6 j7 i2 i8,9,4181,25,,search
+16212,25,h8 h7 g7 g8 i6 h6 j7 o2 k8,9,4181,25,,search
+16213,23,h8 h7 g7 g8 i6 h6 j7 a3 j6,9,4181,23,,search
+16214,23,h8 h7 g7 g8 i6 h6 j7 b3 j6,9,4181,23,,search
+16215,23,h8 h7 g7 g8 i6 h6 j7 c3 j6,9,4181,23,,search
+16216,25,h8 h7 g7 g8 i6 h6 j7 m3 k8,9,4181,25,,search
+16218,23,h8 h7 g7 g8 i6 h6 j7 o3 h5,9,4181,23,,search
+16220,23,h8 h7 g7 g8 i6 h6 j7 b4 h5,9,4181,23,,search
+16222,23,h8 h7 g7 g8 i6 h6 j7 n4 k8,9,4181,23,,search
+16224,25,h8 h7 g7 g8 i6 h6 j7 a5 h5,9,4181,25,,search
+16225,25,h8 h7 g7 g8 i6 h6 j7 b5 i9,9,4181,25,,search
+16226,23,h8 h7 g7 g8 i6 h6 j7 c5 j6,9,4181,23,,search
+16227,25,h8 h7 g7 g8 i6 h6 j7 n5 k8,9,4181,23,,search
+16228,25,h8 h7 g7 g8 i6 h6 j7 o5 i9,9,4181,23,,search
+16231,25,h8 h7 g7 g8 i6 h6 j7 c6 k8,9,4181,25,,search
+16233,25,h8 h7 g7 g8 i6 h6 j7 o6 i9,9,4181,25,,search
+16235,29,h8 h7 g7 g8 i6 h6 j7 b7 i8,9,4181,25,,search
+16236,23,h8 h7 g7 g8 i6 h6 j7 c7 j6,9,4181,23,,search
+16240,23,h8 h7 g7 g8 i6 h6 j7 b8 j6,9,4181,23,,search
+16241,23,h8 h7 g7 g8 i6 h6 j7 c8 i9,9,4181,23,,search
+16245,23,h8 h7 g7 g8 i6 h6 j7 b9 h5,9,4181,23,,search
+16246,29,h8 h7 g7 g8 i6 h6 j7 c9 i8,9,4181,25,,search
+16248,23,h8 h7 g7 g8 i6 h6 j7 o9 h5,9,4181,23,,search
+16253,25,h8 h7 g7 g8 i6 h6 j7 o10 k8,9,4181,23,,search
+16255,23,h8 h7 g7 g8 i6 h6 j7 b11 j6,9,4181,23,,search
+16259,29,h8 h7 g7 g8 i6 h6 j7 o11 i8,9,4181,25,,search
+16261,23,h8 h7 g7 g8 i6 h6 j7 b12 j6,9,4181,23,,search
+16263,23,h8 h7 g7 g8 i6 h6 j7 d12 h5,9,4181,23,,search
+16264,27,h8 h7 g7 g8 i6 h6 j7 e12 i8,9,4181,25,,search
+16265,25,h8 h7 g7 g8 i6 h6 j7 f12 j8,9,4181,23,,search
+16267,23,h8 h7 g7 g8 i6 h6 j7 h12 j6,9,4181,23,,search
+16268,23,h8 h7 g7 g8 i6 h6 j7 i12 j6,9,4181,23,,search
+16269,23,h8 h7 g7 g8 i6 h6 j7 j12 h5,9,4181,23,,search
+16270,29,h8 h7 g7 g8 i6 h6 j7 k12 i7,9,4181,27,,search
+16271,23,h8 h7 g7 g8 i6 h6 j7 l12 j6,9,4181,23,,search
+16273,25,h8 h7 g7 g8 i6 h6 j7 n12 h5,9,4181,23,,search
+16276,23,h8 h7 g7 g8 i6 h6 j7 b13 j6,9,4181,23,,search
+16277,25,h8 h7 g7 g8 i6 h6 j7 c13 k8,9,4181,25,,search
+16279,27,h8 h7 g7 g8 i6 h6 j7 e13 i8,9,4181,25,,search
+16280,23,h8 h7 g7 g8 i6 h6 j7 f13 j6,9,4181,23,,search
+16281,23,h8 h7 g7 g8 i6 h6 j7 g13 j6,9,4181,23,,search
+16284,25,h8 h7 g7 g8 i6 h6 j7 j13 j6,9,4181,23,,search
+16285,25,h8 h7 g7 g8 i6 h6 j7 k13 h5,9,4181,23,,search
+16286,23,h8 h7 g7 g8 i6 h6 j7 l13 h5,9,4181,23,,search
+16287,29,h8 h7 g7 g8 i6 h6 j7 m13 i8,9,4181,25,,search
+16288,27,h8 h7 g7 g8 i6 h6 j7 n13 j6,9,4181,23,,search
+16291,23,h8 h7 g7 g8 i6 h6 j7 b14 j6,9,4181,23,,search
+16292,23,h8 h7 g7 g8 i6 h6 j7 c14 j6,9,4181,23,,search
+16300,23,h8 h7 g7 g8 i6 h6 j7 k14 j6,9,4181,23,,search
+16304,23,h8 h7 g7 g8 i6 h6 j7 o14 j6,9,4181,23,,search
+16307,23,h8 h7 g7 g8 i6 h6 j7 c15 j6,9,4181,23,,search
+16308,25,h8 h7 g7 g8 i6 h6 j7 d15 h5,9,4181,23,,search
+16309,23,h8 h7 g7 g8 i6 h6 j7 e15 h5,9,4181,23,,search
+16311,25,h8 h7 g7 g8 i6 h6 j7 g15 i9,9,4181,25,,search
+16316,23,h8 h7 g7 g8 i6 h6 j7 l15 j6,9,4181,23,,search
+16323,21,h8 h7 g7 g8 i6 k6 i5 i9 h5,9,4483,19,,search
+16330,21,h8 h7 g7 g8 i6 d5 i5 c4 h6,9,4485,21,,search
+16332,21,h8 h7 g7 g8 i6 d5 i5 e6 f7,9,4485,21,,search
+16346,25,h8 h7 g7 g8 i6 f5 i8 i7 j7,9,4487,25,,search
+16348,25,h8 h7 g7 g8 i6 f5 i8 i9 j6,9,4487,25,,search
+16368,23,h8 h7 g7 g8 i6 e4 i5 j4 j6,9,4589,23,,search
+16372,23,h8 h7 g7 g8 i6 e4 i5 f6 i7,9,4589,21,,search
+16373,23,h8 h7 g7 g8 i6 e4 i5 g6 f5,9,4589,23,,search
+16382,25,h8 h7 g7 g8 i6 f4 i9 j10 i7,9,4590,25,,search
+16386,25,h8 h7 g7 g8 i6 h4 f6 i9 f5,9,4593,25,,search
+16402,21,h8 h7 g7 g8 i6 d3 i5 g6 f5,9,4602,21,,search
+16428,23,h8 h7 g7 g6 i9 f6 i8 e6 h6,9,4614,23,,search
+16430,29,h8 h7 g7 g6 i9 f6 i8 i6 h6,9,4614,29,,search
+16446,23,h8 h7 g7 g5 i9 f6 i8 j2 i10,9,4670,23,,search
+16447,25,h8 h7 g7 g5 i9 f6 i8 i3 h4,9,4670,25,,search
+16448,27,h8 h7 g7 g5 i9 f6 i8 h4 i3,9,4670,27,,search
+16449,27,h8 h7 g7 g5 i9 f6 i8 e7 d8,9,4670,27,,search
+16450,25,h8 h7 g7 g5 i9 f6 i8 d8 j10,9,4670,25,,search
+16452,23,h8 h7 g7 g5 i9 f6 i8 c9 j8,9,4670,23,,search
+16470,23,h8 h7 g7 f6 g9 j6 g8 g6 f10,9,4956,23,,search
+16479,25,h8 h7 g7 f6 g9 i6 i9 i3 g8,9,4965,25,,search
+16483,25,h8 h7 g7 f6 g9 i6 i9 k4 g8,9,4965,25,,search
+16488,29,h8 h7 g7 f6 g9 i6 i9 g6 j6,9,4965,29,,search
+16491,29,h8 h7 g7 f6 g9 i6 i9 i7 g8,9,4965,29,,search
+16498,29,h8 h7 g7 f6 g9 i6 i9 g8 f9,9,4965,27,,search
+16503,21,h8 h7 g7 f6 g9 i6 i9 j9 f10,9,4965,21,,search
+16505,29,h8 h7 g7 f6 g9 i6 i9 f10 j8,9,4965,27,,search
+16513,21,h8 h7 g7 f6 g9 i6 i9 g11 f8,9,4965,21,,search
+16525,25,h8 h7 g7 f6 g9 i7 g8 g10 f8,9,4968,25,,search
+16551,25,h8 h7 g7 f6 g9 f8 f10 e11 i9,9,6478,25,,search
+16589,27,h8 h7 g7 f5 i9 f6 j8 f3 j10,9,6515,27,,search
+16591,27,h8 h7 g7 f5 i9 f6 j8 f4 f7,9,6515,27,,search
+16593,25,h8 h7 g7 f5 i9 f6 j8 f7 f8,9,6515,25,,search
+16594,25,h8 h7 g7 f5 i9 f6 j8 f8 f7,9,6515,25,,search
+16598,25,h8 h7 g7 f5 i9 f6 j8 f9 i8,9,6515,25,,search
+16601,27,h8 h7 g7 e10 i9 f6 j8 g8 f9,9,6521,27,,search
+16609,29,h8 h7 g7 e6 i9 j10 g9 g8 f10,9,6528,29,,search
+16618,19,h8 h7 g7 e5 i9 j10 g9 j9 i8,9,6530,19,,search
+16622,23,h8 h7 g7 e5 i9 f6 j10 k11 i8,9,6533,23,,search
+16626,19,h8 h7 g7 e4 i9 j10 g9 g6 i8,9,6535,19,,search
+16627,25,h8 h7 g7 e4 i9 j10 g9 g8 f10,9,6535,25,,search
+16628,23,h8 h7 g7 e4 i9 j10 g9 j9 g8,9,6535,23,,search
+16631,23,h8 h7 g7 d5 f6 e5 i7 b5 f5,9,6549,23,,search
+16632,23,h8 h7 g7 d5 f6 e5 i7 c5 f5,9,6549,23,,search
+16633,21,h8 h7 g7 d5 f6 e5 i7 f5 g5,9,6549,21,,search
+16634,23,h8 h7 g7 d5 f6 e5 i7 g5 f5,9,6549,23,,search
+16639,27,h8 h7 g7 d5 f6 e5 i7 g8 i6,9,6549,27,,search
+16640,27,h8 h7 g7 d5 f6 e5 i7 i8 g5,9,6549,27,,search
+16650,19,h8 h4 g9 k1 g7 g5 f8,7,2,19,,search
+16654,17,h8 h4 g9 h1 i9 h2 h10,7,5,17,,search
+16655,17,h8 h4 g9 h1 i9 h3 h7,7,5,17,,search
+16656,17,h8 h4 g9 h1 i9 h5 h7,7,5,17,,search
+16690,19,h8 h4 g9 e1 g7 i5 h10,7,8,19,,search
+16723,21,h8 h4 g9 f2 i9 i5 j6,7,11,21,,search
+16730,19,h8 h4 g9 h2 f8 h1 g7,7,13,19,,search
+16733,19,h8 h4 g9 h2 f8 h5 h6,7,13,19,,search
+16734,19,h8 h4 g9 h2 f8 h6 g8,7,13,19,,search
+16759,21,h8 h4 g9 i3 i9 g5 f6,7,18,21,,search
+16760,19,h8 h4 g9 i3 i9 f6 g5,7,18,19,,search
+16763,17,h8 h4 g9 h3 h6 h1 g8,7,19,17,,search
+16765,17,h8 h4 g9 h3 h6 f2 j6,7,19,17,,search
+16766,19,h8 h4 g9 h3 h6 h2 g7,7,19,19,,search
+16772,19,h8 h4 g9 h3 h6 h5 f8,7,19,19,,search
+16773,19,h8 h4 g9 h3 h6 i5 h9,7,19,19,,search
+16779,17,h8 h4 g9 h3 h6 e7 g7,7,19,17,,search
+16780,19,h8 h4 g9 h3 h6 g7 h9,7,19,19,,search
+16783,17,h8 h4 g9 h3 h6 k7 g7,7,19,17,,search
+16798,19,h8 h4 g9 g3 j6 k5 g7,7,20,19,,search
+16799,21,h8 h4 g9 g3 j6 i7 h9,7,20,21,,search
+16800,19,h8 h4 g9 g3 j6 f10 g7,7,20,19,,search
+16812,21,h8 h4 g9 k4 h9 i4 j4,7,23,21,,search
+16813,21,h8 h4 g9 k4 h9 j4 i4,7,23,21,,search
+16814,21,h8 h4 g9 k4 h9 l4 i9,7,23,21,,search
+16817,21,h8 h4 g9 f4 i9 j4 h9,7,24,21,,search
+16818,19,h8 h4 g9 f4 i9 i4 g4,7,24,19,,search
+16819,21,h8 h4 g9 f4 i9 g4 i4,7,24,21,,search
+16820,19,h8 h4 g9 f4 i9 e4 g4,7,24,19,,search
+16821,21,h8 h4 g9 f4 i9 d4 h9,7,24,21,,search
+16823,21,h8 h4 g9 g4 i9 k4 i7,7,25,21,,search
+16824,19,h8 h4 g9 g4 i9 j4 i4,7,25,19,,search
+16825,21,h8 h4 g9 g4 i9 i4 j4,7,25,21,,search
+16826,21,h8 h4 g9 g4 i9 f4 i4,7,25,21,,search
+16827,19,h8 h4 g9 g4 i9 e4 f4,7,25,19,,search
+16828,19,h8 h4 g9 g4 i9 d4 g8,7,25,19,,search
+16830,21,h8 h4 g9 e4 i9 d4 i7,7,26,21,,search
+16831,19,h8 h4 g9 e4 i9 f4 g4,7,26,19,,search
+16832,19,h8 h4 g9 e4 i9 g4 f4,7,26,19,,search
+16833,21,h8 h4 g9 e4 i9 i4 g7,7,26,21,,search
+16838,21,h8 h4 g9 d4 f8 e4 h10,7,27,21,,search
+16840,21,h8 h4 g9 d4 f8 g4 f10,7,27,21,,search
+16854,21,h8 h4 g9 i5 h9 f2 j6,7,30,21,,search
+16855,21,h8 h4 g9 i5 h9 g3 j6,7,30,21,,search
+16856,21,h8 h4 g9 i5 h9 j6 k7,7,30,21,,search
+16863,19,h8 h4 g9 h5 h9 h2 h6,7,31,19,,search
+16864,19,h8 h4 g9 h5 h9 h3 h6,7,31,19,,search
+16865,19,h8 h4 g9 h5 h9 h6 h7,7,31,19,,search
+16866,21,h8 h4 g9 h5 h9 h7 i9,7,31,21,,search
+16868,21,h8 h4 g9 h5 h9 f9 h10,7,31,21,,search
+16869,21,h8 h4 g9 h5 h9 i9 h10,7,31,21,,search
+16873,19,h8 h4 g9 g5 f8 k1 e7,7,32,19,,search
+16875,19,h8 h4 g9 g5 f8 j2 f6,7,32,19,,search
+16877,19,h8 h4 g9 g5 f8 i3 f6,7,32,19,,search
+16878,19,h8 h4 g9 g5 f8 f6 e7,7,32,19,,search
+16899,19,h8 h4 g9 k6 g8 i8 h9,7,35,19,,search
+16900,19,h8 h4 g9 j6 h10 f2 g8,7,36,19,,search
+16902,21,h8 h4 g9 j6 h10 i5 k7,7,36,21,,search
+16903,19,h8 h4 g9 j6 h10 k7 i5,7,36,19,,search
+16904,19,h8 h4 g9 j6 h10 l8 k7,7,36,19,,search
+16909,19,h8 h4 g9 h6 g8 h2 g11,7,38,19,,search
+16910,19,h8 h4 g9 h6 g8 h3 h7,7,38,19,,search
+16911,19,h8 h4 g9 h6 g8 h5 h7,7,38,19,,search
+16912,19,h8 h4 g9 h6 g8 h7 g7,7,38,19,,search
+16915,19,h8 h4 g9 g6 h9 h7 i8,7,39,19,,search
+16917,21,h8 h4 g9 f6 h9 j2 h10,7,41,21,,search
+16918,19,h8 h4 g9 f6 h9 i3 e7,7,41,19,,search
+16919,19,h8 h4 g9 f6 h9 g5 e7,7,41,19,,search
+16920,21,h8 h4 g9 f6 h9 e7 g5,7,41,21,,search
+16937,19,h8 h4 g9 k7 g8 j6 i5,7,45,19,,search
+16940,19,h8 h4 g9 k7 g8 g10 h9,7,45,19,,search
+16962,19,h8 h4 g9 h7 i9 h3 g8,7,50,19,,search
+16963,21,h8 h4 g9 h7 i9 h5 h10,7,50,21,,search
+16981,19,h8 h4 g9 e7 h9 g5 f6,7,55,19,,search
+16982,21,h8 h4 g9 e7 h9 f6 g5,7,55,21,,search
+16985,19,h8 h4 g9 e7 h9 d8 i9,7,55,19,,search
+16987,19,h8 h4 g9 e7 h9 i9 g10,7,55,19,,search
+16989,19,h8 h4 g9 j8 h9 h7 g10,7,58,19,,search
+16996,19,h8 h4 g9 i8 g10 i9 h10,7,59,19,,search
+17003,19,h8 h4 g9 g8 h9 f9 h7,7,60,19,,search
+17012,19,h8 h4 g9 f8 g7 f7 h9,7,61,19,,search
+17022,17,h8 h4 g9 f8 g7 f10 h9,7,61,17,,search
+17028,19,h8 h4 g9 e8 h9 h7 i8,7,62,19,,search
+17044,19,h8 h4 g9 h9 g8 g10 i8,7,67,19,,search
+17073,17,h8 h4 g9 i10 g7 l7 f8,7,74,17,,search
+17079,17,h8 h4 g9 i10 g7 g12 f8,7,74,17,,search
+17146,17,h8 h4 g9 f11 g7 f10 f8,7,86,17,,search
+17148,17,h8 h4 g9 f11 g7 f12 f8,7,86,17,,search
+17180,17,h8 h4 g9 g12 g7 i10 f8,7,92,17,,search
+17181,17,h8 h4 g9 f12 g7 f11 f8,7,93,17,,search
+17200,19,h8 e5 i9 a1 g9 b2 h9,7,99,19,,search
+17201,19,h8 e5 i9 a1 g9 c3 g7,7,99,17,,search
+17202,19,h8 e5 i9 a1 g9 d4 g7,7,99,17,,search
+17223,19,h8 e5 i9 e1 i7 e2 g7,7,103,19,,search
+17225,21,h8 e5 i9 e1 i7 e4 g9,7,103,19,,search
+17245,19,h8 e5 i9 i1 i7 h2 g9,7,107,19,,search
+17246,19,h8 e5 i9 i1 i7 g3 h9,7,107,19,,search
+17247,21,h8 e5 i9 i1 i7 f4 g9,7,107,21,,search
+17301,21,h8 e5 i9 e2 h9 e6 j9,7,115,21,,search
+17317,19,h8 e5 i9 h2 h9 i1 g7,7,119,19,,search
+17319,19,h8 e5 i9 h2 h9 f4 g3,7,119,19,,search
+17320,21,h8 e5 i9 h2 h9 d6 h10,7,119,21,,search
+17357,21,h8 e5 i9 c3 g7 f6 g9,7,129,21,,search
+17359,19,h8 e5 i9 c3 g7 k11 g9,7,129,19,,search
+17364,21,h8 e5 i9 g3 i8 f4 d6,7,342,21,,search
+17365,19,h8 e5 i9 g3 i8 d6 f4,7,342,19,,search
+17366,21,h8 e5 i9 g3 i8 c7 f8,7,342,21,,search
+17414,17,h8 e5 i9 o3 i7 g7 i8,7,350,17,,search
+17419,21,h8 e5 i9 d4 g7 f6 g9,7,351,21,,search
+17424,21,h8 e5 i9 e4 h9 e6 e7,7,352,21,,search
+17425,21,h8 e5 i9 e4 h9 e7 e6,7,352,19,,search
+17427,21,h8 e5 i9 f4 i7 i1 g9,7,353,21,,search
+17428,19,h8 e5 i9 f4 i7 h2 g3,7,353,19,,search
+17429,21,h8 e5 i9 f4 i7 g3 d6,7,353,21,,search
+17430,21,h8 e5 i9 f4 i7 d6 g3,7,353,21,,search
+17431,19,h8 e5 i9 f4 i7 c7 d6,7,353,19,,search
+17432,19,h8 e5 i9 f4 i7 b8 d6,7,353,19,,search
+17482,21,h8 e5 i9 f5 i8 b5 i10,7,361,21,,search
+17483,21,h8 e5 i9 f5 i8 d5 g5,7,361,21,,search
+17484,21,h8 e5 i9 f5 i8 g5 h5,7,361,21,,search
+17485,19,h8 e5 i9 f5 i8 h5 g5,7,361,19,,search
+17486,21,h8 e5 i9 f5 i8 i5 i7,7,361,21,,search
+17488,21,h8 e5 i9 g5 i7 c5 i8,7,362,21,,search
+17489,19,h8 e5 i9 g5 i7 d5 f5,7,362,19,,search
+17490,21,h8 e5 i9 g5 i7 f5 h5,7,362,21,,search
+17491,21,h8 e5 i9 g5 i7 h5 i5,7,362,21,,search
+17492,21,h8 e5 i9 g5 i7 i5 i8,7,362,21,,search
+17494,21,h8 e5 i9 h5 h9 d5 h10,7,363,21,,search
+17495,19,h8 e5 i9 h5 h9 f5 g5,7,363,19,,search
+17496,21,h8 e5 i9 h5 h9 g5 f5,7,363,21,,search
+17497,19,h8 e5 i9 h5 h9 i5 i7,7,363,19,,search
+17498,19,h8 e5 i9 i5 h9 f5 i8,7,364,19,,search
+17500,19,h8 e5 i9 i5 h9 h5 i7,7,364,19,,search
+17538,19,h8 e5 i9 f6 h10 b2 j8,7,370,19,,search
+17541,19,h8 e5 i9 f6 h10 g7 h9,7,370,19,,search
+17570,19,h8 e5 i9 g7 i8 c3 h9,7,379,19,,search
+17572,21,h8 e5 i9 g7 i8 d4 i7,7,379,21,,search
+17574,19,h8 e5 i9 g7 i8 i7 j8,7,379,19,,search
+17578,21,h8 e5 i9 g7 i8 i10 h9,7,379,21,,search
+17622,19,h8 e5 i9 i8 h9 h7 j9,7,392,19,,search
+17624,19,h8 e5 i9 i8 h9 j9 h7,7,392,19,,search
+17718,17,h8 e5 i9 j10 i7 j8 h9,7,404,17,,search
+17727,21,h8 e5 i9 j10 i7 h10 g9,7,404,21,,search
+17731,17,h8 e5 i9 j10 i7 m10 h9,7,404,17,,search
+17747,17,h8 e5 i9 l10 i7 f6 h9,7,406,17,,search
+17753,17,h8 e5 i9 l10 i7 i10 h10,7,406,17,,search
+17755,17,h8 e5 i9 l10 i7 k10 j9,7,406,17,,search
+17765,17,h8 e5 i9 m10 i7 j10 h9,7,407,17,,search
+17848,17,h8 e5 i9 m13 h9 j10 g10,7,419,17,,search
+17883,23,h8 f5 i9 f8 g9 f6 f7,7,427,23,,search
+17885,25,h8 f5 i9 f8 g9 h6 f9,7,427,25,,search
+17894,23,h8 f5 i9 f8 g9 f9 g7,7,427,23,,search
+17899,23,h8 f5 i9 f8 g9 f10 h9,7,427,21,,search
+17910,17,h8 f5 i9 f10 i8 h10 j9,7,428,17,,search
+17913,19,h8 f5 i9 g6 i7 c2 i8,7,430,19,,search
+17914,17,h8 f5 i9 g6 i7 d3 h7,7,430,17,,search
+17915,17,h8 f5 i9 g6 i7 e4 h7,7,430,17,,search
+17926,17,h8 f5 i9 g6 i7 j8 h9,7,430,17,,search
+17941,21,h8 f5 i9 g9 i8 g8 i10,7,435,21,,search
+17958,19,h8 f5 i9 h5 g9 d5 g8,7,439,19,,search
+17959,21,h8 f5 i9 h5 g9 e5 g5,7,439,21,,search
+17960,21,h8 f5 i9 h5 g9 g5 i5,7,439,21,,search
+17961,21,h8 f5 i9 h5 g9 i5 g5,7,439,21,,search
+17978,17,h8 f5 i9 h10 i8 f10 j9,7,444,17,,search
+17979,19,h8 f5 i9 h10 i8 i10 j9,7,444,19,,search
+17990,21,h8 f5 i9 i11 g9 f9 f10,7,455,21,,search
+18012,19,h8 f5 i9 j8 g9 j7 j9,7,459,19,,search
+18016,21,h8 f5 i9 j8 g9 j9 i7,7,459,21,,search
+18018,21,h8 f5 i9 j8 g9 j10 i7,7,459,21,,search
+18022,19,h8 f5 i9 k7 h9 h7 i8,7,460,19,,search
+18058,17,h8 g5 i8 l5 i7 g7 h9,7,469,17,,search
+18068,17,h8 g5 i8 l7 i7 g7 h9,7,471,17,,search
+18071,17,h8 g5 i8 l7 i7 j9 i10,7,471,17,,search
+18080,17,h8 g5 i8 l11 g8 f8 h9,7,475,17,,search
+18081,17,h8 g5 i8 l11 g8 j8 h7,7,475,17,,search
+18083,19,h8 g5 i8 k5 i7 i5 g7,7,476,19,,search
+18112,17,h8 g5 i8 k11 i7 g7 h9,7,482,17,,search
+18114,17,h8 g5 i8 k11 i7 i9 j7,7,482,17,,search
+18116,19,h8 g5 i8 j2 i7 k1 i9,7,483,19,,search
+18118,19,h8 g5 i8 j2 i7 h4 f6,7,483,19,,search
+18119,19,h8 g5 i8 j2 i7 f6 h7,7,483,19,,search
+18126,17,h8 g5 i8 j3 i7 g6 g7,7,484,17,,search
+18131,17,h8 g5 i8 j4 i7 g8 h9,7,485,17,,search
+18138,21,h8 g5 i8 j5 i9 k5 g8,7,486,21,,search
+18147,19,h8 g5 i8 j6 i9 g6 h6,7,487,19,,search
+18156,21,h8 g5 i8 j7 i9 h5 i7,7,489,21,,search
+18160,21,h8 g5 i8 j7 i9 i7 j8,7,489,21,,search
+18173,23,h8 g5 i8 j8 i7 g6 i6,7,492,23,,search
+18175,23,h8 g5 i8 j8 i7 i6 i9,7,492,23,,search
+18185,27,h8 g5 i8 j8 i7 i9 j6,7,492,27,,search
+18189,17,h8 g5 i8 j8 i7 h10 k6,7,492,17,,search
+18191,17,h8 g5 i8 j8 i7 j10 j7,7,492,17,,search
+18205,17,h8 g5 i8 j9 i7 l7 i10,7,496,17,,search
+18228,17,h8 g5 i8 j10 i7 g7 h9,7,497,17,,search
+18230,17,h8 g5 i8 j10 i7 j8 j7,7,497,17,,search
+18233,17,h8 g5 i8 j10 i7 i9 j7,7,497,17,,search
+18239,21,h8 g5 i8 j11 g8 j8 h7,7,499,21,,search
+18246,21,h8 g5 i8 i3 i7 k1 i9,7,501,21,,search
+18248,19,h8 g5 i8 i3 i7 h4 f6,7,501,19,,search
+18249,21,h8 g5 i8 i3 i7 f6 h4,7,501,21,,search
+18256,21,h8 g5 i8 i5 h9 e5 h10,7,503,21,,search
+18257,19,h8 g5 i8 i5 h9 f5 h5,7,503,19,,search
+18258,21,h8 g5 i8 i5 h9 h5 j5,7,503,21,,search
+18259,19,h8 g5 i8 i5 h9 j5 h5,7,503,19,,search
+18260,21,h8 g5 i8 i5 h9 k5 h10,7,503,21,,search
+18277,23,h8 g5 i8 i6 j7 g8 h9,7,504,23,,search
+18285,23,h8 g5 i8 i7 j8 g8 j7,7,506,23,,search
+18286,23,h8 g5 i8 i7 j8 k8 g8,7,506,23,,search
+18305,17,h8 g5 i8 h2 g8 f8 h9,7,511,17,,search
+18306,17,h8 g5 i8 h2 g8 j8 h7,7,511,17,,search
+18314,19,h8 g5 i8 h4 i7 j2 f6,7,513,19,,search
+18315,19,h8 g5 i8 h4 i7 i3 f6,7,513,19,,search
+18316,23,h8 g5 i8 h4 i7 f6 e7,7,513,23,,search
+18318,19,h8 g5 i8 h4 i7 e7 f6,7,513,19,,search
+18324,19,h8 g5 i8 h5 i9 e5 f5,7,514,19,,search
+18325,21,h8 g5 i8 h5 i9 f5 i5,7,514,21,,search
+18326,23,h8 g5 i8 h5 i9 i5 j5,7,514,23,,search
+18330,21,h8 g5 i8 h5 i9 j7 i7,7,514,21,,search
+18334,17,h8 g5 i8 h6 i7 d2 f9,7,515,17,,search
+18335,19,h8 g5 i8 h6 i7 e3 i9,7,515,19,,search
+18336,21,h8 g5 i8 h6 i7 f4 f8,7,515,21,,search
+18337,21,h8 g5 i8 h6 i7 i6 j6,7,515,21,,search
+18352,21,h8 g5 i8 h9 j8 g8 i10,7,519,21,,search
+18361,17,h8 g5 i8 h10 i7 j8 k6,7,520,17,,search
+18372,19,h8 g5 i8 g2 i7 g3 g6,7,522,19,,search
+18373,19,h8 g5 i8 g2 i7 g4 g6,7,522,19,,search
+18374,19,h8 g5 i8 g2 i7 g6 i9,7,522,19,,search
+18380,17,h8 g5 i8 g3 i7 g1 g7,7,523,17,,search
+18381,19,h8 g5 i8 g3 i7 g2 g6,7,523,19,,search
+18382,19,h8 g5 i8 g3 i7 g4 g6,7,523,19,,search
+18384,19,h8 g5 i8 g3 i7 g6 g7,7,523,19,,search
+18386,17,h8 g5 i8 g3 i7 g7 g6,7,523,17,,search
+18387,19,h8 g5 i8 g3 i7 i9 h7,7,523,19,,search
+18389,19,h8 g5 i8 g4 i7 g2 g6,7,524,19,,search
+18390,19,h8 g5 i8 g4 i7 g3 g6,7,524,19,,search
+18391,19,h8 g5 i8 g4 i7 g6 g7,7,524,19,,search
+18396,19,h8 g5 i8 g4 i7 i9 h7,7,524,19,,search
+18399,17,h8 g5 i8 g6 i7 b2 h7,7,525,17,,search
+18400,19,h8 g5 i8 g6 i7 g2 i9,7,525,19,,search
+18405,17,h8 g5 i8 g6 i7 a3 h7,7,525,17,,search
+18406,19,h8 g5 i8 g6 i7 g3 g7,7,525,19,,search
+18408,17,h8 g5 i8 g6 i7 j3 g7,7,525,17,,search
+18411,19,h8 g5 i8 g6 i7 g4 g7,7,525,19,,search
+18416,23,h8 g5 i8 g6 i7 i6 j6,7,525,23,,search
+18418,21,h8 g5 i8 g6 i7 g7 g8,7,525,21,,search
+18421,17,h8 g5 i8 g6 i7 o7 h7,7,525,17,,search
+18423,17,h8 g5 i8 g6 i7 f8 j8,7,525,17,,search
+18425,23,h8 g5 i8 g6 i7 j8 i6,7,525,23,,search
+18445,17,h8 g5 i8 g8 i7 j4 h9,7,527,17,,search
+18458,25,h8 g5 i8 g8 i7 i6 h7,7,527,25,,search
+18464,25,h8 g5 i8 g8 i7 g7 g9,7,527,25,,search
+18470,19,h8 g5 i8 g8 i7 f8 h9,7,527,19,,search
+18473,25,h8 g5 i8 g8 i7 g9 i9,7,527,25,,search
+18474,25,h8 g5 i8 g8 i7 h9 i10,7,527,25,,search
+18475,25,h8 g5 i8 g8 i7 i9 j7,7,527,25,,search
+18477,19,h8 g5 i8 g8 i7 e10 h7,7,527,19,,search
+18478,21,h8 g5 i8 g8 i7 g10 h7,7,527,21,,search
+18503,25,h8 g5 i8 g9 i7 g8 i9,7,528,25,,search
+18508,19,h8 g5 i8 g10 h7 g6 i7,7,530,19,,search
+18515,17,h8 g5 i8 g10 h7 h9 g7,7,530,17,,search
+18528,19,h8 g5 i8 f4 i7 c1 f8,7,534,19,,search
+18529,19,h8 g5 i8 f4 i7 d2 h6,7,534,19,,search
+18530,19,h8 g5 i8 f4 i7 e3 h6,7,534,19,,search
+18531,21,h8 g5 i8 f4 i7 h6 f8,7,534,21,,search
+18537,21,h8 g5 i8 f5 i7 d5 h5,7,535,21,,search
+18538,21,h8 g5 i8 f5 i7 e5 h5,7,535,19,,search
+18539,21,h8 g5 i8 f5 i7 h5 i5,7,535,21,,search
+18540,21,h8 g5 i8 f5 i7 i5 h5,7,535,21,,search
+18546,19,h8 g5 i8 f6 i7 j2 h7,7,536,19,,search
+18549,21,h8 g5 i8 f6 i7 i3 h4,7,536,21,,search
+18552,23,h8 g5 i8 f6 i7 h4 e7,7,536,23,,search
+18556,23,h8 g5 i8 f6 i7 e7 h4,7,536,23,,search
+18559,21,h8 g5 i8 f6 i7 d8 e7,7,536,21,,search
+18562,19,h8 g5 i8 f6 i7 c9 h7,7,536,19,,search
+18568,19,h8 g5 i8 f7 h9 h7 i7,7,537,19,,search
+18569,19,h8 g5 i8 f7 h9 g8 i7,7,537,19,,search
+18570,17,h8 g5 i8 f8 i7 b4 h9,7,538,17,,search
+18573,17,h8 g5 i8 f8 i7 g6 j8,7,538,17,,search
+18578,19,h8 g5 i8 f8 i7 g8 h9,7,538,19,,search
+18582,19,h8 g5 i8 f9 h7 g6 i7,7,539,19,,search
+18583,21,h8 g5 i8 f9 h7 h6 g7,7,539,21,,search
+18598,19,h8 g5 i8 f11 i9 i7 h7,7,541,19,,search
+18600,17,h8 g5 i8 e2 i7 i6 j7,7,542,17,,search
+18602,17,h8 g5 i8 e3 i7 c1 g9,7,543,17,,search
+18603,19,h8 g5 i8 e3 i7 d2 h6,7,543,19,,search
+18604,19,h8 g5 i8 e3 i7 f4 h6,7,543,19,,search
+18605,19,h8 g5 i8 e3 i7 h6 i9,7,543,19,,search
+18606,19,h8 g5 i8 e3 i7 i6 g7,7,543,19,,search
+18607,19,h8 g5 i8 e3 i7 i9 h9,7,543,19,,search
+18610,17,h8 g5 i8 e4 i7 i6 h7,7,544,17,,search
+18619,21,h8 g5 i8 e5 i9 d5 f5,7,545,19,,search
+18620,21,h8 g5 i8 e5 i9 f5 h5,7,545,21,,search
+18621,19,h8 g5 i8 e5 i9 h5 f5,7,545,19,,search
+18629,19,h8 g5 i8 e7 i7 h4 f6,7,547,19,,search
+18631,23,h8 g5 i8 e7 i7 f6 h4,7,547,23,,search
+18634,19,h8 g5 i8 e7 i7 d8 f6,7,547,19,,search
+18636,19,h8 g5 i8 e7 i7 c9 f6,7,547,19,,search
+18790,19,h8 g5 i8 e11 i9 g7 i7,7,550,19,,search
+18793,17,h8 g5 i8 d2 i7 c1 g9,7,551,17,,search
+18794,19,h8 g5 i8 d2 i7 e3 h6,7,551,19,,search
+18795,19,h8 g5 i8 d2 i7 f4 h6,7,551,19,,search
+18796,17,h8 g5 i8 d2 i7 h6 f9,7,551,17,,search
+18797,19,h8 g5 i8 d2 i7 i6 g7,7,551,19,,search
+18799,19,h8 g5 i8 d2 i7 i9 h7,7,551,19,,search
+18805,21,h8 g5 i8 d5 i7 c5 i9,7,554,19,,search
+18806,19,h8 g5 i8 d5 i7 e5 f5,7,554,19,,search
+18807,21,h8 g5 i8 d5 i7 f5 h5,7,554,21,,search
+18808,19,h8 g5 i8 d5 i7 h5 g7,7,554,19,,search
+18843,19,h8 h5 g9 d5 i9 e5 g8,7,567,19,,search
+18844,19,h8 h5 g9 d5 i9 f5 g8,7,567,19,,search
+18845,19,h8 h5 g9 d5 i9 g5 g8,7,567,19,,search
+18851,19,h8 h5 g9 e8 i9 g6 f7,7,574,19,,search
+18854,17,h8 h5 g9 e8 i9 d9 f7,7,574,17,,search
+18855,19,h8 h5 g9 e8 i9 j9 g8,7,574,19,,search
+18861,19,h8 h5 g9 e5 i9 d5 g8,7,577,19,,search
+18862,21,h8 h5 g9 e5 i9 f5 g5,7,577,21,,search
+18863,21,h8 h5 g9 e5 i9 g5 f5,7,577,21,,search
+18864,23,h8 h5 g9 e5 i9 i5 h9,7,577,21,,search
+18872,19,h8 h5 g9 e2 i9 f3 i6,7,580,19,,search
+18873,21,h8 h5 g9 e2 i9 g4 i6,7,580,19,,search
+18875,21,h8 h5 g9 e2 i9 i6 j7,7,580,21,,search
+18888,17,h8 h5 g9 f11 h10 h13 i9,7,582,17,,search
+18907,19,h8 h5 g9 f7 h10 j3 g6,7,589,19,,search
+18910,19,h8 h5 g9 f7 h10 i4 g6,7,589,19,,search
+18919,21,h8 h5 g9 f7 h10 e8 g6,7,589,21,,search
+18923,19,h8 h5 g9 f7 h10 h9 g8,7,589,19,,search
+18938,17,h8 h5 g9 f7 h10 h13 i9,7,589,17,,search
+18941,17,h8 h5 g9 f6 g8 f8 f9,7,591,17,,search
+18943,19,h8 h5 g9 f3 g8 d1 i7,7,594,19,,search
+18944,19,h8 h5 g9 f3 g8 e2 i6,7,594,19,,search
+18945,19,h8 h5 g9 f3 g8 g4 i6,7,594,19,,search
+18946,17,h8 h5 g9 f3 g8 i6 j7,7,594,17,,search
+18947,17,h8 h5 g9 f3 g8 j7 i6,7,594,17,,search
+18959,19,h8 h5 g9 g7 h9 h7 j7,7,601,19,,search
+18964,19,h8 h5 g9 g6 h9 k2 f7,7,602,19,,search
+18965,19,h8 h5 g9 g6 h9 j3 f7,7,602,19,,search
+18966,19,h8 h5 g9 g6 h9 i4 f7,7,602,19,,search
+18967,17,h8 h5 g9 g6 h9 f7 e8,7,602,17,,search
+18969,17,h8 h5 g9 g6 h9 e8 f7,7,602,17,,search
+18970,17,h8 h5 g9 g6 h9 d9 f7,7,602,17,,search
+18973,17,h8 h5 g9 g6 h9 h11 f7,7,602,17,,search
+18974,19,h8 h5 g9 g5 g8 d5 i7,7,603,19,,search
+18975,21,h8 h5 g9 g5 g8 e5 f5,7,603,21,,search
+18976,21,h8 h5 g9 g5 g8 f5 i5,7,603,21,,search
+18977,23,h8 h5 g9 g5 g8 i5 f5,7,603,23,,search
+18985,19,h8 h5 g9 g4 g8 d1 i6,7,604,19,,search
+18986,19,h8 h5 g9 g4 g8 e2 i6,7,604,19,,search
+18987,19,h8 h5 g9 g4 g8 f3 i6,7,604,19,,search
+18988,17,h8 h5 g9 g4 g8 i6 j7,7,604,17,,search
+18989,17,h8 h5 g9 g4 g8 j7 i6,7,604,17,,search
+18992,17,h8 h5 g9 g4 g8 k8 i6,7,604,17,,search
+19016,19,h8 h5 g9 h9 g8 g10 i8,7,610,19,,search
+19017,19,h8 h5 g9 h7 i9 h3 g8,7,612,19,,search
+19018,21,h8 h5 g9 h7 i9 h4 h10,7,612,21,,search
+19019,21,h8 h5 g9 h7 i9 h6 f10,7,612,21,,search
+19026,17,h8 h5 g9 h6 h9 h2 g8,7,616,17,,search
+19028,19,h8 h5 g9 h6 h9 h3 h7,7,616,19,,search
+19031,19,h8 h5 g9 h6 h9 h4 h7,7,616,19,,search
+19035,19,h8 h5 g9 h6 h9 h7 i8,7,616,19,,search
+19044,19,h8 h5 g9 h6 h9 i9 h10,7,616,19,,search
+19052,19,h8 h5 g9 h3 h9 h1 i9,7,617,19,,search
+19053,19,h8 h5 g9 h3 h9 h2 h6,7,617,19,,search
+19054,19,h8 h5 g9 h3 h9 h4 h6,7,617,19,,search
+19055,19,h8 h5 g9 h3 h9 h6 h7,7,617,19,,search
+19058,21,h8 h5 g9 h3 h9 f9 h10,7,617,21,,search
+19059,19,h8 h5 g9 h3 h9 i9 g10,7,617,19,,search
+19061,19,h8 h5 g9 h2 f8 h1 e7,7,618,19,,search
+19062,19,h8 h5 g9 h2 f8 h3 h6,7,618,19,,search
+19063,19,h8 h5 g9 h2 f8 h4 h6,7,618,19,,search
+19084,19,h8 h5 g9 i9 h10 i10 g8,7,622,19,,search
+19089,21,h8 h5 g9 i9 h10 i11 g8,7,622,21,,search
+19100,21,h8 h5 g9 i8 f8 f7 e7,7,629,21,,search
+19131,21,h8 h5 g9 i6 i9 e2 j7,7,633,21,,search
+19134,21,h8 h5 g9 i6 i9 f3 j7,7,633,21,,search
+19135,21,h8 h5 g9 i6 i9 g4 j7,7,633,21,,search
+19138,19,h8 h5 g9 i6 i9 k8 j7,7,633,19,,search
+19142,19,h8 h5 g9 i6 i9 l9 j7,7,633,19,,search
+19147,23,h8 h5 g9 i5 i9 e5 h9,7,635,21,,search
+19148,21,h8 h5 g9 i5 i9 f5 g5,7,635,21,,search
+19149,23,h8 h5 g9 i5 i9 g5 f5,7,635,23,,search
+19150,21,h8 h5 g9 i5 i9 j5 g5,7,635,21,,search
+19151,21,h8 h5 g9 i5 i9 k5 j5,7,635,21,,search
+19152,19,h8 h5 g9 i5 i9 l5 i8,7,635,19,,search
+19153,19,h8 h5 g9 i4 f8 l1 f7,7,636,19,,search
+19154,19,h8 h5 g9 i4 f8 k2 g6,7,636,19,,search
+19156,21,h8 h5 g9 i4 f8 j3 g6,7,636,21,,search
+19157,19,h8 h5 g9 i4 f8 g6 f7,7,636,19,,search
+19160,21,h8 h5 g9 i4 f8 f7 g6,7,636,21,,search
+19163,21,h8 h5 g9 i4 f8 i7 g8,7,636,21,,search
+19165,19,h8 h5 g9 i4 f8 e8 f9,7,636,19,,search
+19196,17,h8 h5 g9 j10 g8 h10 f9,7,641,17,,search
+19218,19,h8 h5 g9 j7 g7 f3 i6,7,645,19,,search
+19219,19,h8 h5 g9 j7 g7 g4 i6,7,645,19,,search
+19223,19,h8 h5 g9 j7 g7 k8 i6,7,645,19,,search
+19229,17,h8 h5 g9 j6 f8 f7 h9,7,647,17,,search
+19238,19,h8 h5 g9 j3 i9 k2 g6,7,648,19,,search
+19239,23,h8 h5 g9 j3 i9 i4 g6,7,648,19,,search
+19240,21,h8 h5 g9 j3 i9 g6 f7,7,648,21,,search
+19247,17,h8 h5 g9 k10 g8 h10 f9,7,649,17,,search
+19256,17,h8 f6 g9 a1 g8 f8 f9,7,653,17,,search
+19260,19,h8 f6 g9 h3 g8 f8 f9,7,654,19,,search
+19264,19,h8 f6 g9 f3 g8 f2 f8,7,658,19,,search
+19265,19,h8 f6 g9 f3 g8 f4 f7,7,658,19,,search
+19266,19,h8 f6 g9 f3 g8 f5 f7,7,658,19,,search
+19267,21,h8 f6 g9 f3 g8 f7 i8,7,658,21,,search
+19281,21,h8 f6 g9 c3 h9 b2 i7,7,663,19,,search
+19282,19,h8 f6 g9 c3 h9 d4 g7,7,663,19,,search
+19283,19,h8 f6 g9 c3 h9 e5 g7,7,663,19,,search
+19284,21,h8 f6 g9 c3 h9 g7 f10,7,663,21,,search
+19293,19,h8 f6 g9 g4 i9 f8 h9,7,667,19,,search
+19302,19,h8 f6 g9 f4 h9 f2 h10,7,668,19,,search
+19303,19,h8 f6 g9 f4 h9 f3 f7,7,668,19,,search
+19304,19,h8 f6 g9 f4 h9 f5 f7,7,668,19,,search
+19306,19,h8 f6 g9 f4 h9 f7 f8,7,668,19,,search
+19307,21,h8 f6 g9 f4 h9 h7 i8,7,668,21,,search
+19308,17,h8 f6 g9 f4 h9 f8 f7,7,668,17,,search
+19310,17,h8 f6 g9 e4 g8 g7 h7,7,670,17,,search
+19313,21,h8 f6 g9 d4 h9 b2 i7,7,672,19,,search
+19314,19,h8 f6 g9 d4 h9 c3 g7,7,672,19,,search
+19315,19,h8 f6 g9 d4 h9 e5 g7,7,672,19,,search
+19317,19,h8 f6 g9 d4 h9 g7 i7,7,672,19,,search
+19329,21,h8 f6 g9 g5 h9 j2 h10,7,677,21,,search
+19330,19,h8 f6 g9 g5 h9 i3 e7,7,677,19,,search
+19331,19,h8 f6 g9 g5 h9 h4 e7,7,677,19,,search
+19333,23,h8 f6 g9 g5 h9 e7 d8,7,677,23,,search
+19336,19,h8 f6 g9 g5 h9 d8 e7,7,677,19,,search
+19375,23,h8 f6 g9 f5 i9 f3 f4,7,679,23,,search
+19390,23,h8 f6 g9 f5 i9 f4 f7,7,679,23,,search
+19433,17,h8 f6 g9 f5 i9 f7 f8,7,679,17,,search
+19448,23,h8 f6 g9 f5 i9 f8 f7,7,679,23,,search
+19560,19,h8 f6 g9 e5 h9 b2 h10,7,680,19,,search
+19561,19,h8 f6 g9 e5 h9 c3 g7,7,680,19,,search
+19562,19,h8 f6 g9 e5 h9 d4 g7,7,680,19,,search
+19563,19,h8 f6 g9 e5 h9 g7 h10,7,680,19,,search
+19578,21,h8 f6 g9 j6 g8 g6 f8,7,686,21,,search
+19584,19,h8 f6 g9 i6 g8 i5 h6,7,688,19,,search
+19586,19,h8 f6 g9 i6 g8 g6 h6,7,688,19,,search
+19603,21,h8 f6 g9 h6 h9 e6 g6,7,690,21,,search
+19604,23,h8 f6 g9 h6 h9 g6 i6,7,690,23,,search
+19605,21,h8 f6 g9 h6 h9 i6 g6,7,690,21,,search
+19606,23,h8 f6 g9 h6 h9 j6 h10,7,690,21,,search
+19612,19,h8 f6 g9 g6 h9 c6 i9,7,692,19,,search
+19614,21,h8 f6 g9 g6 h9 e6 h6,7,692,21,,search
+19615,23,h8 f6 g9 g6 h9 h6 i6,7,692,23,,search
+19616,21,h8 f6 g9 g6 h9 i6 h6,7,692,21,,search
+19625,21,h8 f6 g9 e6 h9 b6 h6,7,695,19,,search
+19626,19,h8 f6 g9 e6 h9 c6 g6,7,695,19,,search
+19627,19,h8 f6 g9 e6 h9 d6 g6,7,695,19,,search
+19628,21,h8 f6 g9 e6 h9 g6 h6,7,695,21,,search
+19629,21,h8 f6 g9 e6 h9 h6 g6,7,695,21,,search
+19634,19,h8 f6 g9 d6 h9 b6 h6,7,697,19,,search
+19636,19,h8 f6 g9 d6 h9 e6 g6,7,697,19,,search
+19641,19,h8 f6 g9 d6 h9 h10 g8,7,697,19,,search
+19648,19,h8 f6 g9 c6 h9 e6 g6,7,699,19,,search
+19649,19,h8 f6 g9 c6 h9 g6 i9,7,699,19,,search
+19662,19,h8 f6 g9 j7 f8 i7 h9,7,703,19,,search
+19665,23,h8 f6 g9 h7 e9 e7 f10,7,768,23,,search
+19667,23,h8 f6 g9 h7 e9 g7 f9,7,768,23,,search
+19668,23,h8 f6 g9 h7 e9 i7 e8,7,768,23,,search
+19686,17,h8 f6 g9 f7 f8 f4 i9,7,772,17,,search
+19695,23,h8 f6 g9 f7 f8 e8 h10,7,772,23,,search
+19696,23,h8 f6 g9 f7 f8 g8 h9,7,772,23,,search
+19704,19,h8 f6 g9 d7 g8 g7 f9,7,773,19,,search
+19705,19,h8 f6 g9 d7 g8 f8 f9,7,773,19,,search
+19725,19,h8 f6 g9 i8 g10 i9 h10,7,777,19,,search
+19729,21,h8 f6 g9 i8 g10 i10 i7,7,777,21,,search
+19738,21,h8 f6 g9 g8 f10 e11 h9,7,780,21,,search
+19739,21,h8 f6 g9 f8 f10 i7 e9,7,782,21,,search
+19740,21,h8 f6 g9 f8 f10 e11 h9,7,782,21,,search
+19743,19,h8 f6 g9 e8 h9 f9 g10,7,783,19,,search
+19749,19,h8 f6 g9 d8 h9 g5 e7,7,784,19,,search
+19752,23,h8 f6 g9 d8 h9 e7 g5,7,784,23,,search
+19755,19,h8 f6 g9 d8 h9 c9 e7,7,784,19,,search
+19757,23,h8 f6 g9 d8 h9 b10 h10,7,784,21,,search
+19768,17,h8 f6 g9 k9 g8 e5 g7,7,786,17,,search
+19778,17,h8 f6 g9 j9 g8 f8 f9,7,788,17,,search
+19782,21,h8 f6 g9 i9 i7 j6 g8,7,789,21,,search
+19783,21,h8 f6 g9 i9 i7 f10 h7,7,789,21,,search
+19801,21,h8 f6 g9 c9 h9 e7 d8,7,796,21,,search
+19803,19,h8 f6 g9 c9 h9 d8 e7,7,796,19,,search
+19922,19,h8 f6 g9 i10 f8 i11 g8,7,799,19,,search
+19977,19,h8 f6 g9 h10 f10 i7 e9,7,801,19,,search
+19978,23,h8 f6 g9 h10 f10 e11 i7,7,801,23,,search
+19981,25,h8 f6 g9 g10 h9 f9 h11,7,802,25,,search
+19994,23,h8 f6 g9 f10 h9 h10 i9,7,803,23,,search
+20083,21,h8 f6 g9 e10 h9 f9 f7,7,805,21,,search
+20229,19,h8 f6 g9 d10 h9 f8 f7,7,806,19,,search
+20311,17,h8 f6 g9 j11 g8 f8 f9,7,808,17,,search
+20315,17,h8 f6 g9 i11 h9 f8 g10,7,809,17,,search
+20318,17,h8 f6 g9 i11 h9 i9 i8,7,809,17,,search
+20322,17,h8 f6 g9 i11 h9 h10 i8,7,809,17,,search
+20327,21,h8 f6 g9 h11 g8 f8 h7,7,810,21,,search
+20338,17,h8 f6 g9 g11 h9 i9 j7,7,811,17,,search
+20380,17,h8 f6 g9 e12 h9 f9 g10,7,822,17,,search
+20385,17,h8 f6 g9 d12 i9 f7 f8,7,823,17,,recheck
+20396,17,h8 f6 g9 a15 g8 f8 f9,7,825,17,,search
+20417,17,h8 g6 g9 d9 h9 h5 f7,7,832,17,,search
+20419,17,h8 g6 g9 d9 h9 e8 f7,7,832,17,,search
+20423,17,h8 g6 g9 d9 h9 c10 f10,7,832,17,,search
+20432,21,h8 g6 g9 d7 i9 f9 g10,7,836,21,,search
+20436,23,h8 g6 g9 d6 i7 j6 h9,7,837,21,,search
+20442,17,h8 g6 g9 d4 h9 h7 i8,7,840,17,,search
+20446,17,h8 g6 g9 d3 h7 c2 g7,7,841,17,,search
+20448,19,h8 g6 g9 d3 h7 e4 f10,7,841,19,,search
+20449,19,h8 g6 g9 d3 h7 f5 i9,7,841,19,,search
+20454,21,h8 g6 g9 d3 h7 h6 i7,7,841,19,,search
+20462,23,h8 g6 g9 d3 h7 h9 i7,7,841,21,,search
+20488,19,h8 g6 g9 e10 f8 e11 e9,7,842,19,,search
+20520,23,h8 g6 g9 e6 i7 j6 i9,7,849,23,,search
+20523,19,h8 g6 g9 e4 f8 d3 h7,7,850,19,,search
+20525,19,h8 g6 g9 e4 f8 f5 h7,7,850,19,,search
+20528,21,h8 g6 g9 e4 f8 e8 e7,7,850,21,,search
+20552,21,h8 g6 g9 f10 h9 h7 i9,7,856,21,,search
+20556,25,h8 g6 g9 f10 h9 f9 h10,7,856,25,,search
+20557,25,h8 g6 g9 f10 h9 i9 i8,7,856,25,,search
+20599,23,h8 g6 g9 f7 i9 i4 e8,7,863,23,,search
+20606,19,h8 g6 g9 f5 h7 c2 f10,7,888,19,,search
+20607,19,h8 g6 g9 f5 h7 d3 i9,7,888,19,,search
+20612,21,h8 g6 g9 f5 h7 h6 i6,7,888,21,,search
+20636,17,h8 g6 g9 f3 i9 j9 j8,7,891,17,,search
+20637,17,h8 g6 g9 g12 h9 h7 i8,7,892,17,,search
+20660,23,h8 g6 g9 g8 h9 f9 i7,7,895,23,,search
+20665,19,h8 g6 g9 g5 f8 g3 g7,7,902,19,,search
+20666,19,h8 g6 g9 g5 f8 g4 g7,7,902,19,,search
+20667,19,h8 g6 g9 g5 f8 e7 g8,7,902,19,,search
+20669,19,h8 g6 g9 g5 f8 g7 g8,7,902,19,,search
+20671,19,h8 g6 g9 g5 f8 i7 g8,7,902,19,,search
+20695,17,h8 g6 g9 g4 g7 f9 f8,7,903,17,,search
+20698,17,h8 g6 g9 g4 g7 j9 f8,7,903,17,,search
+20706,19,h8 g6 g9 g3 f8 g2 h10,7,904,19,,search
+20708,19,h8 g6 g9 g3 f8 g5 g7,7,904,19,,search
+20710,17,h8 g6 g9 g3 f8 g7 h9,7,904,17,,search
+20729,25,h8 g6 g9 h11 i9 j9 i7,7,908,23,,search
+20734,17,h8 g6 g9 h11 i9 h10 i8,7,908,17,,search
+20740,19,h8 g6 g9 h10 f10 i7 f9,7,909,19,,search
+20741,23,h8 g6 g9 h10 f10 e11 g8,7,909,23,,search
+20753,19,h8 g6 g9 h7 i8 f5 i9,7,950,19,,search
+20766,29,h8 g6 g9 h7 i8 g8 f9,7,950,29,,search
+20767,29,h8 g6 g9 h7 i8 j8 i7,7,950,29,,search
+20771,21,h8 g6 g9 h7 i8 f10 g8,7,950,21,,recheck
+20777,23,h8 g6 g9 h6 h9 f6 i6,7,955,23,,search
+20778,21,h8 g6 g9 h6 h9 i6 f6,7,955,21,,search
+20779,21,h8 g6 g9 h6 h9 j6 f6,7,955,21,,search
+20786,19,h8 g6 g9 h3 h9 h7 i8,7,957,19,,search
+20794,21,h8 g6 g9 i11 h9 i9 g10,7,958,21,,search
+20800,23,h8 g6 g9 i9 g10 g8 h10,7,960,23,,search
+20801,23,h8 g6 g9 i9 g10 i8 f10,7,960,23,,search
+20802,21,h8 g6 g9 i9 g10 e10 g11,7,960,21,,search
+20803,21,h8 g6 g9 i9 g10 f10 g8,7,960,21,,search
+20812,23,h8 g6 g9 i8 f8 i4 h10,7,965,23,,search
+20820,27,h8 g6 g9 i8 f8 i6 i9,7,965,27,,search
+20824,27,h8 g6 g9 i8 f8 e7 i9,7,965,27,,search
+20825,25,h8 g6 g9 i8 f8 i7 i9,7,965,25,,search
+20826,21,h8 g6 g9 i8 f8 j7 h9,7,965,21,,search
+20834,23,h8 g6 g9 i8 f8 f10 h10,7,965,23,,search
+20843,21,h8 g6 g9 i8 f8 e11 i9,7,965,21,,search
+20847,23,h8 g6 g9 i8 f8 i11 f10,7,965,23,,search
+20856,21,h8 g6 g9 i7 i9 h6 j8,7,970,21,,search
+20867,27,h8 g6 g9 i7 i9 j9 h10,7,970,27,,search
+20880,25,h8 g6 g9 i6 i9 h7 f9,7,974,25,,search
+20884,25,h8 g6 g9 i6 i9 f9 g8,7,974,25,,search
+20886,25,h8 g6 g9 i6 i9 j9 i8,7,974,25,,search
+20901,19,h8 g6 g9 i4 f8 j3 f7,7,977,19,,search
+20904,19,h8 g6 g9 i4 f8 h5 f7,7,977,19,,search
+20909,23,h8 g6 g9 i4 f8 i8 h10,7,977,23,,search
+20914,17,h8 g6 g9 i4 f8 e11 h9,7,977,17,,search
+20938,21,h8 g6 g9 j7 h10 i7 i9,7,985,21,,search
+20939,19,h8 g6 g9 j7 h10 i8 h9,7,985,19,,search
+20942,21,h8 g6 g9 j6 f8 h6 f6,7,986,21,,search
+20943,19,h8 g6 g9 j6 f8 i6 h6,7,986,19,,search
+20944,21,h8 g6 g9 j6 f8 k6 h10,7,986,19,,search
+20952,21,h8 g6 g9 j3 h9 k2 h10,7,988,19,,search
+20953,19,h8 g6 g9 j3 h9 i4 f7,7,988,19,,search
+20954,19,h8 g6 g9 j3 h9 h5 f7,7,988,19,,search
+20971,19,h8 g6 g9 k7 f8 i7 e9,7,994,19,,search
+20980,19,h8 h6 g9 o15 g8 f8 e9,7,998,19,,search
+21001,19,h8 h6 g9 k3 f8 l2 e7,7,1003,19,,search
+21002,19,h8 h6 g9 k3 f8 j4 g7,7,1003,19,,search
+21003,19,h8 h6 g9 k3 f8 i5 g7,7,1003,19,,search
+21004,17,h8 h6 g9 k3 f8 g7 h9,7,1003,17,,search
+21016,25,h8 h6 g9 j8 h10 h7 f8,7,1005,23,,search
+21017,27,h8 h6 g9 j8 h10 i7 k9,7,1005,27,,search
+21030,19,h8 h6 g9 j7 h10 h7 f8,7,1007,19,,search
+21035,21,h8 h6 g9 j6 h10 f6 f10,7,1008,21,,search
+21036,21,h8 h6 g9 j6 h10 g6 i6,7,1008,21,,search
+21037,21,h8 h6 g9 j6 h10 i6 g6,7,1008,21,,search
+21038,21,h8 h6 g9 j6 h10 k6 i6,7,1008,21,,search
+21041,19,h8 h6 g9 j4 f8 l2 f10,7,1009,19,,search
+21042,19,h8 h6 g9 j4 f8 k3 g7,7,1009,19,,search
+21043,19,h8 h6 g9 j4 f8 i5 g7,7,1009,19,,search
+21044,17,h8 h6 g9 j4 f8 g7 h9,7,1009,17,,search
+21065,21,h8 h6 g9 i10 g7 j6 g8,7,1012,21,,search
+21073,23,h8 h6 g9 i10 g7 f8 f10,7,1012,23,,search
+21090,25,h8 h6 g9 i9 h10 f8 f10,7,1014,21,,recheck
+21097,21,h8 h6 g9 i9 h10 i10 f8,7,1014,21,,search
+21113,21,h8 h6 g9 i7 f8 e3 g7,7,1018,21,,search
+21120,21,h8 h6 g9 i7 f8 f4 g5,7,1018,21,,search
+21126,25,h8 h6 g9 i7 f8 g5 j8,7,1018,25,,search
+21139,27,h8 h6 g9 i7 f8 j8 g5,7,1018,27,,search
+21144,25,h8 h6 g9 i7 f8 k9 j8,7,1018,25,,search
+21147,23,h8 h6 g9 i7 f8 l10 h10,7,1018,21,,search
+21152,25,h8 h6 g9 i7 f8 i11 g8,7,1018,23,,search
+21167,21,h8 h6 g9 i6 h10 g6 j6,7,1025,21,,search
+21168,21,h8 h6 g9 i6 h10 j6 g6,7,1025,21,,search
+21172,17,h8 h6 g9 i6 h10 h7 g8,7,1025,17,,search
+21177,19,h8 h6 g9 i5 f8 k3 g7,7,1026,19,,search
+21178,19,h8 h6 g9 i5 f8 j4 g7,7,1026,19,,search
+21182,19,h8 h6 g9 i5 f8 g7 h10,7,1026,19,,search
+21183,19,h8 h6 g9 i5 f8 i8 i9,7,1026,19,,search
+21209,19,h8 h6 g9 h11 f8 e8 g8,7,1030,19,,search
+21234,21,h8 h6 g9 h10 g8 j8 i7,7,1032,21,,search
+21235,23,h8 h6 g9 h10 g8 f9 g7,7,1032,23,,search
+21245,23,h8 h6 g9 h9 g8 f8 i7,7,1034,23,,search
+21246,19,h8 h6 g9 h9 g8 i8 g10,7,1034,19,,search
+21249,17,h8 h6 g9 h7 f8 h3 i9,7,1036,17,,search
+21257,19,h8 h6 g9 h7 f8 g7 f9,7,1036,19,,search
+21268,19,h8 h6 g9 h3 h10 h2 f8,7,1039,19,,search
+21269,19,h8 h6 g9 h3 h10 h4 h7,7,1039,19,,search
+21272,17,h8 h6 g9 h3 h10 h7 g8,7,1039,17,,search
+21285,19,h8 h6 g9 g12 h9 h11 g8,7,1040,19,,search
+21306,23,h8 h6 g9 g10 h9 f9 h11,7,1042,23,,search
+21329,17,h8 h6 g9 g7 f8 k3 h9,7,1044,17,,search
+21332,17,h8 h6 g9 g7 f8 j4 h9,7,1044,17,,search
+21334,19,h8 h6 g9 g7 f8 i5 h10,7,1044,19,,search
+21339,19,h8 h6 g9 g7 f8 h7 f9,7,1044,19,,search
+21358,21,h8 h6 g9 g5 h9 d2 i9,7,1046,21,,search
+21359,21,h8 h6 g9 g5 h9 e3 i7,7,1046,19,,search
+21360,21,h8 h6 g9 g5 h9 f4 i7,7,1046,19,,search
+21364,21,h8 h6 g9 g5 h9 i7 j8,7,1046,21,,search
+21394,27,h8 h6 g9 f10 i9 f8 g7,7,1050,27,,search
+21405,21,h8 h6 g9 f10 i9 f12 g7,7,1050,21,,search
+21417,21,h8 h6 g9 f9 h10 g10 h11,7,1053,21,,search
+21429,19,h8 h6 g9 f8 h9 h7 f10,7,1055,19,,search
+21430,21,h8 h6 g9 f8 h9 j8 i7,7,1055,21,,search
+21438,19,h8 h6 g9 f8 h9 h10 g10,7,1055,19,,search
+21444,23,h8 h6 g9 f8 h9 h12 g10,7,1055,23,,search
+21452,17,h8 h6 g9 f7 h9 e7 h10,7,1056,17,,search
+21473,21,h8 h6 g9 f4 g7 d2 i7,7,1058,19,,search
+21474,21,h8 h6 g9 f4 g7 e3 i7,7,1058,19,,search
+21476,21,h8 h6 g9 f4 g7 g5 i7,7,1058,19,,search
+21478,25,h8 h6 g9 f4 g7 f6 i7,7,1058,25,,search
+21479,25,h8 h6 g9 f4 g7 g6 i7,7,1058,23,,search
+21480,23,h8 h6 g9 f4 g7 i6 i7,7,1058,21,,search
+21481,23,h8 h6 g9 f4 g7 j6 i9,7,1058,23,,search
+21485,25,h8 h6 g9 f4 g7 f8 i9,7,1058,23,,search
+21502,19,h8 h6 g9 e12 f8 e11 e9,7,1060,19,,search
+21509,19,h8 h6 g9 e11 h9 g11 g8,7,1061,19,,search
+21518,17,h8 h6 g9 e10 f8 c8 g7,7,1062,17,,search
+21526,19,h8 h6 g9 e10 f8 e11 e9,7,1062,19,,search
+21539,21,h8 h6 g9 e9 h10 f8 g7,7,1063,21,,search
+21556,21,h8 h6 g9 e6 h9 d6 i9,7,1065,21,,search
+21557,21,h8 h6 g9 e6 h9 f6 g6,7,1065,21,,search
+21559,19,h8 h6 g9 e6 h9 i6 f8,7,1065,19,,search
+21568,19,h8 h6 g9 e5 g8 f8 f9,7,1066,19,,search
+21577,19,h8 h6 g9 e3 f8 d2 g8,7,1068,19,,search
+21580,19,h8 h6 g9 e3 f8 g5 i7,7,1068,19,,search
+21581,21,h8 h6 g9 e3 f8 i7 g7,7,1068,21,,search
+21605,19,h8 h6 g9 d9 f8 f7 i9,7,1073,19,,search
+21620,19,h8 h6 g9 d7 f8 e7 f9,7,1075,19,,search
+21628,17,h8 h6 g9 d6 i9 l2 f8,7,1076,17,,search
+21635,19,h8 h6 g9 d6 i9 h9 j8,7,1076,19,,search
+21654,17,h8 g7 i7 a1 h6 g5 i6,7,1081,17,,search
+21661,19,h8 g7 i7 a1 h6 g8 g6,7,1081,19,,search
+21662,21,h8 g7 i7 a1 h6 i8 g5,7,1081,21,,search
+21664,21,h8 g7 i7 a1 h6 g9 i6,7,1081,19,,search
+21666,19,h8 g7 i7 d10 h6 g5 g8,7,1082,19,,search
+21671,19,h8 g7 i7 d10 h6 g6 g8,7,1082,19,,search
+21672,17,h8 g7 i7 d10 h6 f8 i8,7,1082,17,,search
+21673,19,h8 g7 i7 d10 h6 g8 g6,7,1082,19,,search
+21676,19,h8 g7 i7 d10 h6 e9 i8,7,1082,19,,search
+21756,23,h8 g7 i7 f9 h6 g5 i8,7,1139,21,,search
+21790,27,h8 g7 i7 f9 h6 j8 h5,7,1139,25,,search
+21807,17,h8 g7 i7 f9 h6 e10 i6,7,1139,17,,search
+21887,19,h8 g7 i7 f4 i8 j8 h9,7,1146,17,,recheck
+21889,21,h8 g7 i7 g11 j6 k5 h6,7,1147,21,,search
+21890,23,h8 g7 i7 j7 g9 f10 i8,7,1149,23,,search
+21947,21,h8 g7 i7 g9 i6 l6 h6,7,1152,21,,search
+21955,25,h8 g7 i7 g9 i6 j7 i8,7,1152,25,,search
+21962,21,h8 g7 i7 g9 i6 k8 h6,7,1152,21,,search
+21969,25,h8 g7 i7 g9 i6 e9 h6,7,1152,25,,search
+21970,25,h8 g7 i7 g9 i6 f9 h6,7,1152,25,,search
+21976,19,h8 g7 i7 g9 i6 c10 h6,7,1152,19,,search
+21977,31,h8 g7 i7 g9 i6 g10 g6,7,1152,31,,recheck
+21978,29,h8 g7 i7 g9 i6 h10 h6,7,1152,25,,search
+22018,19,h8 g7 i7 g9 i6 h14 h5,7,1152,19,,search
+22041,25,h8 g7 i7 h6 j6 k5 i8,7,1791,25,,search
+22044,19,h8 g7 i7 h4 i8 g8 h9,7,1796,19,,search
+22054,23,h8 g7 i7 i5 i8 h6 f8,7,1807,23,,search
+22064,19,h8 g7 i7 i5 i8 i9 g9,7,1807,19,,search
+22070,19,h8 g7 i7 k10 g9 f10 i8,7,1809,19,,search
+22128,23,h8 g7 i7 j6 h9 g5 g8,7,1815,19,,search
+22131,17,h8 g7 i7 j6 h9 k5 i8,7,1815,17,,search
+22146,27,h8 g7 i7 j6 h9 k7 h10,7,1815,27,,search
+22153,19,h8 g7 i7 j6 h9 d8 i8,7,1815,17,,recheck
+22171,27,h8 g7 i7 j6 h9 h10 i8,7,1815,27,,search
+22249,17,h8 g7 i7 j4 h6 j5 i8,7,1948,17,,search
+22253,19,h8 g7 i7 j4 h6 g8 g6,7,1948,19,,search
+22268,17,h8 g7 i7 k7 i8 l8 h6,7,1955,17,,search
+22269,21,h8 g7 i7 k7 i8 g9 g8,7,1955,21,,search
+22271,19,h8 g7 i7 k7 i8 i9 h10,7,1955,19,,search
+22293,19,h8 g7 i7 k4 g9 f10 i8,7,1965,19,,recheck
+22294,19,h8 g7 i7 l10 g9 j6 h9,7,1966,19,,recheck
+22296,19,h8 g7 i7 l9 g9 f10 i8,7,1968,19,,recheck
+22300,17,h8 g7 i7 l8 i8 k7 h6,7,1969,17,,search
+22303,17,h8 g7 i7 l8 i8 j8 h9,7,1969,17,,recheck
+22309,17,h8 g7 i7 l6 h6 g5 i6,7,1971,17,,search
+22315,19,h8 g7 i7 l6 h6 g8 g6,7,1971,19,,search
+22317,19,h8 g7 i7 l6 h6 j8 h7,7,1971,19,,search
+22319,19,h8 g7 i7 l6 h6 g9 g6,7,1971,19,,search
+22322,17,h8 g7 i7 l5 i8 g5 h9,7,1973,17,,search
+22340,17,h8 h7 g7 k7 g8 i7 h6,7,1981,17,,search
+22343,21,h8 h7 g7 k7 g8 f8 g9,7,1981,21,,recheck
+22354,17,h8 h7 g7 k4 g8 l3 i6,7,1984,17,,search
+22355,17,h8 h7 g7 k4 g8 j5 i6,7,1984,17,,search
+22357,19,h8 h7 g7 k4 g8 i6 f8,7,1984,19,,search
+22363,17,h8 h7 g7 j5 g8 l3 i6,7,2036,17,,search
+22364,17,h8 h7 g7 j5 g8 k4 i6,7,2036,17,,search
+22367,19,h8 h7 g7 j5 g8 i6 g9,7,2036,19,,search
+22376,25,h8 h7 g7 i11 i9 j10 g8,7,2040,25,,search
+22379,19,h8 h7 g7 i10 f8 f5 g9,7,2042,19,,search
+22386,27,h8 h7 g7 i10 f8 g8 e9,7,2042,27,,search
+22387,19,h8 h7 g7 i10 f8 j9 g8,7,2042,19,,search
+22410,21,h8 h7 g7 i9 f6 f2 g5,7,2046,21,,search
+22450,25,h8 h7 g7 i9 f6 d8 e5,7,2046,23,,recheck
+22456,23,h8 h7 g7 i9 f6 m9 e5,7,2046,23,,search
+22474,25,h8 h7 g7 i9 f6 i12 g5,7,2046,25,,search
+22479,21,h8 h7 g7 i9 f6 b13 e5,7,2046,21,,search
+22482,23,h8 h7 g7 i9 f6 e13 g6,7,2046,23,,search
+22486,21,h8 h7 g7 i9 f6 i13 g5,7,2046,21,,search
+22490,21,h8 h7 g7 i9 f6 m13 g5,7,2046,21,,search
+22504,21,h8 h7 g7 i9 f6 l14 e5,7,2046,21,,search
+22523,21,h8 h7 g7 i6 g8 l3 f6,7,3622,21,,search
+22524,19,h8 h7 g7 i6 g8 k4 f8,7,3622,19,,search
+22525,19,h8 h7 g7 i6 g8 f5 g9,7,3622,19,,search
+22526,19,h8 h7 g7 i6 g8 j5 g9,7,3622,19,,search
+22528,25,h8 h7 g7 i6 g8 g6 i8,7,3622,25,,search
+22531,25,h8 h7 g7 i6 g8 i8 g6,7,3622,25,,search
+22538,25,h8 h7 g7 h5 i9 j10 g9,7,3634,25,,search
+22542,17,h8 h7 g7 h4 g8 h6 i7,7,3636,17,,search
+22546,23,h8 h7 g7 g11 i9 f6 j8,7,3637,23,,recheck
+22552,25,h8 h7 g7 g8 i6 e1 i9,7,3638,23,,search
+22554,23,h8 h7 g7 g8 i6 g1 i9,7,3638,23,,search
+22564,31,h8 h7 g7 g8 i6 b2 f6,7,3638,23,,recheck
+22566,27,h8 h7 g7 g8 i6 d2 i7,7,3638,27,,search
+22567,25,h8 h7 g7 g8 i6 e2 f6,7,3638,25,,search
+22569,23,h8 h7 g7 g8 i6 g2 f6,7,3638,23,,search
+22570,31,h8 h7 g7 g8 i6 h2 f6,7,3638,29,,recheck
+22571,21,h8 h7 g7 g8 i6 i2 j6,7,3638,21,,recheck
+22572,25,h8 h7 g7 g8 i6 j2 f6,7,3638,23,,search
+22573,23,h8 h7 g7 g8 i6 k2 i9,7,3638,23,,search
+22574,25,h8 h7 g7 g8 i6 l2 f6,7,3638,23,,recheck
+22581,25,h8 h7 g7 g8 i6 e3 i9,7,3638,23,,search
+22582,21,h8 h7 g7 g8 i6 i3 j6,7,3638,21,,recheck
+22583,21,h8 h7 g7 g8 i6 m3 j6,7,3638,21,,recheck
+22595,25,h8 h7 g7 g8 i6 m5 i9,7,3638,25,,search
+22600,31,h8 h7 g7 g8 i6 c6 f6,7,3638,23,,recheck
+22606,23,h8 h7 g7 g8 i6 c7 i9,7,3638,23,,search
+22607,21,h8 h7 g7 g8 i6 m7 i5,7,3638,21,,recheck
+22614,25,h8 h7 g7 g8 i6 n8 i9,7,3638,25,,search
+22616,23,h8 h7 g7 g8 i6 a9 f6,7,3638,23,,search
+22625,31,h8 h7 g7 g8 i6 l10 f6,7,3638,23,,recheck
+22631,31,h8 h7 g7 g8 i6 c11 f6,7,3638,23,,recheck
+22637,31,h8 h7 g7 g8 i6 c12 f6,7,3638,23,,recheck
+22638,31,h8 h7 g7 g8 i6 d12 f6,7,3638,23,,recheck
+22640,31,h8 h7 g7 g8 i6 f12 f6,7,3638,23,,recheck
+22641,23,h8 h7 g7 g8 i6 g12 f6,7,3638,23,,search
+22643,31,h8 h7 g7 g8 i6 i12 f6,7,3638,23,,recheck
+22644,31,h8 h7 g7 g8 i6 j12 f6,7,3638,23,,recheck
+22645,31,h8 h7 g7 g8 i6 k12 f6,7,3638,23,,recheck
+22646,31,h8 h7 g7 g8 i6 l12 f6,7,3638,23,,recheck
+22715,25,h8 h7 g7 f9 g8 i12 i9,7,4676,21,,recheck
+22733,23,h8 h7 g7 e9 i8 g9 i9,7,6522,23,,search
+22747,25,h8 h7 g7 e8 g9 g8 i9,7,6524,25,,search
+22760,21,h8 h7 g7 e7 g8 g6 i9,7,6526,21,,search
+22763,23,h8 h7 g7 e7 g8 g9 f6,7,6526,23,,search
+22767,27,h8 h7 g7 e6 i9 f6 i8,7,6527,27,,search
+22780,21,h8 h7 g7 d9 g8 f8 g9,7,6542,19,,recheck
+22794,27,h8 h7 g7 d6 i9 f6 i8,7,6547,27,,search
+22796,19,h8 h7 g7 d4 g8 g6 i8,7,6550,19,,search
+22798,19,h8 h7 g7 d4 g8 i8 g6,7,6550,19,,search
+22809,17,h8 h4 g9 c1 g7,5,1,17,,search
+22810,17,h8 h4 g9 d1 g7,5,1,17,,search
+22811,17,h8 h4 g9 l1 g7,5,1,17,,search
+22815,17,h8 h4 g9 a2 g7,5,1,17,,search
+22817,17,h8 h4 g9 c2 g7,5,1,17,,search
+22819,17,h8 h4 g9 l2 g7,5,1,17,,search
+22820,17,h8 h4 g9 m2 g7,5,1,17,,search
+22823,17,h8 h4 g9 a3 g7,5,1,17,,search
+22824,17,h8 h4 g9 b3 g7,5,1,17,,search
+22825,17,h8 h4 g9 c3 g8,5,1,17,,search
+22829,17,h8 h4 g9 n3 g7,5,1,17,,search
+22830,17,h8 h4 g9 o3 g7,5,1,17,,search
+22832,17,h8 h4 g9 b4 g7,5,1,17,,search
+22834,21,h8 h4 g9 l4 g8,5,1,21,,search
+22837,17,h8 h4 g9 o4 g7,5,1,17,,search
+22839,17,h8 h4 g9 b5 g7,5,1,17,,search
+22840,17,h8 h4 g9 c5 g7,5,1,17,,search
+22844,17,h8 h4 g9 n5 g7,5,1,17,,search
+22850,17,h8 h4 g9 m6 g7,5,1,17,,search
+22851,17,h8 h4 g9 n6 g7,5,1,17,,search
+22855,17,h8 h4 g9 c7 g7,5,1,17,,search
+22856,17,h8 h4 g9 l7 g7,5,1,17,,search
+22861,17,h8 h4 g9 b8 g7,5,1,17,,search
+22862,17,h8 h4 g9 c8 g7,5,1,17,,search
+22865,17,h8 h4 g9 n8 g7,5,1,17,,search
+22868,17,h8 h4 g9 b9 g7,5,1,17,,search
+22879,17,h8 h4 g9 n10 g7,5,1,17,,search
+22883,17,h8 h4 g9 c11 g8,5,1,17,,search
+22885,17,h8 h4 g9 m11 g7,5,1,17,,search
+22886,17,h8 h4 g9 n11 g7,5,1,17,,search
+22892,17,h8 h4 g9 l12 g7,5,1,17,,search
+22896,17,h8 h4 g9 a13 g7,5,1,17,,search
+22898,17,h8 h4 g9 c13 g7,5,1,17,,search
+22902,17,h8 h4 g9 g13 h10,5,1,17,,search
+22904,17,h8 h4 g9 i13 g7,5,1,17,,search
+22909,17,h8 h4 g9 n13 g7,5,1,17,,search
+22911,17,h8 h4 g9 a14 g7,5,1,17,,search
+22916,17,h8 h4 g9 f14 f8,5,1,17,,search
+22917,17,h8 h4 g9 g14 g7,5,1,17,,search
+22920,17,h8 h4 g9 j14 f8,5,1,17,,search
+22923,17,h8 h4 g9 m14 g7,5,1,17,,search
+22934,17,h8 h4 g9 j15 g7,5,1,17,,search
+22939,21,h8 e5 i9 l1 h9,5,98,19,,recheck
+22940,19,h8 e5 i9 b2 i7,5,98,19,,search
+22941,21,h8 e5 i9 o2 h9,5,98,17,,recheck
+22944,17,h8 e5 i9 g4 i8,5,98,17,,search
+22945,17,h8 e5 i9 k5 h9,5,98,17,,search
+22946,17,h8 e5 i9 l6 i8,5,98,17,,search
+22947,17,h8 e5 i9 d7 h9,5,98,17,,search
+22950,21,h8 e5 i9 j9 h10,5,98,21,,search
+22952,21,h8 e5 i9 i10 j8,5,98,21,,search
+22953,19,h8 e5 i9 k10 i8,5,98,19,,search
+22954,17,h8 e5 i9 e11 i8,5,98,17,,search
+22955,19,h8 e5 i9 j11 h9,5,98,19,,search
+22956,21,h8 e5 i9 a12 i8,5,98,19,,recheck
+22957,17,h8 e5 i9 f12 h9,5,98,17,,search
+22958,21,h8 e5 i9 o14 h9,5,98,17,,recheck
+22959,21,h8 e5 i9 b15 i8,5,98,19,,recheck
+22961,21,h8 e5 i9 n15 i8,5,98,19,,recheck
+22963,19,h8 f5 i9 b1 i8,5,424,19,,search
+22971,21,h8 f5 i9 j1 i8,5,424,21,,search
+22978,21,h8 f5 i9 c2 i8,5,424,21,,search
+22979,17,h8 f5 i9 d2 i7,5,424,17,,search
+22980,17,h8 f5 i9 e2 h10,5,424,17,,search
+22981,21,h8 f5 i9 f2 i7,5,424,19,,search
+22984,25,h8 f5 i9 i2 i8,5,424,21,,search
+22994,21,h8 f5 i9 d3 i8,5,424,21,,search
+22995,17,h8 f5 i9 e3 h10,5,424,17,,search
+22996,25,h8 f5 i9 f3 g9,5,424,25,,search
+22998,23,h8 f5 i9 h3 i8,5,424,21,,search
+22999,19,h8 f5 i9 i3 h9,5,424,19,,search
+23001,19,h8 f5 i9 k3 h9,5,424,19,,search
+23010,21,h8 f5 i9 e4 h7,5,424,21,,search
+23011,25,h8 f5 i9 f4 g9,5,424,23,,search
+23012,25,h8 f5 i9 g4 g9,5,424,25,,search
+23014,17,h8 f5 i9 j4 i8,5,424,17,,search
+23017,19,h8 f5 i9 m4 h9,5,424,19,,search
+23018,17,h8 f5 i9 n4 i8,5,424,17,,search
+23021,19,h8 f5 i9 b5 g9,5,424,19,,search
+23022,21,h8 f5 i9 c5 i7,5,424,21,,search
+23023,21,h8 f5 i9 d5 h9,5,424,21,,search
+23024,21,h8 f5 i9 g5 i7,5,424,21,,search
+23025,23,h8 f5 i9 i5 i8,5,424,21,,search
+23026,21,h8 f5 i9 j5 i8,5,424,21,,search
+23029,17,h8 f5 i9 m5 i7,5,424,17,,search
+23030,17,h8 f5 i9 n5 i7,5,424,17,,search
+23032,17,h8 f5 i9 a6 i7,5,424,17,,search
+23036,25,h8 f5 i9 e6 i7,5,424,25,,search
+23037,23,h8 f5 i9 f6 h9,5,424,23,,search
+23039,19,h8 f5 i9 k6 j8,5,424,19,,search
+23040,19,h8 f5 i9 l6 h9,5,424,19,,search
+23041,19,h8 f5 i9 m6 i7,5,424,19,,search
+23042,17,h8 f5 i9 n6 i7,5,424,17,,search
+23047,25,h8 f5 i9 d7 i7,5,424,25,,search
+23049,23,h8 f5 i9 f7 g9,5,424,23,,search
+23057,23,h8 f5 i9 c8 g9,5,424,23,,search
+23058,25,h8 f5 i9 g8 g9,5,424,25,,recheck
+23059,21,h8 f5 i9 k8 h9,5,424,19,,search
+23060,17,h8 f5 i9 m8 i8,5,424,17,,search
+23064,19,h8 f5 i9 b9 i8,5,424,19,,search
+23067,17,h8 f5 i9 e9 i8,5,424,17,,search
+23068,21,h8 f5 i9 f9 h10,5,424,19,,search
+23069,21,h8 f5 i9 j9 h10,5,424,21,,search
+23076,19,h8 f5 i9 c10 h9,5,424,19,,search
+23077,17,h8 f5 i9 d10 i8,5,424,17,,search
+23080,23,h8 f5 i9 j10 i7,5,424,23,,search
+23081,19,h8 f5 i9 k10 g9,5,424,19,,search
+23084,17,h8 f5 i9 n10 i7,5,424,17,,search
+23091,21,h8 f5 i9 f11 g9,5,424,21,,search
+23094,17,h8 f5 i9 l11 i8,5,424,17,,search
+23096,17,h8 f5 i9 n11 i7,5,424,17,,search
+23097,19,h8 f5 i9 o11 h9,5,424,19,,search
+23106,17,h8 f5 i9 j12 i8,5,424,17,,search
+23107,17,h8 f5 i9 k12 i7,5,424,17,,search
+23119,17,h8 f5 i9 h13 h10,5,424,17,,search
+23120,17,h8 f5 i9 i13 h10,5,424,17,,search
+23129,19,h8 f5 i9 c14 h9,5,424,19,,search
+23131,17,h8 f5 i9 e14 i8,5,424,17,,search
+23132,19,h8 f5 i9 f14 h9,5,424,19,,search
+23133,19,h8 f5 i9 g14 h9,5,424,19,,search
+23138,19,h8 f5 i9 l14 h9,5,424,19,,search
+23145,17,h8 f5 i9 e15 i7,5,424,17,,search
+23156,19,h8 g5 i8 b1 h7,5,465,19,,search
+23157,21,h8 g5 i8 c1 h7,5,465,21,,search
+23158,19,h8 g5 i8 d1 h7,5,465,19,,search
+23159,17,h8 g5 i8 e1 i7,5,465,17,,search
+23160,17,h8 g5 i8 f1 g8,5,465,17,,search
+23161,19,h8 g5 i8 g1 i7,5,465,19,,search
+23163,19,h8 g5 i8 i1 h7,5,465,19,,search
+23164,17,h8 g5 i8 j1 i7,5,465,17,,search
+23165,21,h8 g5 i8 k1 h7,5,465,21,,search
+23166,19,h8 g5 i8 l1 h7,5,465,19,,search
+23170,17,h8 g5 i8 b2 i7,5,465,17,,search
+23172,17,h8 g5 i8 k2 i7,5,465,17,,search
+23174,17,h8 g5 i8 m2 i7,5,465,17,,search
+23175,17,h8 g5 i8 n2 i7,5,465,17,,search
+23176,17,h8 g5 i8 o2 i7,5,465,17,,search
+23177,17,h8 g5 i8 a3 i7,5,465,17,,search
+23179,17,h8 g5 i8 c3 g8,5,465,17,,search
+23184,19,h8 g5 i8 o3 h7,5,465,19,,search
+23186,17,h8 g5 i8 b4 i7,5,465,17,,search
+23187,19,h8 g5 i8 c4 h7,5,465,19,,search
+23188,19,h8 g5 i8 k4 i7,5,465,19,,search
+23191,17,h8 g5 i8 o4 g8,5,465,17,,search
+23192,19,h8 g5 i8 a5 h7,5,465,19,,search
+23194,21,h8 g5 i8 c5 i7,5,465,21,,search
+23195,19,h8 g5 i8 m5 h9,5,465,19,,search
+23196,19,h8 g5 i8 n5 h7,5,465,19,,search
+23197,17,h8 g5 i8 o5 i7,5,465,17,,search
+23202,19,h8 g5 i8 n6 h7,5,465,19,,search
+23203,19,h8 g5 i8 o6 h7,5,465,19,,search
+23204,17,h8 g5 i8 a7 g8,5,465,17,,search
+23205,17,h8 g5 i8 b7 h9,5,465,17,,search
+23207,25,h8 g5 i8 g7 i7,5,465,25,,search
+23208,19,h8 g5 i8 m7 i9,5,465,19,,search
+23209,19,h8 g5 i8 n7 h7,5,465,19,,search
+23210,17,h8 g5 i8 o7 i7,5,465,17,,search
+23214,17,h8 g5 i8 m8 i7,5,465,17,,search
+23216,19,h8 g5 i8 o8 h7,5,465,19,,search
+23218,17,h8 g5 i8 b9 h9,5,465,17,,search
+23219,21,h8 g5 i8 c9 h9,5,465,21,,search
+23223,19,h8 g5 i8 o9 h7,5,465,19,,search
+23224,17,h8 g5 i8 a10 i7,5,465,17,,search
+23227,21,h8 g5 i8 d10 h9,5,465,19,,search
+23228,19,h8 g5 i8 m10 i9,5,465,19,,search
+23231,17,h8 g5 i8 a11 g8,5,465,17,,search
+23234,17,h8 g5 i8 d11 i7,5,465,17,,search
+23237,17,h8 g5 i8 o11 h9,5,465,17,,search
+23240,19,h8 g5 i8 c12 h9,5,465,19,,search
+23242,19,h8 g5 i8 e12 g8,5,465,19,,search
+23248,17,h8 g5 i8 k12 h9,5,465,17,,search
+23249,19,h8 g5 i8 l12 h7,5,465,19,,search
+23250,17,h8 g5 i8 m12 h9,5,465,17,,search
+23253,19,h8 g5 i8 a13 h7,5,465,19,,search
+23256,17,h8 g5 i8 d13 h9,5,465,17,,search
+23257,17,h8 g5 i8 e13 h9,5,465,17,,search
+23259,17,h8 g5 i8 g13 h9,5,465,17,,search
+23260,17,h8 g5 i8 h13 h9,5,465,17,,search
+23264,19,h8 g5 i8 l13 h7,5,465,19,,search
+23267,17,h8 g5 i8 o13 h9,5,465,17,,search
+23272,19,h8 g5 i8 e14 h7,5,465,19,,search
+23274,19,h8 g5 i8 g14 h7,5,465,19,,search
+23275,19,h8 g5 i8 h14 h7,5,465,19,,search
+23278,19,h8 g5 i8 k14 j8,5,465,19,,search
+23280,17,h8 g5 i8 m14 g8,5,465,17,,search
+23281,17,h8 g5 i8 n14 h9,5,465,17,,search
+23282,17,h8 g5 i8 o14 i7,5,465,17,,search
+23287,17,h8 g5 i8 e15 i7,5,465,17,,search
+23288,19,h8 g5 i8 f15 h7,5,465,19,,search
+23289,19,h8 g5 i8 g15 h7,5,465,19,,search
+23294,17,h8 g5 i8 l15 i7,5,465,17,,search
+23295,19,h8 g5 i8 m15 h7,5,465,19,,search
+23297,17,h8 h5 g9 b1 g8,5,557,17,,search
+23299,21,h8 h5 g9 d1 i7,5,557,21,,search
+23302,17,h8 h5 g9 g1 g8,5,557,17,,search
+23303,19,h8 h5 g9 h1 g7,5,557,19,,search
+23304,17,h8 h5 g9 i1 g8,5,557,17,,search
+23307,21,h8 h5 g9 l1 g7,5,557,19,,search
+23315,17,h8 h5 g9 l2 g8,5,557,17,,search
+23316,17,h8 h5 g9 m2 g8,5,557,17,,search
+23318,17,h8 h5 g9 o2 g8,5,557,17,,search
+23326,17,h8 h5 g9 o3 g8,5,557,17,,search
+23327,17,h8 h5 g9 a4 g8,5,557,17,,search
+23329,17,h8 h5 g9 c4 g8,5,557,17,,search
+23334,17,h8 h5 g9 a5 g8,5,557,17,,search
+23337,21,h8 h5 g9 l5 h9,5,557,21,,search
+23338,17,h8 h5 g9 m5 g8,5,557,17,,search
+23339,17,h8 h5 g9 n5 f8,5,557,17,,search
+23341,17,h8 h5 g9 a6 g8,5,557,17,,search
+23343,21,h8 h5 g9 c6 g7,5,557,21,,search
+23362,17,h8 h5 g9 b9 g8,5,557,17,,search
+23363,17,h8 h5 g9 c9 g8,5,557,17,,search
+23364,19,h8 h5 g9 l9 g7,5,557,19,,search
+23372,17,h8 h5 g9 m10 g8,5,557,17,,search
+23376,17,h8 h5 g9 b11 g8,5,557,17,,search
+23392,17,h8 h5 g9 c13 g8,5,557,17,,search
+23397,17,h8 h5 g9 h13 h10,5,557,17,,search
+23409,17,h8 h5 g9 e14 g8,5,557,17,,search
+23410,21,h8 h5 g9 f14 i7,5,557,19,,search
+23419,17,h8 h5 g9 o14 g8,5,557,17,,search
+23431,17,h8 h5 g9 m15 g8,5,557,17,,search
+23438,19,h8 f6 g9 g1 i7,5,652,19,,search
+23440,19,h8 f6 g9 i1 g8,5,652,19,,search
+23444,17,h8 f6 g9 m1 h9,5,652,17,,search
+23452,23,h8 f6 g9 f2 i7,5,652,21,,search
+23454,17,h8 f6 g9 h2 h9,5,652,17,,search
+23455,19,h8 f6 g9 i2 g8,5,652,19,,search
+23456,21,h8 f6 g9 j2 h9,5,652,21,,search
+23464,19,h8 f6 g9 i3 f8,5,652,19,,search
+23465,17,h8 f6 g9 j3 g8,5,652,17,,search
+23467,21,h8 f6 g9 l3 i7,5,652,21,,search
+23475,23,h8 f6 g9 l4 i7,5,652,21,,recheck
+23478,17,h8 f6 g9 o4 g8,5,652,17,,search
+23482,17,h8 f6 g9 m5 g8,5,652,17,,search
+23486,23,h8 f6 g9 b6 i7,5,652,21,,search
+23487,17,h8 f6 g9 l6 f8,5,652,17,,search
+23489,17,h8 f6 g9 n6 h10,5,652,17,,search
+23493,21,h8 f6 g9 l7 i7,5,652,19,,search
+23503,19,h8 f6 g9 b9 g8,5,652,19,,search
+23509,23,h8 f6 g9 b10 i7,5,652,23,,search
+23511,23,h8 f6 g9 l10 i7,5,652,21,,recheck
+23512,17,h8 f6 g9 m10 h9,5,652,17,,search
+23513,17,h8 f6 g9 n10 h9,5,652,17,,search
+23517,23,h8 f6 g9 c11 h7,5,652,23,,search
+23528,19,h8 f6 g9 n12 i7,5,652,19,,search
+23534,21,h8 f6 g9 e13 i7,5,652,21,,search
+23541,17,h8 f6 g9 l13 h9,5,652,17,,search
+23547,17,h8 f6 g9 c14 h9,5,652,17,,search
+23550,17,h8 f6 g9 f14 g8,5,652,17,,search
+23564,21,h8 f6 g9 f15 i7,5,652,19,,search
+23567,21,h8 f6 g9 i15 i7,5,652,21,,search
+23571,17,h8 f6 g9 m15 g8,5,652,17,,search
+23589,21,h8 g6 g9 c2 f8,5,826,21,,search
+23591,17,h8 g6 g9 e2 h9,5,826,17,,search
+23593,23,h8 g6 g9 g2 i9,5,826,23,,search
+23597,21,h8 g6 g9 k2 f10,5,826,19,,search
+23601,17,h8 g6 g9 o2 h9,5,826,17,,search
+23606,17,h8 g6 g9 k3 h9,5,826,17,,search
+23613,17,h8 g6 g9 c4 h9,5,826,17,,search
+23616,17,h8 g6 g9 m4 h9,5,826,17,,search
+23620,17,h8 g6 g9 b5 h9,5,826,17,,search
+23621,17,h8 g6 g9 c5 h9,5,826,17,,search
+23630,19,h8 g6 g9 c6 h9,5,826,19,,search
+23631,21,h8 g6 g9 k6 f8,5,826,21,,search
+23638,19,h8 g6 g9 c7 f8,5,826,19,,search
+23651,17,h8 g6 g9 c9 h9,5,826,17,,search
+23659,23,h8 g6 g9 i10 f10,5,826,23,,search
+23668,21,h8 g6 g9 f11 i9,5,826,21,,search
+23689,21,h8 g6 g9 e13 i7,5,826,21,,search
+23718,19,h8 g6 g9 e15 f10,5,826,19,,search
+23728,17,h8 h6 g9 b1 g8,5,997,17,,search
+23730,17,h8 h6 g9 d1 f8,5,997,17,,search
+23735,17,h8 h6 g9 i1 f8,5,997,17,,search
+23745,21,h8 h6 g9 d2 g8,5,997,21,,search
+23749,19,h8 h6 g9 h2 g8,5,997,19,,search
+23753,19,h8 h6 g9 l2 g8,5,997,19,,search
+23761,17,h8 h6 g9 l3 f8,5,997,17,,search
+23772,17,h8 h6 g9 a5 f8,5,997,17,,search
+23774,17,h8 h6 g9 c5 f8,5,997,17,,search
+23775,19,h8 h6 g9 d5 g8,5,997,17,,search
+23781,17,h8 h6 g9 b6 f8,5,997,17,,search
+23782,17,h8 h6 g9 c6 f8,5,997,17,,search
+23783,19,h8 h6 g9 l6 f8,5,997,19,,search
+23784,17,h8 h6 g9 m6 f8,5,997,17,,search
+23794,17,h8 h6 g9 a8 f8,5,997,17,,search
+23795,17,h8 h6 g9 b8 f8,5,997,17,,search
+23798,19,h8 h6 g9 m8 g8,5,997,19,,search
+23803,17,h8 h6 g9 c9 f8,5,997,17,,search
+23815,17,h8 h6 g9 a11 f8,5,997,17,,search
+23818,19,h8 h6 g9 f11 i9,5,997,19,,search
+23819,17,h8 h6 g9 j11 f8,5,997,17,,search
+23830,17,h8 h6 g9 n12 f8,5,997,17,,search
+23838,17,h8 h6 g9 g13 f8,5,997,17,,search
+23855,21,h8 h6 g9 i14 g7,5,997,21,,search
+23858,17,h8 h6 g9 l14 f8,5,997,17,,search
+23863,17,h8 h6 g9 c15 g8,5,997,17,,search
+23865,17,h8 h6 g9 e15 f8,5,997,17,,search
+23875,19,h8 g7 i7 b1 g9,5,1080,19,,search
+23877,19,h8 g7 i7 d1 g9,5,1080,19,,search
+23878,21,h8 g7 i7 e1 h9,5,1080,21,,search
+23881,19,h8 g7 i7 h1 h6,5,1080,19,,search
+23882,19,h8 g7 i7 i1 i8,5,1080,19,,search
+23884,21,h8 g7 i7 k1 h9,5,1080,21,,search
+23885,19,h8 g7 i7 l1 g9,5,1080,19,,search
+23886,19,h8 g7 i7 m1 g9,5,1080,19,,search
+23887,19,h8 g7 i7 n1 i8,5,1080,19,,search
+23891,19,h8 g7 i7 d2 g9,5,1080,19,,search
+23892,19,h8 g7 i7 e2 g9,5,1080,19,,search
+23893,21,h8 g7 i7 f2 g9,5,1080,21,,search
+23894,19,h8 g7 i7 g2 g9,5,1080,19,,search
+23895,19,h8 g7 i7 h2 g9,5,1080,19,,search
+23896,19,h8 g7 i7 i2 i8,5,1080,19,,search
+23898,19,h8 g7 i7 k2 i8,5,1080,19,,search
+23900,19,h8 g7 i7 m2 i8,5,1080,19,,search
+23902,19,h8 g7 i7 o2 g9,5,1080,19,,search
+23906,19,h8 g7 i7 d3 g9,5,1080,19,,search
+23908,19,h8 g7 i7 f3 i8,5,1080,19,,search
+23911,19,h8 g7 i7 i3 i8,5,1080,19,,search
+23915,19,h8 g7 i7 m3 g9,5,1080,19,,search
+23918,19,h8 g7 i7 a4 i8,5,1080,19,,search
+23919,19,h8 g7 i7 b4 g9,5,1080,19,,search
+23920,19,h8 g7 i7 c4 g9,5,1080,19,,search
+23921,21,h8 g7 i7 m4 j8,5,1080,21,,search
+23922,19,h8 g7 i7 n4 g9,5,1080,19,,search
+23923,19,h8 g7 i7 o4 g9,5,1080,19,,search
+23924,19,h8 g7 i7 a5 h6,5,1080,19,,search
+23925,19,h8 g7 i7 b5 g9,5,1080,19,,search
+23926,19,h8 g7 i7 c5 g9,5,1080,19,,search
+23927,19,h8 g7 i7 m5 g9,5,1080,19,,search
+23929,19,h8 g7 i7 o5 i8,5,1080,19,,search
+23932,19,h8 g7 i7 c6 g9,5,1080,19,,search
+23933,23,h8 g7 i7 m6 g9,5,1080,23,,search
+23934,23,h8 g7 i7 n6 j6,5,1080,23,,search
+23937,19,h8 g7 i7 b7 g9,5,1080,19,,search
+23938,25,h8 g7 i7 c7 j6,5,1080,25,,search
+23939,19,h8 g7 i7 m7 i8,5,1080,19,,search
+23943,19,h8 g7 i7 b8 g9,5,1080,19,,search
+23944,19,h8 g7 i7 c8 g9,5,1080,19,,search
+23945,19,h8 g7 i7 m8 i8,5,1080,19,,search
+23946,19,h8 g7 i7 n8 g9,5,1080,19,,search
+23949,19,h8 g7 i7 b9 g9,5,1080,19,,search
+23950,19,h8 g7 i7 c9 g9,5,1080,19,,search
+23952,23,h8 g7 i7 m9 g9,5,1080,21,,search
+23953,19,h8 g7 i7 n9 i8,5,1080,19,,search
+23957,21,h8 g7 i7 c10 i6,5,1080,21,,search
+23958,23,h8 g7 i7 m10 h6,5,1080,23,,search
+23960,19,h8 g7 i7 o10 g9,5,1080,19,,search
+23965,19,h8 g7 i7 l11 g9,5,1080,19,,search
+23966,23,h8 g7 i7 m11 j8,5,1080,21,,search
+23968,19,h8 g7 i7 o11 g9,5,1080,19,,search
+23969,23,h8 g7 i7 a12 j8,5,1080,23,,search
+23970,19,h8 g7 i7 b12 g9,5,1080,19,,search
+23971,19,h8 g7 i7 c12 g9,5,1080,19,,search
+23972,27,h8 g7 i7 d12 j6,5,1080,23,,recheck
+23973,21,h8 g7 i7 e12 g9,5,1080,19,,recheck
+23974,25,h8 g7 i7 f12 g9,5,1080,25,,search
+23975,25,h8 g7 i7 g12 j6,5,1080,25,,recheck
+23976,25,h8 g7 i7 i12 j6,5,1080,25,,recheck
+23977,19,h8 g7 i7 j12 g9,5,1080,19,,search
+23978,21,h8 g7 i7 k12 g9,5,1080,19,,recheck
+23979,19,h8 g7 i7 l12 g9,5,1080,19,,search
+23980,19,h8 g7 i7 m12 g9,5,1080,19,,search
+23981,19,h8 g7 i7 n12 g9,5,1080,19,,search
+23982,19,h8 g7 i7 o12 g9,5,1080,19,,search
+23986,19,h8 g7 i7 d13 i8,5,1080,19,,search
+23988,21,h8 g7 i7 f13 i8,5,1080,21,,search
+23989,19,h8 g7 i7 g13 g9,5,1080,19,,search
+23991,25,h8 g7 i7 i13 j6,5,1080,23,,search
+23993,19,h8 g7 i7 k13 g9,5,1080,19,,search
+23994,21,h8 g7 i7 l13 j8,5,1080,21,,search
+23996,19,h8 g7 i7 n13 g9,5,1080,19,,search
+24000,19,h8 g7 i7 c14 g9,5,1080,19,,search
+24001,19,h8 g7 i7 d14 h6,5,1080,19,,search
+24003,21,h8 g7 i7 f14 g9,5,1080,21,,search
+24005,21,h8 g7 i7 h14 i6,5,1080,21,,search
+24006,19,h8 g7 i7 i14 g9,5,1080,19,,search
+24009,19,h8 g7 i7 l14 g9,5,1080,19,,search
+24012,19,h8 g7 i7 o14 g9,5,1080,19,,search
+24013,21,h8 g7 i7 a15 h9,5,1080,21,,search
+24014,21,h8 g7 i7 b15 h9,5,1080,21,,search
+24016,19,h8 g7 i7 d15 g9,5,1080,19,,search
+24017,27,h8 g7 i7 e15 j6,5,1080,25,,search
+24019,19,h8 g7 i7 g15 i8,5,1080,19,,search
+24022,19,h8 g7 i7 j15 g9,5,1080,19,,search
+24024,19,h8 g7 i7 l15 g9,5,1080,19,,search
+24029,25,h8 h7 g7 d1 f8,5,1977,25,,search
+24035,27,h8 h7 g7 j1 f8,5,1977,25,,search
+24036,19,h8 h7 g7 k1 g8,5,1977,19,,search
+24038,27,h8 h7 g7 m1 f8,5,1977,27,,search
+24040,21,h8 h7 g7 a2 i9,5,1977,21,,search
+24045,21,h8 h7 g7 f2 f6,5,1977,21,,search
+24046,19,h8 h7 g7 g2 g8,5,1977,19,,search
+24049,21,h8 h7 g7 j2 f6,5,1977,21,,search
+24050,19,h8 h7 g7 k2 g8,5,1977,19,,search
+24052,19,h8 h7 g7 m2 g8,5,1977,19,,search
+24053,19,h8 h7 g7 n2 g8,5,1977,19,,search
+24055,21,h8 h7 g7 a3 i9,5,1977,21,,search
+24056,25,h8 h7 g7 b3 g9,5,1977,25,,search
+24057,23,h8 h7 g7 c3 i9,5,1977,23,,search
+24058,27,h8 h7 g7 d3 i9,5,1977,27,,search
+24060,19,h8 h7 g7 f3 g8,5,1977,19,,search
+24061,25,h8 h7 g7 g3 g9,5,1977,25,,search
+24062,23,h8 h7 g7 h3 i9,5,1977,23,,search
+24065,21,h8 h7 g7 k3 i9,5,1977,21,,search
+24066,25,h8 h7 g7 l3 f8,5,1977,25,,search
+24067,25,h8 h7 g7 m3 g9,5,1977,25,,search
+24068,27,h8 h7 g7 n3 f8,5,1977,25,,search
+24071,25,h8 h7 g7 b4 f8,5,1977,25,,search
+24072,25,h8 h7 g7 c4 g9,5,1977,25,,search
+24073,21,h8 h7 g7 l4 i9,5,1977,21,,recheck
+24074,25,h8 h7 g7 m4 g9,5,1977,25,,search
+24075,25,h8 h7 g7 n4 g9,5,1977,25,,search
+24076,19,h8 h7 g7 o4 g8,5,1977,19,,search
+24077,19,h8 h7 g7 a5 g8,5,1977,19,,search
+24079,25,h8 h7 g7 c5 g9,5,1977,25,,search
+24081,21,h8 h7 g7 m5 i9,5,1977,21,,search
+24088,19,h8 h7 g7 m6 g8,5,1977,19,,search
+24089,21,h8 h7 g7 n6 i9,5,1977,21,,search
+24090,19,h8 h7 g7 o6 g8,5,1977,19,,search
+24091,19,h8 h7 g7 a7 g8,5,1977,19,,search
+24092,25,h8 h7 g7 b7 g9,5,1977,25,,search
+24094,21,h8 h7 g7 l7 g8,5,1977,21,,search
+24096,25,h8 h7 g7 n7 g9,5,1977,25,,search
+24099,29,h8 h7 g7 b8 g9,5,1977,27,,search
+24101,25,h8 h7 g7 m8 f8,5,1977,25,,search
+24103,19,h8 h7 g7 o8 g8,5,1977,19,,search
+24104,27,h8 h7 g7 a9 f8,5,1977,27,,search
+24106,25,h8 h7 g7 c9 f6,5,1977,21,,recheck
+24107,19,h8 h7 g7 l9 g8,5,1977,19,,search
+24108,19,h8 h7 g7 m9 g8,5,1977,19,,search
+24110,21,h8 h7 g7 o9 f6,5,1977,21,,search
+24112,21,h8 h7 g7 b10 i9,5,1977,21,,search
+24114,27,h8 h7 g7 l10 f8,5,1977,25,,search
+24115,19,h8 h7 g7 m10 g8,5,1977,19,,search
+24116,25,h8 h7 g7 n10 g9,5,1977,25,,search
+24118,25,h8 h7 g7 a11 g9,5,1977,25,,search
+24120,21,h8 h7 g7 c11 i9,5,1977,21,,search
+24121,31,h8 h7 g7 l11 f6,5,1977,27,,recheck
+24126,25,h8 h7 g7 b12 g9,5,1977,25,,search
+24131,19,h8 h7 g7 g12 g8,5,1977,19,,search
+24133,25,h8 h7 g7 j12 f6,5,1977,25,,search
+24135,23,h8 h7 g7 l12 f6,5,1977,23,,search
+24138,25,h8 h7 g7 o12 f8,5,1977,25,,search
+24140,25,h8 h7 g7 b13 g9,5,1977,25,,search
+24141,21,h8 h7 g7 c13 f6,5,1977,21,,search
+24143,29,h8 h7 g7 e13 f8,5,1977,25,,search
+24145,21,h8 h7 g7 g13 f6,5,1977,21,,search
+24146,25,h8 h7 g7 h13 g9,5,1977,25,,search
+24147,25,h8 h7 g7 i13 g9,5,1977,25,,search
+24151,23,h8 h7 g7 m13 f6,5,1977,23,,search
+24154,21,h8 h7 g7 a14 f6,5,1977,21,,search
+24157,25,h8 h7 g7 d14 g9,5,1977,25,,search
+24159,21,h8 h7 g7 f14 i9,5,1977,21,,search
+24163,21,h8 h7 g7 j14 i9,5,1977,21,,search
+24164,25,h8 h7 g7 k14 g9,5,1977,25,,search
+24166,19,h8 h7 g7 m14 g8,5,1977,19,,search
+24167,25,h8 h7 g7 n14 g9,5,1977,25,,search
+24168,25,h8 h7 g7 o14 g9,5,1977,25,,search
+24169,25,h8 h7 g7 b15 g9,5,1977,25,,search
+24175,25,h8 h7 g7 h15 f8,5,1977,25,,search
+24182,25,h8 h7 g7 o15 g9,5,1977,25,,search
+24183,25,h8 a1 g7,3,0,21,,recheck
+24184,23,h8 b1 i8,3,0,23,,search
+24185,23,h8 c1 g9,3,0,23,,search
+24186,25,h8 d1 g9,3,0,21,,search
+24187,25,h8 e1 i7,3,0,23,,search
+24188,25,h8 f1 g7,3,0,23,,search
+24189,25,h8 g1 i9,3,0,21,,search
+24190,23,h8 h1 g8,3,0,23,,search
+24191,25,h8 i1 g9,3,0,23,,search
+24192,25,h8 j1 i7,3,0,23,,search
+24193,25,h8 k1 g7,3,0,25,,search
+24194,25,h8 l1 i9,3,0,23,,search
+24195,23,h8 m1 i9,3,0,21,,search
+24196,23,h8 n1 g8,3,0,23,,search
+24197,25,h8 o1 i7,3,0,21,,recheck
+24198,23,h8 a2 h9,3,0,23,,search
+24199,23,h8 b2 g9,3,0,21,,search
+24201,25,h8 d2 g9,3,0,25,,search
+24202,25,h8 e2 g7,3,0,21,,search
+24203,27,h8 f2 h6,3,0,25,,search
+24204,27,h8 g2 g7,3,0,21,,search
+24205,25,h8 h2 g9,3,0,25,,search
+24206,27,h8 i2 i7,3,0,27,,search
+24207,27,h8 j2 h6,3,0,25,,search
+24208,25,h8 k2 i7,3,0,25,,search
+24209,25,h8 l2 i9,3,0,23,,search
+24211,23,h8 n2 g7,3,0,21,,search
+24212,23,h8 o2 h9,3,0,23,,search
+24213,23,h8 a3 i7,3,0,21,,search
+24215,29,h8 c3 g7,3,0,23,,recheck
+24216,25,h8 d3 g8,3,0,23,,search
+24217,21,h8 e3 i7,3,0,21,,search
+24218,27,h8 f3 i7,3,0,25,,search
+24219,31,h8 g3 h7,3,0,25,,recheck
+24220,25,h8 h3 h6,3,0,25,,search
+24221,31,h8 i3 h7,3,0,25,,recheck
+24222,27,h8 j3 g7,3,0,25,,search
+24223,21,h8 k3 g7,3,0,21,,search
+24224,25,h8 l3 i8,3,0,23,,search
+24225,29,h8 m3 i7,3,0,21,,recheck
+24227,23,h8 o3 g7,3,0,23,,search
+24228,25,h8 a4 i7,3,0,23,,search
+24229,25,h8 b4 i7,3,0,25,,search
+24230,25,h8 c4 h7,3,0,23,,search
+24231,23,h8 d4 g7,3,0,21,,search
+24232,25,h8 e4 h7,3,0,25,,search
+24233,27,h8 f4 h6,3,0,27,,search
+24234,25,h8 g4 h9,3,0,23,,search
+24235,25,h8 i4 h9,3,0,25,,search
+24236,27,h8 j4 h6,3,0,27,,search
+24237,25,h8 k4 h7,3,0,25,,search
+24238,23,h8 l4 i7,3,0,23,,search
+24239,25,h8 m4 h7,3,0,23,,search
+24240,25,h8 n4 g7,3,0,23,,search
+24241,25,h8 o4 g7,3,0,21,,search
+24242,25,h8 a5 g9,3,0,25,,search
+24243,25,h8 b5 g7,3,0,25,,search
+24244,21,h8 c5 g9,3,0,21,,search
+24245,25,h8 d5 g8,3,0,25,,search
+24246,25,h8 l5 i8,3,0,25,,search
+24247,21,h8 m5 i9,3,0,21,,search
+24248,25,h8 n5 i7,3,0,23,,search
+24249,25,h8 o5 i9,3,0,23,,search
+24250,25,h8 a6 g7,3,0,23,,search
+24251,27,h8 b6 f8,3,0,25,,search
+24252,27,h8 c6 g9,3,0,23,,search
+24253,27,h8 d6 f8,3,0,27,,search
+24254,27,h8 l6 j8,3,0,27,,search
+24255,27,h8 m6 i9,3,0,27,,search
+24256,27,h8 n6 j8,3,0,27,,search
+24257,25,h8 o6 i7,3,0,25,,search
+24258,25,h8 a7 i9,3,0,23,,search
+24259,27,h8 b7 g7,3,0,23,,search
+24260,31,h8 c7 g8,3,0,25,,recheck
+24261,25,h8 d7 i8,3,0,25,,search
+24262,25,h8 l7 g8,3,0,25,,search
+24263,31,h8 m7 i8,3,0,23,,recheck
+24264,27,h8 n7 i7,3,0,23,,search
+24265,25,h8 o7 g9,3,0,23,,search
+24266,23,h8 a8 h7,3,0,23,,search
+24267,25,h8 b8 i7,3,0,23,,search
+24268,25,h8 c8 f8,3,0,25,,search
+24269,25,h8 m8 j8,3,0,25,,search
+24270,25,h8 n8 g7,3,0,23,,search
+24271,23,h8 o8 h7,3,0,23,,search
+24272,25,h8 a9 i7,3,0,23,,search
+24273,27,h8 b9 g9,3,0,23,,search
+24274,31,h8 c9 g8,3,0,25,,recheck
+24275,25,h8 d9 i8,3,0,25,,search
+24276,25,h8 l9 g8,3,0,25,,search
+24277,31,h8 m9 i8,3,0,29,,recheck
+24278,27,h8 n9 i9,3,0,23,,search
+24279,25,h8 o9 g7,3,0,21,,search
+24280,25,h8 a10 g9,3,0,23,,search
+24281,27,h8 b10 f8,3,0,27,,search
+24282,27,h8 c10 g7,3,0,25,,search
+24283,27,h8 d10 f8,3,0,27,,search
+24284,27,h8 l10 j8,3,0,27,,search
+24285,27,h8 m10 i7,3,0,25,,search
+24286,27,h8 n10 j8,3,0,27,,search
+24287,25,h8 o10 i9,3,0,23,,search
+24288,25,h8 a11 g7,3,0,23,,search
+24289,25,h8 b11 g9,3,0,21,,search
+24290,21,h8 c11 g7,3,0,21,,search
+24291,25,h8 d11 g8,3,0,25,,search
+24292,25,h8 l11 i8,3,0,23,,search
+24293,21,h8 m11 i7,3,0,21,,search
+24294,25,h8 n11 i9,3,0,25,,search
+24295,25,h8 o11 i7,3,0,23,,search
+24296,25,h8 a12 i9,3,0,21,,search
+24297,25,h8 b12 i9,3,0,23,,search
+24298,25,h8 c12 h9,3,0,23,,search
+24299,23,h8 d12 g9,3,0,23,,search
+24300,25,h8 e12 h9,3,0,25,,search
+24301,27,h8 f12 h10,3,0,27,,search
+24302,25,h8 g12 h7,3,0,23,,search
+24303,25,h8 i12 h7,3,0,23,,search
+24304,27,h8 j12 h10,3,0,27,,search
+24305,25,h8 k12 h9,3,0,25,,search
+24306,23,h8 l12 i9,3,0,23,,search
+24307,25,h8 m12 h9,3,0,23,,search
+24308,25,h8 n12 g9,3,0,23,,search
+24309,25,h8 o12 g9,3,0,23,,search
+24310,23,h8 a13 i9,3,0,23,,search
+24312,29,h8 c13 g9,3,0,23,,recheck
+24313,25,h8 d13 g8,3,0,23,,search
+24314,21,h8 e13 i9,3,0,21,,search
+24315,27,h8 f13 i9,3,0,23,,search
+24316,31,h8 g13 h9,3,0,25,,recheck
+24317,25,h8 h13 h10,3,0,25,,search
+24318,31,h8 i13 h9,3,0,25,,recheck
+24319,27,h8 j13 g9,3,0,25,,search
+24320,21,h8 k13 g9,3,0,21,,search
+24321,25,h8 l13 i8,3,0,23,,search
+24322,29,h8 m13 i9,3,0,21,,recheck
+24324,23,h8 o13 g9,3,0,23,,search
+24325,23,h8 a14 h7,3,0,23,,search
+24326,23,h8 b14 g7,3,0,21,,search
+24328,25,h8 d14 g7,3,0,23,,search
+24329,25,h8 e14 g9,3,0,25,,search
+24330,27,h8 f14 h10,3,0,27,,search
+24331,27,h8 g14 g9,3,0,23,,search
+24332,25,h8 h14 g7,3,0,23,,search
+24333,27,h8 i14 i9,3,0,23,,search
+24334,27,h8 j14 h10,3,0,25,,search
+24335,25,h8 k14 i9,3,0,25,,search
+24336,25,h8 l14 i7,3,0,23,,search
+24338,23,h8 n14 i7,3,0,21,,search
+24339,23,h8 o14 h7,3,0,23,,search
+24340,25,h8 a15 g9,3,0,21,,recheck
+24341,23,h8 b15 i8,3,0,23,,search
+24342,23,h8 c15 g7,3,0,23,,search
+24343,25,h8 d15 g7,3,0,23,,search
+24344,25,h8 e15 i9,3,0,25,,search
+24345,25,h8 f15 g9,3,0,23,,search
+24346,25,h8 g15 i7,3,0,23,,search
+24347,23,h8 h15 g8,3,0,23,,search
+24348,25,h8 i15 g7,3,0,21,,search
+24349,25,h8 j15 i9,3,0,25,,search
+24350,25,h8 k15 g9,3,0,23,,search
+24351,25,h8 l15 i7,3,0,23,,search
+24352,23,h8 m15 i7,3,0,23,,search
+24353,23,h8 n15 g8,3,0,23,,search
+24354,25,h8 o15 i9,3,0,21,,recheck
+24422,17,h8 f5 i9 g7 i8 b5 i7,7,433,17,,search
+24611,19,h8 g7 i7 e5 g9 j6 h9 h7 f10,9,1133,19,,search
+24634,21,h8 g7 i7 i8 g9 f10 j8 k5 j9 h9 j7,11,1669,21,,search

@@ -1,0 +1,115 @@
+task,deadline,path,ply,parent,found,block,reason
+60,21,h8 g7 i7 i8 g9 f10 j8 k9 j6 k5 k7 j9 i9 l6 h4 i5 h10 g11 e7,19,1723,27,,recheck
+140,21,h8 g7 i7 i8 g9 f10 j8 k9 j6 k5 k7 j9 i9 h10 i5 l8 i4,17,1725,25,,recheck
+604,21,h8 g7 i7 i8 g9 f10 j8 k9 j6 k5 k7 j7 h6 k6 g5,15,1728,27,,recheck
+605,21,h8 g7 i7 i8 g9 f10 j8 k9 j6 k5 k7 j7 h6 l5 h9,15,1728,27,,recheck
+606,21,h8 g7 i7 i8 g9 f10 j8 k9 j6 k5 k7 j5 i5 l8 h4,15,1730,27,,recheck
+1675,29,h8 h7 g7 f6 g9 h6 i6 i8 j9 g6 j10 f5 e4 i9 f10,15,5195,29,,recheck
+2508,21,h8 g7 i7 i8 g9 f10 j8 g5 j6 k5 h10 g3 i9,13,1676,23,,recheck
+2510,21,h8 g7 i7 i8 g9 f10 j8 g5 j6 k5 h10 g6 g4,13,1676,27,,recheck
+2511,21,h8 g7 i7 i8 g9 f10 j8 g5 j6 k5 h10 g8 k9,13,1676,23,,recheck
+2512,21,h8 g7 i7 i8 g9 f10 j8 g5 j6 k5 h10 i5 i9,13,1676,23,,recheck
+2513,21,h8 g7 i7 i8 g9 f10 j8 g5 j6 k5 h10 j5 i9,13,1676,23,,recheck
+2514,21,h8 g7 i7 i8 g9 f10 j8 g5 j6 k5 h10 j9 k7,13,1676,27,,recheck
+2515,21,h8 g7 i7 i8 g9 f10 j8 j7 j6 k5 h9 h7 k9,13,1696,29,,recheck
+2524,21,h8 g7 i7 i8 g9 f10 j8 i9 j6 k5 h6 k9 i6,13,1733,27,,recheck
+7284,21,h8 g7 i7 i8 g9 f10 j8 k5 j9 k9 j10,11,1669,25,,recheck
+7286,21,h8 g7 i7 i8 g9 f10 j8 j6 h9 h7 j9,11,1684,25,,recheck
+7291,21,h8 g7 i7 i8 g9 f10 j8 j9 h6 g5 h7,11,1731,25,,recheck
+8756,23,h8 h7 g7 i9 f6 g8 i6 d6 h6 g6 f5,11,2451,23,,recheck
+8894,23,h8 h7 g7 i9 f6 g8 i6 d7 h6 g6 f5,11,2902,23,,recheck
+11462,21,h8 h7 g7 g6 i9 j10 i8 j8 f8 g9 e9,11,4634,23,,recheck
+12197,21,h8 f5 i9 i7 g7 j10 g8 i8 h9,9,450,21,,recheck
+13646,21,h8 g7 i7 g9 i6 i8 h6 k6 g5,9,1540,23,,recheck
+13900,19,h8 g7 i7 g9 i6 i9 h6 g5 g6,9,1581,23,,recheck
+14210,25,h8 g7 i7 h7 g9 f10 i8 j8 i9,9,1617,25,,recheck
+14214,19,h8 g7 i7 h7 g9 j6 h9 d11 i8,9,1620,19,,recheck
+14215,21,h8 g7 i7 h7 g9 j6 h9 e10 i8,9,1620,21,,recheck
+14233,19,h8 g7 i7 h7 g9 j6 h9 l10 i8,9,1620,19,,recheck
+14329,19,h8 g7 i7 j6 h9 l4 g9 f9 i8,9,1819,19,,recheck
+14401,21,h8 g7 i7 j6 h9 e11 g9 f9 i8,9,1945,21,,recheck
+14885,23,h8 h7 g7 i9 f6 g8 i6 k6 e5,9,2301,25,,recheck
+15655,23,h8 h7 g7 g8 i6 k10 j6 f6 i7,9,3683,23,,recheck
+15896,23,h8 h7 g7 g8 i6 g9 i5 i9 h6,9,3695,23,,recheck
+15923,23,h8 h7 g7 g8 i6 i9 i5 g9 h6,9,3701,23,,recheck
+16169,23,h8 h7 g7 g8 i6 f6 j6 k10 i7,9,4172,23,,recheck
+16176,27,h8 h7 g7 g8 i6 g6 i8 i7 j7,9,4180,27,,recheck
+17932,17,h8 f5 i9 g7 i8 g8 i7,7,433,21,,recheck
+17935,17,h8 f5 i9 g7 i8 i10 j8,7,433,21,,recheck
+18160,21,h8 g5 i8 j7 i9 i7 j8,7,489,21,,recheck
+19705,19,h8 f6 g9 d7 g8 f8 f9,7,773,19,,recheck
+20385,17,h8 f6 g9 d12 i9 f7 f8,7,823,17,,recheck
+20745,19,h8 g6 g9 h9 f8 j7 f10,7,910,21,,recheck
+20771,21,h8 g6 g9 h7 i8 f10 g8,7,950,23,,recheck
+21090,25,h8 h6 g9 i9 h10 f8 f10,7,1014,21,,recheck
+21887,19,h8 g7 i7 f4 i8 j8 h9,7,1146,19,,recheck
+21926,21,h8 g7 i7 g9 i6 l3 i8,7,1152,23,,recheck
+21977,31,h8 g7 i7 g9 i6 g10 g6,7,1152,31,,recheck
+22153,19,h8 g7 i7 j6 h9 d8 i8,7,1815,19,,recheck
+22293,19,h8 g7 i7 k4 g9 f10 i8,7,1965,19,,recheck
+22294,19,h8 g7 i7 l10 g9 j6 h9,7,1966,19,,recheck
+22296,19,h8 g7 i7 l9 g9 f10 i8,7,1968,19,,recheck
+22299,19,h8 g7 i7 l8 i8 j6 i9,7,1969,21,,recheck
+22303,17,h8 g7 i7 l8 i8 j8 h9,7,1969,17,,recheck
+22343,21,h8 h7 g7 k7 g8 f8 g9,7,1981,21,,recheck
+22450,25,h8 h7 g7 i9 f6 d8 e5,7,2046,27,,recheck
+22538,25,h8 h7 g7 h5 i9 j10 g9,7,3634,25,,recheck
+22546,23,h8 h7 g7 g11 i9 f6 j8,7,3637,23,,recheck
+22564,31,h8 h7 g7 g8 i6 b2 f6,7,3638,25,,recheck
+22570,31,h8 h7 g7 g8 i6 h2 f6,7,3638,31,,recheck
+22571,21,h8 h7 g7 g8 i6 i2 j6,7,3638,21,,recheck
+22574,25,h8 h7 g7 g8 i6 l2 f6,7,3638,25,,recheck
+22582,21,h8 h7 g7 g8 i6 i3 j6,7,3638,21,,recheck
+22583,21,h8 h7 g7 g8 i6 m3 j6,7,3638,21,,recheck
+22600,31,h8 h7 g7 g8 i6 c6 f6,7,3638,31,,recheck
+22607,21,h8 h7 g7 g8 i6 m7 i5,7,3638,21,,recheck
+22625,31,h8 h7 g7 g8 i6 l10 f6,7,3638,31,,recheck
+22631,31,h8 h7 g7 g8 i6 c11 f6,7,3638,31,,recheck
+22637,31,h8 h7 g7 g8 i6 c12 f6,7,3638,31,,recheck
+22638,31,h8 h7 g7 g8 i6 d12 f6,7,3638,31,,recheck
+22640,31,h8 h7 g7 g8 i6 f12 f6,7,3638,31,,recheck
+22643,31,h8 h7 g7 g8 i6 i12 f6,7,3638,31,,recheck
+22644,31,h8 h7 g7 g8 i6 j12 f6,7,3638,31,,recheck
+22645,31,h8 h7 g7 g8 i6 k12 f6,7,3638,31,,recheck
+22646,31,h8 h7 g7 g8 i6 l12 f6,7,3638,31,,recheck
+22715,25,h8 h7 g7 f9 g8 i12 i9,7,4676,23,,recheck
+22780,21,h8 h7 g7 d9 g8 f8 g9,7,6542,21,,recheck
+22939,21,h8 e5 i9 l1 h9,5,98,19,,recheck
+22941,21,h8 e5 i9 o2 h9,5,98,19,,recheck
+22956,21,h8 e5 i9 a12 i8,5,98,19,,recheck
+22958,21,h8 e5 i9 o14 h9,5,98,19,,recheck
+22959,21,h8 e5 i9 b15 i8,5,98,19,,recheck
+22961,21,h8 e5 i9 n15 i8,5,98,19,,recheck
+23058,25,h8 f5 i9 g8 g9,5,424,25,,recheck
+23475,23,h8 f6 g9 l4 i7,5,652,19,,recheck
+23797,15,h8 h6 g9 i8 h10,5,997,23,,recheck
+23927,19,h8 g7 i7 m5 g9,5,1080,19,,recheck
+23932,19,h8 g7 i7 c6 g9,5,1080,19,,recheck
+23945,19,h8 g7 i7 m8 i8,5,1080,19,,recheck
+23971,19,h8 g7 i7 c12 g9,5,1080,19,,recheck
+23972,27,h8 g7 i7 d12 j6,5,1080,23,,recheck
+23973,21,h8 g7 i7 e12 g9,5,1080,21,,recheck
+23975,25,h8 g7 i7 g12 j6,5,1080,21,,recheck
+23976,25,h8 g7 i7 i12 j6,5,1080,23,,recheck
+23978,21,h8 g7 i7 k12 g9,5,1080,21,,recheck
+23979,19,h8 g7 i7 l12 g9,5,1080,19,,recheck
+24060,19,h8 h7 g7 f3 g8,5,1977,19,,recheck
+24106,25,h8 h7 g7 c9 f6,5,1977,25,,recheck
+24114,27,h8 h7 g7 l10 f8,5,1977,27,,recheck
+24121,31,h8 h7 g7 l11 f6,5,1977,31,,recheck
+24183,25,h8 a1 g7,3,0,23,,recheck
+24197,25,h8 o1 i7,3,0,23,,recheck
+24215,29,h8 c3 g7,3,0,29,,recheck
+24219,31,h8 g3 h7,3,0,31,,recheck
+24221,31,h8 i3 h7,3,0,31,,recheck
+24225,29,h8 m3 i7,3,0,29,,recheck
+24260,31,h8 c7 g8,3,0,31,,recheck
+24263,31,h8 m7 i8,3,0,31,,recheck
+24274,31,h8 c9 g8,3,0,31,,recheck
+24277,31,h8 m9 i8,3,0,31,,recheck
+24312,29,h8 c13 g9,3,0,29,,recheck
+24316,31,h8 g13 h9,3,0,31,,recheck
+24318,31,h8 i13 h9,3,0,31,,recheck
+24322,29,h8 m13 i9,3,0,29,,recheck
+24340,25,h8 a15 g9,3,0,23,,recheck
+24354,25,h8 o15 i9,3,0,23,,recheck

@@ -1,0 +1,14 @@
+CPU: performance mask 0xffff (16/20 logical CPUs), workers on performance cores 8/8
+entries=100/1237 within=100
+entries=200/1237 within=200
+entries=300/1237 within=300
+entries=400/1237 within=400
+entries=500/1237 within=500
+entries=600/1237 within=600
+entries=700/1237 within=700
+entries=800/1237 within=800
+entries=900/1237 within=900
+entries=1000/1237 within=1000
+entries=1100/1237 within=1100
+entries=1200/1237 within=1200
+entries=1237/1237 within=1237

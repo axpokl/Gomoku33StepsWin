@@ -1,0 +1,50 @@
+parents=423946 edges=89756472 links=452540
+wl_rows=1219272 usable=129777
+eligible=1544
+CPU: performance mask 0xffff (16/20 logical CPUs), workers on performance cores 10/10
+checked=10 closed=10 expanded=10 reused=0 open=0
+checked=20 closed=20 expanded=20 reused=0 open=0
+checked=30 closed=30 expanded=30 reused=0 open=0
+checked=40 closed=32 expanded=32 reused=0 open=8
+checked=50 closed=38 expanded=38 reused=0 open=12
+checked=60 closed=46 expanded=46 reused=0 open=14
+checked=70 closed=55 expanded=55 reused=0 open=15
+checked=80 closed=64 expanded=64 reused=0 open=16
+checked=90 closed=71 expanded=71 reused=0 open=19
+checked=100 closed=79 expanded=79 reused=0 open=21
+checked=110 closed=87 expanded=87 reused=0 open=23
+checked=120 closed=93 expanded=93 reused=0 open=27
+checked=130 closed=98 expanded=98 reused=0 open=32
+checked=140 closed=104 expanded=104 reused=0 open=36
+checked=150 closed=108 expanded=108 reused=0 open=42
+checked=160 closed=114 expanded=114 reused=0 open=46
+checked=170 closed=118 expanded=118 reused=0 open=52
+checked=180 closed=126 expanded=126 reused=0 open=54
+checked=190 closed=133 expanded=133 reused=0 open=57
+checked=200 closed=140 expanded=140 reused=0 open=60
+checked=210 closed=145 expanded=145 reused=0 open=65
+checked=220 closed=150 expanded=150 reused=0 open=70
+checked=230 closed=155 expanded=155 reused=0 open=75
+checked=240 closed=163 expanded=163 reused=0 open=77
+checked=250 closed=171 expanded=171 reused=0 open=79
+checked=260 closed=179 expanded=179 reused=0 open=81
+checked=270 closed=189 expanded=189 reused=0 open=81
+checked=280 closed=198 expanded=198 reused=0 open=82
+checked=290 closed=205 expanded=205 reused=0 open=85
+checked=300 closed=214 expanded=214 reused=0 open=86
+checked=310 closed=224 expanded=224 reused=0 open=86
+checked=320 closed=233 expanded=233 reused=0 open=87
+checked=330 closed=243 expanded=243 reused=0 open=87
+checked=340 closed=253 expanded=253 reused=0 open=87
+checked=350 closed=260 expanded=260 reused=0 open=90
+checked=360 closed=267 expanded=267 reused=0 open=93
+checked=370 closed=272 expanded=272 reused=0 open=98
+checked=380 closed=277 expanded=277 reused=0 open=103
+checked=390 closed=285 expanded=285 reused=0 open=105
+checked=400 closed=292 expanded=292 reused=0 open=108
+checked=410 closed=300 expanded=300 reused=0 open=110
+checked=420 closed=306 expanded=306 reused=0 open=114
+checked=430 closed=311 expanded=311 reused=0 open=119
+checked=440 closed=313 expanded=313 reused=0 open=127
+checked=450 closed=318 expanded=318 reused=0 open=132
+checked=460 closed=321 expanded=321 reused=0 open=139

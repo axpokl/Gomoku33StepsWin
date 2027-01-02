@@ -1,0 +1,128 @@
+batches=1237 unique=1979293
+reuse_round=1 known=2528
+reuse_round=2 known=13239
+reuse_round=3 known=13243
+reuse_round=4 known=13243
+reuse_round=5 known=36714
+reuse_round=6 known=36747
+reuse_round=7 known=37640
+reuse_round=8 known=46516
+reuse_round=10 known=46517
+reuse_round=11 known=46549
+reuse_round=12 known=67457
+CPU: performance mask 0xffff (16/20 logical CPUs), workers on performance cores 15/18
+checked=500 passed=500 pending=0 sec=17.5
+checked=1000 passed=1000 pending=0 sec=19.9
+checked=1500 passed=1500 pending=0 sec=22.3
+checked=2000 passed=2000 pending=0 sec=24.7
+checked=2500 passed=2500 pending=0 sec=27.0
+checked=3000 passed=3000 pending=0 sec=27.1
+checked=3500 passed=3500 pending=0 sec=28.2
+checked=4000 passed=4000 pending=0 sec=30.6
+checked=4500 passed=4500 pending=0 sec=33.1
+checked=5000 passed=5000 pending=0 sec=35.5
+checked=5500 passed=5500 pending=0 sec=37.9
+checked=6000 passed=6000 pending=0 sec=40.0
+checked=6500 passed=6500 pending=0 sec=41.0
+checked=7000 passed=7000 pending=0 sec=43.1
+checked=7500 passed=7500 pending=0 sec=44.1
+checked=8000 passed=8000 pending=0 sec=46.2
+checked=8500 passed=8500 pending=0 sec=48.6
+checked=9000 passed=9000 pending=0 sec=50.9
+checked=9500 passed=9500 pending=0 sec=53.3
+checked=10000 passed=10000 pending=0 sec=55.7
+checked=10500 passed=10500 pending=0 sec=56.2
+checked=11000 passed=11000 pending=0 sec=57.6
+checked=11500 passed=11500 pending=0 sec=58.1
+checked=12000 passed=12000 pending=0 sec=60.0
+checked=12500 passed=12500 pending=0 sec=61.9
+checked=13000 passed=13000 pending=0 sec=64.4
+checked=13500 passed=13500 pending=0 sec=66.7
+checked=14000 passed=14000 pending=0 sec=69.2
+checked=14500 passed=14500 pending=0 sec=71.6
+checked=15000 passed=15000 pending=0 sec=74.0
+checked=15500 passed=15500 pending=0 sec=76.4
+checked=16000 passed=16000 pending=0 sec=78.9
+checked=16500 passed=16500 pending=0 sec=80.9
+checked=17000 passed=17000 pending=0 sec=82.0
+checked=17500 passed=17500 pending=0 sec=83.0
+checked=18000 passed=18000 pending=0 sec=83.0
+checked=18500 passed=18500 pending=0 sec=84.2
+checked=19000 passed=19000 pending=0 sec=86.6
+checked=19500 passed=19500 pending=0 sec=89.0
+checked=20000 passed=20000 pending=0 sec=91.4
+checked=20500 passed=20500 pending=0 sec=93.9
+checked=21000 passed=21000 pending=0 sec=95.5
+checked=21500 passed=21500 pending=0 sec=97.9
+checked=22000 passed=22000 pending=0 sec=100.3
+checked=22500 passed=22500 pending=0 sec=102.7
+checked=23000 passed=23000 pending=0 sec=104.2
+checked=23500 passed=23500 pending=0 sec=106.6
+checked=24000 passed=24000 pending=0 sec=108.0
+checked=24500 passed=24500 pending=0 sec=110.4
+checked=25000 passed=25000 pending=0 sec=112.8
+checked=25500 passed=25500 pending=0 sec=115.2
+checked=26000 passed=26000 pending=0 sec=117.3
+checked=26500 passed=26500 pending=0 sec=118.8
+checked=27000 passed=27000 pending=0 sec=119.9
+checked=27500 passed=27500 pending=0 sec=121.6
+checked=28000 passed=28000 pending=0 sec=124.0
+checked=28500 passed=28500 pending=0 sec=126.3
+checked=29000 passed=29000 pending=0 sec=129.4
+checked=29500 passed=29500 pending=0 sec=131.7
+checked=30000 passed=30000 pending=0 sec=133.4
+checked=30500 passed=30500 pending=0 sec=135.6
+checked=31000 passed=31000 pending=0 sec=137.9
+checked=31500 passed=31500 pending=0 sec=141.8
+checked=32000 passed=32000 pending=0 sec=144.3
+checked=32500 passed=32500 pending=0 sec=146.7
+checked=33000 passed=33000 pending=0 sec=149.1
+checked=33500 passed=33500 pending=0 sec=153.4
+checked=34000 passed=34000 pending=0 sec=155.5
+checked=34500 passed=34500 pending=0 sec=157.9
+checked=35000 passed=35000 pending=0 sec=160.3
+checked=35500 passed=35500 pending=0 sec=162.7
+checked=36000 passed=36000 pending=0 sec=164.1
+checked=36500 passed=36500 pending=0 sec=165.7
+checked=37000 passed=37000 pending=0 sec=165.7
+checked=37500 passed=37500 pending=0 sec=167.4
+checked=38000 passed=38000 pending=0 sec=169.9
+checked=38500 passed=38500 pending=0 sec=172.2
+checked=39000 passed=39000 pending=0 sec=174.6
+checked=39500 passed=39500 pending=0 sec=177.0
+checked=40000 passed=40000 pending=0 sec=179.4
+checked=40500 passed=40500 pending=0 sec=181.7
+checked=41000 passed=41000 pending=0 sec=183.3
+checked=41500 passed=41500 pending=0 sec=184.7
+checked=42000 passed=42000 pending=0 sec=186.2
+checked=42500 passed=42500 pending=0 sec=188.6
+checked=43000 passed=43000 pending=0 sec=191.1
+checked=43500 passed=43500 pending=0 sec=193.5
+checked=44000 passed=44000 pending=0 sec=195.9
+checked=44500 passed=44500 pending=0 sec=198.3
+checked=45000 passed=45000 pending=0 sec=200.7
+checked=45500 passed=45500 pending=0 sec=203.2
+checked=46000 passed=46000 pending=0 sec=205.6
+checked=46500 passed=46500 pending=0 sec=208.0
+checked=47000 passed=47000 pending=0 sec=210.4
+checked=47500 passed=47500 pending=0 sec=212.8
+checked=48000 passed=48000 pending=0 sec=215.2
+checked=48500 passed=48500 pending=0 sec=217.7
+checked=49000 passed=49000 pending=0 sec=219.1
+checked=49500 passed=49500 pending=0 sec=221.6
+checked=50000 passed=50000 pending=0 sec=224.1
+checked=50500 passed=50500 pending=0 sec=226.1
+checked=51000 passed=51000 pending=0 sec=227.9
+checked=51500 passed=51500 pending=0 sec=230.4
+checked=52000 passed=52000 pending=0 sec=232.8
+checked=52500 passed=52500 pending=0 sec=235.3
+checked=53000 passed=53000 pending=0 sec=236.7
+checked=53500 passed=53500 pending=0 sec=239.0
+checked=54000 passed=54000 pending=0 sec=241.3
+checked=54500 passed=54500 pending=0 sec=243.6
+checked=55000 passed=55000 pending=0 sec=245.9
+checked=55500 passed=55500 pending=0 sec=248.2
+checked=56000 passed=56000 pending=0 sec=250.4
+checked=56500 passed=56500 pending=0 sec=252.8
+checked=57000 passed=57000 pending=0 sec=254.3
+checked=57500 passed=57500 pending=0 sec=256.7

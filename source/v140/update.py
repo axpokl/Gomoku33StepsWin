@@ -1,0 +1,25 @@
+from pathlib import Path
+p=Path('source/v140/report.py')
+s=p.read_text(encoding='utf-8-sig').replace("a=read(p/'audit.csv');l=read(p/'pending.csv');cl=read(p/'classes.csv')","""f=p/'final'
+a=read(f/'audit.csv');l=read(f/'pending.csv');cl=read(f/'classes.csv')
+swap=read(f/'replacement.csv');rap=read(p/'round18_entry.csv')
+assert len(swap)==len(rap)==202 and all(0<int(r[2])<=int(r[1]) for r in rap.values())""").replace("p/'parents.csv'","f/'parents.csv'").replace("p/'root.csv'","f/'root.csv'").replace('exact.csv','exact3.csv').replace('responses.csv','responses3.csv')
+s=s.replace("if k in ce:\n  if k in x:","if k in ce and k not in swap:\n  if k in x:").replace('if not signal(k):','if not signal(k) and k not in swap:')
+s=s.replace("替代黑招 深搜节点预算 搜索深度 实战路线","替代黑招 深搜节点预算 搜索深度 原入口路线 换招后复核上界 替代路线").replace("(x[k][5] if k in x else ce[k][8] if k in ce else '').upper()","(swap[k][2] if k in swap else '').upper()").replace("v[6].upper()])","v[6].upper(),rap[k][2] if k in rap else '',swap[k][5].upper() if k in swap else ''])")
+s=s.replace("set(l)-set(ce)-set(d)","set(l)-(set(ce)-set(swap))-set(d)").replace('原入口路线\',[[k','原入口路线 替代路线\',[[k').replace("routes[k].upper()]","routes[k].upper(),swap[k][5].upper() if k in swap else '']")
+s=s.replace("sum(signal(k)>0 and k in l for k in ks),len(set(ks)&set(ce))","sum((signal(k)>0 or k in swap) and k in l for k in ks),len(set(ks)&(set(ce)-set(swap)))")
+s=s.replace('本轮按 Rapfi 已知报胜上界','本轮按原黑招 Rapfi 已知报胜上界').replace('未过入口中，已知','未过入口中，原招已知')
+s=s.replace("dist('原招出现白防反例的 447 个入口',ce,result)", """dist('原招出现白防反例的 447 个入口',ce,lambda k:('替代招'+result(k)) if k in swap else result(k))
+dist('202 个替代招的实际坐标',swap,lambda k:swap[k][2].upper())
+dist('本轮限内报胜后重新补白或复核的 1,544 个原招',e,result)
+dist('本轮补白前的首层缺口（1,544 个入口）',e,lambda k:'0' if not int(e[k][6]) else '1至5' if int(e[k][6])<=5 else '6至40' if int(e[k][6])<=40 else '41及以上')
+g={r[0]:int(r[1]) for r in rows(p/'groups.csv')}
+back=rows(p/'backtrack.csv')
+assert len(back)==8 and sum(g.values())==245
+tab('同层无解后的回退搜索','前序路线 关联入口 黑招候选 总手上界 深度 节点预算',[[r[6].upper(),g.get(r[6],'共同上层'),r[2].upper(),int(r[3]) or '未定',int(r[4]),int(r[5])] for r in sorted(back,key=lambda v:v[6])])
+doc.extend(['回退搜索目标为 21 手。共同上层与前面分组有重叠。结果仅作回退线索，未计入通过。',''])""")
+s=s.replace("未将替代招直接写入对战。","本轮 201 个入口找到替代，29 个同层全部超限。另加既有的 #24624，共复核 202 个替代招。仅通过验收的替代才计入补证，未写入对战。").replace("'parents','root','exact','responses'","'final/parents','final/root','exact3','responses3','final/replacement','groups','backtrack'")
+s=s.replace('原限内报胜上界 继承限内报胜上界','原招原限内报胜上界 原招继承限内报胜上界')
+s=s.replace("print(t,Counter","""assert len(records)==2102 and all(len(r)==len(h.split()) for r in records)
+print(t,Counter""")
+p.write_text(s,encoding='utf8')

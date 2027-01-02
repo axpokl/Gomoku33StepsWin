@@ -1,0 +1,31 @@
+parents=423946 edges=89756472 links=452540
+eligible=2703
+CPU: performance mask 0xffff (16/20 logical CPUs), workers on performance cores 9/9
+checked=100 closed=64 expanded=64 reused=0 open=36
+checked=200 closed=120 expanded=120 reused=0 open=80
+checked=300 closed=173 expanded=173 reused=0 open=127
+checked=400 closed=224 expanded=224 reused=0 open=176
+checked=500 closed=297 expanded=297 reused=0 open=203
+checked=600 closed=389 expanded=389 reused=0 open=211
+checked=700 closed=462 expanded=462 reused=0 open=238
+checked=800 closed=508 expanded=508 reused=0 open=292
+checked=900 closed=545 expanded=545 reused=0 open=355
+checked=1000 closed=611 expanded=610 reused=1 open=389
+checked=1100 closed=649 expanded=648 reused=1 open=451
+checked=1200 closed=700 expanded=695 reused=5 open=500
+checked=1300 closed=736 expanded=731 reused=5 open=564
+checked=1400 closed=756 expanded=751 reused=5 open=644
+checked=1500 closed=789 expanded=784 reused=5 open=711
+checked=1600 closed=823 expanded=818 reused=5 open=777
+checked=1700 closed=851 expanded=846 reused=5 open=849
+checked=1800 closed=883 expanded=878 reused=5 open=917
+checked=1900 closed=909 expanded=903 reused=6 open=991
+checked=2000 closed=958 expanded=951 reused=7 open=1042
+checked=2100 closed=1026 expanded=1007 reused=19 open=1074
+checked=2200 closed=1070 expanded=1050 reused=20 open=1130
+checked=2300 closed=1110 expanded=1090 reused=20 open=1190
+checked=2400 closed=1152 expanded=1132 reused=20 open=1248
+checked=2500 closed=1203 expanded=1181 reused=22 open=1297
+checked=2600 closed=1224 expanded=1195 reused=29 open=1376
+checked=2700 closed=1237 expanded=1198 reused=39 open=1463
+checked=2703 closed=1237 expanded=1198 reused=39 open=1466

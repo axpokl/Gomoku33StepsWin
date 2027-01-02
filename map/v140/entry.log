@@ -1,0 +1,5 @@
+CPU: performance mask 0xffff (16/20 logical CPUs), workers on performance cores 8/8
+entries=100/340 within=100
+entries=200/340 within=200
+entries=300/340 within=300
+entries=340/340 within=340
