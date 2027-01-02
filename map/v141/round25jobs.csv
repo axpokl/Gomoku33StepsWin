@@ -1,0 +1,4 @@
+task,deadline,path,ply,parent,found,block,reason
+22357,19,h8 h7 g7 k4 g8 i6 f8,7,1984,19,,search
+22524,19,h8 h7 g7 i6 g8 k4 f8,7,3622,19,,search
+23119,17,h8 f5 i9 h13 h10,5,424,17,,search
