@@ -1,0 +1,12 @@
+forced=g4 result=-1 nodes=1 cut=0
+after G4 black_win_points=0 fork=99
+g6 replay 212
+j9 replay 212
+k9 replay 212
+CPU: performance mask 0xffff (16/20 logical CPUs), workers on performance cores 3/3
+h8 g7 i7 h9 g9 next=j6 total=0 budget=1000000
+h8 g7 i7 h9 next=f9 total=0 budget=1000000
+h8 g7 i7 i8 next=g9 total=0 budget=1000000
+h8 g7 i7 h9 g9 next=j6 total=0 budget=10000000
+h8 g7 i7 h9 next=g9 total=0 budget=10000000
+h8 g7 i7 i8 next=g9 total=0 budget=10000000

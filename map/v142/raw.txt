@@ -1,0 +1,1230 @@
+=== - cap 225 sorted 0
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+MESSAGE mix9svq nnue: load weight from mix9svqfreestyle_bsmix.bin.lz4
+MESSAGE depth 2-5 ev 872 n 145 n/ms 145 tm 1 pv J7 J9
+MESSAGE depth 3-6 ev 932 n 283 n/ms 283 tm 1 pv J7 J9 H7 G6 G4
+MESSAGE depth 4-6 ev 932 n 423 n/ms 423 tm 1 pv J7 J9 H7 G6 G4
+MESSAGE depth 5-10 ev +M13 n 994 n/ms 331 tm 3 pv J9 G6 G4 J5 J7 J10 K9 L10
+MESSAGE depth 6-9 ev +M11 n 1226 n/ms 408 tm 3 pv J9 G6 G4 J5 J7 J10 H5
+MESSAGE depth 7-8 ev +M11 n 1494 n/ms 373 tm 4 pv J9 G6 G4 J5 J7 J10 H5
+MESSAGE depth 8-8 ev +M11 n 1807 n/ms 451 tm 4 pv J9 G6 G4 J5 J7 J10 H5
+MESSAGE depth 9-8 ev +M11 n 2188 n/ms 437 tm 5 pv J9 G6 G4 J5 J7 J10 H5
+MESSAGE depth 10-8 ev +M11 n 2667 n/ms 444 tm 6 pv J9 G6 G4 J5 J7 J10 H5
+MESSAGE depth 11-8 ev +M11 n 3285 n/ms 410 tm 8 pv J9 G6 G4 J5 J7 J10 H5
+MESSAGE depth 12-8 ev +M11 n 4085 n/ms 408 tm 10 pv J9 G6 G4 J5 J7 J10 H5
+MESSAGE depth 13-8 ev +M11 n 5088 n/ms 391 tm 13 pv J9 G6 G4 J5 J7 J10 H5
+MESSAGE depth 14-8 ev +M11 n 6383 n/ms 398 tm 16 pv J9 G6 G4 J5 J7 J10 H5
+MESSAGE depth 15-8 ev +M11 n 8074 n/ms 403 tm 20 pv J9 G6 G4 J5 J7 J10 H5
+MESSAGE depth 16-8 ev +M11 n 10K n/ms 409 tm 25 pv J9 G6 G4 J5 J7 J10 H5
+MESSAGE depth 17-8 ev +M11 n 13K n/ms 406 tm 32 pv J9 G6 G4 J5 J7 J10 H5
+MESSAGE depth 18-8 ev +M11 n 16K n/ms 416 tm 40 pv J9 G6 G4 J5 J7 J10 H5
+MESSAGE depth 19-8 ev +M11 n 21K n/ms 420 tm 50 pv J9 G6 G4 J5 J7 J10 H5
+MESSAGE depth 20-8 ev +M11 n 26K n/ms 425 tm 62 pv J9 G6 G4 J5 J7 J10 H5
+MESSAGE depth 21-8 ev +M11 n 32K n/ms 425 tm 77 pv J9 G6 G4 J5 J7 J10 H5
+MESSAGE depth 22-8 ev +M11 n 40K n/ms 426 tm 96 pv J9 G6 G4 J5 J7 J10 H5
+MESSAGE depth 23-8 ev +M11 n 50K n/ms 433 tm 117 pv J9 G6 G4 J5 J7 J10 H5
+MESSAGE depth 24-8 ev +M11 n 62K n/ms 434 tm 144 pv J9 G6 G4 J5 J7 J10 H5
+MESSAGE depth 25-8 ev +M11 n 76K n/ms 439 tm 174 pv J9 G6 G4 J5 J7 J10 H5
+MESSAGE depth 26-8 ev +M11 n 93K n/ms 440 tm 212 pv J9 G6 G4 J5 J7 J10 H5
+MESSAGE depth 27-8 ev +M11 n 111K n/ms 440 tm 254 pv J9 G6 G4 J5 J7 J10 H5
+MESSAGE depth 28-8 ev +M11 n 135K n/ms 442 tm 307 pv J9 G6 G4 J5 J7 J10 H5
+MESSAGE depth 29-8 ev +M11 n 164K n/ms 446 tm 368 pv J9 G6 G4 J5 J7 J10 H5
+9,8
+=== - cap 225 sorted 1
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+MESSAGE mix9svq nnue: load weight from mix9svqfreestyle_bsmix.bin.lz4
+MESSAGE depth 2-5 ev 872 n 145 n/ms 145 tm 0 pv J7 J9
+MESSAGE depth 3-6 ev 932 n 283 n/ms 283 tm 1 pv J7 J9 H7 G6 G4
+MESSAGE depth 4-6 ev 932 n 423 n/ms 423 tm 1 pv J7 J9 H7 G6 G4
+MESSAGE depth 5-10 ev +M13 n 994 n/ms 497 tm 2 pv J9 G6 G4 J5 J7 J10 K9 L10
+MESSAGE depth 6-9 ev +M11 n 1226 n/ms 408 tm 3 pv J9 G6 G4 J5 J7 J10 H5
+MESSAGE depth 7-8 ev +M11 n 1494 n/ms 498 tm 3 pv J9 G6 G4 J5 J7 J10 H5
+MESSAGE depth 8-8 ev +M11 n 1807 n/ms 451 tm 4 pv J9 G6 G4 J5 J7 J10 H5
+MESSAGE depth 9-8 ev +M11 n 2188 n/ms 437 tm 5 pv J9 G6 G4 J5 J7 J10 H5
+MESSAGE depth 10-8 ev +M11 n 2667 n/ms 444 tm 6 pv J9 G6 G4 J5 J7 J10 H5
+MESSAGE depth 11-8 ev +M11 n 3285 n/ms 410 tm 8 pv J9 G6 G4 J5 J7 J10 H5
+MESSAGE depth 12-8 ev +M11 n 4085 n/ms 408 tm 10 pv J9 G6 G4 J5 J7 J10 H5
+MESSAGE depth 13-8 ev +M11 n 5088 n/ms 424 tm 12 pv J9 G6 G4 J5 J7 J10 H5
+MESSAGE depth 14-8 ev +M11 n 6383 n/ms 425 tm 15 pv J9 G6 G4 J5 J7 J10 H5
+MESSAGE depth 15-8 ev +M11 n 8074 n/ms 403 tm 20 pv J9 G6 G4 J5 J7 J10 H5
+MESSAGE depth 16-8 ev +M11 n 10K n/ms 409 tm 25 pv J9 G6 G4 J5 J7 J10 H5
+MESSAGE depth 17-8 ev +M11 n 13K n/ms 420 tm 31 pv J9 G6 G4 J5 J7 J10 H5
+MESSAGE depth 18-8 ev +M11 n 16K n/ms 416 tm 40 pv J9 G6 G4 J5 J7 J10 H5
+MESSAGE depth 19-8 ev +M11 n 21K n/ms 420 tm 50 pv J9 G6 G4 J5 J7 J10 H5
+MESSAGE depth 20-8 ev +M11 n 26K n/ms 425 tm 62 pv J9 G6 G4 J5 J7 J10 H5
+MESSAGE depth 21-8 ev +M11 n 32K n/ms 425 tm 77 pv J9 G6 G4 J5 J7 J10 H5
+MESSAGE depth 22-8 ev +M11 n 40K n/ms 426 tm 96 pv J9 G6 G4 J5 J7 J10 H5
+MESSAGE depth 23-8 ev +M11 n 50K n/ms 429 tm 118 pv J9 G6 G4 J5 J7 J10 H5
+MESSAGE depth 24-8 ev +M11 n 62K n/ms 431 tm 145 pv J9 G6 G4 J5 J7 J10 H5
+MESSAGE depth 25-8 ev +M11 n 76K n/ms 434 tm 176 pv J9 G6 G4 J5 J7 J10 H5
+MESSAGE depth 26-8 ev +M11 n 93K n/ms 434 tm 215 pv J9 G6 G4 J5 J7 J10 H5
+MESSAGE depth 27-8 ev +M11 n 111K n/ms 435 tm 257 pv J9 G6 G4 J5 J7 J10 H5
+MESSAGE depth 28-8 ev +M11 n 135K n/ms 436 tm 311 pv J9 G6 G4 J5 J7 J10 H5
+MESSAGE depth 29-8 ev +M11 n 164K n/ms 442 tm 372 pv J9 G6 G4 J5 J7 J10 H5
+9,8
+=== k9 cap 225 sorted 0
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+MESSAGE mix9svq nnue: load weight from mix9svqfreestyle_bsmix.bin.lz4
+MESSAGE depth 2-6 ev -686 n 13 n/ms 13 tm 0 pv L10 J7 J9
+MESSAGE depth 3-7 ev -805 n 25 n/ms 25 tm 1 pv L10 J7 J9 H7 G6 G4
+MESSAGE depth 4-7 ev -805 n 39 n/ms 39 tm 1 pv L10 J7 J9 H7 G6 G4
+MESSAGE depth 5-11 ev -M10 n 125 n/ms 125 tm 1 pv L10 J9 G6 G4 J7
+MESSAGE depth 6-6 ev -M10 n 191 n/ms 191 tm 1 pv L10 J9 G6 G4 J7
+MESSAGE depth 7-6 ev -M10 n 280 n/ms 280 tm 1 pv L10 J9 G6 G4 J7
+MESSAGE depth 8-6 ev -M10 n 398 n/ms 199 tm 2 pv L10 J9 G6 G4 J7
+MESSAGE depth 9-6 ev -M10 n 517 n/ms 258 tm 2 pv L10 J9 G6 G4 J7
+MESSAGE depth 10-6 ev -M10 n 685 n/ms 228 tm 3 pv L10 J9 G6 G4 J7
+MESSAGE depth 11-6 ev -M10 n 904 n/ms 301 tm 3 pv L10 J9 G6 G4 J7
+MESSAGE depth 12-6 ev -M10 n 1187 n/ms 296 tm 4 pv L10 J9 G6 G4 J7
+MESSAGE depth 13-6 ev -M10 n 1523 n/ms 304 tm 5 pv L10 J9 G6 G4 J7
+MESSAGE depth 14-6 ev -M10 n 1951 n/ms 278 tm 7 pv L10 J9 G6 G4 J7
+MESSAGE depth 15-6 ev -M10 n 2526 n/ms 315 tm 8 pv L10 J9 G6 G4 J7
+MESSAGE depth 16-6 ev -M10 n 3165 n/ms 316 tm 10 pv L10 J9 G6 G4 J7
+MESSAGE depth 17-6 ev -M10 n 4018 n/ms 309 tm 13 pv L10 J9 G6 G4 J7
+MESSAGE depth 18-6 ev -M10 n 4951 n/ms 330 tm 15 pv L10 J9 G6 G4 J7
+MESSAGE depth 19-6 ev -M10 n 6103 n/ms 339 tm 18 pv L10 J9 G6 G4 J7
+MESSAGE depth 20-6 ev -M10 n 7530 n/ms 342 tm 22 pv L10 J9 G6 G4 J7
+MESSAGE depth 21-6 ev -M10 n 9149 n/ms 365 tm 25 pv L10 J9 G6 G4 J7
+MESSAGE depth 22-6 ev -M10 n 11K n/ms 370 tm 30 pv L10 J9 G6 G4 J7
+MESSAGE depth 23-6 ev -M10 n 13K n/ms 373 tm 36 pv L10 J9 G6 G4 J7
+MESSAGE depth 24-6 ev -M10 n 16K n/ms 380 tm 43 pv L10 J9 G6 G4 J7
+MESSAGE depth 25-6 ev -M10 n 20K n/ms 385 tm 52 pv L10 J9 G6 G4 J7
+MESSAGE depth 26-6 ev -M10 n 24K n/ms 388 tm 63 pv L10 J9 G6 G4 J7
+11,9
+=== k9 cap 225 sorted 1
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+MESSAGE mix9svq nnue: load weight from mix9svqfreestyle_bsmix.bin.lz4
+MESSAGE depth 2-6 ev -686 n 13 n/ms 13 tm 0 pv L10 J7 J9
+MESSAGE depth 3-7 ev -805 n 25 n/ms 25 tm 1 pv L10 J7 J9 H7 G6 G4
+MESSAGE depth 4-7 ev -805 n 39 n/ms 39 tm 1 pv L10 J7 J9 H7 G6 G4
+MESSAGE depth 5-11 ev -M10 n 125 n/ms 125 tm 1 pv L10 J9 G6 G4 J7
+MESSAGE depth 6-6 ev -M10 n 191 n/ms 191 tm 1 pv L10 J9 G6 G4 J7
+MESSAGE depth 7-6 ev -M10 n 280 n/ms 280 tm 1 pv L10 J9 G6 G4 J7
+MESSAGE depth 8-6 ev -M10 n 398 n/ms 199 tm 2 pv L10 J9 G6 G4 J7
+MESSAGE depth 9-6 ev -M10 n 517 n/ms 258 tm 2 pv L10 J9 G6 G4 J7
+MESSAGE depth 10-6 ev -M10 n 685 n/ms 228 tm 3 pv L10 J9 G6 G4 J7
+MESSAGE depth 11-6 ev -M10 n 904 n/ms 301 tm 3 pv L10 J9 G6 G4 J7
+MESSAGE depth 12-6 ev -M10 n 1187 n/ms 296 tm 4 pv L10 J9 G6 G4 J7
+MESSAGE depth 13-6 ev -M10 n 1523 n/ms 304 tm 5 pv L10 J9 G6 G4 J7
+MESSAGE depth 14-6 ev -M10 n 1951 n/ms 325 tm 6 pv L10 J9 G6 G4 J7
+MESSAGE depth 15-6 ev -M10 n 2526 n/ms 315 tm 8 pv L10 J9 G6 G4 J7
+MESSAGE depth 16-6 ev -M10 n 3165 n/ms 316 tm 10 pv L10 J9 G6 G4 J7
+MESSAGE depth 17-6 ev -M10 n 4018 n/ms 334 tm 12 pv L10 J9 G6 G4 J7
+MESSAGE depth 18-6 ev -M10 n 4951 n/ms 353 tm 14 pv L10 J9 G6 G4 J7
+MESSAGE depth 19-6 ev -M10 n 6103 n/ms 359 tm 17 pv L10 J9 G6 G4 J7
+MESSAGE depth 20-6 ev -M10 n 7530 n/ms 358 tm 21 pv L10 J9 G6 G4 J7
+MESSAGE depth 21-6 ev -M10 n 9149 n/ms 365 tm 25 pv L10 J9 G6 G4 J7
+MESSAGE depth 22-6 ev -M10 n 11K n/ms 383 tm 29 pv L10 J9 G6 G4 J7
+MESSAGE depth 23-6 ev -M10 n 13K n/ms 384 tm 35 pv L10 J9 G6 G4 J7
+MESSAGE depth 24-6 ev -M10 n 16K n/ms 389 tm 42 pv L10 J9 G6 G4 J7
+MESSAGE depth 25-6 ev -M10 n 20K n/ms 392 tm 51 pv L10 J9 G6 G4 J7
+MESSAGE depth 26-6 ev -M10 n 24K n/ms 401 tm 61 pv L10 J9 G6 G4 J7
+11,9
+=== j9 cap 225 sorted 0
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+MESSAGE mix9svq nnue: load weight from mix9svqfreestyle_bsmix.bin.lz4
+MESSAGE depth 2-5 ev -698 n 40 n/ms 40 tm 0 pv J7 H9
+MESSAGE depth 3-5 ev -935 n 54 n/ms 54 tm 0 pv J7 H9 G6 G4
+MESSAGE depth 4-5 ev -1176 n 75 n/ms 75 tm 0 pv J7 H9 G4 G6
+MESSAGE depth 5-8 ev -M10 n 146 n/ms 146 tm 1 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 6-7 ev -M10 n 185 n/ms 185 tm 1 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 7-7 ev -M10 n 240 n/ms 240 tm 1 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 8-7 ev -M10 n 298 n/ms 298 tm 1 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 9-7 ev -M10 n 389 n/ms 389 tm 1 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 10-7 ev -M10 n 497 n/ms 248 tm 2 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 11-7 ev -M10 n 618 n/ms 309 tm 2 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 12-7 ev -M10 n 772 n/ms 386 tm 2 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 13-7 ev -M10 n 967 n/ms 322 tm 3 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 14-7 ev -M10 n 1217 n/ms 405 tm 3 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 15-7 ev -M10 n 1550 n/ms 387 tm 4 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 16-7 ev -M10 n 1951 n/ms 390 tm 5 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 17-7 ev -M10 n 2359 n/ms 471 tm 5 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 18-7 ev -M10 n 2845 n/ms 474 tm 6 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 19-7 ev -M10 n 3413 n/ms 487 tm 7 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 20-7 ev -M10 n 4052 n/ms 450 tm 9 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 21-7 ev -M10 n 4836 n/ms 483 tm 10 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 22-7 ev -M10 n 5742 n/ms 522 tm 11 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 23-7 ev -M10 n 6862 n/ms 527 tm 13 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 24-7 ev -M10 n 8257 n/ms 516 tm 16 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 25-7 ev -M10 n 9964 n/ms 524 tm 19 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 26-7 ev -M10 n 11K n/ms 544 tm 22 pv G6 G4 J5 J7 J10 H5
+6,5
+=== j9 cap 225 sorted 1
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+MESSAGE mix9svq nnue: load weight from mix9svqfreestyle_bsmix.bin.lz4
+MESSAGE depth 2-5 ev -698 n 40 n/ms 40 tm 0 pv J7 H9
+MESSAGE depth 3-5 ev -935 n 54 n/ms 54 tm 0 pv J7 H9 G6 G4
+MESSAGE depth 4-5 ev -1176 n 75 n/ms 75 tm 0 pv J7 H9 G4 G6
+MESSAGE depth 5-8 ev -M10 n 146 n/ms 146 tm 1 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 6-7 ev -M10 n 185 n/ms 185 tm 1 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 7-7 ev -M10 n 240 n/ms 240 tm 1 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 8-7 ev -M10 n 298 n/ms 298 tm 1 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 9-7 ev -M10 n 389 n/ms 389 tm 1 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 10-7 ev -M10 n 497 n/ms 248 tm 2 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 11-7 ev -M10 n 618 n/ms 309 tm 2 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 12-7 ev -M10 n 772 n/ms 386 tm 2 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 13-7 ev -M10 n 967 n/ms 322 tm 3 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 14-7 ev -M10 n 1217 n/ms 405 tm 3 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 15-7 ev -M10 n 1550 n/ms 387 tm 4 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 16-7 ev -M10 n 1951 n/ms 390 tm 5 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 17-7 ev -M10 n 2359 n/ms 471 tm 5 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 18-7 ev -M10 n 2845 n/ms 474 tm 6 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 19-7 ev -M10 n 3413 n/ms 487 tm 7 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 20-7 ev -M10 n 4052 n/ms 450 tm 9 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 21-7 ev -M10 n 4836 n/ms 483 tm 10 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 22-7 ev -M10 n 5742 n/ms 478 tm 12 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 23-7 ev -M10 n 6862 n/ms 527 tm 13 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 24-7 ev -M10 n 8257 n/ms 516 tm 16 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 25-7 ev -M10 n 9964 n/ms 553 tm 18 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 26-7 ev -M10 n 11K n/ms 544 tm 22 pv G6 G4 J5 J7 J10 H5
+6,5
+=== g6 cap 225 sorted 0
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+MESSAGE mix9svq nnue: load weight from mix9svqfreestyle_bsmix.bin.lz4
+MESSAGE depth 2-3 ev -569 n 6 n/ms 6 tm 1 pv I6 K7
+MESSAGE depth 3-6 ev -678 n 20 n/ms 20 tm 1 pv I6 K7 H7
+MESSAGE depth 4-6 ev -678 n 29 n/ms 29 tm 1 pv I6 K7 H7
+MESSAGE depth 5-8 ev -956 n 103 n/ms 103 tm 1 pv I6 J7 J5 H7 H5 I5
+MESSAGE depth 6-10 ev -M10 n 344 n/ms 172 tm 2 pv I6 K9 L10 J9 J7
+MESSAGE depth 7-6 ev -M10 n 436 n/ms 218 tm 2 pv I6 K9 L10 J9 J7
+MESSAGE depth 8-6 ev -M10 n 553 n/ms 276 tm 2 pv I6 K9 L10 J9 J7
+MESSAGE depth 9-6 ev -M10 n 685 n/ms 228 tm 3 pv I6 K9 L10 J9 J7
+MESSAGE depth 10-6 ev -M10 n 886 n/ms 295 tm 3 pv I6 K9 L10 J9 J7
+MESSAGE depth 11-6 ev -M10 n 1173 n/ms 293 tm 4 pv I6 K9 L10 J9 J7
+MESSAGE depth 12-6 ev -M10 n 1537 n/ms 307 tm 5 pv I6 K9 L10 J9 J7
+MESSAGE depth 13-6 ev -M10 n 2008 n/ms 334 tm 6 pv I6 K9 L10 J9 J7
+MESSAGE depth 14-6 ev -M10 n 2595 n/ms 324 tm 8 pv I6 K9 L10 J9 J7
+MESSAGE depth 15-6 ev -M10 n 3325 n/ms 332 tm 10 pv I6 K9 L10 J9 J7
+MESSAGE depth 16-6 ev -M10 n 4289 n/ms 329 tm 13 pv I6 K9 L10 J9 J7
+MESSAGE depth 17-6 ev -M10 n 5513 n/ms 344 tm 16 pv I6 K9 L10 J9 J7
+MESSAGE depth 18-6 ev -M10 n 6943 n/ms 365 tm 19 pv I6 K9 L10 J9 J7
+MESSAGE depth 19-6 ev -M10 n 8705 n/ms 362 tm 24 pv I6 K9 L10 J9 J7
+MESSAGE depth 20-6 ev -M10 n 11K n/ms 366 tm 30 pv I6 K9 L10 J9 J7
+MESSAGE depth 21-6 ev -M10 n 13K n/ms 384 tm 36 pv I6 K9 L10 J9 J7
+MESSAGE depth 22-6 ev -M10 n 17K n/ms 390 tm 44 pv I6 K9 L10 J9 J7
+MESSAGE depth 23-6 ev -M10 n 21K n/ms 402 tm 53 pv I6 K9 L10 J9 J7
+MESSAGE depth 24-6 ev -M10 n 26K n/ms 408 tm 64 pv I6 K9 L10 J9 J7
+MESSAGE depth 25-6 ev -M10 n 32K n/ms 421 tm 76 pv I6 K9 L10 J9 J7
+MESSAGE depth 26-6 ev -M10 n 39K n/ms 429 tm 91 pv I6 K9 L10 J9 J7
+MESSAGE depth 27-6 ev -M10 n 47K n/ms 436 tm 109 pv I6 K9 L10 J9 J7
+MESSAGE depth 28-6 ev -M10 n 58K n/ms 443 tm 131 pv I6 K9 L10 J9 J7
+MESSAGE depth 29-6 ev -M10 n 70K n/ms 451 tm 157 pv I6 K9 L10 J9 J7
+MESSAGE depth 30-6 ev -M10 n 86K n/ms 457 tm 189 pv I6 K9 L10 J9 J7
+8,5
+=== g6 cap 225 sorted 1
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+MESSAGE mix9svq nnue: load weight from mix9svqfreestyle_bsmix.bin.lz4
+MESSAGE depth 2-3 ev -569 n 6 n/ms 6 tm 1 pv I6 K7
+MESSAGE depth 3-6 ev -678 n 20 n/ms 20 tm 1 pv I6 K7 H7
+MESSAGE depth 4-6 ev -678 n 29 n/ms 29 tm 1 pv I6 K7 H7
+MESSAGE depth 5-8 ev -956 n 103 n/ms 103 tm 1 pv I6 J7 J5 H7 H5 I5
+MESSAGE depth 6-10 ev -M10 n 344 n/ms 172 tm 2 pv I6 K9 L10 J9 J7
+MESSAGE depth 7-6 ev -M10 n 436 n/ms 218 tm 2 pv I6 K9 L10 J9 J7
+MESSAGE depth 8-6 ev -M10 n 553 n/ms 276 tm 2 pv I6 K9 L10 J9 J7
+MESSAGE depth 9-6 ev -M10 n 685 n/ms 228 tm 3 pv I6 K9 L10 J9 J7
+MESSAGE depth 10-6 ev -M10 n 886 n/ms 295 tm 3 pv I6 K9 L10 J9 J7
+MESSAGE depth 11-6 ev -M10 n 1173 n/ms 293 tm 4 pv I6 K9 L10 J9 J7
+MESSAGE depth 12-6 ev -M10 n 1537 n/ms 307 tm 5 pv I6 K9 L10 J9 J7
+MESSAGE depth 13-6 ev -M10 n 2008 n/ms 334 tm 6 pv I6 K9 L10 J9 J7
+MESSAGE depth 14-6 ev -M10 n 2595 n/ms 324 tm 8 pv I6 K9 L10 J9 J7
+MESSAGE depth 15-6 ev -M10 n 3325 n/ms 332 tm 10 pv I6 K9 L10 J9 J7
+MESSAGE depth 16-6 ev -M10 n 4289 n/ms 329 tm 13 pv I6 K9 L10 J9 J7
+MESSAGE depth 17-6 ev -M10 n 5513 n/ms 344 tm 16 pv I6 K9 L10 J9 J7
+MESSAGE depth 18-6 ev -M10 n 6943 n/ms 347 tm 20 pv I6 K9 L10 J9 J7
+MESSAGE depth 19-6 ev -M10 n 8705 n/ms 362 tm 24 pv I6 K9 L10 J9 J7
+MESSAGE depth 20-6 ev -M10 n 11K n/ms 366 tm 30 pv I6 K9 L10 J9 J7
+MESSAGE depth 21-6 ev -M10 n 13K n/ms 384 tm 36 pv I6 K9 L10 J9 J7
+MESSAGE depth 22-6 ev -M10 n 17K n/ms 390 tm 44 pv I6 K9 L10 J9 J7
+MESSAGE depth 23-6 ev -M10 n 21K n/ms 394 tm 54 pv I6 K9 L10 J9 J7
+MESSAGE depth 24-6 ev -M10 n 26K n/ms 408 tm 64 pv I6 K9 L10 J9 J7
+MESSAGE depth 25-6 ev -M10 n 32K n/ms 415 tm 77 pv I6 K9 L10 J9 J7
+MESSAGE depth 26-6 ev -M10 n 39K n/ms 424 tm 92 pv I6 K9 L10 J9 J7
+MESSAGE depth 27-6 ev -M10 n 47K n/ms 432 tm 110 pv I6 K9 L10 J9 J7
+MESSAGE depth 28-6 ev -M10 n 58K n/ms 440 tm 132 pv I6 K9 L10 J9 J7
+MESSAGE depth 29-6 ev -M10 n 70K n/ms 448 tm 158 pv I6 K9 L10 J9 J7
+MESSAGE depth 30-6 ev -M10 n 86K n/ms 455 tm 190 pv I6 K9 L10 J9 J7
+8,5
+=== l10 cap 225 sorted 0
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+MESSAGE mix9svq nnue: load weight from mix9svqfreestyle_bsmix.bin.lz4
+MESSAGE depth 2-6 ev -452 n 12 n/ms 12 tm 0 pv K9 J7 J9
+MESSAGE depth 3-7 ev -533 n 21 n/ms 21 tm 0 pv K9 J7 J9 H7 G6 G4
+MESSAGE depth 4-7 ev -533 n 34 n/ms 34 tm 0 pv K9 J7 J9 H7 G6 G4
+MESSAGE depth 5-11 ev -1092 n 64 n/ms 64 tm 1 pv K9 J7 J9 H7 G6 G4 H5
+MESSAGE depth 6-11 ev -1092 n 89 n/ms 89 tm 1 pv K9 J7 J9 H7 G6 G4 H5
+MESSAGE depth 7-11 ev -476 n 249 n/ms 249 tm 1 pv K9 K7 G6 G4 H7 J9 J5 J7 J10 I6
+MESSAGE depth 8-18 ev -378 n 1470 n/ms 367 tm 4 pv K9 J7 J5 K7 H7 J9 J10 I6 K6 I5 G6 G4 F5 E4
+MESSAGE depth 9-22 ev -M14 n 3277 n/ms 409 tm 8 pv K9 J7 J9 H7 G6 G4 H5 K7 L7
+MESSAGE depth 10-10 ev -M14 n 3671 n/ms 407 tm 9 pv K9 J7 J9 H7 G6 G4 H5 K7 L7
+MESSAGE depth 11-10 ev -M14 n 3950 n/ms 395 tm 10 pv K9 J7 J9 H7 G6 G4 H5 K7 L7
+MESSAGE depth 12-10 ev -M14 n 4418 n/ms 401 tm 11 pv K9 J7 J9 H7 G6 G4 H5 K7 L7
+MESSAGE depth 13-10 ev -M14 n 5117 n/ms 365 tm 14 pv K9 J7 J9 H7 G6 G4 H5 K7 L7
+MESSAGE depth 14-10 ev -M14 n 6141 n/ms 361 tm 17 pv K9 J7 J9 H7 G6 G4 H5 K7 L7
+MESSAGE depth 15-10 ev -M14 n 7492 n/ms 356 tm 21 pv K9 J7 J9 H7 G6 G4 H5 K7 L7
+MESSAGE depth 16-10 ev -M14 n 9269 n/ms 343 tm 27 pv K9 J7 J9 H7 G6 G4 H5 K7 L7
+MESSAGE depth 17-10 ev -M14 n 11K n/ms 341 tm 34 pv K9 J7 J9 H7 G6 G4 H5 K7 L7
+MESSAGE depth 18-10 ev -M14 n 14K n/ms 333 tm 44 pv K9 J7 J9 H7 G6 G4 H5 K7 L7
+MESSAGE depth 19-10 ev -M14 n 18K n/ms 334 tm 55 pv K9 J7 J9 H7 G6 G4 H5 K7 L7
+MESSAGE depth 20-10 ev -M14 n 23K n/ms 339 tm 68 pv K9 J7 J9 H7 G6 G4 H5 K7 L7
+MESSAGE depth 21-10 ev -M14 n 29K n/ms 342 tm 85 pv K9 J7 J9 H7 G6 G4 H5 K7 L7
+MESSAGE depth 22-10 ev -M14 n 36K n/ms 344 tm 106 pv K9 J7 J9 H7 G6 G4 H5 K7 L7
+MESSAGE depth 23-10 ev -M14 n 45K n/ms 348 tm 132 pv K9 J7 J9 H7 G6 G4 H5 K7 L7
+MESSAGE depth 24-10 ev -M14 n 58K n/ms 351 tm 165 pv K9 J7 J9 H7 G6 G4 H5 K7 L7
+MESSAGE depth 25-10 ev -M14 n 71K n/ms 355 tm 202 pv K9 J7 J9 H7 G6 G4 H5 K7 L7
+MESSAGE depth 26-10 ev -M14 n 87K n/ms 359 tm 244 pv K9 J7 J9 H7 G6 G4 H5 K7 L7
+10,8
+=== l10 cap 225 sorted 1
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+MESSAGE mix9svq nnue: load weight from mix9svqfreestyle_bsmix.bin.lz4
+MESSAGE depth 2-6 ev -452 n 12 n/ms 12 tm 0 pv K9 J7 J9
+MESSAGE depth 3-7 ev -533 n 21 n/ms 21 tm 1 pv K9 J7 J9 H7 G6 G4
+MESSAGE depth 4-7 ev -533 n 34 n/ms 34 tm 1 pv K9 J7 J9 H7 G6 G4
+MESSAGE depth 5-11 ev -1092 n 64 n/ms 64 tm 1 pv K9 J7 J9 H7 G6 G4 H5
+MESSAGE depth 6-11 ev -1092 n 89 n/ms 89 tm 1 pv K9 J7 J9 H7 G6 G4 H5
+MESSAGE depth 7-11 ev -476 n 249 n/ms 249 tm 1 pv K9 K7 G6 G4 H7 J9 J5 J7 J10 I6
+MESSAGE depth 8-18 ev -378 n 1470 n/ms 367 tm 4 pv K9 J7 J5 K7 H7 J9 J10 I6 K6 I5 G6 G4 F5 E4
+MESSAGE depth 9-22 ev -M14 n 3277 n/ms 409 tm 8 pv K9 J7 J9 H7 G6 G4 H5 K7 L7
+MESSAGE depth 10-10 ev -M14 n 3671 n/ms 407 tm 9 pv K9 J7 J9 H7 G6 G4 H5 K7 L7
+MESSAGE depth 11-10 ev -M14 n 3950 n/ms 395 tm 10 pv K9 J7 J9 H7 G6 G4 H5 K7 L7
+MESSAGE depth 12-10 ev -M14 n 4418 n/ms 368 tm 12 pv K9 J7 J9 H7 G6 G4 H5 K7 L7
+MESSAGE depth 13-10 ev -M14 n 5117 n/ms 365 tm 14 pv K9 J7 J9 H7 G6 G4 H5 K7 L7
+MESSAGE depth 14-10 ev -M14 n 6141 n/ms 341 tm 18 pv K9 J7 J9 H7 G6 G4 H5 K7 L7
+MESSAGE depth 15-10 ev -M14 n 7492 n/ms 340 tm 22 pv K9 J7 J9 H7 G6 G4 H5 K7 L7
+MESSAGE depth 16-10 ev -M14 n 9269 n/ms 331 tm 28 pv K9 J7 J9 H7 G6 G4 H5 K7 L7
+MESSAGE depth 17-10 ev -M14 n 11K n/ms 331 tm 35 pv K9 J7 J9 H7 G6 G4 H5 K7 L7
+MESSAGE depth 18-10 ev -M14 n 14K n/ms 326 tm 45 pv K9 J7 J9 H7 G6 G4 H5 K7 L7
+MESSAGE depth 19-10 ev -M14 n 18K n/ms 328 tm 56 pv K9 J7 J9 H7 G6 G4 H5 K7 L7
+MESSAGE depth 20-10 ev -M14 n 23K n/ms 329 tm 70 pv K9 J7 J9 H7 G6 G4 H5 K7 L7
+MESSAGE depth 21-10 ev -M14 n 29K n/ms 334 tm 87 pv K9 J7 J9 H7 G6 G4 H5 K7 L7
+MESSAGE depth 22-10 ev -M14 n 36K n/ms 338 tm 108 pv K9 J7 J9 H7 G6 G4 H5 K7 L7
+MESSAGE depth 23-10 ev -M14 n 45K n/ms 337 tm 136 pv K9 J7 J9 H7 G6 G4 H5 K7 L7
+MESSAGE depth 24-10 ev -M14 n 58K n/ms 343 tm 169 pv K9 J7 J9 H7 G6 G4 H5 K7 L7
+MESSAGE depth 25-10 ev -M14 n 71K n/ms 348 tm 206 pv K9 J7 J9 H7 G6 G4 H5 K7 L7
+MESSAGE depth 26-10 ev -M14 n 87K n/ms 352 tm 249 pv K9 J7 J9 H7 G6 G4 H5 K7 L7
+10,8
+=== - cap 23 sorted 0
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+MESSAGE mix9svq nnue: load weight from mix9svqfreestyle_bsmix.bin.lz4
+MESSAGE depth 2-5 ev 872 n 145 n/ms 145 tm 1 pv J7 J9
+MESSAGE depth 3-6 ev 932 n 283 n/ms 283 tm 1 pv J7 J9 H7 G6 G4
+MESSAGE depth 4-6 ev 932 n 423 n/ms 423 tm 1 pv J7 J9 H7 G6 G4
+MESSAGE depth 5-10 ev +M11 n 993 n/ms 331 tm 3 pv J9 G6 G4 J5 K9 L10
+MESSAGE depth 6-7 ev +M11 n 1212 n/ms 404 tm 3 pv J9 G6 G4 J5 K9 L10
+MESSAGE depth 7-7 ev +M11 n 1468 n/ms 367 tm 4 pv J9 G6 G4 J5 K9 L10
+MESSAGE depth 8-7 ev +M11 n 1758 n/ms 439 tm 4 pv J9 G6 G4 J5 K9 L10
+MESSAGE depth 9-7 ev +M11 n 2121 n/ms 424 tm 5 pv J9 G6 G4 J5 K9 L10
+MESSAGE depth 10-7 ev +M11 n 2517 n/ms 419 tm 6 pv J9 G6 G4 J5 K9 L10
+MESSAGE depth 11-7 ev +M11 n 2995 n/ms 427 tm 7 pv J9 G6 G4 J5 K9 L10
+MESSAGE depth 12-7 ev +M11 n 3639 n/ms 404 tm 9 pv J9 G6 G4 J5 K9 L10
+MESSAGE depth 13-7 ev +M11 n 4455 n/ms 405 tm 11 pv J9 G6 G4 J5 K9 L10
+MESSAGE depth 14-7 ev +M11 n 5590 n/ms 399 tm 14 pv J9 G6 G4 J5 K9 L10
+MESSAGE depth 15-7 ev +M11 n 7114 n/ms 395 tm 18 pv J9 G6 G4 J5 K9 L10
+MESSAGE depth 16-7 ev +M11 n 8866 n/ms 403 tm 22 pv J9 G6 G4 J5 K9 L10
+MESSAGE depth 17-7 ev +M11 n 11K n/ms 399 tm 28 pv J9 G6 G4 J5 K9 L10
+MESSAGE depth 18-7 ev +M11 n 14K n/ms 394 tm 36 pv J9 G6 G4 J5 K9 L10
+MESSAGE depth 19-7 ev +M11 n 17K n/ms 390 tm 46 pv J9 G6 G4 J5 K9 L10
+MESSAGE depth 20-7 ev +M11 n 22K n/ms 391 tm 57 pv J9 G6 G4 J5 K9 L10
+MESSAGE depth 21-7 ev +M11 n 27K n/ms 386 tm 72 pv J9 G6 G4 J5 K9 L10
+MESSAGE depth 22-7 ev +M11 n 35K n/ms 389 tm 90 pv J9 G6 G4 J5 K9 L10
+MESSAGE depth 23-7 ev +M11 n 44K n/ms 389 tm 113 pv J9 G6 G4 J5 K9 L10
+MESSAGE depth 24-7 ev +M11 n 55K n/ms 393 tm 140 pv J9 G6 G4 J5 K9 L10
+MESSAGE depth 25-7 ev +M11 n 68K n/ms 395 tm 173 pv J9 G6 G4 J5 K9 L10
+MESSAGE depth 26-7 ev +M11 n 84K n/ms 397 tm 213 pv J9 G6 G4 J5 K9 L10
+MESSAGE depth 27-7 ev +M11 n 104K n/ms 402 tm 259 pv J9 G6 G4 J5 K9 L10
+MESSAGE depth 28-7 ev +M11 n 128K n/ms 407 tm 315 pv J9 G6 G4 J5 K9 L10
+MESSAGE depth 29-7 ev +M11 n 157K n/ms 414 tm 381 pv J9 G6 G4 J5 K9 L10
+9,8
+=== - cap 23 sorted 1
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+MESSAGE mix9svq nnue: load weight from mix9svqfreestyle_bsmix.bin.lz4
+MESSAGE depth 2-5 ev 872 n 145 n/ms 145 tm 1 pv J7 J9
+MESSAGE depth 3-6 ev 932 n 283 n/ms 283 tm 1 pv J7 J9 H7 G6 G4
+MESSAGE depth 4-6 ev 932 n 423 n/ms 423 tm 1 pv J7 J9 H7 G6 G4
+MESSAGE depth 5-10 ev +M11 n 993 n/ms 331 tm 3 pv J9 G6 G4 J5 K9 L10
+MESSAGE depth 6-7 ev +M11 n 1212 n/ms 404 tm 3 pv J9 G6 G4 J5 K9 L10
+MESSAGE depth 7-7 ev +M11 n 1468 n/ms 367 tm 4 pv J9 G6 G4 J5 K9 L10
+MESSAGE depth 8-7 ev +M11 n 1758 n/ms 439 tm 4 pv J9 G6 G4 J5 K9 L10
+MESSAGE depth 9-7 ev +M11 n 2121 n/ms 424 tm 5 pv J9 G6 G4 J5 K9 L10
+MESSAGE depth 10-7 ev +M11 n 2517 n/ms 419 tm 6 pv J9 G6 G4 J5 K9 L10
+MESSAGE depth 11-7 ev +M11 n 2995 n/ms 427 tm 7 pv J9 G6 G4 J5 K9 L10
+MESSAGE depth 12-7 ev +M11 n 3639 n/ms 404 tm 9 pv J9 G6 G4 J5 K9 L10
+MESSAGE depth 13-7 ev +M11 n 4455 n/ms 405 tm 11 pv J9 G6 G4 J5 K9 L10
+MESSAGE depth 14-7 ev +M11 n 5590 n/ms 399 tm 14 pv J9 G6 G4 J5 K9 L10
+MESSAGE depth 15-7 ev +M11 n 7114 n/ms 395 tm 18 pv J9 G6 G4 J5 K9 L10
+MESSAGE depth 16-7 ev +M11 n 8866 n/ms 403 tm 22 pv J9 G6 G4 J5 K9 L10
+MESSAGE depth 17-7 ev +M11 n 11K n/ms 399 tm 28 pv J9 G6 G4 J5 K9 L10
+MESSAGE depth 18-7 ev +M11 n 14K n/ms 394 tm 36 pv J9 G6 G4 J5 K9 L10
+MESSAGE depth 19-7 ev +M11 n 17K n/ms 390 tm 46 pv J9 G6 G4 J5 K9 L10
+MESSAGE depth 20-7 ev +M11 n 22K n/ms 391 tm 57 pv J9 G6 G4 J5 K9 L10
+MESSAGE depth 21-7 ev +M11 n 27K n/ms 391 tm 71 pv J9 G6 G4 J5 K9 L10
+MESSAGE depth 22-7 ev +M11 n 35K n/ms 393 tm 89 pv J9 G6 G4 J5 K9 L10
+MESSAGE depth 23-7 ev +M11 n 44K n/ms 393 tm 112 pv J9 G6 G4 J5 K9 L10
+MESSAGE depth 24-7 ev +M11 n 55K n/ms 395 tm 139 pv J9 G6 G4 J5 K9 L10
+MESSAGE depth 25-7 ev +M11 n 68K n/ms 399 tm 171 pv J9 G6 G4 J5 K9 L10
+MESSAGE depth 26-7 ev +M11 n 84K n/ms 403 tm 210 pv J9 G6 G4 J5 K9 L10
+MESSAGE depth 27-7 ev +M11 n 104K n/ms 406 tm 256 pv J9 G6 G4 J5 K9 L10
+MESSAGE depth 28-7 ev +M11 n 128K n/ms 411 tm 312 pv J9 G6 G4 J5 K9 L10
+MESSAGE depth 29-7 ev +M11 n 157K n/ms 418 tm 377 pv J9 G6 G4 J5 K9 L10
+9,8
+=== k9 cap 23 sorted 0
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+MESSAGE mix9svq nnue: load weight from mix9svqfreestyle_bsmix.bin.lz4
+MESSAGE depth 2-6 ev -686 n 13 n/ms 13 tm 1 pv L10 J7 J9
+MESSAGE depth 3-7 ev -805 n 25 n/ms 25 tm 1 pv L10 J7 J9 H7 G6 G4
+MESSAGE depth 4-7 ev -805 n 39 n/ms 39 tm 1 pv L10 J7 J9 H7 G6 G4
+MESSAGE depth 5-11 ev -M10 n 125 n/ms 125 tm 1 pv L10 J9 G6 G4 J7
+MESSAGE depth 6-6 ev -M10 n 191 n/ms 191 tm 1 pv L10 J9 G6 G4 J7
+MESSAGE depth 7-6 ev -M10 n 280 n/ms 140 tm 2 pv L10 J9 G6 G4 J7
+MESSAGE depth 8-6 ev -M10 n 398 n/ms 199 tm 2 pv L10 J9 G6 G4 J7
+MESSAGE depth 9-6 ev -M10 n 517 n/ms 172 tm 3 pv L10 J9 G6 G4 J7
+MESSAGE depth 10-6 ev -M10 n 688 n/ms 229 tm 3 pv L10 J9 G6 G4 J7
+MESSAGE depth 11-6 ev -M10 n 911 n/ms 227 tm 4 pv L10 J9 G6 G4 J7
+MESSAGE depth 12-6 ev -M10 n 1216 n/ms 243 tm 5 pv L10 J9 G6 G4 J7
+MESSAGE depth 13-6 ev -M10 n 1545 n/ms 257 tm 6 pv L10 J9 G6 G4 J7
+MESSAGE depth 14-6 ev -M10 n 1978 n/ms 282 tm 7 pv L10 J9 G6 G4 J7
+MESSAGE depth 15-6 ev -M10 n 2551 n/ms 283 tm 9 pv L10 J9 G6 G4 J7
+MESSAGE depth 16-6 ev -M10 n 3189 n/ms 289 tm 11 pv L10 J9 G6 G4 J7
+MESSAGE depth 17-6 ev -M10 n 4040 n/ms 310 tm 13 pv L10 J9 G6 G4 J7
+MESSAGE depth 18-6 ev -M10 n 4999 n/ms 312 tm 16 pv L10 J9 G6 G4 J7
+MESSAGE depth 19-6 ev -M10 n 6189 n/ms 325 tm 19 pv L10 J9 G6 G4 J7
+MESSAGE depth 20-6 ev -M10 n 7703 n/ms 320 tm 24 pv L10 J9 G6 G4 J7
+MESSAGE depth 21-6 ev -M10 n 9370 n/ms 334 tm 28 pv L10 J9 G6 G4 J7
+MESSAGE depth 22-6 ev -M10 n 11K n/ms 344 tm 33 pv L10 J9 G6 G4 J7
+MESSAGE depth 23-6 ev -M10 n 13K n/ms 354 tm 39 pv L10 J9 G6 G4 J7
+MESSAGE depth 24-6 ev -M10 n 16K n/ms 359 tm 47 pv L10 J9 G6 G4 J7
+MESSAGE depth 25-6 ev -M10 n 20K n/ms 364 tm 57 pv L10 J9 G6 G4 J7
+MESSAGE depth 26-6 ev -M10 n 25K n/ms 373 tm 68 pv L10 J9 G6 G4 J7
+11,9
+=== k9 cap 23 sorted 1
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+MESSAGE mix9svq nnue: load weight from mix9svqfreestyle_bsmix.bin.lz4
+MESSAGE depth 2-6 ev -686 n 13 n/ms 13 tm 1 pv L10 J7 J9
+MESSAGE depth 3-7 ev -805 n 25 n/ms 25 tm 1 pv L10 J7 J9 H7 G6 G4
+MESSAGE depth 4-7 ev -805 n 39 n/ms 39 tm 1 pv L10 J7 J9 H7 G6 G4
+MESSAGE depth 5-11 ev -M10 n 125 n/ms 125 tm 1 pv L10 J9 G6 G4 J7
+MESSAGE depth 6-6 ev -M10 n 191 n/ms 95 tm 2 pv L10 J9 G6 G4 J7
+MESSAGE depth 7-6 ev -M10 n 280 n/ms 140 tm 2 pv L10 J9 G6 G4 J7
+MESSAGE depth 8-6 ev -M10 n 398 n/ms 199 tm 2 pv L10 J9 G6 G4 J7
+MESSAGE depth 9-6 ev -M10 n 517 n/ms 172 tm 3 pv L10 J9 G6 G4 J7
+MESSAGE depth 10-6 ev -M10 n 688 n/ms 229 tm 3 pv L10 J9 G6 G4 J7
+MESSAGE depth 11-6 ev -M10 n 911 n/ms 227 tm 4 pv L10 J9 G6 G4 J7
+MESSAGE depth 12-6 ev -M10 n 1216 n/ms 243 tm 5 pv L10 J9 G6 G4 J7
+MESSAGE depth 13-6 ev -M10 n 1545 n/ms 257 tm 6 pv L10 J9 G6 G4 J7
+MESSAGE depth 14-6 ev -M10 n 1978 n/ms 282 tm 7 pv L10 J9 G6 G4 J7
+MESSAGE depth 15-6 ev -M10 n 2551 n/ms 283 tm 9 pv L10 J9 G6 G4 J7
+MESSAGE depth 16-6 ev -M10 n 3189 n/ms 289 tm 11 pv L10 J9 G6 G4 J7
+MESSAGE depth 17-6 ev -M10 n 4040 n/ms 310 tm 13 pv L10 J9 G6 G4 J7
+MESSAGE depth 18-6 ev -M10 n 4999 n/ms 312 tm 16 pv L10 J9 G6 G4 J7
+MESSAGE depth 19-6 ev -M10 n 6189 n/ms 325 tm 19 pv L10 J9 G6 G4 J7
+MESSAGE depth 20-6 ev -M10 n 7703 n/ms 320 tm 24 pv L10 J9 G6 G4 J7
+MESSAGE depth 21-6 ev -M10 n 9370 n/ms 334 tm 28 pv L10 J9 G6 G4 J7
+MESSAGE depth 22-6 ev -M10 n 11K n/ms 344 tm 33 pv L10 J9 G6 G4 J7
+MESSAGE depth 23-6 ev -M10 n 13K n/ms 354 tm 39 pv L10 J9 G6 G4 J7
+MESSAGE depth 24-6 ev -M10 n 16K n/ms 359 tm 47 pv L10 J9 G6 G4 J7
+MESSAGE depth 25-6 ev -M10 n 20K n/ms 364 tm 57 pv L10 J9 G6 G4 J7
+MESSAGE depth 26-6 ev -M10 n 25K n/ms 373 tm 68 pv L10 J9 G6 G4 J7
+11,9
+=== j9 cap 23 sorted 0
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+MESSAGE mix9svq nnue: load weight from mix9svqfreestyle_bsmix.bin.lz4
+MESSAGE depth 2-8 ev -300 n 33 n/ms 33 tm 0 pv G6 G4 J5 J7 J10
+MESSAGE depth 3-8 ev 0 n 48 n/ms 48 tm 0 pv G6 G4 J5 J7 J10 K9 L10
+MESSAGE depth 4-8 ev 0 n 62 n/ms 62 tm 1 pv G6 G4 J5 J7 J10 K9 L10
+MESSAGE depth 5-8 ev 0 n 76 n/ms 76 tm 1 pv G6 G4 J5 J7 J10 K9 L10
+MESSAGE depth 6-8 ev 0 n 92 n/ms 92 tm 1 pv G6 G4 J5 J7 J10 K9 L10
+MESSAGE depth 7-10 ev -M10 n 250 n/ms 250 tm 1 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 8-7 ev -M10 n 318 n/ms 318 tm 1 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 9-7 ev -M10 n 402 n/ms 402 tm 1 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 10-7 ev -M10 n 509 n/ms 254 tm 2 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 11-7 ev -M10 n 630 n/ms 315 tm 2 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 12-7 ev -M10 n 791 n/ms 395 tm 2 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 13-7 ev -M10 n 991 n/ms 330 tm 3 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 14-7 ev -M10 n 1239 n/ms 413 tm 3 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 15-7 ev -M10 n 1572 n/ms 393 tm 4 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 16-7 ev -M10 n 1974 n/ms 394 tm 5 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 17-7 ev -M10 n 2395 n/ms 399 tm 6 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 18-7 ev -M10 n 2883 n/ms 411 tm 7 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 19-7 ev -M10 n 3459 n/ms 432 tm 8 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 20-7 ev -M10 n 4107 n/ms 456 tm 9 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 21-7 ev -M10 n 4900 n/ms 445 tm 11 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 22-7 ev -M10 n 5807 n/ms 483 tm 12 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 23-7 ev -M10 n 6930 n/ms 495 tm 14 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 24-7 ev -M10 n 8338 n/ms 490 tm 17 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 25-7 ev -M10 n 10K n/ms 503 tm 20 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 26-7 ev -M10 n 12K n/ms 526 tm 23 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 27-7 ev -M10 n 14K n/ms 538 tm 27 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 28-7 ev -M10 n 17K n/ms 561 tm 31 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 29-7 ev -M10 n 20K n/ms 559 tm 37 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 30-7 ev -M10 n 24K n/ms 571 tm 43 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 31-7 ev -M10 n 29K n/ms 593 tm 49 pv G6 G4 J5 J7 J10 H5
+6,5
+=== j9 cap 23 sorted 1
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+MESSAGE mix9svq nnue: load weight from mix9svqfreestyle_bsmix.bin.lz4
+MESSAGE depth 2-8 ev -300 n 33 n/ms 33 tm 1 pv G6 G4 J5 J7 J10
+MESSAGE depth 3-8 ev 0 n 48 n/ms 48 tm 1 pv G6 G4 J5 J7 J10 K9 L10
+MESSAGE depth 4-8 ev 0 n 62 n/ms 62 tm 1 pv G6 G4 J5 J7 J10 K9 L10
+MESSAGE depth 5-8 ev 0 n 76 n/ms 76 tm 1 pv G6 G4 J5 J7 J10 K9 L10
+MESSAGE depth 6-8 ev 0 n 92 n/ms 92 tm 1 pv G6 G4 J5 J7 J10 K9 L10
+MESSAGE depth 7-10 ev -M10 n 250 n/ms 250 tm 1 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 8-7 ev -M10 n 318 n/ms 159 tm 2 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 9-7 ev -M10 n 402 n/ms 201 tm 2 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 10-7 ev -M10 n 509 n/ms 254 tm 2 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 11-7 ev -M10 n 630 n/ms 315 tm 2 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 12-7 ev -M10 n 791 n/ms 263 tm 3 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 13-7 ev -M10 n 991 n/ms 330 tm 3 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 14-7 ev -M10 n 1239 n/ms 309 tm 4 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 15-7 ev -M10 n 1572 n/ms 314 tm 5 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 16-7 ev -M10 n 1974 n/ms 394 tm 5 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 17-7 ev -M10 n 2395 n/ms 399 tm 6 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 18-7 ev -M10 n 2883 n/ms 411 tm 7 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 19-7 ev -M10 n 3459 n/ms 432 tm 8 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 20-7 ev -M10 n 4107 n/ms 456 tm 9 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 21-7 ev -M10 n 4900 n/ms 445 tm 11 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 22-7 ev -M10 n 5807 n/ms 483 tm 12 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 23-7 ev -M10 n 6930 n/ms 495 tm 14 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 24-7 ev -M10 n 8338 n/ms 490 tm 17 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 25-7 ev -M10 n 10K n/ms 503 tm 20 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 26-7 ev -M10 n 12K n/ms 526 tm 23 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 27-7 ev -M10 n 14K n/ms 538 tm 27 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 28-7 ev -M10 n 17K n/ms 561 tm 31 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 29-7 ev -M10 n 20K n/ms 575 tm 36 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 30-7 ev -M10 n 24K n/ms 584 tm 42 pv G6 G4 J5 J7 J10 H5
+MESSAGE depth 31-7 ev -M10 n 29K n/ms 593 tm 49 pv G6 G4 J5 J7 J10 H5
+6,5
+=== g6 cap 23 sorted 0
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+MESSAGE mix9svq nnue: load weight from mix9svqfreestyle_bsmix.bin.lz4
+MESSAGE depth 2-3 ev -569 n 6 n/ms 6 tm 1 pv I6 K7
+MESSAGE depth 3-6 ev -678 n 20 n/ms 20 tm 1 pv I6 K7 H7
+MESSAGE depth 4-6 ev -678 n 29 n/ms 29 tm 1 pv I6 K7 H7
+MESSAGE depth 5-8 ev -956 n 97 n/ms 97 tm 1 pv I6 J7 J5 H7 H5 I5
+MESSAGE depth 6-10 ev -M10 n 237 n/ms 118 tm 2 pv I6 K9 L10 J9 J7
+MESSAGE depth 7-6 ev -M10 n 312 n/ms 156 tm 2 pv I6 K9 L10 J9 J7
+MESSAGE depth 8-6 ev -M10 n 405 n/ms 202 tm 2 pv I6 K9 L10 J9 J7
+MESSAGE depth 9-6 ev -M10 n 532 n/ms 266 tm 2 pv I6 K9 L10 J9 J7
+MESSAGE depth 10-6 ev -M10 n 717 n/ms 239 tm 3 pv I6 K9 L10 J9 J7
+MESSAGE depth 11-6 ev -M10 n 990 n/ms 247 tm 4 pv I6 K9 L10 J9 J7
+MESSAGE depth 12-6 ev -M10 n 1329 n/ms 265 tm 5 pv I6 K9 L10 J9 J7
+MESSAGE depth 13-6 ev -M10 n 1765 n/ms 294 tm 6 pv I6 K9 L10 J9 J7
+MESSAGE depth 14-6 ev -M10 n 2320 n/ms 290 tm 8 pv I6 K9 L10 J9 J7
+MESSAGE depth 15-6 ev -M10 n 2994 n/ms 332 tm 9 pv I6 K9 L10 J9 J7
+MESSAGE depth 16-6 ev -M10 n 3891 n/ms 324 tm 12 pv I6 K9 L10 J9 J7
+MESSAGE depth 17-6 ev -M10 n 5006 n/ms 333 tm 15 pv I6 K9 L10 J9 J7
+MESSAGE depth 18-6 ev -M10 n 6293 n/ms 349 tm 18 pv I6 K9 L10 J9 J7
+MESSAGE depth 19-6 ev -M10 n 7916 n/ms 359 tm 22 pv I6 K9 L10 J9 J7
+MESSAGE depth 20-6 ev -M10 n 10K n/ms 372 tm 27 pv I6 K9 L10 J9 J7
+MESSAGE depth 21-6 ev -M10 n 12K n/ms 373 tm 34 pv I6 K9 L10 J9 J7
+MESSAGE depth 22-6 ev -M10 n 15K n/ms 385 tm 41 pv I6 K9 L10 J9 J7
+MESSAGE depth 23-6 ev -M10 n 19K n/ms 393 tm 50 pv I6 K9 L10 J9 J7
+MESSAGE depth 24-6 ev -M10 n 24K n/ms 404 tm 60 pv I6 K9 L10 J9 J7
+MESSAGE depth 25-6 ev -M10 n 29K n/ms 415 tm 72 pv I6 K9 L10 J9 J7
+MESSAGE depth 26-6 ev -M10 n 36K n/ms 422 tm 87 pv I6 K9 L10 J9 J7
+MESSAGE depth 27-6 ev -M10 n 45K n/ms 432 tm 104 pv I6 K9 L10 J9 J7
+MESSAGE depth 28-6 ev -M10 n 55K n/ms 438 tm 126 pv I6 K9 L10 J9 J7
+MESSAGE depth 29-6 ev -M10 n 67K n/ms 448 tm 151 pv I6 K9 L10 J9 J7
+MESSAGE depth 30-6 ev -M10 n 83K n/ms 456 tm 183 pv I6 K9 L10 J9 J7
+8,5
+=== g6 cap 23 sorted 1
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+MESSAGE mix9svq nnue: load weight from mix9svqfreestyle_bsmix.bin.lz4
+MESSAGE depth 2-3 ev -569 n 6 n/ms 6 tm 0 pv I6 K7
+MESSAGE depth 3-6 ev -678 n 20 n/ms 20 tm 1 pv I6 K7 H7
+MESSAGE depth 4-6 ev -678 n 29 n/ms 29 tm 1 pv I6 K7 H7
+MESSAGE depth 5-8 ev -956 n 97 n/ms 97 tm 1 pv I6 J7 J5 H7 H5 I5
+MESSAGE depth 6-10 ev -M10 n 237 n/ms 237 tm 1 pv I6 K9 L10 J9 J7
+MESSAGE depth 7-6 ev -M10 n 312 n/ms 312 tm 1 pv I6 K9 L10 J9 J7
+MESSAGE depth 8-6 ev -M10 n 405 n/ms 202 tm 2 pv I6 K9 L10 J9 J7
+MESSAGE depth 9-6 ev -M10 n 532 n/ms 266 tm 2 pv I6 K9 L10 J9 J7
+MESSAGE depth 10-6 ev -M10 n 717 n/ms 239 tm 3 pv I6 K9 L10 J9 J7
+MESSAGE depth 11-6 ev -M10 n 990 n/ms 330 tm 3 pv I6 K9 L10 J9 J7
+MESSAGE depth 12-6 ev -M10 n 1329 n/ms 332 tm 4 pv I6 K9 L10 J9 J7
+MESSAGE depth 13-6 ev -M10 n 1765 n/ms 294 tm 6 pv I6 K9 L10 J9 J7
+MESSAGE depth 14-6 ev -M10 n 2320 n/ms 331 tm 7 pv I6 K9 L10 J9 J7
+MESSAGE depth 15-6 ev -M10 n 2994 n/ms 332 tm 9 pv I6 K9 L10 J9 J7
+MESSAGE depth 16-6 ev -M10 n 3891 n/ms 353 tm 11 pv I6 K9 L10 J9 J7
+MESSAGE depth 17-6 ev -M10 n 5006 n/ms 357 tm 14 pv I6 K9 L10 J9 J7
+MESSAGE depth 18-6 ev -M10 n 6293 n/ms 370 tm 17 pv I6 K9 L10 J9 J7
+MESSAGE depth 19-6 ev -M10 n 7916 n/ms 376 tm 21 pv I6 K9 L10 J9 J7
+MESSAGE depth 20-6 ev -M10 n 10K n/ms 372 tm 27 pv I6 K9 L10 J9 J7
+MESSAGE depth 21-6 ev -M10 n 12K n/ms 384 tm 33 pv I6 K9 L10 J9 J7
+MESSAGE depth 22-6 ev -M10 n 15K n/ms 395 tm 40 pv I6 K9 L10 J9 J7
+MESSAGE depth 23-6 ev -M10 n 19K n/ms 401 tm 49 pv I6 K9 L10 J9 J7
+MESSAGE depth 24-6 ev -M10 n 24K n/ms 411 tm 59 pv I6 K9 L10 J9 J7
+MESSAGE depth 25-6 ev -M10 n 29K n/ms 421 tm 71 pv I6 K9 L10 J9 J7
+MESSAGE depth 26-6 ev -M10 n 36K n/ms 427 tm 86 pv I6 K9 L10 J9 J7
+MESSAGE depth 27-6 ev -M10 n 45K n/ms 436 tm 103 pv I6 K9 L10 J9 J7
+MESSAGE depth 28-6 ev -M10 n 55K n/ms 441 tm 125 pv I6 K9 L10 J9 J7
+MESSAGE depth 29-6 ev -M10 n 67K n/ms 451 tm 150 pv I6 K9 L10 J9 J7
+MESSAGE depth 30-6 ev -M10 n 83K n/ms 458 tm 181 pv I6 K9 L10 J9 J7
+8,5
+=== l10 cap 23 sorted 0
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+MESSAGE mix9svq nnue: load weight from mix9svqfreestyle_bsmix.bin.lz4
+MESSAGE depth 2-6 ev -452 n 12 n/ms 12 tm 0 pv K9 J7 J9
+MESSAGE depth 3-7 ev -533 n 21 n/ms 21 tm 0 pv K9 J7 J9 H7 G6 G4
+MESSAGE depth 4-7 ev -533 n 34 n/ms 34 tm 0 pv K9 J7 J9 H7 G6 G4
+MESSAGE depth 5-11 ev -1092 n 64 n/ms 64 tm 0 pv K9 J7 J9 H7 G6 G4 H5
+MESSAGE depth 6-11 ev -1092 n 89 n/ms 89 tm 0 pv K9 J7 J9 H7 G6 G4 H5
+MESSAGE depth 7-11 ev -440 n 579 n/ms 289 tm 2 pv K9 G6 I6 J7 J5 H7 H5 I5
+MESSAGE depth 8-11 ev 0 n 2246 n/ms 320 tm 7 pv K9 J7 G6 G4 J9 H7 H5 K7 L7
+MESSAGE depth 9-10 ev 0 n 2280 n/ms 285 tm 8 pv K9 J7 G6 G4 J9 H7 H5 K7 L7
+MESSAGE depth 10-11 ev -93 n 2538 n/ms 317 tm 8 pv K9 G6 I6 H10 H7 J5 J7 K7 I9
+MESSAGE depth 11-11 ev 0 n 6412 n/ms 305 tm 21 pv K9 G6 I6 H10 H7 J5 J7 K7 I9 L8
+MESSAGE depth 12-11 ev 0 n 6626 n/ms 301 tm 22 pv K9 G6 I6 H10 H7 J5 J7 K7 I9 L8
+MESSAGE depth 13-11 ev 0 n 7137 n/ms 297 tm 24 pv K9 G6 I6 H10 H7 J5 J7 K7 I9 L8
+MESSAGE depth 14-11 ev 0 n 8081 n/ms 299 tm 27 pv K9 G6 I6 H10 H7 J5 J7 K7 I9 L8
+MESSAGE depth 15-11 ev 0 n 9081 n/ms 302 tm 30 pv K9 G6 I6 H10 H7 J5 J7 K7 I9 L8
+MESSAGE depth 16-11 ev 0 n 10K n/ms 303 tm 34 pv K9 G6 I6 H10 H7 J5 J7 K7 I9 L8
+MESSAGE depth 17-11 ev 0 n 12K n/ms 309 tm 39 pv K9 G6 I6 H10 H7 J5 J7 K7 I9 L8
+MESSAGE depth 18-11 ev 0 n 14K n/ms 311 tm 46 pv K9 G6 I6 H10 H7 J5 J7 K7 I9 L8
+MESSAGE depth 19-11 ev 0 n 16K n/ms 316 tm 53 pv K9 G6 I6 H10 H7 J5 J7 K7 I9 L8
+MESSAGE depth 20-11 ev 0 n 19K n/ms 329 tm 60 pv K9 G6 I6 H10 H7 J5 J7 K7 I9 L8
+MESSAGE depth 21-11 ev 0 n 22K n/ms 335 tm 68 pv K9 G6 I6 H10 H7 J5 J7 K7 I9 L8
+MESSAGE depth 22-11 ev 0 n 27K n/ms 338 tm 80 pv K9 G6 I6 H10 H7 J5 J7 K7 I9 L8
+MESSAGE depth 23-11 ev 0 n 31K n/ms 342 tm 92 pv K9 G6 I6 H10 H7 J5 J7 K7 I9 L8
+MESSAGE depth 24-11 ev 0 n 36K n/ms 344 tm 107 pv K9 G6 I6 H10 H7 J5 J7 K7 I9 L8
+MESSAGE depth 25-11 ev 0 n 42K n/ms 347 tm 122 pv K9 G6 I6 H10 H7 J5 J7 K7 I9 L8
+MESSAGE depth 26-11 ev 0 n 50K n/ms 352 tm 143 pv K9 G6 I6 H10 H7 J5 J7 K7 I9 L8
+10,8
+=== l10 cap 23 sorted 1
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+MESSAGE mix9svq nnue: load weight from mix9svqfreestyle_bsmix.bin.lz4
+MESSAGE depth 2-6 ev -452 n 12 n/ms 12 tm 1 pv K9 J7 J9
+MESSAGE depth 3-7 ev -533 n 21 n/ms 21 tm 1 pv K9 J7 J9 H7 G6 G4
+MESSAGE depth 4-7 ev -533 n 34 n/ms 34 tm 1 pv K9 J7 J9 H7 G6 G4
+MESSAGE depth 5-11 ev -1092 n 64 n/ms 64 tm 1 pv K9 J7 J9 H7 G6 G4 H5
+MESSAGE depth 6-11 ev -1092 n 89 n/ms 89 tm 1 pv K9 J7 J9 H7 G6 G4 H5
+MESSAGE depth 7-11 ev -440 n 579 n/ms 193 tm 3 pv K9 G6 I6 J7 J5 H7 H5 I5
+MESSAGE depth 8-11 ev 0 n 2246 n/ms 280 tm 8 pv K9 J7 G6 G4 J9 H7 H5 K7 L7
+MESSAGE depth 9-10 ev 0 n 2280 n/ms 285 tm 8 pv K9 J7 G6 G4 J9 H7 H5 K7 L7
+MESSAGE depth 10-11 ev -93 n 2538 n/ms 282 tm 9 pv K9 G6 I6 H10 H7 J5 J7 K7 I9
+MESSAGE depth 11-11 ev 0 n 6412 n/ms 291 tm 22 pv K9 G6 I6 H10 H7 J5 J7 K7 I9 L8
+MESSAGE depth 12-11 ev 0 n 6626 n/ms 288 tm 23 pv K9 G6 I6 H10 H7 J5 J7 K7 I9 L8
+MESSAGE depth 13-11 ev 0 n 7137 n/ms 297 tm 24 pv K9 G6 I6 H10 H7 J5 J7 K7 I9 L8
+MESSAGE depth 14-11 ev 0 n 8081 n/ms 288 tm 28 pv K9 G6 I6 H10 H7 J5 J7 K7 I9 L8
+MESSAGE depth 15-11 ev 0 n 9081 n/ms 292 tm 31 pv K9 G6 I6 H10 H7 J5 J7 K7 I9 L8
+MESSAGE depth 16-11 ev 0 n 10K n/ms 303 tm 34 pv K9 G6 I6 H10 H7 J5 J7 K7 I9 L8
+MESSAGE depth 17-11 ev 0 n 12K n/ms 301 tm 40 pv K9 G6 I6 H10 H7 J5 J7 K7 I9 L8
+MESSAGE depth 18-11 ev 0 n 14K n/ms 311 tm 46 pv K9 G6 I6 H10 H7 J5 J7 K7 I9 L8
+MESSAGE depth 19-11 ev 0 n 16K n/ms 316 tm 53 pv K9 G6 I6 H10 H7 J5 J7 K7 I9 L8
+MESSAGE depth 20-11 ev 0 n 19K n/ms 324 tm 61 pv K9 G6 I6 H10 H7 J5 J7 K7 I9 L8
+MESSAGE depth 21-11 ev 0 n 22K n/ms 330 tm 69 pv K9 G6 I6 H10 H7 J5 J7 K7 I9 L8
+MESSAGE depth 22-11 ev 0 n 27K n/ms 338 tm 80 pv K9 G6 I6 H10 H7 J5 J7 K7 I9 L8
+MESSAGE depth 23-11 ev 0 n 31K n/ms 342 tm 92 pv K9 G6 I6 H10 H7 J5 J7 K7 I9 L8
+MESSAGE depth 24-11 ev 0 n 36K n/ms 344 tm 107 pv K9 G6 I6 H10 H7 J5 J7 K7 I9 L8
+MESSAGE depth 25-11 ev 0 n 42K n/ms 347 tm 122 pv K9 G6 I6 H10 H7 J5 J7 K7 I9 L8
+MESSAGE depth 26-11 ev 0 n 50K n/ms 352 tm 143 pv K9 G6 I6 H10 H7 J5 J7 K7 I9 L8
+10,8
+=== - cap 21 sorted 0
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+MESSAGE mix9svq nnue: load weight from mix9svqfreestyle_bsmix.bin.lz4
+MESSAGE depth 2-5 ev 872 n 145 n/ms 145 tm 0 pv J7 J9
+MESSAGE depth 3-6 ev 932 n 283 n/ms 283 tm 1 pv J7 J9 H7 G6 G4
+MESSAGE depth 4-6 ev 932 n 423 n/ms 423 tm 1 pv J7 J9 H7 G6 G4
+MESSAGE depth 5-10 ev 460 n 759 n/ms 759 tm 1 pv J7 J9 H7 G6 G4 H5 J4 J5 I5
+MESSAGE depth 6-10 ev 460 n 902 n/ms 902 tm 1 pv J7 J9 H7 G6 G4 H5 J4 J5
+MESSAGE depth 7-10 ev 460 n 1046 n/ms 1046 tm 1 pv J7 J9 H7 G6 G4 H5 J4 J5
+MESSAGE depth 8-10 ev 386 n 3116 n/ms 445 tm 7 pv G6 I6 H7 H9 J7 J9 F7 H5
+MESSAGE depth 9-9 ev 386 n 3265 n/ms 466 tm 7 pv G6 I6 H7 H9 J7 J9 F7 H5
+MESSAGE depth 10-10 ev 0 n 27K n/ms 367 tm 74 pv J9 G6 G4 J5 L10 K9 J7 J10 H7
+MESSAGE depth 11-10 ev 0 n 27K n/ms 367 tm 75 pv J9 G6 G4 J5 L10 K9 J7 J10 H7
+MESSAGE depth 12-10 ev 0 n 27K n/ms 371 tm 75 pv J9 G6 G4 J5 L10 K9 J7 J10 H7
+MESSAGE depth 13-10 ev 0 n 28K n/ms 372 tm 76 pv J9 G6 G4 J5 L10 K9 J7 J10 H7
+MESSAGE depth 14-10 ev 0 n 29K n/ms 372 tm 79 pv J9 G6 G4 J5 L10 K9 J7 J10 H7
+MESSAGE depth 15-10 ev 0 n 31K n/ms 374 tm 83 pv J9 G6 G4 J5 L10 K9 J7 J10 H7
+MESSAGE depth 16-10 ev 0 n 34K n/ms 373 tm 92 pv J9 G6 G4 J5 L10 K9 J7 J10 H7
+MESSAGE depth 17-10 ev 0 n 36K n/ms 377 tm 98 pv G6 I6 L8 H7 J5 F9 E10 J7 K7
+MESSAGE depth 18-10 ev 0 n 37K n/ms 374 tm 101 pv G6 I6 L8 H7 J5 F9 E10 J7 K7
+MESSAGE depth 19-10 ev 0 n 40K n/ms 371 tm 110 pv G6 I6 L8 H7 J5 F9 E10 J7 K7
+MESSAGE depth 20-10 ev 0 n 44K n/ms 370 tm 120 pv G6 I6 L8 H7 J5 F9 E10 J7 K7
+MESSAGE depth 21-10 ev 0 n 50K n/ms 368 tm 138 pv G6 I6 L8 H7 J5 F9 E10 J7 K7
+MESSAGE depth 22-10 ev 0 n 59K n/ms 364 tm 163 pv G6 I6 L8 H7 J5 F9 E10 J7 K7
+MESSAGE depth 23-10 ev 0 n 69K n/ms 361 tm 193 pv G6 I6 L8 H7 J5 F9 E10 J7 K7
+MESSAGE depth 24-10 ev 0 n 80K n/ms 363 tm 222 pv G6 I6 L8 H7 J5 F9 E10 J7 K7
+MESSAGE depth 25-10 ev 0 n 94K n/ms 365 tm 258 pv G6 I6 L8 H7 J5 F9 E10 J7 K7
+MESSAGE depth 26-10 ev 0 n 107K n/ms 365 tm 294 pv G6 I6 L8 H7 J5 F9 E10 J7 K7
+MESSAGE depth 27-10 ev 0 n 120K n/ms 366 tm 329 pv G6 I6 L8 H7 J5 F9 E10 J7 K7
+MESSAGE depth 28-10 ev 0 n 139K n/ms 369 tm 377 pv G6 I6 L8 H7 J5 F9 E10 J7 K7
+MESSAGE depth 29-10 ev 0 n 160K n/ms 373 tm 429 pv G6 I6 L8 H7 J5 F9 E10 J7 K7
+MESSAGE depth 30-10 ev 0 n 182K n/ms 377 tm 485 pv G6 I6 L8 H7 J5 F9 E10 J7 K7
+MESSAGE depth 31-10 ev 0 n 210K n/ms 379 tm 555 pv G6 I6 L8 H7 J5 F9 E10 J7 K7
+MESSAGE depth 32-10 ev 0 n 241K n/ms 383 tm 631 pv G6 I6 L8 H7 J5 F9 E10 J7 K7
+MESSAGE depth 33-10 ev 0 n 272K n/ms 385 tm 707 pv G6 I6 L8 H7 J5 F9 E10 J7 K7
+MESSAGE depth 34-10 ev 0 n 309K n/ms 389 tm 795 pv G6 I6 L8 H7 J5 F9 E10 J7 K7
+MESSAGE depth 35-10 ev 0 n 346K n/ms 391 tm 884 pv G6 I6 L8 H7 J5 F9 E10 J7 K7
+MESSAGE depth 36-10 ev 0 n 393K n/ms 394 tm 998 pv G6 I6 L8 H7 J5 F9 E10 J7 K7
+MESSAGE depth 37-10 ev 0 n 444K n/ms 398 tm 1117 pv G6 I6 L8 H7 J5 F9 E10 J7 K7
+MESSAGE depth 38-10 ev 0 n 498K n/ms 400 tm 1244 pv G6 I6 L8 H7 J5 F9 E10 J7 K7
+MESSAGE depth 39-10 ev 0 n 563K n/ms 404 tm 1392 pv G6 I6 L8 H7 J5 F9 E10 J7 K7
+6,5
+=== - cap 21 sorted 1
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+MESSAGE mix9svq nnue: load weight from mix9svqfreestyle_bsmix.bin.lz4
+MESSAGE depth 2-5 ev 872 n 145 n/ms 145 tm 0 pv J7 J9
+MESSAGE depth 3-6 ev 932 n 283 n/ms 283 tm 1 pv J7 J9 H7 G6 G4
+MESSAGE depth 4-6 ev 932 n 423 n/ms 423 tm 1 pv J7 J9 H7 G6 G4
+MESSAGE depth 5-10 ev 460 n 759 n/ms 759 tm 1 pv J7 J9 H7 G6 G4 H5 J4 J5 I5
+MESSAGE depth 6-10 ev 460 n 902 n/ms 902 tm 1 pv J7 J9 H7 G6 G4 H5 J4 J5
+MESSAGE depth 7-10 ev 460 n 1046 n/ms 1046 tm 1 pv J7 J9 H7 G6 G4 H5 J4 J5
+MESSAGE depth 8-10 ev 386 n 3116 n/ms 445 tm 7 pv G6 I6 H7 H9 J7 J9 F7 H5
+MESSAGE depth 9-9 ev 386 n 3265 n/ms 466 tm 7 pv G6 I6 H7 H9 J7 J9 F7 H5
+MESSAGE depth 10-10 ev 0 n 27K n/ms 367 tm 74 pv J9 G6 G4 J5 L10 K9 J7 J10 H7
+MESSAGE depth 11-10 ev 0 n 27K n/ms 372 tm 74 pv J9 G6 G4 J5 L10 K9 J7 J10 H7
+MESSAGE depth 12-10 ev 0 n 27K n/ms 371 tm 75 pv J9 G6 G4 J5 L10 K9 J7 J10 H7
+MESSAGE depth 13-10 ev 0 n 28K n/ms 372 tm 76 pv J9 G6 G4 J5 L10 K9 J7 J10 H7
+MESSAGE depth 14-10 ev 0 n 29K n/ms 376 tm 78 pv J9 G6 G4 J5 L10 K9 J7 J10 H7
+MESSAGE depth 15-10 ev 0 n 31K n/ms 379 tm 82 pv J9 G6 G4 J5 L10 K9 J7 J10 H7
+MESSAGE depth 16-10 ev 0 n 34K n/ms 377 tm 91 pv J9 G6 G4 J5 L10 K9 J7 J10 H7
+MESSAGE depth 17-10 ev 0 n 36K n/ms 381 tm 97 pv G6 I6 L8 H7 J5 F9 E10 J7 K7
+MESSAGE depth 18-10 ev 0 n 37K n/ms 378 tm 100 pv G6 I6 L8 H7 J5 F9 E10 J7 K7
+MESSAGE depth 19-10 ev 0 n 40K n/ms 375 tm 109 pv G6 I6 L8 H7 J5 F9 E10 J7 K7
+MESSAGE depth 20-10 ev 0 n 44K n/ms 376 tm 118 pv G6 I6 L8 H7 J5 F9 E10 J7 K7
+MESSAGE depth 21-10 ev 0 n 50K n/ms 374 tm 136 pv G6 I6 L8 H7 J5 F9 E10 J7 K7
+MESSAGE depth 22-10 ev 0 n 59K n/ms 368 tm 161 pv G6 I6 L8 H7 J5 F9 E10 J7 K7
+MESSAGE depth 23-10 ev 0 n 69K n/ms 364 tm 191 pv G6 I6 L8 H7 J5 F9 E10 J7 K7
+MESSAGE depth 24-10 ev 0 n 80K n/ms 366 tm 220 pv G6 I6 L8 H7 J5 F9 E10 J7 K7
+MESSAGE depth 25-10 ev 0 n 94K n/ms 369 tm 255 pv G6 I6 L8 H7 J5 F9 E10 J7 K7
+MESSAGE depth 26-10 ev 0 n 107K n/ms 370 tm 290 pv G6 I6 L8 H7 J5 F9 E10 J7 K7
+MESSAGE depth 27-10 ev 0 n 120K n/ms 371 tm 325 pv G6 I6 L8 H7 J5 F9 E10 J7 K7
+MESSAGE depth 28-10 ev 0 n 139K n/ms 373 tm 373 pv G6 I6 L8 H7 J5 F9 E10 J7 K7
+MESSAGE depth 29-10 ev 0 n 160K n/ms 378 tm 424 pv G6 I6 L8 H7 J5 F9 E10 J7 K7
+MESSAGE depth 30-10 ev 0 n 182K n/ms 382 tm 478 pv G6 I6 L8 H7 J5 F9 E10 J7 K7
+MESSAGE depth 31-10 ev 0 n 210K n/ms 386 tm 546 pv G6 I6 L8 H7 J5 F9 E10 J7 K7
+MESSAGE depth 32-10 ev 0 n 241K n/ms 389 tm 620 pv G6 I6 L8 H7 J5 F9 E10 J7 K7
+MESSAGE depth 33-10 ev 0 n 272K n/ms 393 tm 694 pv G6 I6 L8 H7 J5 F9 E10 J7 K7
+MESSAGE depth 34-10 ev 0 n 309K n/ms 396 tm 781 pv G6 I6 L8 H7 J5 F9 E10 J7 K7
+MESSAGE depth 35-10 ev 0 n 346K n/ms 399 tm 867 pv G6 I6 L8 H7 J5 F9 E10 J7 K7
+MESSAGE depth 36-10 ev 0 n 393K n/ms 403 tm 977 pv G6 I6 L8 H7 J5 F9 E10 J7 K7
+MESSAGE depth 37-10 ev 0 n 444K n/ms 406 tm 1094 pv G6 I6 L8 H7 J5 F9 E10 J7 K7
+MESSAGE depth 38-10 ev 0 n 498K n/ms 409 tm 1215 pv G6 I6 L8 H7 J5 F9 E10 J7 K7
+MESSAGE depth 39-10 ev 0 n 563K n/ms 414 tm 1358 pv G6 I6 L8 H7 J5 F9 E10 J7 K7
+6,5
+=== k9 cap 21 sorted 0
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+MESSAGE mix9svq nnue: load weight from mix9svqfreestyle_bsmix.bin.lz4
+MESSAGE depth 2-6 ev -686 n 13 n/ms 13 tm 0 pv L10 J7 J9
+MESSAGE depth 3-7 ev -805 n 25 n/ms 25 tm 0 pv L10 J7 J9 H7 G6 G4
+MESSAGE depth 4-7 ev -805 n 39 n/ms 39 tm 0 pv L10 J7 J9 H7 G6 G4
+MESSAGE depth 5-9 ev 0 n 219 n/ms 219 tm 1 pv L10 J7 J9 H7 G6 G4 H5 K7
+MESSAGE depth 6-9 ev 0 n 236 n/ms 236 tm 1 pv L10 J7 J9 H7 G6 G4 H5 K7
+MESSAGE depth 7-9 ev 0 n 621 n/ms 310 tm 2 pv L10 J5 G6 G4 J9 H7 H5 K7
+MESSAGE depth 8-9 ev 0 n 646 n/ms 323 tm 2 pv L10 J5 G6 G4 J9 H7 H5 K7
+MESSAGE depth 9-9 ev 0 n 727 n/ms 363 tm 2 pv L10 J5 G6 G4 J9 H7 H5 K7
+MESSAGE depth 10-9 ev 0 n 831 n/ms 277 tm 3 pv L10 J5 G6 G4 J9 H7 H5 K7
+MESSAGE depth 11-9 ev 0 n 966 n/ms 322 tm 3 pv L10 J5 G6 G4 J9 H7 H5 K7
+MESSAGE depth 12-9 ev 0 n 4637 n/ms 386 tm 12 pv L10 H7 H9 G6 I6 J7 J9 K7
+MESSAGE depth 13-9 ev 0 n 4784 n/ms 398 tm 12 pv L10 H7 H9 G6 I6 J7 J9 K7
+MESSAGE depth 14-9 ev 0 n 5187 n/ms 399 tm 13 pv L10 H7 H9 G6 I6 J7 J9 K7
+MESSAGE depth 15-9 ev 0 n 5592 n/ms 399 tm 14 pv L10 H7 H9 G6 I6 J7 J9 K7
+MESSAGE depth 16-9 ev 0 n 6693 n/ms 371 tm 18 pv L10 H7 H9 G6 I6 J7 J9 K7
+MESSAGE depth 17-9 ev 0 n 8162 n/ms 371 tm 22 pv L10 H7 H9 G6 I6 J7 J9 K7
+MESSAGE depth 18-9 ev 0 n 9811 n/ms 363 tm 27 pv L10 H7 H9 G6 I6 J7 J9 K7
+MESSAGE depth 19-9 ev 0 n 11K n/ms 362 tm 33 pv L10 H7 H9 G6 I6 J7 J9 K7
+MESSAGE depth 20-9 ev 0 n 14K n/ms 361 tm 40 pv L10 H7 H9 G6 I6 J7 J9 K7
+MESSAGE depth 21-9 ev 0 n 17K n/ms 367 tm 48 pv L10 H7 H9 G6 I6 J7 J9 K7
+MESSAGE depth 22-9 ev 0 n 21K n/ms 371 tm 57 pv L10 H7 H9 G6 I6 J7 J9 K7
+MESSAGE depth 23-9 ev 0 n 24K n/ms 384 tm 65 pv L10 H7 H9 G6 I6 J7 J9 K7
+MESSAGE depth 24-9 ev 0 n 29K n/ms 388 tm 75 pv L10 H7 H9 G6 I6 J7 J9 K7
+MESSAGE depth 25-9 ev 0 n 33K n/ms 394 tm 85 pv L10 H7 H9 G6 I6 J7 J9 K7
+MESSAGE depth 26-9 ev 0 n 38K n/ms 398 tm 96 pv L10 H7 H9 G6 I6 J7 J9 K7
+11,9
+=== k9 cap 21 sorted 1
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+MESSAGE mix9svq nnue: load weight from mix9svqfreestyle_bsmix.bin.lz4
+MESSAGE depth 2-6 ev -686 n 13 n/ms 13 tm 0 pv L10 J7 J9
+MESSAGE depth 3-7 ev -805 n 25 n/ms 25 tm 0 pv L10 J7 J9 H7 G6 G4
+MESSAGE depth 4-7 ev -805 n 39 n/ms 39 tm 0 pv L10 J7 J9 H7 G6 G4
+MESSAGE depth 5-9 ev 0 n 219 n/ms 219 tm 1 pv L10 J7 J9 H7 G6 G4 H5 K7
+MESSAGE depth 6-9 ev 0 n 236 n/ms 236 tm 1 pv L10 J7 J9 H7 G6 G4 H5 K7
+MESSAGE depth 7-9 ev 0 n 621 n/ms 310 tm 2 pv L10 J5 G6 G4 J9 H7 H5 K7
+MESSAGE depth 8-9 ev 0 n 646 n/ms 323 tm 2 pv L10 J5 G6 G4 J9 H7 H5 K7
+MESSAGE depth 9-9 ev 0 n 727 n/ms 242 tm 3 pv L10 J5 G6 G4 J9 H7 H5 K7
+MESSAGE depth 10-9 ev 0 n 831 n/ms 277 tm 3 pv L10 J5 G6 G4 J9 H7 H5 K7
+MESSAGE depth 11-9 ev 0 n 966 n/ms 322 tm 3 pv L10 J5 G6 G4 J9 H7 H5 K7
+MESSAGE depth 12-9 ev 0 n 4637 n/ms 386 tm 12 pv L10 H7 H9 G6 I6 J7 J9 K7
+MESSAGE depth 13-9 ev 0 n 4784 n/ms 398 tm 12 pv L10 H7 H9 G6 I6 J7 J9 K7
+MESSAGE depth 14-9 ev 0 n 5187 n/ms 399 tm 13 pv L10 H7 H9 G6 I6 J7 J9 K7
+MESSAGE depth 15-9 ev 0 n 5592 n/ms 399 tm 14 pv L10 H7 H9 G6 I6 J7 J9 K7
+MESSAGE depth 16-9 ev 0 n 6693 n/ms 371 tm 18 pv L10 H7 H9 G6 I6 J7 J9 K7
+MESSAGE depth 17-9 ev 0 n 8162 n/ms 371 tm 22 pv L10 H7 H9 G6 I6 J7 J9 K7
+MESSAGE depth 18-9 ev 0 n 9811 n/ms 377 tm 26 pv L10 H7 H9 G6 I6 J7 J9 K7
+MESSAGE depth 19-9 ev 0 n 11K n/ms 373 tm 32 pv L10 H7 H9 G6 I6 J7 J9 K7
+MESSAGE depth 20-9 ev 0 n 14K n/ms 371 tm 39 pv L10 H7 H9 G6 I6 J7 J9 K7
+MESSAGE depth 21-9 ev 0 n 17K n/ms 375 tm 47 pv L10 H7 H9 G6 I6 J7 J9 K7
+MESSAGE depth 22-9 ev 0 n 21K n/ms 377 tm 56 pv L10 H7 H9 G6 I6 J7 J9 K7
+MESSAGE depth 23-9 ev 0 n 24K n/ms 384 tm 65 pv L10 H7 H9 G6 I6 J7 J9 K7
+MESSAGE depth 24-9 ev 0 n 29K n/ms 393 tm 74 pv L10 H7 H9 G6 I6 J7 J9 K7
+MESSAGE depth 25-9 ev 0 n 33K n/ms 399 tm 84 pv L10 H7 H9 G6 I6 J7 J9 K7
+MESSAGE depth 26-9 ev 0 n 38K n/ms 402 tm 95 pv L10 H7 H9 G6 I6 J7 J9 K7
+11,9
+=== j9 cap 21 sorted 0
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+MESSAGE mix9svq nnue: load weight from mix9svqfreestyle_bsmix.bin.lz4
+MESSAGE depth 2-8 ev -300 n 33 n/ms 33 tm 0 pv G6 G4 J5 J7 J10
+MESSAGE depth 3-8 ev 0 n 48 n/ms 48 tm 0 pv G6 G4 J5 J7 J10 K9 L10
+MESSAGE depth 4-8 ev 0 n 62 n/ms 62 tm 0 pv G6 G4 J5 J7 J10 K9 L10
+MESSAGE depth 5-8 ev 0 n 76 n/ms 76 tm 0 pv G6 G4 J5 J7 J10 K9 L10
+MESSAGE depth 6-8 ev 0 n 92 n/ms 92 tm 0 pv G6 G4 J5 J7 J10 K9 L10
+MESSAGE depth 7-9 ev 0 n 264 n/ms 264 tm 1 pv G6 G4 J5 J10 J7 K9 L10
+MESSAGE depth 8-8 ev 0 n 285 n/ms 285 tm 1 pv G6 G4 J5 J10 J7 K9 L10
+MESSAGE depth 9-8 ev 0 n 310 n/ms 310 tm 1 pv G6 G4 J5 J10 J7 K9 L10
+MESSAGE depth 10-8 ev 0 n 343 n/ms 343 tm 1 pv G6 G4 J5 J10 J7 K9 L10
+MESSAGE depth 11-8 ev 0 n 402 n/ms 402 tm 1 pv G6 G4 J5 J10 J7 K9 L10
+MESSAGE depth 12-8 ev 0 n 516 n/ms 516 tm 1 pv G6 G4 J5 J10 J7 K9 L10
+MESSAGE depth 13-8 ev 0 n 647 n/ms 323 tm 2 pv G6 G4 J5 J10 J7 K9 L10
+MESSAGE depth 14-8 ev 0 n 832 n/ms 416 tm 2 pv G6 G4 J5 J10 J7 K9 L10
+MESSAGE depth 15-8 ev 0 n 1162 n/ms 387 tm 3 pv G6 G4 J5 J10 J7 K9 L10
+MESSAGE depth 16-8 ev 0 n 1544 n/ms 386 tm 4 pv G6 G4 J5 J10 J7 K9 L10
+MESSAGE depth 17-9 ev 0 n 3395 n/ms 424 tm 8 pv G6 G4 J5 L10 K9 J10 J7 H9
+MESSAGE depth 18-9 ev 0 n 3809 n/ms 423 tm 9 pv G6 G4 J5 L10 K9 J10 J7 H9
+MESSAGE depth 19-9 ev 0 n 4747 n/ms 431 tm 11 pv G6 G4 J5 L10 K9 J10 J7 H9
+MESSAGE depth 20-9 ev 0 n 5997 n/ms 461 tm 13 pv G6 G4 J5 L10 K9 J10 J7 H9
+MESSAGE depth 21-9 ev 0 n 7909 n/ms 416 tm 19 pv G6 G4 J5 L10 K9 J10 J7 H9
+MESSAGE depth 22-9 ev 0 n 9696 n/ms 440 tm 22 pv G6 G4 J5 L10 K9 J10 J7 H9
+MESSAGE depth 23-9 ev 0 n 11K n/ms 428 tm 28 pv G6 G4 J5 L10 K9 J10 J7 H9
+MESSAGE depth 24-9 ev 0 n 14K n/ms 432 tm 34 pv G6 G4 J5 L10 K9 J10 J7 H9
+MESSAGE depth 25-9 ev 0 n 17K n/ms 446 tm 40 pv G6 G4 J5 L10 K9 J10 J7 H9
+MESSAGE depth 26-9 ev 0 n 21K n/ms 453 tm 47 pv G6 G4 J5 L10 K9 J10 J7 H9
+MESSAGE depth 27-9 ev 0 n 25K n/ms 456 tm 55 pv G6 G4 J5 L10 K9 J10 J7 H9
+MESSAGE depth 28-9 ev 0 n 29K n/ms 465 tm 63 pv G6 G4 J5 L10 K9 J10 J7 H9
+MESSAGE depth 29-9 ev 0 n 34K n/ms 467 tm 73 pv G6 G4 J5 L10 K9 J10 J7 H9
+MESSAGE depth 30-9 ev 0 n 38K n/ms 472 tm 81 pv G6 G4 J5 L10 K9 J10 J7 H9
+MESSAGE depth 31-9 ev 0 n 42K n/ms 473 tm 90 pv G6 G4 J5 L10 K9 J10 J7 H9
+MESSAGE depth 32-9 ev 0 n 48K n/ms 480 tm 101 pv G6 G4 J5 L10 K9 J10 J7 H9
+MESSAGE depth 33-9 ev 0 n 55K n/ms 483 tm 114 pv G6 G4 J5 L10 K9 J10 J7 H9
+MESSAGE depth 34-9 ev 0 n 62K n/ms 487 tm 128 pv G6 G4 J5 L10 K9 J10 J7 H9
+MESSAGE depth 35-9 ev 0 n 69K n/ms 491 tm 143 pv G6 G4 J5 L10 K9 J10 J7 H9
+MESSAGE depth 36-9 ev 0 n 77K n/ms 492 tm 158 pv G6 G4 J5 L10 K9 J10 J7 H9
+MESSAGE depth 37-9 ev 0 n 86K n/ms 490 tm 176 pv G6 G4 J5 L10 K9 J10 J7 H9
+MESSAGE depth 38-9 ev 0 n 95K n/ms 494 tm 193 pv G6 G4 J5 L10 K9 J10 J7 H9
+MESSAGE depth 39-9 ev 0 n 106K n/ms 491 tm 216 pv G6 G4 J5 L10 K9 J10 J7 H9
+MESSAGE depth 40-9 ev 0 n 118K n/ms 484 tm 245 pv G6 G4 J5 L10 K9 J10 J7 H9
+MESSAGE depth 41-9 ev 0 n 132K n/ms 482 tm 275 pv G6 G4 J5 L10 K9 J10 J7 H9
+MESSAGE depth 42-9 ev 0 n 148K n/ms 482 tm 307 pv G6 G4 J5 L10 K9 J10 J7 H9
+MESSAGE depth 43-9 ev 0 n 165K n/ms 483 tm 342 pv G6 G4 J5 L10 K9 J10 J7 H9
+MESSAGE depth 44-9 ev 0 n 180K n/ms 484 tm 372 pv G6 G4 J5 L10 K9 J10 J7 H9
+MESSAGE depth 45-9 ev 0 n 197K n/ms 484 tm 408 pv G6 G4 J5 L10 K9 J10 J7 H9
+MESSAGE depth 46-9 ev 0 n 216K n/ms 482 tm 449 pv G6 G4 J5 L10 K9 J10 J7 H9
+MESSAGE depth 47-9 ev 0 n 229K n/ms 479 tm 478 pv G6 G4 J5 L10 K9 J10 J7 H9
+MESSAGE depth 48-9 ev 0 n 244K n/ms 472 tm 518 pv G6 G4 J5 L10 K9 J10 J7 H9
+MESSAGE depth 49-9 ev 0 n 270K n/ms 458 tm 590 pv G6 G4 J5 L10 K9 J10 J7 H9
+MESSAGE depth 50-9 ev 0 n 309K n/ms 446 tm 692 pv G6 G4 J5 L10 K9 J10 J7 H9
+MESSAGE depth 51-9 ev 0 n 355K n/ms 441 tm 806 pv G6 G4 J5 L10 K9 J10 J7 H9
+MESSAGE depth 52-9 ev 0 n 416K n/ms 435 tm 957 pv G6 G4 J5 L10 K9 J10 J7 H9
+MESSAGE depth 53-9 ev 0 n 487K n/ms 433 tm 1124 pv G6 G4 J5 L10 K9 J10 J7 H9
+MESSAGE depth 54-9 ev 0 n 567K n/ms 433 tm 1310 pv G6 G4 J5 L10 K9 J10 J7 H9
+6,5
+=== j9 cap 21 sorted 1
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+MESSAGE mix9svq nnue: load weight from mix9svqfreestyle_bsmix.bin.lz4
+MESSAGE depth 2-8 ev -300 n 33 n/ms 33 tm 1 pv G6 G4 J5 J7 J10
+MESSAGE depth 3-8 ev 0 n 48 n/ms 48 tm 1 pv G6 G4 J5 J7 J10 K9 L10
+MESSAGE depth 4-8 ev 0 n 62 n/ms 62 tm 1 pv G6 G4 J5 J7 J10 K9 L10
+MESSAGE depth 5-8 ev 0 n 76 n/ms 76 tm 1 pv G6 G4 J5 J7 J10 K9 L10
+MESSAGE depth 6-8 ev 0 n 92 n/ms 92 tm 1 pv G6 G4 J5 J7 J10 K9 L10
+MESSAGE depth 7-9 ev 0 n 264 n/ms 132 tm 2 pv G6 G4 J5 J10 J7 K9 L10
+MESSAGE depth 8-8 ev 0 n 285 n/ms 142 tm 2 pv G6 G4 J5 J10 J7 K9 L10
+MESSAGE depth 9-8 ev 0 n 310 n/ms 155 tm 2 pv G6 G4 J5 J10 J7 K9 L10
+MESSAGE depth 10-8 ev 0 n 343 n/ms 171 tm 2 pv G6 G4 J5 J10 J7 K9 L10
+MESSAGE depth 11-8 ev 0 n 402 n/ms 201 tm 2 pv G6 G4 J5 J10 J7 K9 L10
+MESSAGE depth 12-8 ev 0 n 516 n/ms 258 tm 2 pv G6 G4 J5 J10 J7 K9 L10
+MESSAGE depth 13-8 ev 0 n 647 n/ms 323 tm 2 pv G6 G4 J5 J10 J7 K9 L10
+MESSAGE depth 14-8 ev 0 n 832 n/ms 277 tm 3 pv G6 G4 J5 J10 J7 K9 L10
+MESSAGE depth 15-8 ev 0 n 1162 n/ms 290 tm 4 pv G6 G4 J5 J10 J7 K9 L10
+MESSAGE depth 16-8 ev 0 n 1544 n/ms 386 tm 4 pv G6 G4 J5 J10 J7 K9 L10
+MESSAGE depth 17-9 ev 0 n 3395 n/ms 377 tm 9 pv G6 G4 J5 L10 K9 J10 J7 H9
+MESSAGE depth 18-9 ev 0 n 3809 n/ms 380 tm 10 pv G6 G4 J5 L10 K9 J10 J7 H9
+MESSAGE depth 19-9 ev 0 n 4747 n/ms 395 tm 12 pv G6 G4 J5 L10 K9 J10 J7 H9
+MESSAGE depth 20-9 ev 0 n 5997 n/ms 428 tm 14 pv G6 G4 J5 L10 K9 J10 J7 H9
+MESSAGE depth 21-9 ev 0 n 7909 n/ms 416 tm 19 pv G6 G4 J5 L10 K9 J10 J7 H9
+MESSAGE depth 22-9 ev 0 n 9696 n/ms 421 tm 23 pv G6 G4 J5 L10 K9 J10 J7 H9
+MESSAGE depth 23-9 ev 0 n 11K n/ms 428 tm 28 pv G6 G4 J5 L10 K9 J10 J7 H9
+MESSAGE depth 24-9 ev 0 n 14K n/ms 432 tm 35 pv G6 G4 J5 L10 K9 J10 J7 H9
+MESSAGE depth 25-9 ev 0 n 17K n/ms 435 tm 41 pv G6 G4 J5 L10 K9 J10 J7 H9
+MESSAGE depth 26-9 ev 0 n 21K n/ms 443 tm 48 pv G6 G4 J5 L10 K9 J10 J7 H9
+MESSAGE depth 27-9 ev 0 n 25K n/ms 448 tm 56 pv G6 G4 J5 L10 K9 J10 J7 H9
+MESSAGE depth 28-9 ev 0 n 29K n/ms 458 tm 64 pv G6 G4 J5 L10 K9 J10 J7 H9
+MESSAGE depth 29-9 ev 0 n 34K n/ms 461 tm 74 pv G6 G4 J5 L10 K9 J10 J7 H9
+MESSAGE depth 30-9 ev 0 n 38K n/ms 466 tm 82 pv G6 G4 J5 L10 K9 J10 J7 H9
+MESSAGE depth 31-9 ev 0 n 42K n/ms 468 tm 91 pv G6 G4 J5 L10 K9 J10 J7 H9
+MESSAGE depth 32-9 ev 0 n 48K n/ms 475 tm 102 pv G6 G4 J5 L10 K9 J10 J7 H9
+MESSAGE depth 33-9 ev 0 n 55K n/ms 475 tm 116 pv G6 G4 J5 L10 K9 J10 J7 H9
+MESSAGE depth 34-9 ev 0 n 62K n/ms 483 tm 129 pv G6 G4 J5 L10 K9 J10 J7 H9
+MESSAGE depth 35-9 ev 0 n 69K n/ms 485 tm 144 pv G6 G4 J5 L10 K9 J10 J7 H9
+MESSAGE depth 36-9 ev 0 n 77K n/ms 489 tm 159 pv G6 G4 J5 L10 K9 J10 J7 H9
+MESSAGE depth 37-9 ev 0 n 86K n/ms 487 tm 177 pv G6 G4 J5 L10 K9 J10 J7 H9
+MESSAGE depth 38-9 ev 0 n 95K n/ms 491 tm 194 pv G6 G4 J5 L10 K9 J10 J7 H9
+MESSAGE depth 39-9 ev 0 n 106K n/ms 489 tm 217 pv G6 G4 J5 L10 K9 J10 J7 H9
+MESSAGE depth 40-9 ev 0 n 118K n/ms 483 tm 246 pv G6 G4 J5 L10 K9 J10 J7 H9
+MESSAGE depth 41-9 ev 0 n 132K n/ms 479 tm 277 pv G6 G4 J5 L10 K9 J10 J7 H9
+MESSAGE depth 42-9 ev 0 n 148K n/ms 481 tm 308 pv G6 G4 J5 L10 K9 J10 J7 H9
+MESSAGE depth 43-9 ev 0 n 165K n/ms 481 tm 343 pv G6 G4 J5 L10 K9 J10 J7 H9
+MESSAGE depth 44-9 ev 0 n 180K n/ms 483 tm 373 pv G6 G4 J5 L10 K9 J10 J7 H9
+MESSAGE depth 45-9 ev 0 n 197K n/ms 482 tm 409 pv G6 G4 J5 L10 K9 J10 J7 H9
+MESSAGE depth 46-9 ev 0 n 216K n/ms 481 tm 450 pv G6 G4 J5 L10 K9 J10 J7 H9
+MESSAGE depth 47-9 ev 0 n 229K n/ms 478 tm 479 pv G6 G4 J5 L10 K9 J10 J7 H9
+MESSAGE depth 48-9 ev 0 n 244K n/ms 471 tm 519 pv G6 G4 J5 L10 K9 J10 J7 H9
+MESSAGE depth 49-9 ev 0 n 270K n/ms 457 tm 591 pv G6 G4 J5 L10 K9 J10 J7 H9
+MESSAGE depth 50-9 ev 0 n 309K n/ms 446 tm 692 pv G6 G4 J5 L10 K9 J10 J7 H9
+MESSAGE depth 51-9 ev 0 n 355K n/ms 442 tm 805 pv G6 G4 J5 L10 K9 J10 J7 H9
+MESSAGE depth 52-9 ev 0 n 416K n/ms 436 tm 955 pv G6 G4 J5 L10 K9 J10 J7 H9
+MESSAGE depth 53-9 ev 0 n 487K n/ms 433 tm 1123 pv G6 G4 J5 L10 K9 J10 J7 H9
+MESSAGE depth 54-9 ev 0 n 567K n/ms 433 tm 1308 pv G6 G4 J5 L10 K9 J10 J7 H9
+6,5
+=== g6 cap 21 sorted 0
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+MESSAGE mix9svq nnue: load weight from mix9svqfreestyle_bsmix.bin.lz4
+MESSAGE depth 2-3 ev -569 n 6 n/ms 6 tm 0 pv I6 K7
+MESSAGE depth 3-6 ev -678 n 20 n/ms 20 tm 1 pv I6 K7 H7
+MESSAGE depth 4-6 ev -678 n 29 n/ms 29 tm 1 pv I6 K7 H7
+MESSAGE depth 5-8 ev -956 n 97 n/ms 97 tm 1 pv I6 J7 J5 H7 H5 I5
+MESSAGE depth 6-8 ev -244 n 166 n/ms 166 tm 1 pv I6 J7 J5 H7 H5 I5 K7
+MESSAGE depth 7-8 ev -244 n 186 n/ms 186 tm 1 pv I6 J7 J5 H7 H5 I5 K7
+MESSAGE depth 8-9 ev 0 n 920 n/ms 306 tm 3 pv I6 H7 H9 K9 L10 J7 J9 K7
+MESSAGE depth 9-9 ev 0 n 938 n/ms 312 tm 3 pv I6 H7 H9 K9 L10 J7 J9 K7
+MESSAGE depth 10-9 ev 0 n 969 n/ms 323 tm 3 pv I6 H7 H9 K9 L10 J7 J9 K7
+MESSAGE depth 11-9 ev 0 n 4275 n/ms 328 tm 13 pv I6 H7 H9 J7 J9 E6 H5 J5
+MESSAGE depth 12-9 ev 0 n 4310 n/ms 331 tm 13 pv I6 H7 H9 J7 J9 E6 H5 J5
+MESSAGE depth 13-9 ev 0 n 4483 n/ms 344 tm 13 pv I6 H7 H9 J7 J9 E6 H5 J5
+MESSAGE depth 14-9 ev 0 n 4675 n/ms 333 tm 14 pv I6 H7 H9 J7 J9 E6 H5 J5
+MESSAGE depth 15-9 ev 0 n 5351 n/ms 334 tm 16 pv I6 H7 H9 J7 J9 E6 H5 J5
+MESSAGE depth 16-9 ev 0 n 6095 n/ms 338 tm 18 pv I6 H7 H9 J7 J9 E6 H5 J5
+MESSAGE depth 17-9 ev 0 n 10K n/ms 341 tm 30 pv I6 H7 H9 J7 J9 F5 K7 E6
+MESSAGE depth 18-9 ev 0 n 11K n/ms 343 tm 34 pv I6 H7 H9 J7 J9 F5 K7 E6
+MESSAGE depth 19-9 ev 0 n 14K n/ms 354 tm 40 pv I6 H7 H9 J7 J9 F5 K7 E6
+MESSAGE depth 20-9 ev 0 n 16K n/ms 357 tm 47 pv I6 H7 H9 J7 J9 F5 K7 E6
+MESSAGE depth 21-9 ev 0 n 20K n/ms 364 tm 55 pv I6 H7 H9 J7 J9 F5 K7 E6
+MESSAGE depth 22-9 ev 0 n 23K n/ms 371 tm 64 pv I6 H7 H9 J7 J9 F5 K7 E6
+MESSAGE depth 23-9 ev 0 n 28K n/ms 377 tm 75 pv I6 H7 H9 J7 J9 F5 K7 E6
+MESSAGE depth 24-9 ev 0 n 34K n/ms 379 tm 90 pv I6 H7 H9 J7 J9 F5 K7 E6
+MESSAGE depth 25-9 ev 0 n 40K n/ms 383 tm 105 pv I6 H7 H9 J7 J9 F5 K7 E6
+MESSAGE depth 26-9 ev 0 n 47K n/ms 389 tm 122 pv I6 H7 H9 J7 J9 F5 K7 E6
+MESSAGE depth 27-9 ev 0 n 56K n/ms 393 tm 143 pv I6 H7 H9 J7 J9 F5 K7 E6
+MESSAGE depth 28-9 ev 0 n 66K n/ms 395 tm 168 pv I6 H7 H9 J7 J9 F5 K7 E6
+MESSAGE depth 29-9 ev 0 n 77K n/ms 398 tm 194 pv I6 H7 H9 J7 J9 F5 K7 E6
+MESSAGE depth 30-9 ev 0 n 87K n/ms 402 tm 218 pv I6 H7 H9 J7 J9 F5 K7 E6
+MESSAGE depth 31-9 ev 0 n 100K n/ms 407 tm 247 pv I6 H7 H9 J7 J9 F5 K7 E6
+MESSAGE depth 32-9 ev 0 n 116K n/ms 408 tm 286 pv I6 H7 H9 J7 J9 F5 K7 E6
+MESSAGE depth 33-9 ev 0 n 134K n/ms 413 tm 325 pv I6 H7 H9 J7 J9 F5 K7 E6
+MESSAGE depth 34-9 ev 0 n 154K n/ms 418 tm 370 pv I6 H7 H9 J7 J9 F5 K7 E6
+MESSAGE depth 35-9 ev 0 n 175K n/ms 420 tm 418 pv I6 H7 H9 J7 J9 F5 K7 E6
+MESSAGE depth 36-9 ev 0 n 199K n/ms 425 tm 468 pv I6 H7 H9 J7 J9 F5 K7 E6
+MESSAGE depth 37-9 ev 0 n 226K n/ms 432 tm 525 pv I6 H7 H9 J7 J9 F5 K7 E6
+MESSAGE depth 38-9 ev 0 n 256K n/ms 437 tm 586 pv I6 H7 H9 J7 J9 F5 K7 E6
+MESSAGE depth 39-9 ev 0 n 292K n/ms 444 tm 659 pv I6 H7 H9 J7 J9 F5 K7 E6
+MESSAGE depth 40-9 ev 0 n 332K n/ms 450 tm 737 pv I6 H7 H9 J7 J9 F5 K7 E6
+MESSAGE depth 41-9 ev 0 n 378K n/ms 457 tm 826 pv I6 H7 H9 J7 J9 F5 K7 E6
+MESSAGE depth 42-9 ev 0 n 430K n/ms 462 tm 931 pv I6 H7 H9 J7 J9 F5 K7 E6
+MESSAGE depth 43-9 ev 0 n 488K n/ms 467 tm 1044 pv I6 H7 H9 J7 J9 F5 K7 E6
+MESSAGE depth 44-9 ev 0 n 554K n/ms 473 tm 1171 pv I6 H7 H9 J7 J9 F5 K7 E6
+8,5
+=== g6 cap 21 sorted 1
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+MESSAGE mix9svq nnue: load weight from mix9svqfreestyle_bsmix.bin.lz4
+MESSAGE depth 2-3 ev -569 n 6 n/ms 6 tm 1 pv I6 K7
+MESSAGE depth 3-6 ev -678 n 20 n/ms 20 tm 1 pv I6 K7 H7
+MESSAGE depth 4-6 ev -678 n 29 n/ms 29 tm 1 pv I6 K7 H7
+MESSAGE depth 5-8 ev -956 n 97 n/ms 97 tm 1 pv I6 J7 J5 H7 H5 I5
+MESSAGE depth 6-8 ev -244 n 166 n/ms 166 tm 1 pv I6 J7 J5 H7 H5 I5 K7
+MESSAGE depth 7-8 ev -244 n 186 n/ms 186 tm 1 pv I6 J7 J5 H7 H5 I5 K7
+MESSAGE depth 8-9 ev 0 n 920 n/ms 306 tm 3 pv I6 H7 H9 K9 L10 J7 J9 K7
+MESSAGE depth 9-9 ev 0 n 938 n/ms 312 tm 3 pv I6 H7 H9 K9 L10 J7 J9 K7
+MESSAGE depth 10-9 ev 0 n 969 n/ms 242 tm 4 pv I6 H7 H9 K9 L10 J7 J9 K7
+MESSAGE depth 11-9 ev 0 n 4275 n/ms 328 tm 13 pv I6 H7 H9 J7 J9 E6 H5 J5
+MESSAGE depth 12-9 ev 0 n 4310 n/ms 331 tm 13 pv I6 H7 H9 J7 J9 E6 H5 J5
+MESSAGE depth 13-9 ev 0 n 4483 n/ms 320 tm 14 pv I6 H7 H9 J7 J9 E6 H5 J5
+MESSAGE depth 14-9 ev 0 n 4675 n/ms 333 tm 14 pv I6 H7 H9 J7 J9 E6 H5 J5
+MESSAGE depth 15-9 ev 0 n 5351 n/ms 334 tm 16 pv I6 H7 H9 J7 J9 E6 H5 J5
+MESSAGE depth 16-9 ev 0 n 6095 n/ms 338 tm 18 pv I6 H7 H9 J7 J9 E6 H5 J5
+MESSAGE depth 17-9 ev 0 n 10K n/ms 341 tm 30 pv I6 H7 H9 J7 J9 F5 K7 E6
+MESSAGE depth 18-9 ev 0 n 11K n/ms 343 tm 34 pv I6 H7 H9 J7 J9 F5 K7 E6
+MESSAGE depth 19-9 ev 0 n 14K n/ms 345 tm 41 pv I6 H7 H9 J7 J9 F5 K7 E6
+MESSAGE depth 20-9 ev 0 n 16K n/ms 350 tm 48 pv I6 H7 H9 J7 J9 F5 K7 E6
+MESSAGE depth 21-9 ev 0 n 20K n/ms 358 tm 56 pv I6 H7 H9 J7 J9 F5 K7 E6
+MESSAGE depth 22-9 ev 0 n 23K n/ms 365 tm 65 pv I6 H7 H9 J7 J9 F5 K7 E6
+MESSAGE depth 23-9 ev 0 n 28K n/ms 372 tm 76 pv I6 H7 H9 J7 J9 F5 K7 E6
+MESSAGE depth 24-9 ev 0 n 34K n/ms 375 tm 91 pv I6 H7 H9 J7 J9 F5 K7 E6
+MESSAGE depth 25-9 ev 0 n 40K n/ms 379 tm 106 pv I6 H7 H9 J7 J9 F5 K7 E6
+MESSAGE depth 26-9 ev 0 n 47K n/ms 383 tm 124 pv I6 H7 H9 J7 J9 F5 K7 E6
+MESSAGE depth 27-9 ev 0 n 56K n/ms 391 tm 144 pv I6 H7 H9 J7 J9 F5 K7 E6
+MESSAGE depth 28-9 ev 0 n 66K n/ms 392 tm 169 pv I6 H7 H9 J7 J9 F5 K7 E6
+MESSAGE depth 29-9 ev 0 n 77K n/ms 393 tm 196 pv I6 H7 H9 J7 J9 F5 K7 E6
+MESSAGE depth 30-9 ev 0 n 87K n/ms 396 tm 221 pv I6 H7 H9 J7 J9 F5 K7 E6
+MESSAGE depth 31-9 ev 0 n 100K n/ms 403 tm 250 pv I6 H7 H9 J7 J9 F5 K7 E6
+MESSAGE depth 32-9 ev 0 n 116K n/ms 404 tm 289 pv I6 H7 H9 J7 J9 F5 K7 E6
+MESSAGE depth 33-9 ev 0 n 134K n/ms 406 tm 330 pv I6 H7 H9 J7 J9 F5 K7 E6
+MESSAGE depth 34-9 ev 0 n 154K n/ms 411 tm 376 pv I6 H7 H9 J7 J9 F5 K7 E6
+MESSAGE depth 35-9 ev 0 n 175K n/ms 414 tm 424 pv I6 H7 H9 J7 J9 F5 K7 E6
+MESSAGE depth 36-9 ev 0 n 199K n/ms 419 tm 475 pv I6 H7 H9 J7 J9 F5 K7 E6
+MESSAGE depth 37-9 ev 0 n 226K n/ms 424 tm 534 pv I6 H7 H9 J7 J9 F5 K7 E6
+MESSAGE depth 38-9 ev 0 n 256K n/ms 431 tm 595 pv I6 H7 H9 J7 J9 F5 K7 E6
+MESSAGE depth 39-9 ev 0 n 292K n/ms 438 tm 668 pv I6 H7 H9 J7 J9 F5 K7 E6
+MESSAGE depth 40-9 ev 0 n 332K n/ms 444 tm 748 pv I6 H7 H9 J7 J9 F5 K7 E6
+MESSAGE depth 41-9 ev 0 n 378K n/ms 451 tm 837 pv I6 H7 H9 J7 J9 F5 K7 E6
+MESSAGE depth 42-9 ev 0 n 430K n/ms 456 tm 943 pv I6 H7 H9 J7 J9 F5 K7 E6
+MESSAGE depth 43-9 ev 0 n 488K n/ms 462 tm 1057 pv I6 H7 H9 J7 J9 F5 K7 E6
+MESSAGE depth 44-9 ev 0 n 554K n/ms 467 tm 1186 pv I6 H7 H9 J7 J9 F5 K7 E6
+8,5
+=== l10 cap 21 sorted 0
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+MESSAGE mix9svq nnue: load weight from mix9svqfreestyle_bsmix.bin.lz4
+MESSAGE depth 2-6 ev -452 n 12 n/ms 12 tm 1 pv K9 J7 J9
+MESSAGE depth 3-7 ev -533 n 21 n/ms 21 tm 1 pv K9 J7 J9 H7 G6 G4
+MESSAGE depth 4-7 ev -533 n 34 n/ms 34 tm 1 pv K9 J7 J9 H7 G6 G4
+MESSAGE depth 5-9 ev -1092 n 62 n/ms 62 tm 1 pv K9 J7 J9 H7 G6 G4 H5
+MESSAGE depth 6-9 ev -1092 n 85 n/ms 85 tm 1 pv K9 J7 J9 H7 G6 G4 H5
+MESSAGE depth 7-9 ev -234 n 521 n/ms 260 tm 2 pv K9 J9 J7 H9 G6 G4 H7
+MESSAGE depth 8-9 ev 0 n 1256 n/ms 251 tm 5 pv K9 G6 I6 H7 H9 J7 J9 K7
+MESSAGE depth 9-9 ev 0 n 1288 n/ms 257 tm 5 pv K9 G6 I6 H7 H9 J7 J9 K7
+MESSAGE depth 10-9 ev 0 n 1354 n/ms 270 tm 5 pv K9 G6 I6 H7 H9 J7 J9 K7
+MESSAGE depth 11-9 ev 0 n 1496 n/ms 249 tm 6 pv K9 G6 I6 H7 H9 J7 J9 K7
+MESSAGE depth 12-9 ev 0 n 1712 n/ms 244 tm 7 pv K9 G6 I6 H7 H9 J7 J9 K7
+MESSAGE depth 13-9 ev 0 n 2169 n/ms 271 tm 8 pv K9 G6 I6 H7 H9 J7 J9 K7
+MESSAGE depth 14-9 ev 0 n 2765 n/ms 276 tm 10 pv K9 G6 I6 H7 H9 J7 J9 K7
+MESSAGE depth 15-9 ev 0 n 3506 n/ms 292 tm 12 pv K9 G6 I6 H7 H9 J7 J9 K7
+MESSAGE depth 16-9 ev 0 n 4414 n/ms 294 tm 15 pv K9 G6 I6 H7 H9 J7 J9 K7
+MESSAGE depth 17-9 ev 0 n 5618 n/ms 312 tm 18 pv K9 G6 I6 H7 H9 J7 J9 K7
+MESSAGE depth 18-9 ev 0 n 6936 n/ms 315 tm 22 pv K9 G6 I6 H7 H9 J7 J9 K7
+MESSAGE depth 19-9 ev 0 n 8620 n/ms 331 tm 26 pv K9 G6 I6 H7 H9 J7 J9 K7
+MESSAGE depth 20-9 ev 0 n 10K n/ms 333 tm 31 pv K9 G6 I6 H7 H9 J7 J9 K7
+MESSAGE depth 21-9 ev 0 n 12K n/ms 340 tm 37 pv K9 G6 I6 H7 H9 J7 J9 K7
+MESSAGE depth 22-9 ev 0 n 14K n/ms 344 tm 43 pv K9 G6 I6 H7 H9 J7 J9 K7
+MESSAGE depth 23-9 ev 0 n 17K n/ms 347 tm 51 pv K9 G6 I6 H7 H9 J7 J9 K7
+MESSAGE depth 24-9 ev 0 n 20K n/ms 358 tm 58 pv K9 G6 I6 H7 H9 J7 J9 K7
+MESSAGE depth 25-9 ev 0 n 23K n/ms 358 tm 67 pv K9 G6 I6 H7 H9 J7 J9 K7
+MESSAGE depth 26-9 ev 0 n 28K n/ms 362 tm 79 pv K9 G6 I6 H7 H9 J7 J9 K7
+10,8
+=== l10 cap 21 sorted 1
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+name="Rapfi", version="0.43.01 (clang++ 19.1.5 on Windows SSE41 AVX2)", author="Rapfi developers (see AUTHORS file)", country="China"
+MESSAGE mix9svq nnue: load weight from mix9svqfreestyle_bsmix.bin.lz4
+MESSAGE depth 2-6 ev -452 n 12 n/ms 12 tm 1 pv K9 J7 J9
+MESSAGE depth 3-7 ev -533 n 21 n/ms 21 tm 1 pv K9 J7 J9 H7 G6 G4
+MESSAGE depth 4-7 ev -533 n 34 n/ms 34 tm 1 pv K9 J7 J9 H7 G6 G4
+MESSAGE depth 5-9 ev -1092 n 62 n/ms 62 tm 1 pv K9 J7 J9 H7 G6 G4 H5
+MESSAGE depth 6-9 ev -1092 n 85 n/ms 85 tm 1 pv K9 J7 J9 H7 G6 G4 H5
+MESSAGE depth 7-9 ev -234 n 521 n/ms 173 tm 3 pv K9 J9 J7 H9 G6 G4 H7
+MESSAGE depth 8-9 ev 0 n 1256 n/ms 251 tm 5 pv K9 G6 I6 H7 H9 J7 J9 K7
+MESSAGE depth 9-9 ev 0 n 1288 n/ms 257 tm 5 pv K9 G6 I6 H7 H9 J7 J9 K7
+MESSAGE depth 10-9 ev 0 n 1354 n/ms 270 tm 5 pv K9 G6 I6 H7 H9 J7 J9 K7
+MESSAGE depth 11-9 ev 0 n 1496 n/ms 249 tm 6 pv K9 G6 I6 H7 H9 J7 J9 K7
+MESSAGE depth 12-9 ev 0 n 1712 n/ms 244 tm 7 pv K9 G6 I6 H7 H9 J7 J9 K7
+MESSAGE depth 13-9 ev 0 n 2169 n/ms 271 tm 8 pv K9 G6 I6 H7 H9 J7 J9 K7
+MESSAGE depth 14-9 ev 0 n 2765 n/ms 276 tm 10 pv K9 G6 I6 H7 H9 J7 J9 K7
+MESSAGE depth 15-9 ev 0 n 3506 n/ms 292 tm 12 pv K9 G6 I6 H7 H9 J7 J9 K7
+MESSAGE depth 16-9 ev 0 n 4414 n/ms 294 tm 15 pv K9 G6 I6 H7 H9 J7 J9 K7
+MESSAGE depth 17-9 ev 0 n 5618 n/ms 312 tm 18 pv K9 G6 I6 H7 H9 J7 J9 K7
+MESSAGE depth 18-9 ev 0 n 6936 n/ms 315 tm 22 pv K9 G6 I6 H7 H9 J7 J9 K7
+MESSAGE depth 19-9 ev 0 n 8620 n/ms 331 tm 26 pv K9 G6 I6 H7 H9 J7 J9 K7
+MESSAGE depth 20-9 ev 0 n 10K n/ms 333 tm 31 pv K9 G6 I6 H7 H9 J7 J9 K7
+MESSAGE depth 21-9 ev 0 n 12K n/ms 340 tm 37 pv K9 G6 I6 H7 H9 J7 J9 K7
+MESSAGE depth 22-9 ev 0 n 14K n/ms 352 tm 42 pv K9 G6 I6 H7 H9 J7 J9 K7
+MESSAGE depth 23-9 ev 0 n 17K n/ms 362 tm 49 pv K9 G6 I6 H7 H9 J7 J9 K7
+MESSAGE depth 24-9 ev 0 n 20K n/ms 364 tm 57 pv K9 G6 I6 H7 H9 J7 J9 K7
+MESSAGE depth 25-9 ev 0 n 23K n/ms 369 tm 65 pv K9 G6 I6 H7 H9 J7 J9 K7
+MESSAGE depth 26-9 ev 0 n 28K n/ms 371 tm 77 pv K9 G6 I6 H7 H9 J7 J9 K7
+10,8
